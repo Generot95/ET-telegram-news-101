@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/company-news/ubm-development-q3-2026-slides-six-straight-profits-housing-pivot-93CH-5052371",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-text-stock-surging-today-93CH-5052362",
-    "SG Banks|https://www.investing.com/news/press-releases/casper-launches-second-10-million-cspr-trading-competition-on-kraken-5052363",
-    "SG Banks|https://www.investing.com/news/stock-market-news/final-hour-your-last-chance-to-grab-our-best-black-friday-deal-of-the-year-5052364",
-    "SG Banks|https://www.investing.com/news/company-news/fjord-defence-q3-2026-slides-20-growth-nok-14b-2027-target-93CH-5052370",
     "SG Banks|https://www.investing.com/news/company-news/ubm-development-q3-2026-slides-six-straight-profits-housing-pivot-93CH-5052371",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-text-stock-surging-today-93CH-5052362",
     "Watchlist|https://www.investing.com/news/press-releases/casper-launches-second-10-million-cspr-trading-competition-on-kraken-5052363",
@@ -5000,7 +4995,12 @@
     "AI|daf49466-3536-3f5f-b7af-1763fd93e667",
     "AI|3ce8e1a9-404e-32db-afbc-2d5ec6ffdd47",
     "Watchlist|daf49466-3536-3f5f-b7af-1763fd93e667",
-    "Watchlist|3ce8e1a9-404e-32db-afbc-2d5ec6ffdd47"
+    "Watchlist|3ce8e1a9-404e-32db-afbc-2d5ec6ffdd47",
+    "AI|a0be501f-509d-386b-b769-4a00ef26b043",
+    "Watchlist|a0be501f-509d-386b-b769-4a00ef26b043",
+    "AI|1494743a-8330-3f3b-a30d-f6bebe20b308",
+    "Watchlist|1494743a-8330-3f3b-a30d-f6bebe20b308",
+    "War|18c6a210-cdd6-338e-bf1e-ba8e22bed1a9"
   ],
   "topic_error": "",
   "last_digest": "2026-11-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795876391.1395488,
+  "last_check": 1795877303.2122626,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
