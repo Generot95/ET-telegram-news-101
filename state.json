@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|2ad5fd81-bafc-3ae6-988d-9f048bc3ed9c",
-    "Watchlist|dcbf94a5-2117-330a-ba90-42533f803ab4",
-    "Watchlist|/companies-markets/keppel-ceo-telco-merger-s33-million-starhub-dividend-beats-m1s-s3-million-contribution",
-    "War|a7d9d017-b7fc-3a5f-b461-5997bf6ca17e",
-    "Crypto|d350bcf8-a680-3a9a-8a3f-1e3458895754",
-    "War|WP-MKTW-0005370860",
-    "AI|WP-MKTW-0005370860",
-    "Cybersecurity|WP-MKTW-0005370860",
     "Crypto|393df863-411c-3a58-9f74-a2525d033eb9",
     "Iran|https://www.iranintl.com/en/202611210663",
     "SG Banks|f39db7c3-370f-3e9e-b364-e33631593dd0",
@@ -5000,7 +4992,15 @@
     "AI|4f8dd2f8-46c5-3f49-aa87-b73a2966b16f",
     "Watchlist|3e223296-c071-3655-948a-0917b37829b7",
     "Watchlist|4f8dd2f8-46c5-3f49-aa87-b73a2966b16f",
-    "Watchlist|cc942802-1cfb-35df-a58c-a6684e6ff3e6"
+    "Watchlist|cc942802-1cfb-35df-a58c-a6684e6ff3e6",
+    "AI|https://www.investing.com/news/economy-news/here-is-bofas-2027-outlook-for-the-us-economy-5054327",
+    "Cybersecurity|https://www.investing.com/news/economy-news/here-is-bofas-2027-outlook-for-the-us-economy-5054327",
+    "SG Banks|https://www.investing.com/news/economy-news/here-is-bofas-2027-outlook-for-the-us-economy-5054327",
+    "Watchlist|https://www.investing.com/news/economy-news/here-is-bofas-2027-outlook-for-the-us-economy-5054327",
+    "Iran|https://www.iranintl.com/en/202611284832",
+    "War|e2c5b1c4-3da2-4a87-923e-a80dd280bd48",
+    "AI|435e8b98-976e-3ea4-a982-7f2231cae0e1",
+    "Watchlist|435e8b98-976e-3ea4-a982-7f2231cae0e1"
   ],
   "topic_error": "",
   "last_digest": "2026-11-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795874550.279669,
+  "last_check": 1795875488.542986,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
