@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|dce92750-51b6-3790-bf61-618d54db6a2a",
-    "Cybersecurity|dce92750-51b6-3790-bf61-618d54db6a2a",
-    "SG Banks|/companies-markets/singapore-shares-rise-shaking-new-us-tariffs-sti-0-6",
-    "SG Banks|https://www.straitstimes.com/business/indonesia-plans-fee-of-0-5-of-export-value-of-palm-oil-association-says",
     "Watchlist|dce92750-51b6-3790-bf61-618d54db6a2a",
     "Watchlist|/companies-markets/singapore-shares-rise-shaking-new-us-tariffs-sti-0-6",
     "Crypto|83db5279-040b-33e7-9a9d-94d89524d6a8",
@@ -5000,7 +4996,11 @@
     "Watchlist|43ef927e-4aea-3539-8018-bdf5c43fc34a",
     "Watchlist|184e2c80-0a4b-3879-a7bf-4fcf84fb294d",
     "SG Banks|/companies-markets/mas-green-lights-retail-investor-access-wider-range-complex-funds-excludes-private-market-funds-now",
-    "Watchlist|/companies-markets/mas-green-lights-retail-investor-access-wider-range-complex-funds-excludes-private-market-funds-now"
+    "Watchlist|/companies-markets/mas-green-lights-retail-investor-access-wider-range-complex-funds-excludes-private-market-funds-now",
+    "AI|https://www.investing.com/news/economy-news/trumpbacked-world-liberty-crypto-token-falls-around-50-overnight-5054356",
+    "Cybersecurity|https://www.investing.com/news/economy-news/trumpbacked-world-liberty-crypto-token-falls-around-50-overnight-5054356",
+    "SG Banks|https://www.investing.com/news/economy-news/trumpbacked-world-liberty-crypto-token-falls-around-50-overnight-5054356",
+    "Watchlist|https://www.investing.com/news/economy-news/trumpbacked-world-liberty-crypto-token-falls-around-50-overnight-5054356"
   ],
   "topic_error": "",
   "last_digest": "2026-11-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795884639.1072347,
+  "last_check": 1795885547.0476115,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
