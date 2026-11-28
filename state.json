@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/economic-indicators/factboxstatus-of-asian-nations-trade-talks-with-trump-5052392",
-    "AI|https://www.investing.com/news/company-news/halfords-hy27-slides-profit-jumps-66-fy27-guidance-upgraded-93CH-5052393",
-    "AI|https://www.investing.com/news/company-news/hicl-infrastructure-h1-fy2027-slides-113-return-10-target-93CH-5052394",
-    "AI|https://www.investing.com/news/economy-news/boe-to-lower-uk-bigbank-capital-needs-warns-ai-debt-and-rising-yields-add-risk-5052395",
-    "AI|https://www.investing.com/news/insider-trading-news/hawthorn-bancshares-ceo-brent-m-giles-buys-19625-in-stock-93CH-5052397",
-    "Crypto|5960a114-2aee-341c-9bff-366604ef3dc0",
-    "Cybersecurity|https://www.investing.com/news/economic-indicators/factboxstatus-of-asian-nations-trade-talks-with-trump-5052392",
-    "Cybersecurity|https://www.investing.com/news/company-news/halfords-hy27-slides-profit-jumps-66-fy27-guidance-upgraded-93CH-5052393",
-    "Cybersecurity|https://www.investing.com/news/company-news/hicl-infrastructure-h1-fy2027-slides-113-return-10-target-93CH-5052394",
-    "Cybersecurity|https://www.investing.com/news/economy-news/boe-to-lower-uk-bigbank-capital-needs-warns-ai-debt-and-rising-yields-add-risk-5052395",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/hawthorn-bancshares-ceo-brent-m-giles-buys-19625-in-stock-93CH-5052397",
-    "SG Banks|https://www.investing.com/news/economic-indicators/factboxstatus-of-asian-nations-trade-talks-with-trump-5052392",
     "SG Banks|https://www.investing.com/news/company-news/halfords-hy27-slides-profit-jumps-66-fy27-guidance-upgraded-93CH-5052393",
     "SG Banks|https://www.investing.com/news/company-news/hicl-infrastructure-h1-fy2027-slides-113-return-10-target-93CH-5052394",
     "SG Banks|https://www.investing.com/news/economy-news/boe-to-lower-uk-bigbank-capital-needs-warns-ai-debt-and-rising-yields-add-risk-5052395",
@@ -5000,7 +4988,19 @@
     "Watchlist|/companies-markets/singapore-shares-rise-shaking-new-us-tariffs-sti-0-6",
     "Crypto|e5e2b537-30f2-3720-b902-3ab932367388",
     "AI|35c09661-ed22-3bf9-991e-37ee3aeb0415",
-    "Watchlist|35c09661-ed22-3bf9-991e-37ee3aeb0415"
+    "Watchlist|35c09661-ed22-3bf9-991e-37ee3aeb0415",
+    "AI|53a8188a-aec8-371f-aca0-bca8901631bd",
+    "AI|d1811b79-0778-3ad4-a11e-af991e9546a0",
+    "Watchlist|d1811b79-0778-3ad4-a11e-af991e9546a0",
+    "SG Banks|https://www.channelnewsasia.com/business/uk-pensions-department-says-cyberattack-hit-services-payments-unaffected-6589671",
+    "Watchlist|53a8188a-aec8-371f-aca0-bca8901631bd",
+    "AI|https://www.investing.com/news/economy-news/sp-turns-negative-on-frances-credit-outlook-as-budget-pressures-mount-5054359",
+    "Cybersecurity|https://www.investing.com/news/economy-news/sp-turns-negative-on-frances-credit-outlook-as-budget-pressures-mount-5054359",
+    "SG Banks|https://www.investing.com/news/economy-news/sp-turns-negative-on-frances-credit-outlook-as-budget-pressures-mount-5054359",
+    "Watchlist|03826a5a-a60c-3f3e-b4a4-303c835ac1cf",
+    "Watchlist|https://www.investing.com/news/economy-news/sp-turns-negative-on-frances-credit-outlook-as-budget-pressures-mount-5054359",
+    "AI|293bce62-3350-3841-baac-924f6fb5258a",
+    "Watchlist|293bce62-3350-3841-baac-924f6fb5258a"
   ],
   "topic_error": "",
   "last_digest": "2026-11-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795886464.3502429,
+  "last_check": 1795887376.0475938,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
