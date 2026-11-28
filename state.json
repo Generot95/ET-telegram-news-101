@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|2ff8b7ed-855d-3b03-bdda-8f9e3fe5ab1f",
-    "Watchlist|15ccbdeb-e74e-3881-9fe0-223942b02c28",
-    "AI|7d8fcd5f-cc62-3924-9dbe-8e5508fed43d",
-    "Watchlist|7d8fcd5f-cc62-3924-9dbe-8e5508fed43d",
     "War|6123b856-2ae1-3f6a-aa1c-0e11bfbf6661",
     "SG Banks|https://www.channelnewsasia.com/business/dutch-groups-ask-court-halt-meta-smart-glasses-sales-over-privacy-concerns-6585041",
     "SG Banks|/companies-markets/banking-finance/stancharts-crypto-unit-zodia-custody-hit-security-breach-some-client-data-exposed",
@@ -5000,7 +4996,11 @@
     "SG Banks|https://www.investing.com/news/insider-trading-news/muncy-columbia-financial-director-robert-j-glunk-buys-2312-in-stock-93CH-5054423",
     "Watchlist|https://www.investing.com/news/insider-trading-news/iridex-cfo-buys-1530-in-company-stock-93CH-5054422",
     "Watchlist|https://www.investing.com/news/insider-trading-news/muncy-columbia-financial-director-robert-j-glunk-buys-2312-in-stock-93CH-5054423",
-    "Iran|https://www.iranintl.com/en/202611281366"
+    "Iran|https://www.iranintl.com/en/202611281366",
+    "AI|https://www.investing.com/news/stock-market-news/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-5054432",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-5054432",
+    "SG Banks|https://www.investing.com/news/stock-market-news/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-5054432",
+    "Watchlist|https://www.investing.com/news/stock-market-news/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-5054432"
   ],
   "topic_error": "",
   "last_digest": "2026-11-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795909378.666895,
+  "last_check": 1795910326.419552,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
