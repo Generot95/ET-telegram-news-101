@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|bc4d2f81-d7ce-3528-8168-04e151e8c48d",
-    "Watchlist|783b07e8-b577-31b7-8d23-843898c05c04",
-    "Watchlist|e01ea4a8-0bf7-333e-abae-c6af2aa2cc3a",
-    "Watchlist|bb6da739-5788-359c-87c0-e66c3cae4c38",
-    "Watchlist|1ce9d776-296e-37b9-a666-4233be026a34",
-    "Watchlist|4c94d3e0-8420-3c32-ac29-ab0f40117647",
-    "AI|fa97a0bc-a59f-3aa2-88f1-0cab816d4050",
-    "AI|4fa86a96-5766-3fd7-8785-36846fbd77de",
-    "AI|d5bad2fd-a65b-3035-971f-182ded012e79",
-    "AI|d08cf392-7a1a-393d-8297-9e1ac2a09675",
-    "AI|1ce9d776-296e-37b9-a666-4233be026a34",
-    "AI|bb6da739-5788-359c-87c0-e66c3cae4c38",
     "Cybersecurity|b54c6811-d06a-3346-86c9-439283478292",
     "Watchlist|d5bad2fd-a65b-3035-971f-182ded012e79",
     "Watchlist|d08cf392-7a1a-393d-8297-9e1ac2a09675",
@@ -5000,7 +4988,19 @@
     "War|WP-MKTW-0005360862",
     "AI|WP-MKTW-0005360862",
     "Cybersecurity|WP-MKTW-0005360862",
-    "Watchlist|a510352b-02a4-3430-a74b-0d68e962060b"
+    "Watchlist|a510352b-02a4-3430-a74b-0d68e962060b",
+    "War|fa1db339-88e7-3ffd-ba57-c3ab47210186",
+    "AI|a115648a-d678-3644-9f89-ecf2913a9899",
+    "AI|fa1db339-88e7-3ffd-ba57-c3ab47210186",
+    "Watchlist|a115648a-d678-3644-9f89-ecf2913a9899",
+    "Watchlist|fa1db339-88e7-3ffd-ba57-c3ab47210186",
+    "AI|https://www.investing.com/news/stock-market-news/indonesia-weighs-first-subsidised-fuel-price-hike-in-five-years-93CH-5054371",
+    "Crypto|https://www.investing.com/news/cryptocurrency-news/trumpbacked-world-liberty-crypto-token-plunges-50-amid-binance-scrutiny-5054372",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/indonesia-weighs-first-subsidised-fuel-price-hike-in-five-years-93CH-5054371",
+    "SG Banks|https://www.investing.com/news/stock-market-news/indonesia-weighs-first-subsidised-fuel-price-hike-in-five-years-93CH-5054371",
+    "Watchlist|https://www.investing.com/news/stock-market-news/indonesia-weighs-first-subsidised-fuel-price-hike-in-five-years-93CH-5054371",
+    "AI|b0b51d07-f24b-3ac4-8b6e-2f0a36c3f992",
+    "Watchlist|b0b51d07-f24b-3ac4-8b6e-2f0a36c3f992"
   ],
   "topic_error": "",
   "last_digest": "2026-11-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795890137.6835067,
+  "last_check": 1795891058.6972935,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
