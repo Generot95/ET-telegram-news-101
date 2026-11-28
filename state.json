@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|59b67ad6-caee-37a9-8105-4b928f3c5d33",
-    "Watchlist|c4f8c29d-1c19-340b-99e5-7411d76f5105",
-    "Watchlist|8c889b5e-d478-3a52-a6d8-0cf105cd83ce",
-    "War|03a38e7d-e50c-3faf-b510-8ec3b107a54e",
-    "AI|9b745c97-0e8c-38c6-bdbd-1d11b1ea4f8b",
-    "AI|bb23c005-6698-32df-b54e-84fcdc57b82a",
-    "AI|bc4d2f81-d7ce-3528-8168-04e151e8c48d",
-    "AI|783b07e8-b577-31b7-8d23-843898c05c04",
-    "Watchlist|9b745c97-0e8c-38c6-bdbd-1d11b1ea4f8b",
-    "Watchlist|bb23c005-6698-32df-b54e-84fcdc57b82a",
     "Watchlist|bc4d2f81-d7ce-3528-8168-04e151e8c48d",
     "Watchlist|783b07e8-b577-31b7-8d23-843898c05c04",
     "Watchlist|e01ea4a8-0bf7-333e-abae-c6af2aa2cc3a",
@@ -5000,7 +4990,17 @@
     "Crypto|cc0e654e-470d-31c0-99d0-2e25ddfa3985",
     "Watchlist|24b62d63-5ab0-3b79-a1f2-fcce51541daa",
     "AI|fdd22a52-5144-3909-ae7d-30734f8e9b21",
-    "Watchlist|fdd22a52-5144-3909-ae7d-30734f8e9b21"
+    "Watchlist|fdd22a52-5144-3909-ae7d-30734f8e9b21",
+    "AI|https://www.investing.com/news/insider-trading-news/donegal-mutual-insurance-buys-380819-in-donegal-group-shares-93CH-5054366",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/donegal-mutual-insurance-buys-380819-in-donegal-group-shares-93CH-5054366",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/donegal-mutual-insurance-buys-380819-in-donegal-group-shares-93CH-5054366",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/donegal-mutual-insurance-buys-380819-in-donegal-group-shares-93CH-5054366",
+    "AI|2a5ef9b6-0fb4-33e5-9865-35ac80b1759e",
+    "Watchlist|2a5ef9b6-0fb4-33e5-9865-35ac80b1759e",
+    "War|WP-MKTW-0005360862",
+    "AI|WP-MKTW-0005360862",
+    "Cybersecurity|WP-MKTW-0005360862",
+    "Watchlist|a510352b-02a4-3430-a74b-0d68e962060b"
   ],
   "topic_error": "",
   "last_digest": "2026-11-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795889217.0963495,
+  "last_check": 1795890137.6835067,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
