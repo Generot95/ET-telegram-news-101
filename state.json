@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/company-news/tcm-group-q3-2026-slides-revenue-jumps-14-guidance-cut-on-weak-demand-93CH-5052301",
-    "SG Banks|https://www.investing.com/news/company-news/cmc-markets-hy-2027-slides-profit-doubles-as-platform-strategy-pays-off-93CH-5052302",
-    "Watchlist|4f280279-3ecc-3323-bcdc-f59a14c938be",
-    "Watchlist|bc97612d-df5b-3ce5-a255-ee4345bbf88a",
-    "Watchlist|b0d04f22-efa7-373d-a1ca-a08a6da0ce69",
-    "Watchlist|f02a4def-bfbb-36a1-8641-2d9d68fa9f45",
-    "Watchlist|1453cc18-0764-3bee-877b-0482bde31aea",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-hill--smith-stock-rallying-today-93CH-5052283",
-    "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-tcm-group-beats-q3-2026-estimates-but-outlook-stays-weak-93CH-5052294",
-    "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-cmc-markets-posts-record-h1-2027-profit-as-growth-broadens-93CH-5052296",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-tullow-oil-stock-rallying-today-93CH-5052298",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-bachem-stock-tumbling-today-93CH-5052299",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-safestore-stock-climbing-today-93CH-5052300",
@@ -5000,7 +4990,17 @@
     "Watchlist|https://www.investing.com/news/investment-ideas/investingpros-fair-value-spotted-bellring-brands-66-rally-early-93CH-5054287",
     "Watchlist|https://www.investing.com/news/insider-trading-news/vericel-cfo-sells-151m-in-common-stock-93CH-5054293",
     "AI|a2185ce5-2cbd-31a9-8780-5f6cbff2f854",
-    "Watchlist|a2185ce5-2cbd-31a9-8780-5f6cbff2f854"
+    "Watchlist|a2185ce5-2cbd-31a9-8780-5f6cbff2f854",
+    "AI|54e8b9f4-41e5-3ea6-bf61-7a150ab90a0b",
+    "Watchlist|54e8b9f4-41e5-3ea6-bf61-7a150ab90a0b",
+    "Crypto|9b1cede4-198e-3988-94c9-83e21c6646b5",
+    "AI|bcfb1b19-f332-363e-8b4b-b824ce1508b1",
+    "AI|0ea1e3d7-38b3-3f7f-b480-1ef3143aea1a",
+    "Watchlist|0ea1e3d7-38b3-3f7f-b480-1ef3143aea1a",
+    "AI|df3ff1a9-0173-31c5-8f28-0fdaf8c837b8",
+    "AI|a1f65372-e4af-35e6-b2e3-96153cd34188",
+    "Watchlist|df3ff1a9-0173-31c5-8f28-0fdaf8c837b8",
+    "Watchlist|a1f65372-e4af-35e6-b2e3-96153cd34188"
   ],
   "topic_error": "",
   "last_digest": "2026-11-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795865391.9098625,
+  "last_check": 1795866295.0021143,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
