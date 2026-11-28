@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/company-news/adler-group-q3-2026-slides-berlin-rents-rise-but-ltv-climbs-to-81-93CH-5052314",
-    "Cybersecurity|898c820c-0c17-338a-9766-ddd166264d5a",
-    "Watchlist|898c820c-0c17-338a-9766-ddd166264d5a",
-    "Crypto|f5dc6105-6288-375e-a491-7c8ae1d758e4",
     "AI|ff063436-e888-3cb5-91d3-d9e47728164d",
     "Crypto|ff063436-e888-3cb5-91d3-d9e47728164d",
     "SG Banks|https://www.channelnewsasia.com/business/oil-prices-fall-supply-concerns-linger-after-iran-claims-mine-strikes-ships-6583906",
@@ -5000,7 +4996,11 @@
     "AI|bea4b08a-7927-33d5-8de6-de933672bb77",
     "Watchlist|bea4b08a-7927-33d5-8de6-de933672bb77",
     "AI|8d47b129-f98d-3660-9f0f-f2a31a93ac73",
-    "Watchlist|8d47b129-f98d-3660-9f0f-f2a31a93ac73"
+    "Watchlist|8d47b129-f98d-3660-9f0f-f2a31a93ac73",
+    "AI|https://www.investing.com/news/stock-market-news/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands-5054314",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands-5054314",
+    "SG Banks|https://www.investing.com/news/stock-market-news/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands-5054314",
+    "Watchlist|https://www.investing.com/news/stock-market-news/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands-5054314"
   ],
   "topic_error": "",
   "last_digest": "2026-11-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795870003.397983,
+  "last_check": 1795870910.8185036,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
