@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/commodities-news/proseccos-heroic-vines-offer-a-test-case-in-climate-resilience-5052097",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/lb-foster-svp-gregory-lippard-sells-191504-in-stock-93CH-5052378",
     "Watchlist|https://www.investing.com/news/press-releases/mexc-launches-inaugural-global-blue-friday-initiative-to-celebrate-users-with-200000-in-rewards-5052380",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-ams-osram-stock-surging-today-93CH-5052382",
     "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-halfords-h1-2026-profit-surge-lifts-shares-14-93CH-5052383",
@@ -5000,7 +4998,9 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/chinas-chery-automobile-moves-into-police-and-nurse-robots-ft-reports-5054345",
     "SG Banks|https://www.investing.com/news/economy-news/eu-set-to-delay-plugin-hybrid-emissions-rating-update-until-2030-5054349",
     "Watchlist|https://www.investing.com/news/stock-market-news/chinas-chery-automobile-moves-into-police-and-nurse-robots-ft-reports-5054345",
-    "Watchlist|https://www.investing.com/news/economy-news/eu-set-to-delay-plugin-hybrid-emissions-rating-update-until-2030-5054349"
+    "Watchlist|https://www.investing.com/news/economy-news/eu-set-to-delay-plugin-hybrid-emissions-rating-update-until-2030-5054349",
+    "AI|65b3cc11-305b-3b97-aa9b-956ce6869fe2",
+    "Watchlist|65b3cc11-305b-3b97-aa9b-956ce6869fe2"
   ],
   "topic_error": "",
   "last_digest": "2026-11-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795882803.763059,
+  "last_check": 1795883717.057169,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
