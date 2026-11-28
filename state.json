@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/sbo-shares-rise-on-strong-q3-orders-in-precision-technology-93CH-5052310",
-    "AI|https://www.investing.com/news/company-news/mitchells--butlers-fy2026-slides-lfl-growth-120m-cost-headwinds-met-93CH-5052311",
-    "AI|https://www.investing.com/news/company-news/adler-group-q3-2026-slides-berlin-rents-rise-but-ltv-climbs-to-81-93CH-5052314",
-    "AI|https://www.investing.com/news/company-news/kofola-9m-2026-slides-revenue-surges-12-profit-hit-by-deal-costs-93CH-5052315",
-    "Cybersecurity|https://www.investing.com/news/transcripts/earnings-call-transcript-tiger-brands-posts-stronger-h2-2026-results-as-shares-fall-93CH-5052308",
-    "Cybersecurity|https://www.investing.com/news/company-news/foresight-group-h1-fy27-slides-revenue-up-10-dividend-raised-11-93CH-5052309",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/sbo-shares-rise-on-strong-q3-orders-in-precision-technology-93CH-5052310",
-    "Cybersecurity|https://www.investing.com/news/company-news/mitchells--butlers-fy2026-slides-lfl-growth-120m-cost-headwinds-met-93CH-5052311",
-    "Cybersecurity|https://www.investing.com/news/company-news/adler-group-q3-2026-slides-berlin-rents-rise-but-ltv-climbs-to-81-93CH-5052314",
-    "Cybersecurity|https://www.investing.com/news/company-news/kofola-9m-2026-slides-revenue-surges-12-profit-hit-by-deal-costs-93CH-5052315",
-    "SG Banks|https://www.investing.com/news/transcripts/earnings-call-transcript-tiger-brands-posts-stronger-h2-2026-results-as-shares-fall-93CH-5052308",
-    "SG Banks|https://www.investing.com/news/company-news/foresight-group-h1-fy27-slides-revenue-up-10-dividend-raised-11-93CH-5052309",
     "SG Banks|https://www.investing.com/news/stock-market-news/sbo-shares-rise-on-strong-q3-orders-in-precision-technology-93CH-5052310",
     "SG Banks|https://www.investing.com/news/company-news/mitchells--butlers-fy2026-slides-lfl-growth-120m-cost-headwinds-met-93CH-5052311",
     "SG Banks|https://www.investing.com/news/company-news/adler-group-q3-2026-slides-berlin-rents-rise-but-ltv-climbs-to-81-93CH-5052314",
@@ -5000,7 +4988,19 @@
     "SG Banks|/companies-markets/capital-markets-currencies/asia-markets-unfazed-latest-us-tariff-move-sti-ends-0-7-higher",
     "Watchlist|78b03737-a4c0-3ea2-9eeb-f83d56a89b4f",
     "AI|58ce16b1-bd0d-3d3c-b499-f223a44d5f97",
-    "Watchlist|/companies-markets/capital-markets-currencies/asia-markets-unfazed-latest-us-tariff-move-sti-ends-0-7-higher"
+    "Watchlist|/companies-markets/capital-markets-currencies/asia-markets-unfazed-latest-us-tariff-move-sti-ends-0-7-higher",
+    "Watchlist|58ce16b1-bd0d-3d3c-b499-f223a44d5f97",
+    "AI|82c41c4c-3a42-3e3d-8989-f315235cf05b",
+    "Watchlist|82c41c4c-3a42-3e3d-8989-f315235cf05b",
+    "War|8c3cd918-0624-3965-9ca0-9e01af92e63b",
+    "War|https://www.investing.com/news/commodities-news/from-bonds-to-gold-ubs-outlines-how-to-build-resilient-portfolios-for-2027-5054313",
+    "AI|https://www.investing.com/news/commodities-news/from-bonds-to-gold-ubs-outlines-how-to-build-resilient-portfolios-for-2027-5054313",
+    "Cybersecurity|https://www.investing.com/news/commodities-news/from-bonds-to-gold-ubs-outlines-how-to-build-resilient-portfolios-for-2027-5054313",
+    "SG Banks|https://www.investing.com/news/commodities-news/from-bonds-to-gold-ubs-outlines-how-to-build-resilient-portfolios-for-2027-5054313",
+    "Watchlist|https://www.investing.com/news/commodities-news/from-bonds-to-gold-ubs-outlines-how-to-build-resilient-portfolios-for-2027-5054313",
+    "AI|de847310-934a-366d-add5-1653c777c77f",
+    "Watchlist|de847310-934a-366d-add5-1653c777c77f",
+    "Crypto|20ef285b-c01b-3269-b15f-916599dd758f"
   ],
   "topic_error": "",
   "last_digest": "2026-11-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795868158.9467764,
+  "last_check": 1795869083.0223038,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
