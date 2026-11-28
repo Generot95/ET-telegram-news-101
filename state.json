@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|dce92750-51b6-3790-bf61-618d54db6a2a",
-    "Watchlist|/companies-markets/singapore-shares-rise-shaking-new-us-tariffs-sti-0-6",
-    "Crypto|83db5279-040b-33e7-9a9d-94d89524d6a8",
-    "SG Banks|https://www.channelnewsasia.com/business/malaysian-convenience-retailer-kk-mart-launches-112-million-ipo-6584881",
-    "SG Banks|https://www.channelnewsasia.com/business/exclusive-stancharts-crypto-unit-zodia-custody-suffers-security-breach-client-data-exposed-6584906",
-    "AI|b6c366f1-8cf1-4fd6-bbf6-9d9e4b06958e",
-    "Watchlist|b6c366f1-8cf1-4fd6-bbf6-9d9e4b06958e",
-    "AI|3df5d6cf-682b-3055-a38b-1f338ea7d3de",
-    "AI|c8f89bd7-7ebb-330a-99f1-3ab2858d2808",
     "AI|https://www.investing.com/news/economic-indicators/factboxstatus-of-asian-nations-trade-talks-with-trump-5052392",
     "AI|https://www.investing.com/news/company-news/halfords-hy27-slides-profit-jumps-66-fy27-guidance-upgraded-93CH-5052393",
     "AI|https://www.investing.com/news/company-news/hicl-infrastructure-h1-fy2027-slides-113-return-10-target-93CH-5052394",
@@ -5000,7 +4991,16 @@
     "AI|https://www.investing.com/news/economy-news/trumpbacked-world-liberty-crypto-token-falls-around-50-overnight-5054356",
     "Cybersecurity|https://www.investing.com/news/economy-news/trumpbacked-world-liberty-crypto-token-falls-around-50-overnight-5054356",
     "SG Banks|https://www.investing.com/news/economy-news/trumpbacked-world-liberty-crypto-token-falls-around-50-overnight-5054356",
-    "Watchlist|https://www.investing.com/news/economy-news/trumpbacked-world-liberty-crypto-token-falls-around-50-overnight-5054356"
+    "Watchlist|https://www.investing.com/news/economy-news/trumpbacked-world-liberty-crypto-token-falls-around-50-overnight-5054356",
+    "AI|e9a28d56-ed18-320b-b45b-268e64b6b609",
+    "AI|c6b5b734-9bc7-3b88-b1d7-70b5ecfd349b",
+    "SG Banks|/companies-markets/singapore-shares-rise-shaking-new-us-tariffs-sti-0-6",
+    "Watchlist|e9a28d56-ed18-320b-b45b-268e64b6b609",
+    "Watchlist|c6b5b734-9bc7-3b88-b1d7-70b5ecfd349b",
+    "Watchlist|/companies-markets/singapore-shares-rise-shaking-new-us-tariffs-sti-0-6",
+    "Crypto|e5e2b537-30f2-3720-b902-3ab932367388",
+    "AI|35c09661-ed22-3bf9-991e-37ee3aeb0415",
+    "Watchlist|35c09661-ed22-3bf9-991e-37ee3aeb0415"
   ],
   "topic_error": "",
   "last_digest": "2026-11-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795885547.0476115,
+  "last_check": 1795886464.3502429,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
