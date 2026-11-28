@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/company-news/halfords-hy27-slides-profit-jumps-66-fy27-guidance-upgraded-93CH-5052393",
-    "SG Banks|https://www.investing.com/news/company-news/hicl-infrastructure-h1-fy2027-slides-113-return-10-target-93CH-5052394",
-    "SG Banks|https://www.investing.com/news/economy-news/boe-to-lower-uk-bigbank-capital-needs-warns-ai-debt-and-rising-yields-add-risk-5052395",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/hawthorn-bancshares-ceo-brent-m-giles-buys-19625-in-stock-93CH-5052397",
-    "Watchlist|3df5d6cf-682b-3055-a38b-1f338ea7d3de",
-    "Watchlist|c8f89bd7-7ebb-330a-99f1-3ab2858d2808",
-    "Watchlist|https://www.investing.com/news/economic-indicators/factboxstatus-of-asian-nations-trade-talks-with-trump-5052392",
-    "Watchlist|https://www.investing.com/news/company-news/halfords-hy27-slides-profit-jumps-66-fy27-guidance-upgraded-93CH-5052393",
-    "Watchlist|https://www.investing.com/news/company-news/hicl-infrastructure-h1-fy2027-slides-113-return-10-target-93CH-5052394",
-    "Watchlist|https://www.investing.com/news/economy-news/boe-to-lower-uk-bigbank-capital-needs-warns-ai-debt-and-rising-yields-add-risk-5052395",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/hawthorn-bancshares-ceo-brent-m-giles-buys-19625-in-stock-93CH-5052397",
-    "Iran|https://www.iranintl.com/en/202611218121",
     "SG Banks|https://www.straitstimes.com/business/companies-markets/nasdaq-sp-500-end-lower-following-nov-23s-nvidia-fuelled-rally",
     "AI|59b67ad6-caee-37a9-8105-4b928f3c5d33",
     "AI|c4f8c29d-1c19-340b-99e5-7411d76f5105",
@@ -5000,7 +4988,19 @@
     "Watchlist|03826a5a-a60c-3f3e-b4a4-303c835ac1cf",
     "Watchlist|https://www.investing.com/news/economy-news/sp-turns-negative-on-frances-credit-outlook-as-budget-pressures-mount-5054359",
     "AI|293bce62-3350-3841-baac-924f6fb5258a",
-    "Watchlist|293bce62-3350-3841-baac-924f6fb5258a"
+    "Watchlist|293bce62-3350-3841-baac-924f6fb5258a",
+    "AI|7d9a3999-a7de-329c-9b52-476a8824dafc",
+    "AI|dcb11cfe-f6a9-3a51-81b6-0195bab7bdf3",
+    "Watchlist|7d9a3999-a7de-329c-9b52-476a8824dafc",
+    "Watchlist|dcb11cfe-f6a9-3a51-81b6-0195bab7bdf3",
+    "AI|f3b88419-c112-3147-b61b-4f1e15a3883f",
+    "AI|fde8a6ba-d5dc-3aaf-9696-5b6907e718a9",
+    "Watchlist|fde8a6ba-d5dc-3aaf-9696-5b6907e718a9",
+    "AI|https://www.investing.com/news/insider-trading-news/kohls-cfo-jill-timm-sells-325000-in-company-stock-93CH-5054360",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/kohls-cfo-jill-timm-sells-325000-in-company-stock-93CH-5054360",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/kohls-cfo-jill-timm-sells-325000-in-company-stock-93CH-5054360",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/kohls-cfo-jill-timm-sells-325000-in-company-stock-93CH-5054360",
+    "Crypto|cc0e654e-470d-31c0-99d0-2e25ddfa3985"
   ],
   "topic_error": "",
   "last_digest": "2026-11-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795887376.0475938,
+  "last_check": 1795888315.5548959,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
