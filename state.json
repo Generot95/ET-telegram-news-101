@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/sbo-shares-rise-on-strong-q3-orders-in-precision-technology-93CH-5052310",
-    "SG Banks|https://www.investing.com/news/company-news/mitchells--butlers-fy2026-slides-lfl-growth-120m-cost-headwinds-met-93CH-5052311",
-    "SG Banks|https://www.investing.com/news/company-news/adler-group-q3-2026-slides-berlin-rents-rise-but-ltv-climbs-to-81-93CH-5052314",
-    "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-tiger-brands-posts-stronger-h2-2026-results-as-shares-fall-93CH-5052308",
-    "Watchlist|https://www.investing.com/news/company-news/foresight-group-h1-fy27-slides-revenue-up-10-dividend-raised-11-93CH-5052309",
-    "Watchlist|https://www.investing.com/news/stock-market-news/sbo-shares-rise-on-strong-q3-orders-in-precision-technology-93CH-5052310",
-    "Watchlist|https://www.investing.com/news/company-news/mitchells--butlers-fy2026-slides-lfl-growth-120m-cost-headwinds-met-93CH-5052311",
     "Watchlist|https://www.investing.com/news/company-news/adler-group-q3-2026-slides-berlin-rents-rise-but-ltv-climbs-to-81-93CH-5052314",
     "Cybersecurity|898c820c-0c17-338a-9766-ddd166264d5a",
     "Watchlist|898c820c-0c17-338a-9766-ddd166264d5a",
@@ -5000,7 +4993,14 @@
     "Watchlist|https://www.investing.com/news/commodities-news/from-bonds-to-gold-ubs-outlines-how-to-build-resilient-portfolios-for-2027-5054313",
     "AI|de847310-934a-366d-add5-1653c777c77f",
     "Watchlist|de847310-934a-366d-add5-1653c777c77f",
-    "Crypto|20ef285b-c01b-3269-b15f-916599dd758f"
+    "Crypto|20ef285b-c01b-3269-b15f-916599dd758f",
+    "War|WP-MKTW-0005368675",
+    "AI|WP-MKTW-0005368675",
+    "Cybersecurity|WP-MKTW-0005368675",
+    "AI|bea4b08a-7927-33d5-8de6-de933672bb77",
+    "Watchlist|bea4b08a-7927-33d5-8de6-de933672bb77",
+    "AI|8d47b129-f98d-3660-9f0f-f2a31a93ac73",
+    "Watchlist|8d47b129-f98d-3660-9f0f-f2a31a93ac73"
   ],
   "topic_error": "",
   "last_digest": "2026-11-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795869083.0223038,
+  "last_check": 1795870003.397983,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
