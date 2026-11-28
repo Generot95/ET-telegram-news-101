@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Crypto|824a4641-1d50-3426-8515-6d72d790dd38",
-    "Watchlist|824a4641-1d50-3426-8515-6d72d790dd38",
-    "Watchlist|4869c82c-8416-3bed-a97c-7bff770dc43e",
-    "War|WP-MKTW-0005370820",
-    "AI|WP-MKTW-0005370820",
-    "Cybersecurity|WP-MKTW-0005370820",
-    "SG Banks|/companies-markets/energy-commodities/oil-slumps-three-month-low-increased-middle-east-flows-libyan-pipeline-restart",
-    "Watchlist|/companies-markets/energy-commodities/oil-slumps-three-month-low-increased-middle-east-flows-libyan-pipeline-restart",
-    "Crypto|cf98e9a9-8c88-3faa-b22e-07e7af3fa79a",
-    "Watchlist|704b418f-9536-3a3c-b862-6719c519a27e",
-    "AI|https://www.investing.com/news/stock-market-news/uk-miners-rise-as-copper-rebounds-from-11month-low-5052372",
     "AI|https://www.investing.com/news/stock-market-news/india-stocks-higher-at-close-of-trade-nifty-50-up-025-5052374",
     "AI|https://www.investing.com/news/commodities-news/proseccos-heroic-vines-offer-a-test-case-in-climate-resilience-5052097",
     "AI|https://www.investing.com/news/insider-trading-news/lb-foster-svp-gregory-lippard-sells-191504-in-stock-93CH-5052378",
@@ -5000,78 +4989,89 @@
     "Watchlist|d1688282-e70d-365a-ad0f-f57304e94531",
     "Watchlist|87b8d4e7-49af-3ae5-945f-bfd969fff9ba",
     "SG Banks|/companies-markets/keppel-ceo-telco-merger-s34-million-starhub-dividend-beats-m1s-s3-million-contribution",
-    "Watchlist|/companies-markets/keppel-ceo-telco-merger-s34-million-starhub-dividend-beats-m1s-s3-million-contribution"
+    "Watchlist|/companies-markets/keppel-ceo-telco-merger-s34-million-starhub-dividend-beats-m1s-s3-million-contribution",
+    "AI|df0ddd65-5cab-3ab6-bef2-9a0d432488f1",
+    "Watchlist|df0ddd65-5cab-3ab6-bef2-9a0d432488f1",
+    "AI|1226eb27-1696-3bb5-b800-7dd2243260d5",
+    "AI|dfc424bf-c6e8-372b-9484-ead42d53fc18",
+    "Watchlist|1226eb27-1696-3bb5-b800-7dd2243260d5",
+    "Watchlist|dfc424bf-c6e8-372b-9484-ead42d53fc18",
+    "AI|https://www.investing.com/news/cryptocurrency-news/binance-receives-preliminary-approval-for-asia-hub-in-bhutan-5054340",
+    "Crypto|https://www.investing.com/news/cryptocurrency-news/binance-receives-preliminary-approval-for-asia-hub-in-bhutan-5054340",
+    "Cybersecurity|https://www.investing.com/news/cryptocurrency-news/binance-receives-preliminary-approval-for-asia-hub-in-bhutan-5054340",
+    "SG Banks|https://www.investing.com/news/cryptocurrency-news/binance-receives-preliminary-approval-for-asia-hub-in-bhutan-5054340",
+    "Watchlist|https://www.investing.com/news/cryptocurrency-news/binance-receives-preliminary-approval-for-asia-hub-in-bhutan-5054340"
   ],
   "topic_error": "",
   "last_digest": "2026-11-28",
   "earnings": {
     "AMD": {
       "ts": 1801602000,
-      "fetched": 1795793419.154532
+      "fetched": 1795879877.7784562
     },
     "NVDA": {
       "ts": 1794949200,
-      "fetched": 1795793419.154532
+      "fetched": 1795879877.7784562
     },
     "CRWD": {
       "ts": 1795440600,
-      "fetched": 1795793419.154532
+      "fetched": 1795879877.7784562
     },
     "MSFT": {
       "ts": 1801083600,
-      "fetched": 1795793419.154532
+      "fetched": 1795879877.7784562
     },
     "INTU": {
       "ts": 1795122000,
-      "fetched": 1795793419.154532
+      "fetched": 1795879877.7784562
     },
     "BRK-B": {
       "ts": 1794258000,
-      "fetched": 1795793419.154532
+      "fetched": 1795879877.7784562
     },
     "AMZN": {
       "ts": 1801774800,
-      "fetched": 1795793419.154532
+      "fetched": 1795879877.7784562
     },
     "GOOG": {
       "ts": 1801688400,
-      "fetched": 1795793419.154532
+      "fetched": 1795879877.7784562
     },
     "ZTS": {
       "ts": 1802352600,
-      "fetched": 1795793419.154532
+      "fetched": 1795879877.7784562
     },
     "LIN": {
       "ts": 1801747800,
-      "fetched": 1795793419.154532
+      "fetched": 1795879877.7784562
     },
     "VLO": {
       "ts": 1801143000,
-      "fetched": 1795793419.154532
+      "fetched": 1795879877.7784562
     },
     "D05.SI": {
       "ts": 1802682000,
-      "fetched": 1795793419.154532
+      "fetched": 1795879877.7784562
     },
     "O39.SI": {
       "ts": 1793955600,
-      "fetched": 1795793419.154532
+      "fetched": 1795879877.7784562
     },
     "U11.SI": {
       "ts": 1803459600,
-      "fetched": 1795793419.154532
+      "fetched": 1795879877.7784562
     },
     "A17U.SI": {
       "ts": 1801558800,
-      "fetched": 1795793419.154532
+      "fetched": 1795879877.7784562
     },
     "HMN.SI": {
       "ts": null,
-      "fetched": 1795793419.154532
+      "fetched": 1795879877.7784562
     },
     "JYEU.SI": {
       "ts": null,
-      "fetched": 1795793419.154532
+      "fetched": 1795879877.7784562
     }
   },
   "earnings_notified": [
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795879145.4450402,
+  "last_check": 1795880060.837073,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
