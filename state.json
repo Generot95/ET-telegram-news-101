@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/press-releases/ai-projects-lead-trading-in-mexcs-october-listingstop-10-gainers-average-1168-at-their-peaks-5052400",
-    "Watchlist|https://www.investing.com/news/investment-ideas/shore-bancshares-delivers-71-gain-after-investingpro-fair-value-signal-93CH-5052411",
-    "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-rockwool-misses-q3-2026-estimates-as-margins-narrow-93CH-5052412",
-    "Watchlist|https://www.investing.com/news/commodities-news/europe-gas-prices-rangebound-as-markets-weigh-middle-east-tensions-5052229",
-    "Watchlist|https://www.investing.com/news/company-news/rockwool-q3-2026-slides-outlook-cut-as-energy-costs-bite-margins-93CH-5052415",
-    "Iran|https://www.iranintl.com/en/202611228942",
-    "Iran|https://www.iranintl.com/en/202611227928",
-    "AI|1e4a8baa-aa2d-387a-88b5-99b9636a9d49",
-    "SG Banks|bc0823de-f8ac-3710-8e60-ad9d0a7c19b7",
-    "SG Banks|/companies-markets/capital-markets-currencies/european-shares-end-lower-tech-rally-fades-sanofi-gains",
-    "Watchlist|1e4a8baa-aa2d-387a-88b5-99b9636a9d49",
     "AI|aac1a9e4-7f5f-3304-9435-0ee90350af90",
     "SG Banks|/international/global/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources",
     "Watchlist|/companies-markets/capital-markets-currencies/european-shares-end-lower-tech-rally-fades-sanofi-gains",
@@ -5000,7 +4989,18 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/50-earthquake-strikes-near-los-angeles-no-major-damage-reported-93CH-5054384",
     "Watchlist|https://www.investing.com/news/insider-trading-news/t-stamp-president-andrew-carl-gowasack-buys-4850-in-company-stock-93CH-5054387",
     "AI|1246d494-4339-35fc-9aff-be585bf81bc4",
-    "Watchlist|1246d494-4339-35fc-9aff-be585bf81bc4"
+    "Watchlist|1246d494-4339-35fc-9aff-be585bf81bc4",
+    "SG Banks|https://www.straitstimes.com/business/invest/why-a-womans-bid-to-get-ex-husband-to-pay-30k-a-month-for-her-and-two-kids-failed",
+    "SG Banks|https://www.straitstimes.com/business/invest/three-holidays-to-europe-a-year-while-saving-for-a-house-heres-how-im-making-it-happen",
+    "SG Banks|https://www.straitstimes.com/business/invest/losing-50000-at-25-was-tuition-for-this-business-development-director",
+    "AI|https://www.investing.com/news/insider-trading-news/donegal-group-ceo-kevin-burke-sells-461424-in-common-stock-93CH-5054402",
+    "AI|https://www.investing.com/news/stock-market-news/taiwans-ruling-party-gains-ground-in-local-elections-watched-by-china-93CH-5054403",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/donegal-group-ceo-kevin-burke-sells-461424-in-common-stock-93CH-5054402",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/taiwans-ruling-party-gains-ground-in-local-elections-watched-by-china-93CH-5054403",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/donegal-group-ceo-kevin-burke-sells-461424-in-common-stock-93CH-5054402",
+    "SG Banks|https://www.investing.com/news/stock-market-news/taiwans-ruling-party-gains-ground-in-local-elections-watched-by-china-93CH-5054403",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/donegal-group-ceo-kevin-burke-sells-461424-in-common-stock-93CH-5054402",
+    "Watchlist|https://www.investing.com/news/stock-market-news/taiwans-ruling-party-gains-ground-in-local-elections-watched-by-china-93CH-5054403"
   ],
   "topic_error": "",
   "last_digest": "2026-11-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795899310.379583,
+  "last_check": 1795900239.662604,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
