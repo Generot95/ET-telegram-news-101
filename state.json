@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|ff063436-e888-3cb5-91d3-d9e47728164d",
-    "Crypto|ff063436-e888-3cb5-91d3-d9e47728164d",
-    "SG Banks|https://www.channelnewsasia.com/business/oil-prices-fall-supply-concerns-linger-after-iran-claims-mine-strikes-ships-6583906",
-    "Watchlist|ff063436-e888-3cb5-91d3-d9e47728164d",
-    "SG Banks|/companies-markets/starhub-m1-merger-s33-million-starhub-dividend-beats-m1s-s3-million-profit-contribution-keppel",
-    "Watchlist|/companies-markets/starhub-m1-merger-s33-million-starhub-dividend-beats-m1s-s3-million-profit-contribution-keppel",
-    "Watchlist|6776f689-d13e-33c6-99e2-6bc24cab36c4",
     "AI|890a9871-6746-3649-9820-80d0312da263",
     "SG Banks|/international/asean/malaysia-wants-priority-over-other-lenders-if-it-backs-airasia",
     "Watchlist|890a9871-6746-3649-9820-80d0312da263",
@@ -5000,7 +4993,14 @@
     "AI|https://www.investing.com/news/stock-market-news/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands-5054314",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands-5054314",
     "SG Banks|https://www.investing.com/news/stock-market-news/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands-5054314",
-    "Watchlist|https://www.investing.com/news/stock-market-news/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands-5054314"
+    "Watchlist|https://www.investing.com/news/stock-market-news/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands-5054314",
+    "AI|868c3ce4-2202-31c8-ac99-9987e8e930d1",
+    "Watchlist|868c3ce4-2202-31c8-ac99-9987e8e930d1",
+    "AI|ff22d4c3-cda5-3f8d-9588-2b161abffec2",
+    "AI|50da66a0-7122-3afa-a2ef-3018f9c4febe",
+    "Watchlist|ff22d4c3-cda5-3f8d-9588-2b161abffec2",
+    "Watchlist|50da66a0-7122-3afa-a2ef-3018f9c4febe",
+    "Iran|https://www.iranintl.com/en/202611285965"
   ],
   "topic_error": "",
   "last_digest": "2026-11-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795870910.8185036,
+  "last_check": 1795871816.9689865,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
