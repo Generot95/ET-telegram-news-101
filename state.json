@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/press-releases/mexc-launches-inaugural-global-blue-friday-initiative-to-celebrate-users-with-200000-in-rewards-5052380",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-ams-osram-stock-surging-today-93CH-5052382",
-    "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-halfords-h1-2026-profit-surge-lifts-shares-14-93CH-5052383",
-    "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-hicl-posts-h1-2026-gains-lifts-return-target-93CH-5052384",
-    "Watchlist|https://www.investing.com/news/economic-indicators/german-consumer-confidence-edges-up-but-stays-near-record-lows-93CH-5052385",
-    "SG Banks|/companies-markets/mas-green-lights-retail-investor-access-wider-range-complex-funds-excludes-private-market-funds-now",
-    "SG Banks|https://www.channelnewsasia.com/business/thailands-bangchak-shuts-all-units-bangkok-refinery-after-fire-6584891",
-    "Watchlist|/companies-markets/mas-green-lights-retail-investor-access-wider-range-complex-funds-excludes-private-market-funds-now",
-    "Crypto|cfc155f3-106b-3bc0-87a1-77e11d3e80df",
     "AI|dce92750-51b6-3790-bf61-618d54db6a2a",
     "Cybersecurity|dce92750-51b6-3790-bf61-618d54db6a2a",
     "SG Banks|/companies-markets/singapore-shares-rise-shaking-new-us-tariffs-sti-0-6",
@@ -5000,7 +4991,16 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/chinas-chery-automobile-moves-into-police-and-nurse-robots-ft-reports-5054345",
     "Watchlist|https://www.investing.com/news/economy-news/eu-set-to-delay-plugin-hybrid-emissions-rating-update-until-2030-5054349",
     "AI|65b3cc11-305b-3b97-aa9b-956ce6869fe2",
-    "Watchlist|65b3cc11-305b-3b97-aa9b-956ce6869fe2"
+    "Watchlist|65b3cc11-305b-3b97-aa9b-956ce6869fe2",
+    "Iran|https://www.iranintl.com/en/202611284978",
+    "SG Banks|https://www.channelnewsasia.com/business/uk-pensions-department-says-it-was-targeted-in-cyberattack-6589671",
+    "Watchlist|ca45a3dc-b7b7-3ea4-a10a-db2eab42bd70",
+    "AI|43ef927e-4aea-3539-8018-bdf5c43fc34a",
+    "AI|184e2c80-0a4b-3879-a7bf-4fcf84fb294d",
+    "Watchlist|43ef927e-4aea-3539-8018-bdf5c43fc34a",
+    "Watchlist|184e2c80-0a4b-3879-a7bf-4fcf84fb294d",
+    "SG Banks|/companies-markets/mas-green-lights-retail-investor-access-wider-range-complex-funds-excludes-private-market-funds-now",
+    "Watchlist|/companies-markets/mas-green-lights-retail-investor-access-wider-range-complex-funds-excludes-private-market-funds-now"
   ],
   "topic_error": "",
   "last_digest": "2026-11-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795883717.057169,
+  "last_check": 1795884639.1072347,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
