@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|2ff8b7ed-855d-3b03-bdda-8f9e3fe5ab1f",
     "Watchlist|2ff8b7ed-855d-3b03-bdda-8f9e3fe5ab1f",
     "Watchlist|15ccbdeb-e74e-3881-9fe0-223942b02c28",
     "AI|7d8fcd5f-cc62-3924-9dbe-8e5508fed43d",
@@ -5000,7 +4999,8 @@
     "SG Banks|https://www.investing.com/news/insider-trading-news/iridex-cfo-buys-1530-in-company-stock-93CH-5054422",
     "SG Banks|https://www.investing.com/news/insider-trading-news/muncy-columbia-financial-director-robert-j-glunk-buys-2312-in-stock-93CH-5054423",
     "Watchlist|https://www.investing.com/news/insider-trading-news/iridex-cfo-buys-1530-in-company-stock-93CH-5054422",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/muncy-columbia-financial-director-robert-j-glunk-buys-2312-in-stock-93CH-5054423"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/muncy-columbia-financial-director-robert-j-glunk-buys-2312-in-stock-93CH-5054423",
+    "Iran|https://www.iranintl.com/en/202611281366"
   ],
   "topic_error": "",
   "last_digest": "2026-11-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795908464.5090287,
+  "last_check": 1795909378.666895,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
