@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|aac1a9e4-7f5f-3304-9435-0ee90350af90",
-    "SG Banks|/international/global/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources",
-    "Watchlist|/companies-markets/capital-markets-currencies/european-shares-end-lower-tech-rally-fades-sanofi-gains",
-    "Watchlist|/international/global/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources",
-    "SG Banks|/companies-markets/energy-commodities/oil-settles-us2-traders-weigh-continued-hormuz-ship-attacks",
-    "Watchlist|aac1a9e4-7f5f-3304-9435-0ee90350af90",
-    "Watchlist|/companies-markets/energy-commodities/oil-settles-us2-traders-weigh-continued-hormuz-ship-attacks",
-    "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-oceana-group-lifts-fy2026-profit-but-supply-risks-remain-93CH-5052416",
-    "AI|https://www.investing.com/news/world-news/exclusiveus-officials-divided-over-chinese-spying-allegations-following-jensen-huangs-return-5051972",
-    "AI|https://www.investing.com/news/stock-market-news/us-chip-curbs-will-slow-asia-datacenter-investment-fitch-says-5052417",
-    "Cybersecurity|https://www.investing.com/news/transcripts/earnings-call-transcript-oceana-group-lifts-fy2026-profit-but-supply-risks-remain-93CH-5052416",
     "Cybersecurity|https://www.investing.com/news/world-news/exclusiveus-officials-divided-over-chinese-spying-allegations-following-jensen-huangs-return-5051972",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/us-chip-curbs-will-slow-asia-datacenter-investment-fitch-says-5052417",
     "SG Banks|/companies-markets/banking-finance/federal-reserve-has-work-do-lower-inflation-williams-says",
@@ -5000,7 +4989,18 @@
     "SG Banks|https://www.investing.com/news/insider-trading-news/donegal-group-ceo-kevin-burke-sells-461424-in-common-stock-93CH-5054402",
     "SG Banks|https://www.investing.com/news/stock-market-news/taiwans-ruling-party-gains-ground-in-local-elections-watched-by-china-93CH-5054403",
     "Watchlist|https://www.investing.com/news/insider-trading-news/donegal-group-ceo-kevin-burke-sells-461424-in-common-stock-93CH-5054402",
-    "Watchlist|https://www.investing.com/news/stock-market-news/taiwans-ruling-party-gains-ground-in-local-elections-watched-by-china-93CH-5054403"
+    "Watchlist|https://www.investing.com/news/stock-market-news/taiwans-ruling-party-gains-ground-in-local-elections-watched-by-china-93CH-5054403",
+    "SG Banks|https://www.straitstimes.com/business/trump-backed-world-liberty-crypto-token-falls-around-50-overnight",
+    "AI|https://www.investing.com/news/insider-trading-news/donegal-group-cfo-sells-403746-in-class-a-shares-93CH-5054405",
+    "AI|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5054407",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/donegal-group-cfo-sells-403746-in-class-a-shares-93CH-5054405",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5054407",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/donegal-group-cfo-sells-403746-in-class-a-shares-93CH-5054405",
+    "SG Banks|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5054407",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/donegal-group-cfo-sells-403746-in-class-a-shares-93CH-5054405",
+    "Watchlist|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5054407",
+    "SG Banks|/international/global/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources",
+    "Watchlist|/international/global/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources"
   ],
   "topic_error": "",
   "last_digest": "2026-11-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795900239.662604,
+  "last_check": 1795901145.1493847,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
