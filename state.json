@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/barclays-downgrades-european-forklift-makers-as-chinese-imports-jump-51-in-q3-5052419",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/dutch-minister-says-us-chip-curbs-bill-would-hurt-europe-5052431",
-    "Cybersecurity|https://www.investing.com/news/economy-news/trump-moves-to-replace-texas-judicial-nominee-opposed-by-senator-cornyn-5052436",
-    "SG Banks|https://www.investing.com/news/stock-market-news/barclays-downgrades-european-forklift-makers-as-chinese-imports-jump-51-in-q3-5052419",
-    "SG Banks|https://www.investing.com/news/stock-market-news/dutch-minister-says-us-chip-curbs-bill-would-hurt-europe-5052431",
-    "SG Banks|https://www.investing.com/news/economy-news/trump-moves-to-replace-texas-judicial-nominee-opposed-by-senator-cornyn-5052436",
-    "Watchlist|https://www.investing.com/news/stock-market-news/barclays-downgrades-european-forklift-makers-as-chinese-imports-jump-51-in-q3-5052419",
-    "Watchlist|https://www.investing.com/news/stock-market-news/dutch-minister-says-us-chip-curbs-bill-would-hurt-europe-5052431",
-    "Watchlist|https://www.investing.com/news/economy-news/trump-moves-to-replace-texas-judicial-nominee-opposed-by-senator-cornyn-5052436",
     "AI|2ff8b7ed-855d-3b03-bdda-8f9e3fe5ab1f",
     "Watchlist|2ff8b7ed-855d-3b03-bdda-8f9e3fe5ab1f",
     "Watchlist|15ccbdeb-e74e-3881-9fe0-223942b02c28",
@@ -5000,7 +4991,16 @@
     "SG Banks|/companies-markets/energy-commodities/diesels-slump-offers-brief-respite-global-energy-turmoil",
     "Watchlist|/companies-markets/energy-commodities/diesels-slump-offers-brief-respite-global-energy-turmoil",
     "AI|d87245b8-d9b5-347e-94c3-7a7a9d364703",
-    "Watchlist|d87245b8-d9b5-347e-94c3-7a7a9d364703"
+    "Watchlist|d87245b8-d9b5-347e-94c3-7a7a9d364703",
+    "Crypto|280e8a52-17d1-380f-a6d2-e067f9fdd4d4",
+    "AI|https://www.investing.com/news/insider-trading-news/iridex-cfo-buys-1530-in-company-stock-93CH-5054422",
+    "AI|https://www.investing.com/news/insider-trading-news/muncy-columbia-financial-director-robert-j-glunk-buys-2312-in-stock-93CH-5054423",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/iridex-cfo-buys-1530-in-company-stock-93CH-5054422",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/muncy-columbia-financial-director-robert-j-glunk-buys-2312-in-stock-93CH-5054423",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/iridex-cfo-buys-1530-in-company-stock-93CH-5054422",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/muncy-columbia-financial-director-robert-j-glunk-buys-2312-in-stock-93CH-5054423",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/iridex-cfo-buys-1530-in-company-stock-93CH-5054422",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/muncy-columbia-financial-director-robert-j-glunk-buys-2312-in-stock-93CH-5054423"
   ],
   "topic_error": "",
   "last_digest": "2026-11-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795907562.1064756,
+  "last_check": 1795908464.5090287,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
