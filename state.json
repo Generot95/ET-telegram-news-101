@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/india-stocks-higher-at-close-of-trade-nifty-50-up-025-5052374",
-    "AI|https://www.investing.com/news/commodities-news/proseccos-heroic-vines-offer-a-test-case-in-climate-resilience-5052097",
-    "AI|https://www.investing.com/news/insider-trading-news/lb-foster-svp-gregory-lippard-sells-191504-in-stock-93CH-5052378",
-    "AI|https://www.investing.com/news/press-releases/mexc-launches-inaugural-global-blue-friday-initiative-to-celebrate-users-with-200000-in-rewards-5052380",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-ams-osram-stock-surging-today-93CH-5052382",
-    "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-halfords-h1-2026-profit-surge-lifts-shares-14-93CH-5052383",
-    "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-hicl-posts-h1-2026-gains-lifts-return-target-93CH-5052384",
-    "AI|https://www.investing.com/news/economic-indicators/german-consumer-confidence-edges-up-but-stays-near-record-lows-93CH-5052385",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/uk-miners-rise-as-copper-rebounds-from-11month-low-5052372",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/india-stocks-higher-at-close-of-trade-nifty-50-up-025-5052374",
-    "Cybersecurity|https://www.investing.com/news/commodities-news/proseccos-heroic-vines-offer-a-test-case-in-climate-resilience-5052097",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/lb-foster-svp-gregory-lippard-sells-191504-in-stock-93CH-5052378",
     "Cybersecurity|https://www.investing.com/news/press-releases/mexc-launches-inaugural-global-blue-friday-initiative-to-celebrate-users-with-200000-in-rewards-5052380",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-ams-osram-stock-surging-today-93CH-5052382",
     "Cybersecurity|https://www.investing.com/news/transcripts/earnings-call-transcript-halfords-h1-2026-profit-surge-lifts-shares-14-93CH-5052383",
@@ -5000,7 +4988,19 @@
     "Crypto|https://www.investing.com/news/cryptocurrency-news/binance-receives-preliminary-approval-for-asia-hub-in-bhutan-5054340",
     "Cybersecurity|https://www.investing.com/news/cryptocurrency-news/binance-receives-preliminary-approval-for-asia-hub-in-bhutan-5054340",
     "SG Banks|https://www.investing.com/news/cryptocurrency-news/binance-receives-preliminary-approval-for-asia-hub-in-bhutan-5054340",
-    "Watchlist|https://www.investing.com/news/cryptocurrency-news/binance-receives-preliminary-approval-for-asia-hub-in-bhutan-5054340"
+    "Watchlist|https://www.investing.com/news/cryptocurrency-news/binance-receives-preliminary-approval-for-asia-hub-in-bhutan-5054340",
+    "AI|176b7f30-aca6-362a-9660-c5887055d6c0",
+    "AI|ad1d7963-d377-329f-ae5b-85be4c41d40c",
+    "Crypto|176b7f30-aca6-362a-9660-c5887055d6c0",
+    "Watchlist|ad1d7963-d377-329f-ae5b-85be4c41d40c",
+    "Watchlist|176b7f30-aca6-362a-9660-c5887055d6c0",
+    "Watchlist|02f2f001-23bb-337a-b1b0-7cf6ecd8ec3d",
+    "AI|02f2f001-23bb-337a-b1b0-7cf6ecd8ec3d",
+    "AI|https://www.investing.com/news/insider-trading-news/major-holder-buys-8170-in-koil-energy-solutions-stock-93CH-5054341",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/major-holder-buys-8170-in-koil-energy-solutions-stock-93CH-5054341",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/major-holder-buys-8170-in-koil-energy-solutions-stock-93CH-5054341",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/major-holder-buys-8170-in-koil-energy-solutions-stock-93CH-5054341",
+    "AI|c36e48b6-cff9-3371-b02b-ad66f3c996bf"
   ],
   "topic_error": "",
   "last_digest": "2026-11-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795880060.837073,
+  "last_check": 1795880960.3000762,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
