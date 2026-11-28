@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/company-news/rockwool-q3-2026-slides-outlook-cut-as-energy-costs-bite-margins-93CH-5052415",
-    "Watchlist|https://www.investing.com/news/investment-ideas/fair-value-models-flagged-kardigan-as-overvalued-before-50-plunge-93CH-5052398",
     "Watchlist|https://www.investing.com/news/press-releases/ai-projects-lead-trading-in-mexcs-october-listingstop-10-gainers-average-1168-at-their-peaks-5052400",
     "Watchlist|https://www.investing.com/news/investment-ideas/shore-bancshares-delivers-71-gain-after-investingpro-fair-value-signal-93CH-5052411",
     "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-rockwool-misses-q3-2026-estimates-as-margins-narrow-93CH-5052412",
@@ -5000,7 +4998,9 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/50-earthquake-strikes-near-los-angeles-no-major-damage-reported-93CH-5054384",
     "SG Banks|https://www.investing.com/news/insider-trading-news/t-stamp-president-andrew-carl-gowasack-buys-4850-in-company-stock-93CH-5054387",
     "Watchlist|https://www.investing.com/news/stock-market-news/50-earthquake-strikes-near-los-angeles-no-major-damage-reported-93CH-5054384",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/t-stamp-president-andrew-carl-gowasack-buys-4850-in-company-stock-93CH-5054387"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/t-stamp-president-andrew-carl-gowasack-buys-4850-in-company-stock-93CH-5054387",
+    "AI|1246d494-4339-35fc-9aff-be585bf81bc4",
+    "Watchlist|1246d494-4339-35fc-9aff-be585bf81bc4"
   ],
   "topic_error": "",
   "last_digest": "2026-11-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795898397.3826694,
+  "last_check": 1795899310.379583,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
