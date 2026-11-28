@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/investment-ideas/fair-value-models-flagged-kardigan-as-overvalued-before-50-plunge-93CH-5052398",
-    "AI|https://www.investing.com/news/press-releases/ai-projects-lead-trading-in-mexcs-october-listingstop-10-gainers-average-1168-at-their-peaks-5052400",
-    "AI|https://www.investing.com/news/investment-ideas/shore-bancshares-delivers-71-gain-after-investingpro-fair-value-signal-93CH-5052411",
-    "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-rockwool-misses-q3-2026-estimates-as-margins-narrow-93CH-5052412",
-    "AI|https://www.investing.com/news/commodities-news/europe-gas-prices-rangebound-as-markets-weigh-middle-east-tensions-5052229",
     "AI|https://www.investing.com/news/company-news/rockwool-q3-2026-slides-outlook-cut-as-energy-costs-bite-margins-93CH-5052415",
     "Cybersecurity|https://www.investing.com/news/investment-ideas/fair-value-models-flagged-kardigan-as-overvalued-before-50-plunge-93CH-5052398",
     "Cybersecurity|https://www.investing.com/news/press-releases/ai-projects-lead-trading-in-mexcs-october-listingstop-10-gainers-average-1168-at-their-peaks-5052400",
@@ -5000,7 +4995,12 @@
     "SG Banks|https://www.investing.com/news/forex-news/iran-rial-falls-to-near-3-million-to-us-dollar-as-sanctions-blockade-weigh-5054375",
     "SG Banks|https://www.investing.com/news/stock-market-news/saab-wins-450m-radar-order-from-ukraine-93CH-5054376",
     "Watchlist|https://www.investing.com/news/forex-news/iran-rial-falls-to-near-3-million-to-us-dollar-as-sanctions-blockade-weigh-5054375",
-    "Watchlist|https://www.investing.com/news/stock-market-news/saab-wins-450m-radar-order-from-ukraine-93CH-5054376"
+    "Watchlist|https://www.investing.com/news/stock-market-news/saab-wins-450m-radar-order-from-ukraine-93CH-5054376",
+    "AI|https://www.investing.com/news/stock-market-news/volkswagen-stock-fights-12b-india-tax-demand-citing-rival-imports-reuters-reports-93CH-5054380",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/volkswagen-stock-fights-12b-india-tax-demand-citing-rival-imports-reuters-reports-93CH-5054380",
+    "SG Banks|https://www.investing.com/news/stock-market-news/volkswagen-stock-fights-12b-india-tax-demand-citing-rival-imports-reuters-reports-93CH-5054380",
+    "Watchlist|https://www.investing.com/news/stock-market-news/volkswagen-stock-fights-12b-india-tax-demand-citing-rival-imports-reuters-reports-93CH-5054380",
+    "Iran|https://www.iranintl.com/en/202611288195"
   ],
   "topic_error": "",
   "last_digest": "2026-11-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795893802.2011633,
+  "last_check": 1795894737.727803,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
