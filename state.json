@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|da9800e9-ce51-3088-b347-2ae921ed3dfb",
-    "Watchlist|38367465-e666-38b4-9837-9d48ee24882f",
-    "Watchlist|e63d5c2b-1cdb-3dd1-bec1-5e6426c22975",
-    "Watchlist|1115381f-966e-3908-afcb-195da10f1f20",
-    "AI|adf2bdeb-37e1-3303-b71a-6f69ae1a97b6",
-    "Watchlist|adf2bdeb-37e1-3303-b71a-6f69ae1a97b6",
-    "Watchlist|24ce4163-9907-30a7-9c41-201b99e9fa1a",
-    "Watchlist|eda93c4f-ec0a-3919-9093-c57dd6a526d2",
-    "War|https://www.investing.com/news/commodities-news/europe-gas-prices-rangebound-as-markets-weigh-middle-east-tensions-5052229",
-    "AI|eda93c4f-ec0a-3919-9093-c57dd6a526d2",
     "AI|https://www.investing.com/news/investment-ideas/fair-value-models-flagged-kardigan-as-overvalued-before-50-plunge-93CH-5052398",
     "AI|https://www.investing.com/news/press-releases/ai-projects-lead-trading-in-mexcs-october-listingstop-10-gainers-average-1168-at-their-peaks-5052400",
     "AI|https://www.investing.com/news/investment-ideas/shore-bancshares-delivers-71-gain-after-investingpro-fair-value-signal-93CH-5052411",
@@ -5000,7 +4990,17 @@
     "SG Banks|https://www.investing.com/news/cryptocurrency-news/trumpbacked-world-liberty-crypto-token-plunges-50-amid-binance-scrutiny-5054372",
     "Watchlist|https://www.investing.com/news/cryptocurrency-news/trumpbacked-world-liberty-crypto-token-plunges-50-amid-binance-scrutiny-5054372",
     "AI|d67d6a80-219c-3fa7-a5b2-a217afab8b4f",
-    "Watchlist|d67d6a80-219c-3fa7-a5b2-a217afab8b4f"
+    "Watchlist|d67d6a80-219c-3fa7-a5b2-a217afab8b4f",
+    "AI|f0a872ba-1906-3530-b114-43b5a752d748",
+    "Watchlist|f0a872ba-1906-3530-b114-43b5a752d748",
+    "AI|https://www.investing.com/news/forex-news/iran-rial-falls-to-near-3-million-to-us-dollar-as-sanctions-blockade-weigh-5054375",
+    "AI|https://www.investing.com/news/stock-market-news/saab-wins-450m-radar-order-from-ukraine-93CH-5054376",
+    "Cybersecurity|https://www.investing.com/news/forex-news/iran-rial-falls-to-near-3-million-to-us-dollar-as-sanctions-blockade-weigh-5054375",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/saab-wins-450m-radar-order-from-ukraine-93CH-5054376",
+    "SG Banks|https://www.investing.com/news/forex-news/iran-rial-falls-to-near-3-million-to-us-dollar-as-sanctions-blockade-weigh-5054375",
+    "SG Banks|https://www.investing.com/news/stock-market-news/saab-wins-450m-radar-order-from-ukraine-93CH-5054376",
+    "Watchlist|https://www.investing.com/news/forex-news/iran-rial-falls-to-near-3-million-to-us-dollar-as-sanctions-blockade-weigh-5054375",
+    "Watchlist|https://www.investing.com/news/stock-market-news/saab-wins-450m-radar-order-from-ukraine-93CH-5054376"
   ],
   "topic_error": "",
   "last_digest": "2026-11-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795891971.2648325,
+  "last_check": 1795892887.316222,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
