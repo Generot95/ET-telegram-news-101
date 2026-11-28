@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.straitstimes.com/business/companies-markets/nasdaq-sp-500-end-lower-following-nov-23s-nvidia-fuelled-rally",
-    "AI|59b67ad6-caee-37a9-8105-4b928f3c5d33",
-    "AI|c4f8c29d-1c19-340b-99e5-7411d76f5105",
     "Watchlist|59b67ad6-caee-37a9-8105-4b928f3c5d33",
     "Watchlist|c4f8c29d-1c19-340b-99e5-7411d76f5105",
     "Watchlist|8c889b5e-d478-3a52-a6d8-0cf105cd83ce",
@@ -5000,7 +4997,10 @@
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/kohls-cfo-jill-timm-sells-325000-in-company-stock-93CH-5054360",
     "SG Banks|https://www.investing.com/news/insider-trading-news/kohls-cfo-jill-timm-sells-325000-in-company-stock-93CH-5054360",
     "Watchlist|https://www.investing.com/news/insider-trading-news/kohls-cfo-jill-timm-sells-325000-in-company-stock-93CH-5054360",
-    "Crypto|cc0e654e-470d-31c0-99d0-2e25ddfa3985"
+    "Crypto|cc0e654e-470d-31c0-99d0-2e25ddfa3985",
+    "Watchlist|24b62d63-5ab0-3b79-a1f2-fcce51541daa",
+    "AI|fdd22a52-5144-3909-ae7d-30734f8e9b21",
+    "Watchlist|fdd22a52-5144-3909-ae7d-30734f8e9b21"
   ],
   "topic_error": "",
   "last_digest": "2026-11-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795888315.5548959,
+  "last_check": 1795889217.0963495,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
