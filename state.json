@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|b54c6811-d06a-3346-86c9-439283478292",
-    "Watchlist|d5bad2fd-a65b-3035-971f-182ded012e79",
-    "Watchlist|d08cf392-7a1a-393d-8297-9e1ac2a09675",
-    "Watchlist|4fa86a96-5766-3fd7-8785-36846fbd77de",
-    "AI|38367465-e666-38b4-9837-9d48ee24882f",
-    "AI|318c0d26-7161-393d-a3bf-729d2a588ee6",
-    "AI|e63d5c2b-1cdb-3dd1-bec1-5e6426c22975",
-    "AI|3d0a1059-7768-37b7-95d4-d8f8ed5ce22c",
     "Cybersecurity|da9800e9-ce51-3088-b347-2ae921ed3dfb",
     "Watchlist|38367465-e666-38b4-9837-9d48ee24882f",
     "Watchlist|e63d5c2b-1cdb-3dd1-bec1-5e6426c22975",
@@ -5000,7 +4992,15 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/indonesia-weighs-first-subsidised-fuel-price-hike-in-five-years-93CH-5054371",
     "Watchlist|https://www.investing.com/news/stock-market-news/indonesia-weighs-first-subsidised-fuel-price-hike-in-five-years-93CH-5054371",
     "AI|b0b51d07-f24b-3ac4-8b6e-2f0a36c3f992",
-    "Watchlist|b0b51d07-f24b-3ac4-8b6e-2f0a36c3f992"
+    "Watchlist|b0b51d07-f24b-3ac4-8b6e-2f0a36c3f992",
+    "AI|c239da58-e8d7-3534-b03b-3cb2970bbd52",
+    "Watchlist|c239da58-e8d7-3534-b03b-3cb2970bbd52",
+    "AI|https://www.investing.com/news/cryptocurrency-news/trumpbacked-world-liberty-crypto-token-plunges-50-amid-binance-scrutiny-5054372",
+    "Cybersecurity|https://www.investing.com/news/cryptocurrency-news/trumpbacked-world-liberty-crypto-token-plunges-50-amid-binance-scrutiny-5054372",
+    "SG Banks|https://www.investing.com/news/cryptocurrency-news/trumpbacked-world-liberty-crypto-token-plunges-50-amid-binance-scrutiny-5054372",
+    "Watchlist|https://www.investing.com/news/cryptocurrency-news/trumpbacked-world-liberty-crypto-token-plunges-50-amid-binance-scrutiny-5054372",
+    "AI|d67d6a80-219c-3fa7-a5b2-a217afab8b4f",
+    "Watchlist|d67d6a80-219c-3fa7-a5b2-a217afab8b4f"
   ],
   "topic_error": "",
   "last_digest": "2026-11-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795891058.6972935,
+  "last_check": 1795891971.2648325,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
