@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-ubm-development-posts-sixth-straight-profit-quarter-in-q3-2026-93CH-5052359",
-    "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-fjord-defence-group-signals-stronger-growth-in-q3-2026-93CH-5052360",
-    "SG Banks|cc942802-1cfb-35df-a58c-a6684e6ff3e6",
-    "SG Banks|/companies-markets/telco-merger-s33-million-starhub-dividend-beats-m1s-s3-million-profit-contribution-says-keppel-ceo",
-    "SG Banks|/companies-markets/singapore-shakes-us-tariffs-announcements-close-higher-sti-0-6",
-    "Watchlist|cc942802-1cfb-35df-a58c-a6684e6ff3e6",
-    "Watchlist|/companies-markets/telco-merger-s33-million-starhub-dividend-beats-m1s-s3-million-profit-contribution-says-keppel-ceo",
-    "Watchlist|/companies-markets/singapore-shakes-us-tariffs-announcements-close-higher-sti-0-6",
-    "AI|dcbf94a5-2117-330a-ba90-42533f803ab4",
-    "SG Banks|/companies-markets/keppel-ceo-telco-merger-s33-million-starhub-dividend-beats-m1s-s3-million-contribution",
     "Watchlist|2ad5fd81-bafc-3ae6-988d-9f048bc3ed9c",
     "Watchlist|dcbf94a5-2117-330a-ba90-42533f803ab4",
     "Watchlist|/companies-markets/keppel-ceo-telco-merger-s33-million-starhub-dividend-beats-m1s-s3-million-contribution",
@@ -5000,7 +4990,17 @@
     "Watchlist|47634962-550c-3593-88d3-164499fcbe42",
     "Crypto|6d4420b8-4ecd-32c1-b23e-0b3a1eefd46c",
     "AI|b551366d-acd8-3165-82dd-7f977080f18e",
-    "Watchlist|b551366d-acd8-3165-82dd-7f977080f18e"
+    "Watchlist|b551366d-acd8-3165-82dd-7f977080f18e",
+    "Iran|https://www.iranintl.com/en/202611281650",
+    "AI|https://www.investing.com/news/stock-market-news/indias-sebi-weighs-exchange-platform-for-preipo-shares-5054322",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/indias-sebi-weighs-exchange-platform-for-preipo-shares-5054322",
+    "SG Banks|https://www.investing.com/news/stock-market-news/indias-sebi-weighs-exchange-platform-for-preipo-shares-5054322",
+    "Watchlist|https://www.investing.com/news/stock-market-news/indias-sebi-weighs-exchange-platform-for-preipo-shares-5054322",
+    "AI|3e223296-c071-3655-948a-0917b37829b7",
+    "AI|4f8dd2f8-46c5-3f49-aa87-b73a2966b16f",
+    "Watchlist|3e223296-c071-3655-948a-0917b37829b7",
+    "Watchlist|4f8dd2f8-46c5-3f49-aa87-b73a2966b16f",
+    "Watchlist|cc942802-1cfb-35df-a58c-a6684e6ff3e6"
   ],
   "topic_error": "",
   "last_digest": "2026-11-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795873653.780521,
+  "last_check": 1795874550.279669,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
