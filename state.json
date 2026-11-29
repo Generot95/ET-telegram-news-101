@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Iran|https://www.iranintl.com/en/202611222794",
-    "SG Banks|9364a9c7-6e6d-3c1b-ab1c-2251e2a388f8",
-    "SG Banks|/companies-markets/prioritise-resilience-over-innovation-building-digital-payment-rails-central-bankers",
     "SG Banks|/companies-markets/telcos-media-tech/dell-lifts-annual-forecasts-after-record-quarter-surging-ai-server-demand",
     "SG Banks|https://www.straitstimes.com/business/shein-to-pay-100-million-to-settle-us-shipping-customer-service-claims",
     "Watchlist|9364a9c7-6e6d-3c1b-ab1c-2251e2a388f8",
@@ -5000,7 +4997,10 @@
     "SG Banks|/companies-markets/listed-firms-deliver-robust-performance-amid-accelerating-sector-growth",
     "Watchlist|/companies-markets/listed-firms-deliver-robust-performance-amid-accelerating-sector-growth",
     "AI|22d8fe07-739b-377a-9e28-46bb21a8e1a0",
-    "Watchlist|22d8fe07-739b-377a-9e28-46bb21a8e1a0"
+    "Watchlist|22d8fe07-739b-377a-9e28-46bb21a8e1a0",
+    "AI|9b313588-cff5-3bd4-8872-f5a89bf796b4",
+    "Watchlist|9b313588-cff5-3bd4-8872-f5a89bf796b4",
+    "SG Banks|9364a9c7-6e6d-3c1b-ab1c-2251e2a388f8"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795958911.5462692,
+  "last_check": 1795959838.5040722,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-29"
