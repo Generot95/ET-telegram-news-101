@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|e0789802-5856-3005-b437-585d89d46983",
-    "Watchlist|53c36b0e-68da-370e-b98f-5f1a79f7a42a",
-    "War|ebb67bd0-207a-3cb7-a8af-bf6daf53195e",
-    "War|6a2729a0-2118-3986-9c33-619a16c6bd87",
-    "AI|84fe7537-b7c0-3605-8981-1c65edb7860f",
-    "Watchlist|84fe7537-b7c0-3605-8981-1c65edb7860f",
     "Iran|https://www.iranintl.com/en/202611253379",
     "AI|29e3f89d-6b2e-3a29-a1ee-7992d7ef4da3",
     "Watchlist|29e3f89d-6b2e-3a29-a1ee-7992d7ef4da3",
@@ -5000,7 +4994,13 @@
     "Watchlist|04657e7c-9916-36d9-a019-24d54f8839b6",
     "Iran|https://www.iranintl.com/en/202611291097",
     "AI|d9a5f1e6-8b56-3ea1-a9c0-6478a6388796",
-    "Watchlist|d9a5f1e6-8b56-3ea1-a9c0-6478a6388796"
+    "Watchlist|d9a5f1e6-8b56-3ea1-a9c0-6478a6388796",
+    "AI|fc6aefeb-6381-38ab-9371-f76e4a805771",
+    "Watchlist|fc6aefeb-6381-38ab-9371-f76e4a805771",
+    "AI|a9f3b528-c23d-314b-9f88-972a02c88683",
+    "AI|2fe8cf1d-fe72-3809-9350-7a33c8dabfb3",
+    "Watchlist|a9f3b528-c23d-314b-9f88-972a02c88683",
+    "Watchlist|2fe8cf1d-fe72-3809-9350-7a33c8dabfb3"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795944220.6282878,
+  "last_check": 1795945150.003964,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
