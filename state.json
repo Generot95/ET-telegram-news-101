@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|00a11f7d-be25-3e96-9c3c-c541c83c3497",
-    "War|2b2f2a55-9284-48db-a2d5-e4dd24c62c0e",
-    "AI|e3f9e807-b3ed-3ab3-b129-dba7f82e7b6f",
-    "Watchlist|f78f2472-7f7a-3c2d-9f73-ae811d9d6000",
-    "AI|cf10513e-fca4-3a9d-b0ca-72441139632c",
-    "Watchlist|cf10513e-fca4-3a9d-b0ca-72441139632c",
-    "AI|https://www.investing.com/news/stock-market-news/turkey-stocks-higher-at-close-of-trade-bist-100-up-082-5052587",
-    "AI|https://www.investing.com/news/economy-news/bank-of-england-sees-growing-financial-risks-as-ai-borrowing-surges-5052592",
-    "AI|https://www.investing.com/news/insider-trading-news/medifast-director-parsa-kiai-buys-255224-in-stock-93CH-5052593",
-    "AI|https://www.investing.com/news/economy-news/trump-demands-probe-of-gdp-data-released-before-midterms-5052586",
-    "AI|https://www.investing.com/news/company-news/spark-energy-minerals-plans-10to1-share-consolidation-93CH-5052596",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/turkey-stocks-higher-at-close-of-trade-bist-100-up-082-5052587",
     "Cybersecurity|https://www.investing.com/news/economy-news/bank-of-england-sees-growing-financial-risks-as-ai-borrowing-surges-5052592",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/medifast-director-parsa-kiai-buys-255224-in-stock-93CH-5052593",
     "Cybersecurity|https://www.investing.com/news/economy-news/trump-demands-probe-of-gdp-data-released-before-midterms-5052586",
@@ -5000,7 +4988,19 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/which-strategies-performed-best-and-worst-in-q3-2026-5054618",
     "AI|687c82ce-47b7-3bc6-89bc-49594d0a14d9",
     "AI|454c5eec-c6a2-3e12-9071-5dc72f467a49",
-    "Watchlist|454c5eec-c6a2-3e12-9071-5dc72f467a49"
+    "Watchlist|454c5eec-c6a2-3e12-9071-5dc72f467a49",
+    "AI|https://www.investing.com/news/insider-trading-news/globalfoundries-legal-chief-sells-15018-in-company-stock-93CH-5054632",
+    "AI|https://www.investing.com/news/insider-trading-news/slr-investment-coceo-michael-gross-buys-246980-in-company-stock-93CH-5054633",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/globalfoundries-legal-chief-sells-15018-in-company-stock-93CH-5054632",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/slr-investment-coceo-michael-gross-buys-246980-in-company-stock-93CH-5054633",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/globalfoundries-legal-chief-sells-15018-in-company-stock-93CH-5054632",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/slr-investment-coceo-michael-gross-buys-246980-in-company-stock-93CH-5054633",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/globalfoundries-legal-chief-sells-15018-in-company-stock-93CH-5054632",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/slr-investment-coceo-michael-gross-buys-246980-in-company-stock-93CH-5054633",
+    "AI|84c1263c-8db8-3b11-82bf-54f23b28f092",
+    "Watchlist|84c1263c-8db8-3b11-82bf-54f23b28f092",
+    "AI|ae35ef69-8d30-33ec-851e-723f604245f3",
+    "Watchlist|ae35ef69-8d30-33ec-851e-723f604245f3"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795979059.4958756,
+  "last_check": 1795979984.6000276,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-29"
