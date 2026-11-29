@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|ad759e53-a2fb-3d28-9590-8c219d6bf135",
-    "SG Banks|https://www.channelnewsasia.com/business/oil-prices-edge-up-after-mine-strikes-ships-revive-supply-concerns-6583906",
     "Watchlist|/companies-markets/consumer-healthcare/shein-pay-us100-million-settle-us-shipping-customer-service-claims",
     "SG Banks|/companies-markets/telcos-media-tech/temu-commits-changing-some-its-commercial-practices-eu-commission-says",
     "Watchlist|/companies-markets/telcos-media-tech/temu-commits-changing-some-its-commercial-practices-eu-commission-says",
@@ -5000,7 +4998,9 @@
     "AI|https://www.investing.com/news/company-news/samsung-electronics-plans-to-unveil-first-humanoid-robot-in-january--reuters-5054485",
     "Cybersecurity|https://www.investing.com/news/company-news/samsung-electronics-plans-to-unveil-first-humanoid-robot-in-january--reuters-5054485",
     "SG Banks|https://www.investing.com/news/company-news/samsung-electronics-plans-to-unveil-first-humanoid-robot-in-january--reuters-5054485",
-    "Watchlist|https://www.investing.com/news/company-news/samsung-electronics-plans-to-unveil-first-humanoid-robot-in-january--reuters-5054485"
+    "Watchlist|https://www.investing.com/news/company-news/samsung-electronics-plans-to-unveil-first-humanoid-robot-in-january--reuters-5054485",
+    "AI|bab1eace-bd8a-3320-bd41-5b7f67dbed90",
+    "Watchlist|bab1eace-bd8a-3320-bd41-5b7f67dbed90"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795927707.3126824,
+  "last_check": 1795928626.3645778,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
