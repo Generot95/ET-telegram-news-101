@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|f04873ae-776a-3c35-b876-a66a76693a78",
-    "Iran|https://www.iranintl.com/en/202611245387",
-    "AI|dae947cb-7017-374a-a852-b97f2e354212",
-    "Crypto|https://www.investing.com/news/cryptocurrency-news/eos-falls-14-in-rout-5049590",
-    "SG Banks|/companies-markets/telcos-media-tech/us-blacklists-alibaba-owned-company-setback-ai-ambitions",
-    "SG Banks|/companies-markets/telcos-media-tech/nvidia-option-trader-scores-1984-gain-after-ceo-huangs-return",
     "SG Banks|https://www.straitstimes.com/business/companies-markets/asian-stocks-tumble-as-ai-rally-fizzles-and-trump-tariff-fears-return",
     "Watchlist|/companies-markets/telcos-media-tech/us-blacklists-alibaba-owned-company-setback-ai-ambitions",
     "Watchlist|/companies-markets/telcos-media-tech/nvidia-option-trader-scores-1984-gain-after-ceo-huangs-return",
@@ -5000,7 +4994,13 @@
     "AI|ab0736c5-f49a-3025-9230-cff134e296f7",
     "Watchlist|ab0736c5-f49a-3025-9230-cff134e296f7",
     "SG Banks|https://www.channelnewsasia.com/business/australias-challenger-gets-revised-takeover-offer-japans-daiichi-life-unit-shares-rise-6591301",
-    "AI|01bb226d-b25d-3db1-a3b7-f407eaf169b7"
+    "AI|01bb226d-b25d-3db1-a3b7-f407eaf169b7",
+    "War|1c13fbf2-3bc2-3bbb-ace1-4c0d48f8101e",
+    "AI|4a63db26-6c15-3dfc-a9d6-b5fb6ab45abc",
+    "War|757ad21b-f592-3075-ad4c-0ee4f50b3b3d",
+    "AI|dddfd8a8-0ccd-34c4-885d-bbec808aec46",
+    "Watchlist|dddfd8a8-0ccd-34c4-885d-bbec808aec46",
+    "Watchlist|4a63db26-6c15-3dfc-a9d6-b5fb6ab45abc"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795995586.6312065,
+  "last_check": 1795996502.6043873,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-29"
