@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|280d13a7-3eb8-3a24-bb1a-bd7c880dd6d8",
-    "AI|729eac81-b63d-3733-bef5-d9e85ec32648",
-    "AI|WP-MKTW-0005351393",
-    "Cybersecurity|WP-MKTW-0005351393",
-    "SG Banks|/companies-markets/prive-liquidators-meet-creditors-year-after-restaurant-groups-shutdown",
     "SG Banks|/international/asean/us-chip-controls-hit-asean-data-centre-boom-lenders-china-ai-players-exposed-natixis",
     "SG Banks|/companies-markets/telcos-media-tech/hp-gives-profit-forecast-signalling-better-handle-memory-costs",
     "Watchlist|280d13a7-3eb8-3a24-bb1a-bd7c880dd6d8",
@@ -5000,7 +4995,12 @@
     "Cybersecurity|https://www.investing.com/news/stock-market-news/whats-the-gdp-impact-of-the-ukeu-reset-deal-5054494",
     "SG Banks|https://www.investing.com/news/stock-market-news/whats-the-gdp-impact-of-the-ukeu-reset-deal-5054494",
     "Watchlist|https://www.investing.com/news/stock-market-news/whats-the-gdp-impact-of-the-ukeu-reset-deal-5054494",
-    "Watchlist|6ba64557-22b8-3759-a3ce-67a3ad69fbaf"
+    "Watchlist|6ba64557-22b8-3759-a3ce-67a3ad69fbaf",
+    "Cybersecurity|c20c830c-1b03-3a94-b762-b53032e5c079",
+    "AI|https://www.investing.com/news/world-news/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say-5054493",
+    "Cybersecurity|https://www.investing.com/news/world-news/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say-5054493",
+    "SG Banks|https://www.investing.com/news/world-news/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say-5054493",
+    "Watchlist|https://www.investing.com/news/world-news/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say-5054493"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795942407.2627752,
+  "last_check": 1795943311.5453176,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
