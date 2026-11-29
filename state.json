@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|/international/asean/us-chip-controls-hit-asean-data-centre-boom-lenders-china-ai-players-exposed-natixis",
-    "SG Banks|/companies-markets/telcos-media-tech/hp-gives-profit-forecast-signalling-better-handle-memory-costs",
-    "Watchlist|280d13a7-3eb8-3a24-bb1a-bd7c880dd6d8",
-    "Watchlist|729eac81-b63d-3733-bef5-d9e85ec32648",
-    "Watchlist|/companies-markets/prive-liquidators-meet-creditors-year-after-restaurant-groups-shutdown",
-    "Watchlist|/international/asean/us-chip-controls-hit-asean-data-centre-boom-lenders-china-ai-players-exposed-natixis",
-    "Watchlist|/companies-markets/telcos-media-tech/hp-gives-profit-forecast-signalling-better-handle-memory-costs",
-    "AI|53c36b0e-68da-370e-b98f-5f1a79f7a42a",
-    "AI|e0789802-5856-3005-b437-585d89d46983",
     "Watchlist|e0789802-5856-3005-b437-585d89d46983",
     "Watchlist|53c36b0e-68da-370e-b98f-5f1a79f7a42a",
     "War|ebb67bd0-207a-3cb7-a8af-bf6daf53195e",
@@ -5000,7 +4991,16 @@
     "AI|https://www.investing.com/news/world-news/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say-5054493",
     "Cybersecurity|https://www.investing.com/news/world-news/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say-5054493",
     "SG Banks|https://www.investing.com/news/world-news/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say-5054493",
-    "Watchlist|https://www.investing.com/news/world-news/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say-5054493"
+    "Watchlist|https://www.investing.com/news/world-news/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say-5054493",
+    "AI|7976c060-cb55-34bf-83e5-9db948f804fb",
+    "Watchlist|7976c060-cb55-34bf-83e5-9db948f804fb",
+    "AI|d9428880-cdae-3905-9b2a-e92877f6d203",
+    "Watchlist|d9428880-cdae-3905-9b2a-e92877f6d203",
+    "AI|4f1be911-1231-36b3-8479-639ee66d3874",
+    "Watchlist|04657e7c-9916-36d9-a019-24d54f8839b6",
+    "Iran|https://www.iranintl.com/en/202611291097",
+    "AI|d9a5f1e6-8b56-3ea1-a9c0-6478a6388796",
+    "Watchlist|d9a5f1e6-8b56-3ea1-a9c0-6478a6388796"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795943311.5453176,
+  "last_check": 1795944220.6282878,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
