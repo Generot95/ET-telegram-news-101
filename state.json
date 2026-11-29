@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/couchetard-rules-out-sweeter-offer-for-zabka-says-bid-price-final-5052487",
     "SG Banks|https://www.channelnewsasia.com/business/japan-tobacco-explores-potential-deal-uks-imperial-brands-bloomberg-news-reports-6585266",
     "SG Banks|https://www.investing.com/news/stock-market-news/airline-norse-atlantic-flags-bankruptcy-risk-as-flights-suspended-5052475",
     "SG Banks|https://www.investing.com/news/commodities-news/ukraine-says-russia-hits-two-grain-ships-near-odesa-ports-5052479",
@@ -5000,7 +4999,8 @@
     "Watchlist|606aa512-f603-3cd5-bf8c-01283c74b0db",
     "SG Banks|/companies-markets/capital-markets-currencies/india-markets-regulator-considering-platform-trading-pre-ipo-shares",
     "Watchlist|/companies-markets/capital-markets-currencies/india-markets-regulator-considering-platform-trading-pre-ipo-shares",
-    "Cybersecurity|d455ba93-29fa-384c-83ef-1404181cc81f"
+    "Cybersecurity|d455ba93-29fa-384c-83ef-1404181cc81f",
+    "Watchlist|d455ba93-29fa-384c-83ef-1404181cc81f"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795930462.861954,
+  "last_check": 1795931391.5533183,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
