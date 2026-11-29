@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|deb1f292-6444-3278-9438-76ac736fdeea",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/cb-financial-services-cfo-sells-16808-in-common-stock-93CH-5052525",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/itron-controller-david-marshall-wright-sells-7500-in-stock-93CH-5052526",
-    "Watchlist|https://www.investing.com/news/commodities-news/irans-supreme-leader-urges-guardslinked-basij-volunteers-to-broaden-social-reach-5052527",
-    "Watchlist|https://www.investing.com/news/economy-news/spains-de-cos-to-become-ecbs-next-president-ft-reports-5052531",
-    "Watchlist|https://www.investing.com/news/company-news/excellon-resources-to-spin-off-saxony-silver-ahead-of-dec-16-vote-93CH-5052532",
-    "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-rogers-sugar-posts-record-2026-but-q4-eps-misses-93CH-5052535",
-    "Watchlist|https://www.investing.com/news/stock-market-news/wednesdays-top-insider-buys-and-sells-galaxy-digital-goldcom-and-more-93CH-5052536",
     "Iran|https://www.iranintl.com/en/202611222794",
     "SG Banks|9364a9c7-6e6d-3c1b-ab1c-2251e2a388f8",
     "SG Banks|/companies-markets/prioritise-resilience-over-innovation-building-digital-payment-rails-central-bankers",
@@ -5000,7 +4992,15 @@
     "Watchlist|https://www.investing.com/news/company-news/ge-healthcare-unit-submits-two-new-brain-mri-ai-tools-to-fda-93CH-5054507",
     "AI|661c9ed1-c4fc-3271-808c-a945957358c3",
     "Watchlist|ec731162-8057-3756-8e9c-14d0d37254f5",
-    "Watchlist|661c9ed1-c4fc-3271-808c-a945957358c3"
+    "Watchlist|661c9ed1-c4fc-3271-808c-a945957358c3",
+    "AI|6f033e71-1ae6-3e93-b774-ffd50576b8a1",
+    "SG Banks|/companies-markets/capital-markets-currencies/south-koreas-president-backs-action-firms-weigh-rescue-fund-boost",
+    "Watchlist|6f033e71-1ae6-3e93-b774-ffd50576b8a1",
+    "Watchlist|/companies-markets/capital-markets-currencies/south-koreas-president-backs-action-firms-weigh-rescue-fund-boost",
+    "SG Banks|/companies-markets/listed-firms-deliver-robust-performance-amid-accelerating-sector-growth",
+    "Watchlist|/companies-markets/listed-firms-deliver-robust-performance-amid-accelerating-sector-growth",
+    "AI|22d8fe07-739b-377a-9e28-46bb21a8e1a0",
+    "Watchlist|22d8fe07-739b-377a-9e28-46bb21a8e1a0"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795957981.666761,
+  "last_check": 1795958911.5462692,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-29"
