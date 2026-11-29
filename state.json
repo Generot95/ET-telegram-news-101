@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/unicredit-pushes-for-commerzbank-management-shakeup-with-ceo-orcel-as-chair-5052474",
-    "SG Banks|/companies-markets/capital-markets-currencies/us-stocks-bounce-back-nvidia-shares-shoot-31-jensen-huang-returns-ceo",
-    "AI|e52795a9-ed34-33b3-98d1-9fe94386b4b3",
-    "AI|bffeefc1-3a8e-36ce-9f8e-c9dca4924ad9",
-    "AI|95e203fb-4bca-3279-81f6-1ce4821ce86a",
-    "AI|c7f93abc-349b-377b-98ed-856236606512",
-    "War|e2dd2bc0-e4e1-3911-b3e5-bcb188f39324",
-    "Watchlist|bffeefc1-3a8e-36ce-9f8e-c9dca4924ad9",
-    "Watchlist|95e203fb-4bca-3279-81f6-1ce4821ce86a",
-    "Watchlist|c7f93abc-349b-377b-98ed-856236606512",
     "Watchlist|/companies-markets/capital-markets-currencies/us-stocks-bounce-back-nvidia-shares-shoot-31-jensen-huang-returns-ceo",
     "Iran|https://www.iranintl.com/en/202611263377",
     "Crypto|e967518e-627a-3b25-b3aa-47e710d33e1c",
@@ -5000,7 +4990,17 @@
     "SG Banks|https://www.investing.com/news/economy-news/china-renews-taiwan-reunification-push-following-local-election-results-5054482",
     "Watchlist|https://www.investing.com/news/economy-news/china-renews-taiwan-reunification-push-following-local-election-results-5054482",
     "SG Banks|/companies-markets/telcos-media-tech/elon-musk-says-google-interested-renting-more-computing-capacity-spacex",
-    "Watchlist|/companies-markets/telcos-media-tech/elon-musk-says-google-interested-renting-more-computing-capacity-spacex"
+    "Watchlist|/companies-markets/telcos-media-tech/elon-musk-says-google-interested-renting-more-computing-capacity-spacex",
+    "AI|https://www.investing.com/news/world-news/brazil-police-arrest-former-banco-master-ceo-sources-say-5054466",
+    "AI|https://www.investing.com/news/world-news/spain-heads-to-polls-with-far-right-in-sight-of-power-5054451",
+    "Cybersecurity|https://www.investing.com/news/world-news/brazil-police-arrest-former-banco-master-ceo-sources-say-5054466",
+    "Cybersecurity|https://www.investing.com/news/world-news/spain-heads-to-polls-with-far-right-in-sight-of-power-5054451",
+    "SG Banks|https://www.investing.com/news/world-news/brazil-police-arrest-former-banco-master-ceo-sources-say-5054466",
+    "SG Banks|https://www.investing.com/news/world-news/spain-heads-to-polls-with-far-right-in-sight-of-power-5054451",
+    "Watchlist|https://www.investing.com/news/world-news/brazil-police-arrest-former-banco-master-ceo-sources-say-5054466",
+    "Watchlist|https://www.investing.com/news/world-news/spain-heads-to-polls-with-far-right-in-sight-of-power-5054451",
+    "AI|1a8e8634-6c4e-36b3-ab25-2c54e013244f",
+    "Watchlist|1a8e8634-6c4e-36b3-ab25-2c54e013244f"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795923126.858673,
+  "last_check": 1795924039.3014276,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
