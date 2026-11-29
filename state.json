@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/insider-trading-news/itron-svp-christopher-ware-sells-19638-in-common-stock-93CH-5052515",
-    "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-fluoguide-q3-2024-shares-fall-as-financing-gap-looms-93CH-5052516",
-    "AI|https://www.investing.com/news/stock-market-news/brazils-grupo-fictor-former-bidder-for-banco-master-investigated-in-fraud-probe-source-says-5052520",
-    "AI|https://www.investing.com/news/economy-news/ecb-minutes-show-large-number-of-members-could-have-backed-rate-hike-in-october-5052521",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/itron-officer-sells-17368-in-common-stock-93CH-5052513",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/itron-executive-donald-l-reeves-iii-sells-56799-in-stock-93CH-5052514",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/itron-svp-christopher-ware-sells-19638-in-common-stock-93CH-5052515",
-    "Cybersecurity|https://www.investing.com/news/transcripts/earnings-call-transcript-fluoguide-q3-2024-shares-fall-as-financing-gap-looms-93CH-5052516",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/brazils-grupo-fictor-former-bidder-for-banco-master-investigated-in-fraud-probe-source-says-5052520",
     "Cybersecurity|https://www.investing.com/news/economy-news/ecb-minutes-show-large-number-of-members-could-have-backed-rate-hike-in-october-5052521",
     "SG Banks|https://www.investing.com/news/insider-trading-news/itron-officer-sells-17368-in-common-stock-93CH-5052513",
     "SG Banks|https://www.investing.com/news/insider-trading-news/itron-executive-donald-l-reeves-iii-sells-56799-in-stock-93CH-5052514",
@@ -5000,7 +4991,16 @@
     "AI|https://www.investing.com/news/investment-ideas/tecnoglass-soared-65-after-investingpros-fair-value-signal-93CH-5054501",
     "Cybersecurity|https://www.investing.com/news/investment-ideas/tecnoglass-soared-65-after-investingpros-fair-value-signal-93CH-5054501",
     "SG Banks|https://www.investing.com/news/investment-ideas/tecnoglass-soared-65-after-investingpros-fair-value-signal-93CH-5054501",
-    "Watchlist|https://www.investing.com/news/investment-ideas/tecnoglass-soared-65-after-investingpros-fair-value-signal-93CH-5054501"
+    "Watchlist|https://www.investing.com/news/investment-ideas/tecnoglass-soared-65-after-investingpros-fair-value-signal-93CH-5054501",
+    "AI|a73680a1-61f9-3885-8705-62ba1acb52e7",
+    "Watchlist|a73680a1-61f9-3885-8705-62ba1acb52e7",
+    "Watchlist|1d2746c8-84f4-392c-b7ad-d8a32e347be1",
+    "SG Banks|/opinion-features/starhub-m1-merger-investors-should-not-hope-unchecked-windfall-increased-profitability",
+    "Watchlist|/opinion-features/starhub-m1-merger-investors-should-not-hope-unchecked-windfall-increased-profitability",
+    "AI|859ede59-c3c4-3238-8292-bb31eb903f40",
+    "Watchlist|859ede59-c3c4-3238-8292-bb31eb903f40",
+    "AI|76639eb7-4bb4-3d5d-bef6-0b7d2ca90e4a",
+    "Watchlist|76639eb7-4bb4-3d5d-bef6-0b7d2ca90e4a"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795951572.4404628,
+  "last_check": 1795952473.3988166,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-29"
