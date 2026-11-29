@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/transcripts/earnings-call-transcript-sboes-q3-2026-bookings-surge-lifts-shares-92-93CH-5052545",
-    "SG Banks|https://www.investing.com/news/transcripts/earnings-call-transcript-nanalysis-scientific-posts-q3-2026-profit-misses-estimates-93CH-5052546",
-    "SG Banks|https://www.investing.com/news/economy-news/instant-view-spains-de-cos-set-to-be-nominated-by-eu-leaders-as-next-ecb-chief-5052548",
-    "SG Banks|https://www.investing.com/news/company-news/sbo-q3-2026-slides-bookings-surge-18-as-upcycle-confirmed-93CH-5052549",
-    "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-sboes-q3-2026-bookings-surge-lifts-shares-92-93CH-5052545",
-    "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-nanalysis-scientific-posts-q3-2026-profit-misses-estimates-93CH-5052546",
-    "Watchlist|https://www.investing.com/news/economy-news/instant-view-spains-de-cos-set-to-be-nominated-by-eu-leaders-as-next-ecb-chief-5052548",
-    "Watchlist|https://www.investing.com/news/company-news/sbo-q3-2026-slides-bookings-surge-18-as-upcycle-confirmed-93CH-5052549",
     "War|https://www.investing.com/news/world-news/in-shadow-of-new-trump-term-japan-and-skorea-join-us-in-asian-naval-drill-3722456",
     "War|https://www.investing.com/news/world-news/biden-to-bid-farewell-at-apec-and-g20-under-trumps-shadow-3722500",
     "War|https://www.investing.com/news/world-news/palestinians-say-north-gaza-destruction-is-widespread-as-rights-group-warns-some-may-never-return-3722562",
@@ -5000,7 +4992,15 @@
     "AI|e843f7ef-41da-3c01-9f66-4c1a90370d8b",
     "Watchlist|e843f7ef-41da-3c01-9f66-4c1a90370d8b",
     "AI|ad64ece4-e961-3bfd-bbaf-bd7e1322d8dd",
-    "Watchlist|ad64ece4-e961-3bfd-bbaf-bd7e1322d8dd"
+    "Watchlist|ad64ece4-e961-3bfd-bbaf-bd7e1322d8dd",
+    "AI|https://www.investing.com/news/insider-trading-news/first-us-bancshares-director-robert-c-field-buys-14926-in-stock-93CH-5054547",
+    "AI|https://www.investing.com/news/insider-trading-news/madrigal-pharmaceuticals-ceo-sells-624-million-in-company-shares-93CH-5054552",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/first-us-bancshares-director-robert-c-field-buys-14926-in-stock-93CH-5054547",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/madrigal-pharmaceuticals-ceo-sells-624-million-in-company-shares-93CH-5054552",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/first-us-bancshares-director-robert-c-field-buys-14926-in-stock-93CH-5054547",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/madrigal-pharmaceuticals-ceo-sells-624-million-in-company-shares-93CH-5054552",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/first-us-bancshares-director-robert-c-field-buys-14926-in-stock-93CH-5054547",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/madrigal-pharmaceuticals-ceo-sells-624-million-in-company-shares-93CH-5054552"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795968082.0620203,
+  "last_check": 1795968994.430356,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-29"
