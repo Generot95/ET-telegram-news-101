@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|52d46747-864b-3f00-b2d9-2e4ec7c3c763",
-    "AI|ad759e53-a2fb-3d28-9590-8c219d6bf135",
-    "Crypto|52d46747-864b-3f00-b2d9-2e4ec7c3c763",
-    "SG Banks|/companies-markets/consumer-healthcare/shein-pay-us100-million-settle-us-shipping-customer-service-claims",
-    "Watchlist|52d46747-864b-3f00-b2d9-2e4ec7c3c763",
     "Watchlist|ad759e53-a2fb-3d28-9590-8c219d6bf135",
     "SG Banks|https://www.channelnewsasia.com/business/oil-prices-edge-up-after-mine-strikes-ships-revive-supply-concerns-6583906",
     "Watchlist|/companies-markets/consumer-healthcare/shein-pay-us100-million-settle-us-shipping-customer-service-claims",
@@ -5000,7 +4995,12 @@
     "Cybersecurity|https://www.investing.com/news/stock-market-news/south-korean-stocks-face-uncertain-2027-as-aidriven-rally-unravels-5054483",
     "SG Banks|https://www.investing.com/news/stock-market-news/south-korean-stocks-face-uncertain-2027-as-aidriven-rally-unravels-5054483",
     "Watchlist|https://www.investing.com/news/stock-market-news/south-korean-stocks-face-uncertain-2027-as-aidriven-rally-unravels-5054483",
-    "Iran|https://www.iranintl.com/en/202611263377"
+    "Iran|https://www.iranintl.com/en/202611263377",
+    "Cybersecurity|7e3e5301-9f1c-3390-b873-3a447a7a74ba",
+    "AI|https://www.investing.com/news/company-news/samsung-electronics-plans-to-unveil-first-humanoid-robot-in-january--reuters-5054485",
+    "Cybersecurity|https://www.investing.com/news/company-news/samsung-electronics-plans-to-unveil-first-humanoid-robot-in-january--reuters-5054485",
+    "SG Banks|https://www.investing.com/news/company-news/samsung-electronics-plans-to-unveil-first-humanoid-robot-in-january--reuters-5054485",
+    "Watchlist|https://www.investing.com/news/company-news/samsung-electronics-plans-to-unveil-first-humanoid-robot-in-january--reuters-5054485"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795925862.746557,
+  "last_check": 1795926800.9357975,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
