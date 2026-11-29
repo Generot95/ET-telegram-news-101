@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|2d1ceba2-6992-3197-b658-cac7f2b219bd",
-    "Crypto|7e848736-51d0-3243-95c3-3c39ae415beb",
-    "AI|1deb7b93-ad04-3f91-997e-90e11385f367",
-    "Cybersecurity|1deb7b93-ad04-3f91-997e-90e11385f367",
-    "Watchlist|1deb7b93-ad04-3f91-997e-90e11385f367",
-    "AI|cf19c098-bc2d-320f-b662-75118e8cead0",
-    "AI|https://www.investing.com/news/stock-market-news/finland-stocks-higher-at-close-of-trade-omx-helsinki-25-up-218-5052633",
-    "AI|https://www.investing.com/news/stock-market-news/sweden-stocks-higher-at-close-of-trade-omx-stockholm-30-up-198-5052636",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/finland-stocks-higher-at-close-of-trade-omx-helsinki-25-up-218-5052633",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/sweden-stocks-higher-at-close-of-trade-omx-stockholm-30-up-198-5052636",
-    "SG Banks|https://www.investing.com/news/stock-market-news/finland-stocks-higher-at-close-of-trade-omx-helsinki-25-up-218-5052633",
     "SG Banks|https://www.investing.com/news/stock-market-news/sweden-stocks-higher-at-close-of-trade-omx-stockholm-30-up-198-5052636",
     "Watchlist|cf19c098-bc2d-320f-b662-75118e8cead0",
     "Watchlist|https://www.investing.com/news/stock-market-news/finland-stocks-higher-at-close-of-trade-omx-helsinki-25-up-218-5052633",
@@ -5000,7 +4989,18 @@
     "AI|db5dfe18-036b-35f7-9181-0853f0eb443a",
     "Watchlist|db5dfe18-036b-35f7-9181-0853f0eb443a",
     "AI|ba0d767d-f325-3b91-9189-36e64a15e8c7",
-    "Watchlist|ba0d767d-f325-3b91-9189-36e64a15e8c7"
+    "Watchlist|ba0d767d-f325-3b91-9189-36e64a15e8c7",
+    "SG Banks|https://www.straitstimes.com/singapore/jobs/askst-jobs-im-a-fresh-grad-why-does-my-boss-expect-me-to-know-what-to-do-without-training",
+    "AI|60fc0e49-6553-3d0c-9f26-277a672ea1ea",
+    "AI|https://www.investing.com/news/insider-trading-news/rgc-resources-director-acquires-27914-in-common-stock-93CH-5054720",
+    "AI|https://www.investing.com/news/insider-trading-news/rgc-resources-director-buys-7898-in-common-stock-93CH-5054721",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/rgc-resources-director-acquires-27914-in-common-stock-93CH-5054720",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/rgc-resources-director-buys-7898-in-common-stock-93CH-5054721",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/rgc-resources-director-acquires-27914-in-common-stock-93CH-5054720",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/rgc-resources-director-buys-7898-in-common-stock-93CH-5054721",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/rgc-resources-director-acquires-27914-in-common-stock-93CH-5054720",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/rgc-resources-director-buys-7898-in-common-stock-93CH-5054721",
+    "Watchlist|60fc0e49-6553-3d0c-9f26-277a672ea1ea"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795988258.5797627,
+  "last_check": 1795989168.7289438,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-29"
