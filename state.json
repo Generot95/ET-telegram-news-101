@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/poland-stocks-higher-at-close-of-trade-wig30-up-163-5052625",
-    "Cybersecurity|https://www.investing.com/news/economy-news/germany-must-prepare-for-two-more-difficult-years-with-trump-diws-fratzscher-says-5052627",
-    "SG Banks|https://www.investing.com/news/stock-market-news/latam-brasil-says-initial-e195e2-route-sales-running-above-expectations-5052619",
-    "SG Banks|https://www.investing.com/news/stock-market-news/denmark-stocks-higher-at-close-of-trade-omx-copenhagen-20-up-132-5052620",
     "SG Banks|https://www.investing.com/news/transcripts/earnings-call-transcript-sierra-madre-silver-misses-q3-eps-as-output-rises-93CH-5052624",
     "SG Banks|https://www.investing.com/news/stock-market-news/poland-stocks-higher-at-close-of-trade-wig30-up-163-5052625",
     "SG Banks|https://www.investing.com/news/economy-news/germany-must-prepare-for-two-more-difficult-years-with-trump-diws-fratzscher-says-5052627",
@@ -5000,7 +4996,11 @@
     "Watchlist|f0793fab-875a-3e00-adbf-a45dca936278",
     "Watchlist|49cdfa98-ff1c-364c-a9c2-839dbb49c988",
     "AI|a3637685-130d-31ba-ac17-123009c4ea83",
-    "Watchlist|a3637685-130d-31ba-ac17-123009c4ea83"
+    "Watchlist|a3637685-130d-31ba-ac17-123009c4ea83",
+    "AI|5889406d-f344-357f-8fd2-6e5b31f0f796",
+    "SG Banks|https://www.straitstimes.com/business/askst-jobs-im-a-fresh-grad-why-does-my-boss-expect-me-to-know-what-to-do-without-training",
+    "SG Banks|https://www.straitstimes.com/business/how-the-co-living-model-is-evolving-to-changing-lifestyles-and-demographics-in-singapore",
+    "Watchlist|5889406d-f344-357f-8fd2-6e5b31f0f796"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795985497.1606886,
+  "last_check": 1795986428.3206317,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-29"
