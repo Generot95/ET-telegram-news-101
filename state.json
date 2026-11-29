@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/brazils-lula-sounds-out-bradescochairman-as-finance-minister-sources-say-5052498",
-    "SG Banks|https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-010-5052488",
-    "SG Banks|https://www.investing.com/news/economy-news/ecb-already-had-large-support-for-rate-hike-in-oct-accounts-show-5052492",
-    "SG Banks|https://www.investing.com/news/company-news/diana-shipping-q3-2026-slides-revenue-jumps-but-genco-costs-sting-93CH-5052493",
-    "SG Banks|https://www.investing.com/news/stock-market-news/factboxairlines-strained-by-iranwar-fuel-price-shock-5052494",
-    "SG Banks|https://www.investing.com/news/economy-news/bank-of-england-to-cut-capital-requirements-for-ukfocused-lenders-5052497",
     "SG Banks|https://www.investing.com/news/stock-market-news/brazils-lula-sounds-out-bradescochairman-as-finance-minister-sources-say-5052498",
     "Watchlist|f64d7b8f-23b0-42ee-9246-28ac5a85f6bc",
     "Watchlist|https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-010-5052488",
@@ -5000,7 +4994,13 @@
     "AI|811ae96f-df76-3829-b2d9-0bd7ca969acd",
     "AI|b2f4ed36-257d-32c9-ab1d-a73271d77694",
     "Watchlist|b2f4ed36-257d-32c9-ab1d-a73271d77694",
-    "Watchlist|811ae96f-df76-3829-b2d9-0bd7ca969acd"
+    "Watchlist|811ae96f-df76-3829-b2d9-0bd7ca969acd",
+    "Watchlist|8a7adfc9-a6a4-321c-a5f0-4a458e2710e9",
+    "AI|8a7adfc9-a6a4-321c-a5f0-4a458e2710e9",
+    "AI|https://www.investing.com/news/stock-market-news/south-korea-may-double-stock-rescue-fund-to-15-billion-amid-market-rout-5054492",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/south-korea-may-double-stock-rescue-fund-to-15-billion-amid-market-rout-5054492",
+    "SG Banks|https://www.investing.com/news/stock-market-news/south-korea-may-double-stock-rescue-fund-to-15-billion-amid-market-rout-5054492",
+    "Watchlist|https://www.investing.com/news/stock-market-news/south-korea-may-double-stock-rescue-fund-to-15-billion-amid-market-rout-5054492"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795937810.218529,
+  "last_check": 1795938726.608347,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
