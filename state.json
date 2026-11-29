@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-fluoguide-q3-2024-shares-fall-as-financing-gap-looms-93CH-5052516",
-    "Watchlist|https://www.investing.com/news/stock-market-news/brazils-grupo-fictor-former-bidder-for-banco-master-investigated-in-fraud-probe-source-says-5052520",
-    "Watchlist|https://www.investing.com/news/economy-news/ecb-minutes-show-large-number-of-members-could-have-backed-rate-hike-in-october-5052521",
-    "SG Banks|https://www.straitstimes.com/business/nvidia-option-trader-scores-1984-gain-after-ceo-huangs-return",
-    "SG Banks|/companies-markets/telcos-media-tech/huang-apologises-nvidia-staff-says-hes-daily-therapy",
-    "AI|a330db41-cb57-3bfa-95fd-174a5602ad66",
     "Watchlist|a330db41-cb57-3bfa-95fd-174a5602ad66",
     "Watchlist|/companies-markets/telcos-media-tech/huang-apologises-nvidia-staff-says-hes-daily-therapy",
     "AI|cd5449f7-96f4-3bff-a4e3-1ed559ca5718",
@@ -5000,7 +4994,13 @@
     "Watchlist|b8225d63-12e6-3dfa-a35a-984bbd81dcde",
     "AI|a0ea3ef2-9989-3a66-9d5a-692aaea26287",
     "Watchlist|a0ea3ef2-9989-3a66-9d5a-692aaea26287",
-    "Cybersecurity|fd950d47-666a-3411-aa85-a232a9093d33"
+    "Cybersecurity|fd950d47-666a-3411-aa85-a232a9093d33",
+    "AI|c73cd5f0-6ac4-3815-b505-ee5ff00f82a7",
+    "Watchlist|c73cd5f0-6ac4-3815-b505-ee5ff00f82a7",
+    "SG Banks|/companies-markets/more-40-director-acquisitions-filed-over-week",
+    "Watchlist|/companies-markets/more-40-director-acquisitions-filed-over-week",
+    "SG Banks|/companies-markets/construction-players-deliver-robust-performance-amid-accelerating-sector-growth",
+    "Watchlist|/companies-markets/construction-players-deliver-robust-performance-amid-accelerating-sector-growth"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795954313.4553518,
+  "last_check": 1795955224.2328217,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-29"
