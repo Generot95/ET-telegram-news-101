@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/here-are-all-the-ways-we-can-help-you-maximize-gains-for-less-than-750month-5052410",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/here-are-all-the-ways-we-can-help-you-maximize-gains-for-less-than-750month-5052410",
-    "SG Banks|https://www.investing.com/news/stock-market-news/here-are-all-the-ways-we-can-help-you-maximize-gains-for-less-than-750month-5052410",
-    "Watchlist|87b9c9cc-1ff7-484e-80ec-b5801410177a",
-    "Watchlist|/companies-markets/singapore-investors-split-retail-buys-banks-institutions-favour-reits",
-    "Watchlist|https://www.investing.com/news/stock-market-news/here-are-all-the-ways-we-can-help-you-maximize-gains-for-less-than-750month-5052410",
-    "AI|https://www.investing.com/news/stock-market-news/dutch-groups-ask-court-to-halt-meta-smart-glasses-sales-over-privacy-concerns-5052455",
-    "AI|https://www.investing.com/news/insider-trading-news/riverview-bancorp-director-jon-louis-girod-buys-9810-in-stock-93CH-5052456",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/dutch-groups-ask-court-to-halt-meta-smart-glasses-sales-over-privacy-concerns-5052455",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/riverview-bancorp-director-jon-louis-girod-buys-9810-in-stock-93CH-5052456",
     "SG Banks|https://www.investing.com/news/stock-market-news/dutch-groups-ask-court-to-halt-meta-smart-glasses-sales-over-privacy-concerns-5052455",
     "SG Banks|https://www.investing.com/news/insider-trading-news/riverview-bancorp-director-jon-louis-girod-buys-9810-in-stock-93CH-5052456",
@@ -5000,7 +4991,16 @@
     "SG Banks|/companies-markets/banking-finance/stancharts-crypto-unit-zodia-custody-hit-security-breach-some-client-data-exposed",
     "Watchlist|/companies-markets/banking-finance/stancharts-crypto-unit-zodia-custody-hit-security-breach-some-client-data-exposed",
     "AI|5e271449-4737-3087-8f4a-1534ca83cf54",
-    "Watchlist|5e271449-4737-3087-8f4a-1534ca83cf54"
+    "Watchlist|5e271449-4737-3087-8f4a-1534ca83cf54",
+    "SG Banks|/international/global/chinas-premium-puffer-jacket-push-meets-consumer-resistance",
+    "Watchlist|/international/global/chinas-premium-puffer-jacket-push-meets-consumer-resistance",
+    "Watchlist|e72294cf-4be3-3da4-9ebd-2e18f1fd53a7",
+    "AI|1deefdaa-fd97-3f96-b907-ea1728460396",
+    "Watchlist|1deefdaa-fd97-3f96-b907-ea1728460396",
+    "AI|https://www.investing.com/news/insider-trading-news/horizon-kinetics-buys-texas-pacific-land-stock-for-367-93CH-5054453",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/horizon-kinetics-buys-texas-pacific-land-stock-for-367-93CH-5054453",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/horizon-kinetics-buys-texas-pacific-land-stock-for-367-93CH-5054453",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/horizon-kinetics-buys-texas-pacific-land-stock-for-367-93CH-5054453"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795911221.456804,
+  "last_check": 1795912146.9737804,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
