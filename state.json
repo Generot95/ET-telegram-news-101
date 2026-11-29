@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/riverview-bancorp-director-jon-louis-girod-buys-9810-in-stock-93CH-5052456",
-    "SG Banks|https://www.investing.com/news/stock-market-news/dutch-groups-ask-court-to-halt-meta-smart-glasses-sales-over-privacy-concerns-5052455",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/riverview-bancorp-director-jon-louis-girod-buys-9810-in-stock-93CH-5052456",
     "Watchlist|https://www.investing.com/news/stock-market-news/dutch-groups-ask-court-to-halt-meta-smart-glasses-sales-over-privacy-concerns-5052455",
     "Watchlist|https://www.investing.com/news/insider-trading-news/riverview-bancorp-director-jon-louis-girod-buys-9810-in-stock-93CH-5052456",
     "Iran|https://www.iranintl.com/en/202611231158",
@@ -5000,7 +4997,10 @@
     "AI|https://www.investing.com/news/insider-trading-news/horizon-kinetics-buys-texas-pacific-land-stock-for-367-93CH-5054453",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/horizon-kinetics-buys-texas-pacific-land-stock-for-367-93CH-5054453",
     "SG Banks|https://www.investing.com/news/insider-trading-news/horizon-kinetics-buys-texas-pacific-land-stock-for-367-93CH-5054453",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/horizon-kinetics-buys-texas-pacific-land-stock-for-367-93CH-5054453"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/horizon-kinetics-buys-texas-pacific-land-stock-for-367-93CH-5054453",
+    "Crypto|aaa8f1c8-2d42-3409-a548-f2b6823ca4cc",
+    "AI|bc9acc27-a8bd-3ea8-8e87-2eb93fab43a7",
+    "Watchlist|bc9acc27-a8bd-3ea8-8e87-2eb93fab43a7"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795912146.9737804,
+  "last_check": 1795913067.5716956,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
