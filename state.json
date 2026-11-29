@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-sierra-madre-silver-misses-q3-eps-as-output-rises-93CH-5052624",
-    "Watchlist|https://www.investing.com/news/stock-market-news/poland-stocks-higher-at-close-of-trade-wig30-up-163-5052625",
-    "Watchlist|https://www.investing.com/news/economy-news/germany-must-prepare-for-two-more-difficult-years-with-trump-diws-fratzscher-says-5052627",
-    "Crypto|896881a9-84f1-34b5-bff3-660d0f3be82c",
-    "War|81da3ea0-76aa-43a0-b9cb-21ff0b219994",
-    "AI|d7108357-8647-3dff-9a7a-08faff509494",
-    "Watchlist|d7108357-8647-3dff-9a7a-08faff509494",
-    "AI|d93bcd52-93bd-341e-9110-195aef83b6cb",
-    "Watchlist|d93bcd52-93bd-341e-9110-195aef83b6cb",
-    "War|20f5c022-b532-32f6-91df-67f3d546b143",
-    "War|3ccc3a49-43e9-3a40-b096-671e6297430c",
     "War|2d1ceba2-6992-3197-b658-cac7f2b219bd",
     "Crypto|7e848736-51d0-3243-95c3-3c39ae415beb",
     "AI|1deb7b93-ad04-3f91-997e-90e11385f367",
@@ -5000,7 +4989,18 @@
     "AI|5393548d-f729-36a6-83eb-0740f5ebde05",
     "Crypto|5393548d-f729-36a6-83eb-0740f5ebde05",
     "Watchlist|92ba651b-f407-3df6-a1b7-c621a97bdaf3",
-    "Watchlist|5393548d-f729-36a6-83eb-0740f5ebde05"
+    "Watchlist|5393548d-f729-36a6-83eb-0740f5ebde05",
+    "AI|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5054715",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5054715",
+    "SG Banks|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5054715",
+    "Watchlist|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5054715",
+    "War|https://www.investing.com/news/world-news/myanmar-military-strikes-kill-dozens-in-rakhine-and-kayah-states-residents-say-5054493",
+    "War|https://www.investing.com/news/world-news/yemen-war-can-end-tomorrow-if-houthis-come-to-the-table-saudiled-coalition-official-says-5054499",
+    "War|https://www.investing.com/news/world-news/philippines-vp-duterte-to-testify-in-her-impeachment-trial-lawyer-says-5054502",
+    "AI|db5dfe18-036b-35f7-9181-0853f0eb443a",
+    "Watchlist|db5dfe18-036b-35f7-9181-0853f0eb443a",
+    "AI|ba0d767d-f325-3b91-9189-36e64a15e8c7",
+    "Watchlist|ba0d767d-f325-3b91-9189-36e64a15e8c7"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795987349.3634033,
+  "last_check": 1795988258.5797627,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-29"
