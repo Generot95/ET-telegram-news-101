@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/brazils-lula-sounds-out-bradescochairman-as-finance-minister-sources-say-5052498",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-010-5052488",
-    "Cybersecurity|https://www.investing.com/news/economy-news/ecb-already-had-large-support-for-rate-hike-in-oct-accounts-show-5052492",
-    "Cybersecurity|https://www.investing.com/news/company-news/diana-shipping-q3-2026-slides-revenue-jumps-but-genco-costs-sting-93CH-5052493",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/factboxairlines-strained-by-iranwar-fuel-price-shock-5052494",
-    "Cybersecurity|https://www.investing.com/news/economy-news/bank-of-england-to-cut-capital-requirements-for-ukfocused-lenders-5052497",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/brazils-lula-sounds-out-bradescochairman-as-finance-minister-sources-say-5052498",
     "SG Banks|https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-010-5052488",
     "SG Banks|https://www.investing.com/news/economy-news/ecb-already-had-large-support-for-rate-hike-in-oct-accounts-show-5052492",
@@ -5000,7 +4994,13 @@
     "Crypto|8ee80ea9-8ca7-36a7-8848-f5cbdd7f0244",
     "SG Banks|https://www.straitstimes.com/business/india-markets-regulator-considering-platform-for-trading-pre-ipo-shares",
     "AI|f4b07ced-0b22-3dbf-88bb-fbefd6f7c243",
-    "Watchlist|f4b07ced-0b22-3dbf-88bb-fbefd6f7c243"
+    "Watchlist|f4b07ced-0b22-3dbf-88bb-fbefd6f7c243",
+    "SG Banks|/companies-markets/telcos-media-tech/iran-used-spacexs-starlink-attacks-us-forces-washington-post-reports",
+    "Watchlist|/companies-markets/telcos-media-tech/iran-used-spacexs-starlink-attacks-us-forces-washington-post-reports",
+    "AI|811ae96f-df76-3829-b2d9-0bd7ca969acd",
+    "AI|b2f4ed36-257d-32c9-ab1d-a73271d77694",
+    "Watchlist|b2f4ed36-257d-32c9-ab1d-a73271d77694",
+    "Watchlist|811ae96f-df76-3829-b2d9-0bd7ca969acd"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795936899.9923549,
+  "last_check": 1795937810.218529,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
