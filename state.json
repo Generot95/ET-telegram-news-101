@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Iran|https://www.iranintl.com/en/202611253379",
-    "AI|29e3f89d-6b2e-3a29-a1ee-7992d7ef4da3",
-    "Watchlist|29e3f89d-6b2e-3a29-a1ee-7992d7ef4da3",
-    "War|WP-MKTW-0005365827",
-    "AI|3bc2e7b1-061a-38de-9037-3c6c5a829047",
-    "AI|WP-MKTW-0005365827",
-    "Cybersecurity|WP-MKTW-0005365827",
-    "Watchlist|3bc2e7b1-061a-38de-9037-3c6c5a829047",
     "AI|https://www.investing.com/news/company-news/rev-exploration-acquires-forty-mile-helium-property-in-alberta-93CH-5052500",
     "AI|https://www.investing.com/news/stock-market-news/imperial-shares-jump-to-highest-since-2017-on-japan-tobacco-deal-report-5052501",
     "AI|https://www.investing.com/news/economy-news/five-takeaways-from-trumps-new-tariffs-5052502",
@@ -5000,7 +4992,15 @@
     "AI|a9f3b528-c23d-314b-9f88-972a02c88683",
     "AI|2fe8cf1d-fe72-3809-9350-7a33c8dabfb3",
     "Watchlist|a9f3b528-c23d-314b-9f88-972a02c88683",
-    "Watchlist|2fe8cf1d-fe72-3809-9350-7a33c8dabfb3"
+    "Watchlist|2fe8cf1d-fe72-3809-9350-7a33c8dabfb3",
+    "AI|24b46f86-669e-3e7d-b7f4-4e32be69a3a1",
+    "Iran|https://www.iranintl.com/en/202611253379",
+    "Watchlist|24b46f86-669e-3e7d-b7f4-4e32be69a3a1",
+    "AI|https://www.investing.com/news/economy-news/pakistan-deploys-troops-to-saudi-arabia-as-regional-security-concerns-mount-5054496",
+    "Cybersecurity|https://www.investing.com/news/economy-news/pakistan-deploys-troops-to-saudi-arabia-as-regional-security-concerns-mount-5054496",
+    "SG Banks|https://www.investing.com/news/economy-news/pakistan-deploys-troops-to-saudi-arabia-as-regional-security-concerns-mount-5054496",
+    "Watchlist|https://www.investing.com/news/economy-news/pakistan-deploys-troops-to-saudi-arabia-as-regional-security-concerns-mount-5054496",
+    "Iran|https://www.iranintl.com/en/202611292625"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795945150.003964,
+  "last_check": 1795946063.5284877,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
