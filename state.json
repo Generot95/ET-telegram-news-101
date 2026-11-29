@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/economic-indicators/singapore-very-disappointed-over-new-tariffs-urges-us-to-reconsider-5052469",
-    "SG Banks|https://www.investing.com/news/stock-market-news/factboxsmart-glasses-face-growing-privacy-pushback-worldwide-5052470",
-    "SG Banks|https://www.investing.com/news/stock-market-news/unicredit-pushes-for-commerzbank-management-shakeup-with-ceo-orcel-as-chair-5052474",
     "Watchlist|https://www.investing.com/news/company-news/rogers-sugar-declares-009-quarterly-dividend-payable-jan-2027-93CH-5052459",
     "Watchlist|https://www.investing.com/news/stock-market-news/canadas-tsx-futures-flat-in-holidaythinned-trade--and-macklems-warning-5052325",
     "Watchlist|https://www.investing.com/news/stock-market-news/deutsche-bank-sees-eutelsat-debt-risk-rising-on-costly-satellite-renewal-5052465",
@@ -5000,7 +4997,10 @@
     "SG Banks|https://www.investing.com/news/economy-news/iran-war-threatens-saudi-energy-infrastructure-as-houthi-attacks-intensify-5054480",
     "Watchlist|https://www.investing.com/news/economy-news/iran-war-threatens-saudi-energy-infrastructure-as-houthi-attacks-intensify-5054480",
     "AI|5c95c9cc-d7ed-31bb-add1-9027c19917a7",
-    "Watchlist|5c95c9cc-d7ed-31bb-add1-9027c19917a7"
+    "Watchlist|5c95c9cc-d7ed-31bb-add1-9027c19917a7",
+    "AI|e5022cd4-5f12-3876-851a-47f529921fd4",
+    "Watchlist|e5022cd4-5f12-3876-851a-47f529921fd4",
+    "Watchlist|e9cde7bc-7415-3d2b-8ea5-1a04aa51806a"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795920384.9679778,
+  "last_check": 1795921297.5387144,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
