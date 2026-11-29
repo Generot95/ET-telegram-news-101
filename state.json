@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/commodities-news/ukraine-says-russia-hits-two-grain-ships-near-odesa-ports-5052479",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/beacon-financial-coo-buys-50000-in-company-stock-93CH-5052480",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/exclusivestancharts-crypto-unit-zodia-custody-hit-by-security-breach-some-client-data-exposed-5052481",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/ziff-davis-ceo-vivek-shah-sells-131493-in-company-stock-93CH-5052482",
-    "Cybersecurity|https://www.investing.com/news/cryptocurrency-news/bitrue-research-institute-publishes-review-of-five-ai-trading-bot-platforms-in-2026-5052486",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/couchetard-rules-out-sweeter-offer-for-zabka-says-bid-price-final-5052487",
     "SG Banks|https://www.channelnewsasia.com/business/japan-tobacco-explores-potential-deal-uks-imperial-brands-bloomberg-news-reports-6585266",
     "SG Banks|https://www.investing.com/news/stock-market-news/airline-norse-atlantic-flags-bankruptcy-risk-as-flights-suspended-5052475",
@@ -5000,7 +4995,12 @@
     "Watchlist|https://www.investing.com/news/company-news/binance-adds-hong-kong-stock-trading-in-push-beyond-cryptocurrencies-5054487",
     "SG Banks|/international/asean/indonesia-plans-0-5-fee-palm-oil-exports-association-says",
     "Watchlist|/international/asean/indonesia-plans-0-5-fee-palm-oil-exports-association-says",
-    "Crypto|https://www.investing.com/news/cryptocurrency-news/bitrue-research-institute-publishes-review-of-five-ai-trading-bot-platforms-in-2026-5052486"
+    "Crypto|https://www.investing.com/news/cryptocurrency-news/bitrue-research-institute-publishes-review-of-five-ai-trading-bot-platforms-in-2026-5052486",
+    "AI|606aa512-f603-3cd5-bf8c-01283c74b0db",
+    "Watchlist|606aa512-f603-3cd5-bf8c-01283c74b0db",
+    "SG Banks|/companies-markets/capital-markets-currencies/india-markets-regulator-considering-platform-trading-pre-ipo-shares",
+    "Watchlist|/companies-markets/capital-markets-currencies/india-markets-regulator-considering-platform-trading-pre-ipo-shares",
+    "Cybersecurity|d455ba93-29fa-384c-83ef-1404181cc81f"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795929544.2548356,
+  "last_check": 1795930462.861954,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
