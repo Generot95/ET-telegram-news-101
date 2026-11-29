@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/dutch-groups-ask-court-to-halt-meta-smart-glasses-sales-over-privacy-concerns-5052455",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/riverview-bancorp-director-jon-louis-girod-buys-9810-in-stock-93CH-5052456",
-    "Iran|https://www.iranintl.com/en/202611231158",
-    "SG Banks|/companies-markets/banking-finance/us-dollar-rally-takes-pause-thanksgiving",
-    "Watchlist|c53e29c2-58a4-36d3-bba0-a225e662c5ad",
-    "Watchlist|/companies-markets/banking-finance/us-dollar-rally-takes-pause-thanksgiving",
-    "AI|64472d2f-3ea8-3dde-ba57-aeb055aee6ce",
-    "Watchlist|64472d2f-3ea8-3dde-ba57-aeb055aee6ce",
     "Watchlist|1f19f85f-c79e-361f-954f-745e8f3d245e",
     "SG Banks|/companies-markets/capital-markets-currencies/us-stocks-nasdaq-sp-500-slip-following-mondays-nvidia-fuelled-rally",
     "AI|b46c639a-a1f1-3b9d-a8a4-74169d710904",
@@ -5000,7 +4992,15 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/horizon-kinetics-buys-texas-pacific-land-stock-for-367-93CH-5054453",
     "Crypto|aaa8f1c8-2d42-3409-a548-f2b6823ca4cc",
     "AI|bc9acc27-a8bd-3ea8-8e87-2eb93fab43a7",
-    "Watchlist|bc9acc27-a8bd-3ea8-8e87-2eb93fab43a7"
+    "Watchlist|bc9acc27-a8bd-3ea8-8e87-2eb93fab43a7",
+    "AI|https://www.investing.com/news/insider-trading-news/kaltura-officer-sells-13489-in-common-stock-93CH-5054456",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/kaltura-officer-sells-13489-in-common-stock-93CH-5054456",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/kaltura-officer-sells-13489-in-common-stock-93CH-5054456",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/kaltura-officer-sells-13489-in-common-stock-93CH-5054456",
+    "SG Banks|/companies-markets/banking-finance/us-dollar-rally-takes-pause-thanksgiving",
+    "Iran|https://www.iranintl.com/en/202611292989",
+    "Watchlist|c53e29c2-58a4-36d3-bba0-a225e662c5ad",
+    "Watchlist|/companies-markets/banking-finance/us-dollar-rally-takes-pause-thanksgiving"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795913067.5716956,
+  "last_check": 1795913962.1499903,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
