@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/company-news/diana-shipping-q3-2026-slides-revenue-jumps-but-genco-costs-sting-93CH-5052493",
-    "Watchlist|https://www.investing.com/news/stock-market-news/factboxairlines-strained-by-iranwar-fuel-price-shock-5052494",
-    "Watchlist|https://www.investing.com/news/economy-news/bank-of-england-to-cut-capital-requirements-for-ukfocused-lenders-5052497",
-    "Watchlist|https://www.investing.com/news/stock-market-news/brazils-lula-sounds-out-bradescochairman-as-finance-minister-sources-say-5052498",
     "War|a9470e88-9030-3b92-b0c1-f2c37bda88d7",
     "Iran|https://www.iranintl.com/en/202611206262",
     "Iran|https://www.iranintl.com/en/202611222553",
@@ -5000,7 +4996,11 @@
     "AI|https://www.investing.com/news/world-news/new-zealand-pm-luxon-holds-constructive-coalition-talks-with-opportunitys-wong-5054486",
     "Cybersecurity|https://www.investing.com/news/world-news/new-zealand-pm-luxon-holds-constructive-coalition-talks-with-opportunitys-wong-5054486",
     "SG Banks|https://www.investing.com/news/world-news/new-zealand-pm-luxon-holds-constructive-coalition-talks-with-opportunitys-wong-5054486",
-    "Watchlist|https://www.investing.com/news/world-news/new-zealand-pm-luxon-holds-constructive-coalition-talks-with-opportunitys-wong-5054486"
+    "Watchlist|https://www.investing.com/news/world-news/new-zealand-pm-luxon-holds-constructive-coalition-talks-with-opportunitys-wong-5054486",
+    "Watchlist|fbec55d2-36b3-3096-b461-1d8d2482c54a",
+    "AI|3548fe15-0e81-3d46-b370-00c45c0c9031",
+    "Crypto|3548fe15-0e81-3d46-b370-00c45c0c9031",
+    "Watchlist|3548fe15-0e81-3d46-b370-00c45c0c9031"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795939659.2301373,
+  "last_check": 1795940558.1974046,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
