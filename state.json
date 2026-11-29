@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|9280ff27-1d47-3bde-b3d1-37e791076685",
-    "War|0b7b12fc-a570-3c1a-8eff-9706f52f35f7",
-    "AI|7ed37676-19a1-34ad-a492-52c572cded68",
-    "AI|a0fa9f9a-8597-3267-befc-4353e49b6f07",
-    "Watchlist|7ed37676-19a1-34ad-a492-52c572cded68",
-    "Watchlist|a0fa9f9a-8597-3267-befc-4353e49b6f07",
-    "Watchlist|1f0f08d9-5271-3089-8e9e-4ae8add6082b",
-    "Watchlist|26ff123d-a5fc-3b14-a271-0f367a1d45d4",
     "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-sboes-q3-2026-bookings-surge-lifts-shares-92-93CH-5052545",
     "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-nanalysis-scientific-posts-q3-2026-profit-misses-estimates-93CH-5052546",
     "AI|https://www.investing.com/news/economy-news/instant-view-spains-de-cos-set-to-be-nominated-by-eu-leaders-as-next-ecb-chief-5052548",
@@ -5000,7 +4992,15 @@
     "Watchlist|44555c07-7a7c-38e5-af4d-7c197bd500a9",
     "War|941dad53-bbf0-3824-a96c-ded8e6a5c141",
     "AI|d974583e-1d94-3624-8906-601d1d7176b1",
-    "Watchlist|d974583e-1d94-3624-8906-601d1d7176b1"
+    "Watchlist|d974583e-1d94-3624-8906-601d1d7176b1",
+    "Watchlist|46cd5efb-8dcd-3827-9b20-f78fa9f652e1",
+    "Watchlist|3a04bb2d-f753-34ed-9e8f-a6af8b18f808",
+    "AI|46cd5efb-8dcd-3827-9b20-f78fa9f652e1",
+    "AI|3a04bb2d-f753-34ed-9e8f-a6af8b18f808",
+    "AI|https://www.investing.com/news/forex-news/emerging-markets-will-overtake-developed-economies-by-2034-report-says-5054533",
+    "Cybersecurity|https://www.investing.com/news/forex-news/emerging-markets-will-overtake-developed-economies-by-2034-report-says-5054533",
+    "SG Banks|https://www.investing.com/news/forex-news/emerging-markets-will-overtake-developed-economies-by-2034-report-says-5054533",
+    "Watchlist|https://www.investing.com/news/forex-news/emerging-markets-will-overtake-developed-economies-by-2034-report-says-5054533"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795965320.7328858,
+  "last_check": 1795966230.5915868,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-29"
