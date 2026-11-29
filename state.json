@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/forget-binary-biotech-bets-this-antiviral-giant-surged-38-5051985",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/dow-investors-chased-tech-swingswhile-amgen-quietly-surged-77-5051987",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/investors-overpaid-for-retail-safety-missing-krogers-14-rally-5051989",
-    "Cybersecurity|https://www.investing.com/news/company-news/mayo-lake-minerals-extends-private-placement-closing-to-dec-22-93CH-5052542",
-    "Cybersecurity|https://www.investing.com/news/economy-news/spains-de-cos-set-to-be-nominated-by-eu-leaders-as-new-head-of-ecb-5052543",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/brazils-embraer-ceo-says-us-aircraft-tariff-will-hurt-airlines-5052544",
-    "Cybersecurity|https://www.investing.com/news/company-news/rogers-sugar-q4-2026-slides-record-ebitda-but-eps-falls-short-93CH-5052538",
-    "SG Banks|https://www.investing.com/news/transcripts/akobo-minerals-at-stora-aktiedagarna-2026-growth-plan-takes-shape-93CH-5052540",
     "SG Banks|https://www.investing.com/news/stock-market-news/health-insurers-are-bleedingwhile-abbvie-quietly-climbed-20-5051973",
     "SG Banks|https://www.investing.com/news/stock-market-news/nike-slumped-to-34-yet-this-apparel-pick-surged-23-since-october-5051982",
     "SG Banks|https://www.investing.com/news/stock-market-news/forget-binary-biotech-bets-this-antiviral-giant-surged-38-5051985",
@@ -5000,7 +4992,15 @@
     "Watchlist|d39026ae-beb7-3fbd-b7d6-99eb9ad81c7e",
     "Watchlist|https://www.investing.com/news/economy-news/volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests-5054510",
     "War|edd115cc-c3e9-45cf-885e-0687fd1b5b9d",
-    "Iran|https://www.iranintl.com/en/202611290404"
+    "Iran|https://www.iranintl.com/en/202611290404",
+    "AI|2a9330be-c95b-393d-a636-7f85d92cfd74",
+    "Watchlist|2a9330be-c95b-393d-a636-7f85d92cfd74",
+    "AI|90952ffd-7040-3116-bb0e-6680ad105d2b",
+    "Watchlist|90952ffd-7040-3116-bb0e-6680ad105d2b",
+    "AI|fd957157-989e-38b2-aa85-961a8f8df143",
+    "Watchlist|fd957157-989e-38b2-aa85-961a8f8df143",
+    "AI|5724fa4d-45a6-3d2f-9abd-56cb25b9d6e0",
+    "Watchlist|5724fa4d-45a6-3d2f-9abd-56cb25b9d6e0"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795961657.486254,
+  "last_check": 1795962569.7446856,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-29"
