@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/deutsche-bank-sees-eutelsat-debt-risk-rising-on-costly-satellite-renewal-5052465",
-    "Watchlist|https://www.investing.com/news/earnings/banco-macro-b-adr-earnings-missed-by-016-revenue-fell-short-of-estimates-5052466",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/monolithic-power-systems-cfo-sells-56981-in-common-stock-93CH-5052467",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/monolithic-power-systems-officer-sells-36275-in-common-stock-93CH-5052468",
-    "Watchlist|https://www.investing.com/news/economic-indicators/singapore-very-disappointed-over-new-tariffs-urges-us-to-reconsider-5052469",
-    "Watchlist|https://www.investing.com/news/stock-market-news/factboxsmart-glasses-face-growing-privacy-pushback-worldwide-5052470",
     "Watchlist|https://www.investing.com/news/stock-market-news/unicredit-pushes-for-commerzbank-management-shakeup-with-ceo-orcel-as-chair-5052474",
     "SG Banks|/companies-markets/capital-markets-currencies/us-stocks-bounce-back-nvidia-shares-shoot-31-jensen-huang-returns-ceo",
     "AI|e52795a9-ed34-33b3-98d1-9fe94386b4b3",
@@ -5000,7 +4994,13 @@
     "Watchlist|e5022cd4-5f12-3876-851a-47f529921fd4",
     "Watchlist|e9cde7bc-7415-3d2b-8ea5-1a04aa51806a",
     "AI|5b32366e-eb9c-3a36-9275-77e65efaeea1",
-    "Watchlist|5b32366e-eb9c-3a36-9275-77e65efaeea1"
+    "Watchlist|5b32366e-eb9c-3a36-9275-77e65efaeea1",
+    "AI|https://www.investing.com/news/economy-news/china-renews-taiwan-reunification-push-following-local-election-results-5054482",
+    "Cybersecurity|https://www.investing.com/news/economy-news/china-renews-taiwan-reunification-push-following-local-election-results-5054482",
+    "SG Banks|https://www.investing.com/news/economy-news/china-renews-taiwan-reunification-push-following-local-election-results-5054482",
+    "Watchlist|https://www.investing.com/news/economy-news/china-renews-taiwan-reunification-push-following-local-election-results-5054482",
+    "SG Banks|/companies-markets/telcos-media-tech/elon-musk-says-google-interested-renting-more-computing-capacity-spacex",
+    "Watchlist|/companies-markets/telcos-media-tech/elon-musk-says-google-interested-renting-more-computing-capacity-spacex"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795922208.90728,
+  "last_check": 1795923126.858673,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
