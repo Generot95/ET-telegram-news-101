@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|WP-MKTW-0005370134",
-    "Watchlist|26a13b98-05b8-4f08-b0d4-ae03f115e11f",
-    "AI|a75cdf30-c894-3521-9856-7d2a45e4ce2a",
-    "Watchlist|a75cdf30-c894-3521-9856-7d2a45e4ce2a",
-    "War|https://www.investing.com/news/commodities-news/irans-supreme-leader-urges-guardslinked-basij-volunteers-to-broaden-social-reach-5052527",
-    "AI|deb1f292-6444-3278-9438-76ac736fdeea",
     "AI|https://www.investing.com/news/insider-trading-news/cb-financial-services-cfo-sells-16808-in-common-stock-93CH-5052525",
     "AI|https://www.investing.com/news/insider-trading-news/itron-controller-david-marshall-wright-sells-7500-in-stock-93CH-5052526",
     "AI|https://www.investing.com/news/commodities-news/irans-supreme-leader-urges-guardslinked-basij-volunteers-to-broaden-social-reach-5052527",
@@ -5000,7 +4994,13 @@
     "Cybersecurity|17268a45-6bdf-3252-8201-a9bb931e4fba",
     "Cybersecurity|WP-MKTW-0005370245",
     "Watchlist|8cfd0e19-b0c9-37de-868d-76cc1b2e6046",
-    "Watchlist|17268a45-6bdf-3252-8201-a9bb931e4fba"
+    "Watchlist|17268a45-6bdf-3252-8201-a9bb931e4fba",
+    "AI|https://www.investing.com/news/stock-market-news/irans-supreme-leader-orders-intelligence-ministry-overhaul-5054503",
+    "AI|https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-086-5054504",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/irans-supreme-leader-orders-intelligence-ministry-overhaul-5054503",
+    "SG Banks|https://www.investing.com/news/stock-market-news/irans-supreme-leader-orders-intelligence-ministry-overhaul-5054503",
+    "Watchlist|https://www.investing.com/news/stock-market-news/irans-supreme-leader-orders-intelligence-ministry-overhaul-5054503",
+    "Watchlist|80e59d82-c04a-3b47-abaa-f0a89e68885d"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795956142.5330226,
+  "last_check": 1795957056.6466641,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-29"
