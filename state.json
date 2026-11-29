@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/company-news/diana-shipping-q3-2026-slides-revenue-jumps-but-genco-costs-sting-93CH-5052493",
-    "AI|https://www.investing.com/news/stock-market-news/factboxairlines-strained-by-iranwar-fuel-price-shock-5052494",
-    "AI|https://www.investing.com/news/economy-news/bank-of-england-to-cut-capital-requirements-for-ukfocused-lenders-5052497",
     "AI|https://www.investing.com/news/stock-market-news/brazils-lula-sounds-out-bradescochairman-as-finance-minister-sources-say-5052498",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-010-5052488",
     "Cybersecurity|https://www.investing.com/news/economy-news/ecb-already-had-large-support-for-rate-hike-in-oct-accounts-show-5052492",
@@ -5000,7 +4997,10 @@
     "AI|9dd94c68-9855-3699-a813-5af8c6d4aef8",
     "Watchlist|9dd94c68-9855-3699-a813-5af8c6d4aef8",
     "Crypto|4d3b842f-312b-36ef-81ef-eb9048a0b880",
-    "Crypto|8ee80ea9-8ca7-36a7-8848-f5cbdd7f0244"
+    "Crypto|8ee80ea9-8ca7-36a7-8848-f5cbdd7f0244",
+    "SG Banks|https://www.straitstimes.com/business/india-markets-regulator-considering-platform-for-trading-pre-ipo-shares",
+    "AI|f4b07ced-0b22-3dbf-88bb-fbefd6f7c243",
+    "Watchlist|f4b07ced-0b22-3dbf-88bb-fbefd6f7c243"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795935974.8961966,
+  "last_check": 1795936899.9923549,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
