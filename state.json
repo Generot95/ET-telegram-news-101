@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/insider-trading-news/retractable-technologies-ceo-buys-common-stock-for-3-93CH-5052581",
-    "Watchlist|https://www.investing.com/news/company-news/primexbt-celebrates-8-years-of-trading-innovation-with-50-deposit-bonus-5052582",
-    "Watchlist|https://www.investing.com/news/company-news/transgaz-9m-2026-slides-budget-beat-masks-sharp-yearoveryear-profit-drop-93CH-5052583",
-    "Cybersecurity|59a0b406-6e66-3c35-96fc-998d454a181c",
-    "War|9dcf7842-240e-3b1e-adfe-a071f983953a",
-    "AI|5b1df1f9-fe14-3329-a992-baf8a5cd7f7e",
-    "AI|97e314a7-4e4f-38bd-978a-62944ef429bb",
-    "AI|973eea48-85d1-3ee0-8000-5e52e4d19a93",
-    "Watchlist|973eea48-85d1-3ee0-8000-5e52e4d19a93",
-    "Watchlist|97e314a7-4e4f-38bd-978a-62944ef429bb",
-    "SG Banks|https://www.straitstimes.com/business/beyond-the-bottom-line-what-financial-results-reveal-and-conceal-about-true-value",
     "War|d31057af-511d-3bee-beeb-204419959365",
     "AI|00a11f7d-be25-3e96-9c3c-c541c83c3497",
     "Watchlist|00a11f7d-be25-3e96-9c3c-c541c83c3497",
@@ -5000,7 +4989,18 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/magnite-officer-katie-seitz-evans-sells-335928-in-company-stock-93CH-5054608",
     "Watchlist|https://www.investing.com/news/insider-trading-news/viavi-solutions-officer-sells-429877-in-company-stock-93CH-5054609",
     "AI|b91b8ac2-1577-3654-a35b-8f953454d6f0",
-    "Watchlist|b91b8ac2-1577-3654-a35b-8f953454d6f0"
+    "Watchlist|b91b8ac2-1577-3654-a35b-8f953454d6f0",
+    "AI|d17d1fc3-8bee-31ad-bd42-2892a5682c6e",
+    "AI|4fe4c9f8-2710-3221-9979-5f34029bdd50",
+    "AI|30cb26a0-898e-3e89-bc94-ec48532555e1",
+    "Watchlist|30cb26a0-898e-3e89-bc94-ec48532555e1",
+    "AI|acb13434-b55a-346a-aae9-4a8302188f0f",
+    "Watchlist|acb13434-b55a-346a-aae9-4a8302188f0f",
+    "AI|https://www.investing.com/news/stock-market-news/which-strategies-performed-best-and-worst-in-q3-2026-5054618",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/which-strategies-performed-best-and-worst-in-q3-2026-5054618",
+    "SG Banks|https://www.investing.com/news/stock-market-news/which-strategies-performed-best-and-worst-in-q3-2026-5054618",
+    "Watchlist|https://www.investing.com/news/stock-market-news/which-strategies-performed-best-and-worst-in-q3-2026-5054618",
+    "AI|687c82ce-47b7-3bc6-89bc-49594d0a14d9"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795977233.9805765,
+  "last_check": 1795978143.3824337,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-29"
