@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|a9470e88-9030-3b92-b0c1-f2c37bda88d7",
-    "Iran|https://www.iranintl.com/en/202611206262",
-    "Iran|https://www.iranintl.com/en/202611222553",
-    "SG Banks|6ba64557-22b8-3759-a3ce-67a3ad69fbaf",
-    "SG Banks|/international/global/singapore-and-china-expand-renminbi-financing-explore-cross-border-payment-link",
-    "SG Banks|/international/global/jensen-huangs-return-nvidia-followed-unprecedented-intervention-trump",
     "SG Banks|https://www.straitstimes.com/business/2-companies-linked-to-lash-hair-and-nails-chain-millys-wound-up-after-outlets-closed",
     "Watchlist|6ba64557-22b8-3759-a3ce-67a3ad69fbaf",
     "Watchlist|/international/global/jensen-huangs-return-nvidia-followed-unprecedented-intervention-trump",
@@ -5000,7 +4994,13 @@
     "Watchlist|fbec55d2-36b3-3096-b461-1d8d2482c54a",
     "AI|3548fe15-0e81-3d46-b370-00c45c0c9031",
     "Crypto|3548fe15-0e81-3d46-b370-00c45c0c9031",
-    "Watchlist|3548fe15-0e81-3d46-b370-00c45c0c9031"
+    "Watchlist|3548fe15-0e81-3d46-b370-00c45c0c9031",
+    "Cybersecurity|86a3f64f-8800-33d8-85ff-e9bb22a5d9fc",
+    "Watchlist|86a3f64f-8800-33d8-85ff-e9bb22a5d9fc",
+    "AI|3680845f-de9f-38e5-9341-37e148f227e3",
+    "Watchlist|3680845f-de9f-38e5-9341-37e148f227e3",
+    "SG Banks|6ba64557-22b8-3759-a3ce-67a3ad69fbaf",
+    "SG Banks|/international/global/singapore-and-china-expand-renminbi-financing-explore-cross-border-payment-link"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795940558.1974046,
+  "last_check": 1795941493.604842,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
