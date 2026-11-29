@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-freetrailer-posts-strong-q3-2024-revenue-growth-93CH-5052506",
-    "Watchlist|https://www.investing.com/news/company-news/eto-markets-marks-13th-anniversary-with-race-beyond-limits-global-brand-strategy-5052507",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/itron-senior-vp-sells-21711-in-common-stock-93CH-5052510",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/itron-executive-sells-25066-in-company-stock-93CH-5052509",
-    "Iran|https://www.iranintl.com/en/202611223193",
-    "Iran|https://www.iranintl.com/en/202611249881",
-    "SG Banks|/international/global/us-lawmakers-criticise-nvidia-decision-reinstate-huang-ceo",
-    "Watchlist|/international/global/us-lawmakers-criticise-nvidia-decision-reinstate-huang-ceo",
-    "AI|32607827-15fa-3eea-92f0-c69c1cd13374",
-    "Watchlist|32607827-15fa-3eea-92f0-c69c1cd13374",
-    "AI|b5386b33-3574-34ba-83c4-b758c59e8827",
-    "Watchlist|b5386b33-3574-34ba-83c4-b758c59e8827",
     "AI|19aed7b8-df9d-3397-8a77-05ec33f1a57d",
     "Watchlist|19aed7b8-df9d-3397-8a77-05ec33f1a57d",
     "AI|3f105041-ff05-3a80-bece-3a2e6c4875d6",
@@ -5000,7 +4988,19 @@
     "Watchlist|d2015bf8-625e-32ff-901e-9167dbb289ef",
     "AI|d2015bf8-625e-32ff-901e-9167dbb289ef",
     "AI|0efc0f1e-218d-3956-ae59-acdc54fa3bce",
-    "Watchlist|0efc0f1e-218d-3956-ae59-acdc54fa3bce"
+    "Watchlist|0efc0f1e-218d-3956-ae59-acdc54fa3bce",
+    "SG Banks|/companies-markets/capital-markets-currencies/indias-markets-regulator-considering-platform-trading-pre-ipo-shares",
+    "Watchlist|/companies-markets/capital-markets-currencies/indias-markets-regulator-considering-platform-trading-pre-ipo-shares",
+    "AI|d74ed0ea-8e10-4a86-bdc0-714da3f427cc",
+    "Watchlist|d74ed0ea-8e10-4a86-bdc0-714da3f427cc",
+    "AI|a025df18-a9f0-3c5c-a587-b12399393740",
+    "AI|https://www.investing.com/news/investment-ideas/sitime-stock-fell-48-after-investingpro-flagged-it-as-overvalued-93CH-5054500",
+    "Cybersecurity|https://www.investing.com/news/investment-ideas/sitime-stock-fell-48-after-investingpro-flagged-it-as-overvalued-93CH-5054500",
+    "SG Banks|https://www.investing.com/news/investment-ideas/sitime-stock-fell-48-after-investingpro-flagged-it-as-overvalued-93CH-5054500",
+    "Watchlist|a025df18-a9f0-3c5c-a587-b12399393740",
+    "Watchlist|https://www.investing.com/news/investment-ideas/sitime-stock-fell-48-after-investingpro-flagged-it-as-overvalued-93CH-5054500",
+    "Iran|https://www.iranintl.com/en/202611249881",
+    "Iran|https://www.iranintl.com/en/202611294463"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,8 +5091,8 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795949738.2477756,
+  "last_check": 1795950657.2969644,
   "last_board": "2026-10-27",
   "commands_version": 9,
-  "last_report": "2026-11-28"
+  "last_report": "2026-11-29"
 }
