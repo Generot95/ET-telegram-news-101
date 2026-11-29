@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|19aed7b8-df9d-3397-8a77-05ec33f1a57d",
-    "Watchlist|19aed7b8-df9d-3397-8a77-05ec33f1a57d",
-    "AI|3f105041-ff05-3a80-bece-3a2e6c4875d6",
-    "Watchlist|3f105041-ff05-3a80-bece-3a2e6c4875d6",
-    "AI|70045ffc-dbc4-3045-be6f-27041d10a035",
-    "SG Banks|https://www.channelnewsasia.com/business/marlboro-maker-altria-explores-takeover-uks-imperial-brands-6585266",
-    "Watchlist|70045ffc-dbc4-3045-be6f-27041d10a035",
-    "AI|https://www.investing.com/news/insider-trading-news/itron-officer-sells-17368-in-common-stock-93CH-5052513",
-    "AI|https://www.investing.com/news/insider-trading-news/itron-executive-donald-l-reeves-iii-sells-56799-in-stock-93CH-5052514",
     "AI|https://www.investing.com/news/insider-trading-news/itron-svp-christopher-ware-sells-19638-in-common-stock-93CH-5052515",
     "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-fluoguide-q3-2024-shares-fall-as-financing-gap-looms-93CH-5052516",
     "AI|https://www.investing.com/news/stock-market-news/brazils-grupo-fictor-former-bidder-for-banco-master-investigated-in-fraud-probe-source-says-5052520",
@@ -5000,7 +4991,16 @@
     "Watchlist|a025df18-a9f0-3c5c-a587-b12399393740",
     "Watchlist|https://www.investing.com/news/investment-ideas/sitime-stock-fell-48-after-investingpro-flagged-it-as-overvalued-93CH-5054500",
     "Iran|https://www.iranintl.com/en/202611249881",
-    "Iran|https://www.iranintl.com/en/202611294463"
+    "Iran|https://www.iranintl.com/en/202611294463",
+    "AI|4cff159c-8148-3253-b602-1f7315ac8f9d",
+    "AI|8ff3d239-4c73-361d-8856-ae0d84f9e14d",
+    "Watchlist|4cff159c-8148-3253-b602-1f7315ac8f9d",
+    "Watchlist|8ff3d239-4c73-361d-8856-ae0d84f9e14d",
+    "Crypto|eebe6e71-9fa0-3faf-9715-cd54aef4fa95",
+    "AI|https://www.investing.com/news/investment-ideas/tecnoglass-soared-65-after-investingpros-fair-value-signal-93CH-5054501",
+    "Cybersecurity|https://www.investing.com/news/investment-ideas/tecnoglass-soared-65-after-investingpros-fair-value-signal-93CH-5054501",
+    "SG Banks|https://www.investing.com/news/investment-ideas/tecnoglass-soared-65-after-investingpros-fair-value-signal-93CH-5054501",
+    "Watchlist|https://www.investing.com/news/investment-ideas/tecnoglass-soared-65-after-investingpros-fair-value-signal-93CH-5054501"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795950657.2969644,
+  "last_check": 1795951572.4404628,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-29"
