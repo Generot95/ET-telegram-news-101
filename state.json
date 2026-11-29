@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.straitstimes.com/business/2-companies-linked-to-lash-hair-and-nails-chain-millys-wound-up-after-outlets-closed",
-    "Watchlist|6ba64557-22b8-3759-a3ce-67a3ad69fbaf",
-    "Watchlist|/international/global/jensen-huangs-return-nvidia-followed-unprecedented-intervention-trump",
-    "Watchlist|/international/global/why-jensen-huang-and-nvidia-matter-so-much-markets",
-    "War|WP-MKTW-0005351393",
     "AI|280d13a7-3eb8-3a24-bb1a-bd7c880dd6d8",
     "AI|729eac81-b63d-3733-bef5-d9e85ec32648",
     "AI|WP-MKTW-0005351393",
@@ -5000,7 +4995,12 @@
     "AI|3680845f-de9f-38e5-9341-37e148f227e3",
     "Watchlist|3680845f-de9f-38e5-9341-37e148f227e3",
     "SG Banks|6ba64557-22b8-3759-a3ce-67a3ad69fbaf",
-    "SG Banks|/international/global/singapore-and-china-expand-renminbi-financing-explore-cross-border-payment-link"
+    "SG Banks|/international/global/singapore-and-china-expand-renminbi-financing-explore-cross-border-payment-link",
+    "AI|https://www.investing.com/news/stock-market-news/whats-the-gdp-impact-of-the-ukeu-reset-deal-5054494",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/whats-the-gdp-impact-of-the-ukeu-reset-deal-5054494",
+    "SG Banks|https://www.investing.com/news/stock-market-news/whats-the-gdp-impact-of-the-ukeu-reset-deal-5054494",
+    "Watchlist|https://www.investing.com/news/stock-market-news/whats-the-gdp-impact-of-the-ukeu-reset-deal-5054494",
+    "Watchlist|6ba64557-22b8-3759-a3ce-67a3ad69fbaf"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795941493.604842,
+  "last_check": 1795942407.2627752,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
