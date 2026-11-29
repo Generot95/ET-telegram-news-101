@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/factboxsmart-glasses-face-growing-privacy-pushback-worldwide-5052470",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/unicredit-pushes-for-commerzbank-management-shakeup-with-ceo-orcel-as-chair-5052474",
     "SG Banks|https://www.investing.com/news/company-news/rogers-sugar-declares-009-quarterly-dividend-payable-jan-2027-93CH-5052459",
     "SG Banks|https://www.investing.com/news/stock-market-news/canadas-tsx-futures-flat-in-holidaythinned-trade--and-macklems-warning-5052325",
     "SG Banks|https://www.investing.com/news/stock-market-news/deutsche-bank-sees-eutelsat-debt-risk-rising-on-costly-satellite-renewal-5052465",
@@ -5000,7 +4998,9 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/health-in-tech-executive-sells-10733-in-stock-93CH-5054477",
     "Watchlist|https://www.investing.com/news/economy-news/college-board-cyberattack-exposes-user-data-disrupts-account-registration-5054479",
     "SG Banks|/companies-markets/capital-markets-currencies/south-korean-stocks-116-run-gives-way-bust-few-parallels-ai-trade-unravels",
-    "Watchlist|/companies-markets/capital-markets-currencies/south-korean-stocks-116-run-gives-way-bust-few-parallels-ai-trade-unravels"
+    "Watchlist|/companies-markets/capital-markets-currencies/south-korean-stocks-116-run-gives-way-bust-few-parallels-ai-trade-unravels",
+    "AI|4e633332-e139-3806-baa3-b74d93d26ef2",
+    "Watchlist|4e633332-e139-3806-baa3-b74d93d26ef2"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795917636.3268268,
+  "last_check": 1795918552.0169306,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
