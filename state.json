@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|f5759fe0-1d63-3cd0-9850-97810442bd2c",
-    "Watchlist|9e73a9fa-a747-3530-afd6-82f61a4d43b5",
-    "War|a2dba843-6b91-3b95-bed5-2228b732b120",
-    "AI|a2dba843-6b91-3b95-bed5-2228b732b120",
-    "AI|0ae7d5fb-f1d7-352f-b9da-dc83347a6070",
-    "Watchlist|0ae7d5fb-f1d7-352f-b9da-dc83347a6070",
-    "SG Banks|/companies-markets/grab-eyes-financial-services-arm-next-growth-engine-targets-us500-million-segment-ebitda-2028",
-    "Watchlist|/companies-markets/grab-eyes-financial-services-arm-next-growth-engine-targets-us500-million-segment-ebitda-2028",
-    "AI|0ea0ae3c-f592-31a3-8105-5dbb4056a356",
     "War|411e5f48-d514-3766-a8cd-020974a07d35",
     "Watchlist|0ea0ae3c-f592-31a3-8105-5dbb4056a356",
     "War|1c44ef86-4ad7-35cd-94c1-b309213e474b",
@@ -5000,7 +4991,16 @@
     "AI|https://www.investing.com/news/insider-trading-news/altria-group-director-kathryn-b-mcquade-buys-101430-in-stock-93CH-5054731",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/altria-group-director-kathryn-b-mcquade-buys-101430-in-stock-93CH-5054731",
     "SG Banks|https://www.investing.com/news/insider-trading-news/altria-group-director-kathryn-b-mcquade-buys-101430-in-stock-93CH-5054731",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/altria-group-director-kathryn-b-mcquade-buys-101430-in-stock-93CH-5054731"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/altria-group-director-kathryn-b-mcquade-buys-101430-in-stock-93CH-5054731",
+    "AI|ebfd03f3-4fff-3d9e-9aa7-e3a307b8144f",
+    "Watchlist|ebfd03f3-4fff-3d9e-9aa7-e3a307b8144f",
+    "Watchlist|9e73a9fa-a747-3530-afd6-82f61a4d43b5",
+    "War|bd429406-6328-3e6f-8f30-d3fec724d817",
+    "SG Banks|https://www.channelnewsasia.com/business/boj-likely-raise-rates-in-december-may-reach-225-next-year-maeda-says-6591256",
+    "AI|0fd75fe2-cdcf-3bfb-89e9-0f08224ec301",
+    "Watchlist|0fd75fe2-cdcf-3bfb-89e9-0f08224ec301",
+    "Watchlist|15349a5e-0b7e-3deb-b1e9-dd20e5d7fac9",
+    "AI|15349a5e-0b7e-3deb-b1e9-dd20e5d7fac9"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795990093.4964485,
+  "last_check": 1795990991.188394,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-29"
