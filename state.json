@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/sweden-stocks-higher-at-close-of-trade-omx-stockholm-30-up-198-5052636",
-    "Watchlist|cf19c098-bc2d-320f-b662-75118e8cead0",
-    "Watchlist|https://www.investing.com/news/stock-market-news/finland-stocks-higher-at-close-of-trade-omx-helsinki-25-up-218-5052633",
-    "Watchlist|https://www.investing.com/news/stock-market-news/sweden-stocks-higher-at-close-of-trade-omx-stockholm-30-up-198-5052636",
-    "War|497867f0-8a6a-317c-9188-dd5df685cbab",
-    "War|ce17bfa1-d540-3aee-9a3b-d647439cc999",
     "War|f5759fe0-1d63-3cd0-9850-97810442bd2c",
     "Watchlist|9e73a9fa-a747-3530-afd6-82f61a4d43b5",
     "War|a2dba843-6b91-3b95-bed5-2228b732b120",
@@ -5000,7 +4994,13 @@
     "SG Banks|https://www.investing.com/news/insider-trading-news/rgc-resources-director-buys-7898-in-common-stock-93CH-5054721",
     "Watchlist|https://www.investing.com/news/insider-trading-news/rgc-resources-director-acquires-27914-in-common-stock-93CH-5054720",
     "Watchlist|https://www.investing.com/news/insider-trading-news/rgc-resources-director-buys-7898-in-common-stock-93CH-5054721",
-    "Watchlist|60fc0e49-6553-3d0c-9f26-277a672ea1ea"
+    "Watchlist|60fc0e49-6553-3d0c-9f26-277a672ea1ea",
+    "AI|06a2377b-e55b-3ef4-947d-651607f1225e",
+    "Watchlist|06a2377b-e55b-3ef4-947d-651607f1225e",
+    "AI|https://www.investing.com/news/insider-trading-news/altria-group-director-kathryn-b-mcquade-buys-101430-in-stock-93CH-5054731",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/altria-group-director-kathryn-b-mcquade-buys-101430-in-stock-93CH-5054731",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/altria-group-director-kathryn-b-mcquade-buys-101430-in-stock-93CH-5054731",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/altria-group-director-kathryn-b-mcquade-buys-101430-in-stock-93CH-5054731"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795989168.7289438,
+  "last_check": 1795990093.4964485,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-29"
