@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/belgium-stocks-higher-at-close-of-trade-bel-20-up-157-5052637",
-    "Watchlist|https://www.investing.com/news/stock-market-news/france-stocks-higher-at-close-of-trade-cac-40-up-161-5052638",
-    "Watchlist|https://www.investing.com/news/stock-market-news/germany-stocks-higher-at-close-of-trade-dax-up-214-5052639",
-    "Watchlist|https://www.investing.com/news/stock-market-news/italy-stocks-higher-at-close-of-trade-investingcom-italy-40-up-247-5052640",
-    "Watchlist|https://www.investing.com/news/stock-market-news/netherlands-stocks-higher-at-close-of-trade-aex-up-186-5052641",
-    "Watchlist|https://www.investing.com/news/stock-market-news/portugal-stocks-higher-at-close-of-trade-psi-up-133-5052642",
-    "Watchlist|https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-235-5052643",
-    "Watchlist|https://www.investing.com/news/stock-market-news/uk-stocks-higher-at-close-of-trade-investingcom-united-kingdom-100-up-188-5052644",
-    "Watchlist|https://www.investing.com/news/stock-market-news/mexico-urges-asian-trade-partners-to-crack-down-on-tariff-dodging-5052646",
     "War|f04873ae-776a-3c35-b876-a66a76693a78",
     "Iran|https://www.iranintl.com/en/202611245387",
     "AI|dae947cb-7017-374a-a852-b97f2e354212",
@@ -5000,7 +4991,16 @@
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/hrt-financial-sells-1862-in-wheeler-real-estate-stock-93CH-5054741",
     "SG Banks|https://www.investing.com/news/insider-trading-news/hrt-financial-sells-1862-in-wheeler-real-estate-stock-93CH-5054741",
     "Watchlist|https://www.investing.com/news/insider-trading-news/hrt-financial-sells-1862-in-wheeler-real-estate-stock-93CH-5054741",
-    "Crypto|921cc0c7-32b5-3c44-b713-a0e86ebcd420"
+    "Crypto|921cc0c7-32b5-3c44-b713-a0e86ebcd420",
+    "AI|https://www.investing.com/news/stock-market-news/microchip-technology-to-spin-off-seek-ipo-for-data-center-unit-5054753",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/microchip-technology-to-spin-off-seek-ipo-for-data-center-unit-5054753",
+    "SG Banks|https://www.investing.com/news/stock-market-news/microchip-technology-to-spin-off-seek-ipo-for-data-center-unit-5054753",
+    "Watchlist|https://www.investing.com/news/stock-market-news/microchip-technology-to-spin-off-seek-ipo-for-data-center-unit-5054753",
+    "Watchlist|1bdddc33-95de-3fa3-880f-9576d7ef0bbe",
+    "AI|ab0736c5-f49a-3025-9230-cff134e296f7",
+    "Watchlist|ab0736c5-f49a-3025-9230-cff134e296f7",
+    "SG Banks|https://www.channelnewsasia.com/business/australias-challenger-gets-revised-takeover-offer-japans-daiichi-life-unit-shares-rise-6591301",
+    "AI|01bb226d-b25d-3db1-a3b7-f407eaf169b7"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795994663.9733415,
+  "last_check": 1795995586.6312065,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-29"
