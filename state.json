@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|d31057af-511d-3bee-beeb-204419959365",
-    "AI|00a11f7d-be25-3e96-9c3c-c541c83c3497",
     "Watchlist|00a11f7d-be25-3e96-9c3c-c541c83c3497",
     "War|2b2f2a55-9284-48db-a2d5-e4dd24c62c0e",
     "AI|e3f9e807-b3ed-3ab3-b129-dba7f82e7b6f",
@@ -5000,7 +4998,9 @@
     "Cybersecurity|https://www.investing.com/news/stock-market-news/which-strategies-performed-best-and-worst-in-q3-2026-5054618",
     "SG Banks|https://www.investing.com/news/stock-market-news/which-strategies-performed-best-and-worst-in-q3-2026-5054618",
     "Watchlist|https://www.investing.com/news/stock-market-news/which-strategies-performed-best-and-worst-in-q3-2026-5054618",
-    "AI|687c82ce-47b7-3bc6-89bc-49594d0a14d9"
+    "AI|687c82ce-47b7-3bc6-89bc-49594d0a14d9",
+    "AI|454c5eec-c6a2-3e12-9071-5dc72f467a49",
+    "Watchlist|454c5eec-c6a2-3e12-9071-5dc72f467a49"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795978143.3824337,
+  "last_check": 1795979059.4958756,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-29"
