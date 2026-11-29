@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/insider-trading-news/beacon-financial-coo-buys-50000-in-company-stock-93CH-5052480",
-    "SG Banks|https://www.investing.com/news/stock-market-news/exclusivestancharts-crypto-unit-zodia-custody-hit-by-security-breach-some-client-data-exposed-5052481",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/ziff-davis-ceo-vivek-shah-sells-131493-in-company-stock-93CH-5052482",
-    "SG Banks|https://www.investing.com/news/cryptocurrency-news/bitrue-research-institute-publishes-review-of-five-ai-trading-bot-platforms-in-2026-5052486",
     "SG Banks|https://www.investing.com/news/stock-market-news/couchetard-rules-out-sweeter-offer-for-zabka-says-bid-price-final-5052487",
     "Watchlist|https://www.investing.com/news/stock-market-news/airline-norse-atlantic-flags-bankruptcy-risk-as-flights-suspended-5052475",
     "Watchlist|https://www.investing.com/news/commodities-news/ukraine-says-russia-hits-two-grain-ships-near-odesa-ports-5052479",
@@ -5000,7 +4996,11 @@
     "Watchlist|d455ba93-29fa-384c-83ef-1404181cc81f",
     "Crypto|160fc7a9-8a48-3b1c-8abe-64323ddd9e02",
     "AI|13060e8a-8f5a-3cbb-a215-5d4a4342a540",
-    "Watchlist|13060e8a-8f5a-3cbb-a215-5d4a4342a540"
+    "Watchlist|13060e8a-8f5a-3cbb-a215-5d4a4342a540",
+    "AI|https://www.investing.com/news/stock-market-news/us-black-friday-online-spending-jumps-11-to-record-131-billion-5054489",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/us-black-friday-online-spending-jumps-11-to-record-131-billion-5054489",
+    "SG Banks|https://www.investing.com/news/stock-market-news/us-black-friday-online-spending-jumps-11-to-record-131-billion-5054489",
+    "Watchlist|https://www.investing.com/news/stock-market-news/us-black-friday-online-spending-jumps-11-to-record-131-billion-5054489"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795932296.106252,
+  "last_check": 1795933202.9167128,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-28"
