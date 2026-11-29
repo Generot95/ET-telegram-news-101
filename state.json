@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|a330db41-cb57-3bfa-95fd-174a5602ad66",
-    "Watchlist|/companies-markets/telcos-media-tech/huang-apologises-nvidia-staff-says-hes-daily-therapy",
-    "AI|cd5449f7-96f4-3bff-a4e3-1ed559ca5718",
-    "Watchlist|cd5449f7-96f4-3bff-a4e3-1ed559ca5718",
-    "AI|2474b5f5-a3b8-3d0a-8974-260ee99c4c8d",
-    "Watchlist|2474b5f5-a3b8-3d0a-8974-260ee99c4c8d",
-    "AI|3f0ac012-600a-3a2e-b11d-66593736bc18",
-    "Watchlist|3f0ac012-600a-3a2e-b11d-66593736bc18",
-    "AI|26a13b98-05b8-4f08-b0d4-ae03f115e11f",
-    "War|WP-MKTW-0005370134",
-    "AI|WP-MKTW-0005370134",
     "Cybersecurity|WP-MKTW-0005370134",
     "Watchlist|26a13b98-05b8-4f08-b0d4-ae03f115e11f",
     "AI|a75cdf30-c894-3521-9856-7d2a45e4ce2a",
@@ -5000,7 +4989,18 @@
     "SG Banks|/companies-markets/more-40-director-acquisitions-filed-over-week",
     "Watchlist|/companies-markets/more-40-director-acquisitions-filed-over-week",
     "SG Banks|/companies-markets/construction-players-deliver-robust-performance-amid-accelerating-sector-growth",
-    "Watchlist|/companies-markets/construction-players-deliver-robust-performance-amid-accelerating-sector-growth"
+    "Watchlist|/companies-markets/construction-players-deliver-robust-performance-amid-accelerating-sector-growth",
+    "War|WP-MKTW-0005370211",
+    "AI|WP-MKTW-0005370211",
+    "Cybersecurity|WP-MKTW-0005370211",
+    "AI|d7ba7bcd-3952-3914-8ee9-c9e05e891ab3",
+    "Watchlist|d7ba7bcd-3952-3914-8ee9-c9e05e891ab3",
+    "AI|8cfd0e19-b0c9-37de-868d-76cc1b2e6046",
+    "AI|17268a45-6bdf-3252-8201-a9bb931e4fba",
+    "Cybersecurity|17268a45-6bdf-3252-8201-a9bb931e4fba",
+    "Cybersecurity|WP-MKTW-0005370245",
+    "Watchlist|8cfd0e19-b0c9-37de-868d-76cc1b2e6046",
+    "Watchlist|17268a45-6bdf-3252-8201-a9bb931e4fba"
   ],
   "topic_error": "",
   "last_digest": "2026-11-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795955224.2328217,
+  "last_check": 1795956142.5330226,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-29"
