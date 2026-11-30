@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/insider-trading-news/vericel-director-robert-zerbe-sells-264862-in-company-stock-93CH-5054297",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/syra-health-director-buys-719-in-common-stock-93CH-5054296",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/vericel-director-robert-zerbe-sells-264862-in-company-stock-93CH-5054297",
-    "Iran|https://www.iranintl.com/en/202611269125",
-    "AI|ec5f3d5b-20cc-389e-b13e-1d4e7f607766",
-    "Watchlist|ec5f3d5b-20cc-389e-b13e-1d4e7f607766",
     "AI|972d26cc-a896-3fff-b1b5-5b721cfb3a52",
     "Watchlist|972d26cc-a896-3fff-b1b5-5b721cfb3a52",
     "AI|8ede75d2-6f7b-3f23-bdfb-58315145afc5",
@@ -5000,7 +4994,13 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/everquote-chief-accounting-officer-sells-36337-in-company-stock-93CH-5057036",
     "Watchlist|https://www.investing.com/news/insider-trading-news/everquote-cfo-sells-556200-in-company-shares-93CH-5057039",
     "Watchlist|https://www.investing.com/news/insider-trading-news/stephen-m-case-buys-61410-of-maui-land--pineapple-stock-93CH-5057041",
-    "Watchlist|https://www.investing.com/news/transcripts/semtech-at-30th-annual-ubs-global-technology-and-ai-conference-growth-accelerates-93CH-5057045"
+    "Watchlist|https://www.investing.com/news/transcripts/semtech-at-30th-annual-ubs-global-technology-and-ai-conference-growth-accelerates-93CH-5057045",
+    "SG Banks|https://www.channelnewsasia.com/business/spacex-use-bloom-fuel-cells-texas-ai-data-center-bloomberg-news-reports-6594021",
+    "AI|9394604e-858a-31f6-8377-fc4e7dfeaf89",
+    "AI|5c13183a-3a48-30d1-8af9-069096268a3b",
+    "Watchlist|5c13183a-3a48-30d1-8af9-069096268a3b",
+    "Iran|https://www.iranintl.com/en/202611269125",
+    "SG Banks|https://www.channelnewsasia.com/business/perplexity-ais-comet-collects-browsing-data-after-users-try-restrict-access-lawsuit-claims-6593431"
   ],
   "topic_error": "",
   "last_digest": "2026-11-30",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796078219.315108,
+  "last_check": 1796079130.0736887,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-30"
