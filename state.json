@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|WP-MKTW-0005354400",
-    "SG Banks|/companies-markets/banking-finance/binance-lifts-withdrawal-suspension-after-us6-3-billion-crypto-heist",
-    "Watchlist|/companies-markets/banking-finance/binance-lifts-withdrawal-suspension-after-us6-3-billion-crypto-heist",
-    "SG Banks|https://www.channelnewsasia.com/commentary/black-friday-sales-consumer-behaviour-online-shopping-6584621",
-    "Iran|https://www.iranintl.com/en/202611267797",
-    "Crypto|a23d9d12-4af0-3adc-8641-a88617dbe4c9",
-    "AI|d80e75e1-af19-3d21-97a7-f9d667cdf6fa",
-    "AI|68008638-5416-324c-aef1-5501d70149df",
-    "AI|https://www.investing.com/news/forex-news/loonie-weakens-amid-thanksgiving-holiday-lull-canadian-labor-market-data-5052729",
-    "AI|https://www.investing.com/news/company-news/allegiance-resources-names-new-ceo-adds-board-member-93CH-5052731",
-    "Cybersecurity|https://www.investing.com/news/forex-news/loonie-weakens-amid-thanksgiving-holiday-lull-canadian-labor-market-data-5052729",
-    "Cybersecurity|https://www.investing.com/news/company-news/allegiance-resources-names-new-ceo-adds-board-member-93CH-5052731",
     "SG Banks|https://www.investing.com/news/forex-news/loonie-weakens-amid-thanksgiving-holiday-lull-canadian-labor-market-data-5052729",
     "Watchlist|d80e75e1-af19-3d21-97a7-f9d667cdf6fa",
     "Watchlist|68008638-5416-324c-aef1-5501d70149df",
@@ -5000,7 +4988,19 @@
     "War|5cd89290-a701-3200-8a1a-6c5f867bb0f6",
     "SG Banks|/companies-markets/energy-commodities/brent-settles-higher-mine-strikes-refinery-attack-stoke-middle-east-supply-concerns",
     "SG Banks|https://www.straitstimes.com/business/bank-of-japan-chief-signals-strong-chance-of-december-rate-hike",
-    "Watchlist|/companies-markets/energy-commodities/brent-settles-higher-mine-strikes-refinery-attack-stoke-middle-east-supply-concerns"
+    "Watchlist|/companies-markets/energy-commodities/brent-settles-higher-mine-strikes-refinery-attack-stoke-middle-east-supply-concerns",
+    "SG Banks|https://www.straitstimes.com/business/chinas-factory-activity-extends-decline-as-slowdown-spreads",
+    "AI|https://www.investing.com/news/insider-trading-news/aquestive-therapeutics-officer-sells-45675-in-company-stock-93CH-5054881",
+    "AI|https://www.investing.com/news/insider-trading-news/horizon-kinetics-buys-texas-pacific-land-stock-for-366-93CH-5054882",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/aquestive-therapeutics-officer-sells-45675-in-company-stock-93CH-5054881",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/horizon-kinetics-buys-texas-pacific-land-stock-for-366-93CH-5054882",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/aquestive-therapeutics-officer-sells-45675-in-company-stock-93CH-5054881",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/horizon-kinetics-buys-texas-pacific-land-stock-for-366-93CH-5054882",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/aquestive-therapeutics-officer-sells-45675-in-company-stock-93CH-5054881",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/horizon-kinetics-buys-texas-pacific-land-stock-for-366-93CH-5054882",
+    "Iran|https://www.iranintl.com/en/202611267797",
+    "SG Banks|/companies-markets/banking-finance/binance-lifts-withdrawal-suspension-after-us6-3-billion-crypto-heist",
+    "Watchlist|/companies-markets/banking-finance/binance-lifts-withdrawal-suspension-after-us6-3-billion-crypto-heist"
   ],
   "topic_error": "",
   "last_digest": "2026-11-30",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796011163.5457768,
+  "last_check": 1796012096.2164671,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-29"
