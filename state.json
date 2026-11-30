@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|1eec8b57-6014-3e38-8e4c-f9a8dfd32c69",
-    "AI|daf49466-3536-3f5f-b7af-1763fd93e667",
-    "AI|3ce8e1a9-404e-32db-afbc-2d5ec6ffdd47",
-    "Watchlist|daf49466-3536-3f5f-b7af-1763fd93e667",
     "Watchlist|3ce8e1a9-404e-32db-afbc-2d5ec6ffdd47",
     "AI|a0be501f-509d-386b-b769-4a00ef26b043",
     "Watchlist|a0be501f-509d-386b-b769-4a00ef26b043",
@@ -5000,7 +4996,11 @@
     "Iran|https://www.iranintl.com/en/202611281650",
     "Iran|https://www.iranintl.com/en/202611284832",
     "SG Banks|f39db7c3-370f-3e9e-b364-e33631593dd0",
-    "Watchlist|cc942802-1cfb-35df-a58c-a6684e6ff3e6"
+    "Watchlist|cc942802-1cfb-35df-a58c-a6684e6ff3e6",
+    "Crypto|97cc15a4-5b42-3383-aaa1-427f393d3b5d",
+    "AI|70a46b7f-d1a0-3e37-8622-0d12236b5468",
+    "Crypto|29807076-d7d3-3f56-8d0b-bdeb64a3856f",
+    "Watchlist|70a46b7f-d1a0-3e37-8622-0d12236b5468"
   ],
   "topic_error": "",
   "last_digest": "2026-11-30",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796081905.6352592,
+  "last_check": 1796082820.6255326,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-30"
