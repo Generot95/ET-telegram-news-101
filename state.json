@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|da9e27ff-78aa-32c6-9f95-4c3f7f046356",
-    "War|1d85f1d0-b01c-3dda-8dbf-762f740f6fff",
-    "SG Banks|https://www.channelnewsasia.com/business/japan-tobacco-shares-surge-talk-it-may-acquire-part-imperial-6586256",
-    "War|WP-MKTW-0005369026",
-    "AI|WP-MKTW-0005369026",
-    "Cybersecurity|WP-MKTW-0005369026",
     "AI|https://www.investing.com/news/insider-trading-news/belite-bio-chief-medical-officer-sells-331976-in-company-stock-93CH-5052872",
     "AI|https://www.investing.com/news/stock-market-news/why-is-beijing-zhongke-wengeai-science-and-technology-stock-surging-today-93CH-5052874",
     "AI|https://www.investing.com/news/stock-market-news/why-is-wuxi-delinhai-environmental-technology-stock-surging-today-93CH-5052878",
@@ -5000,7 +4994,13 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/standard-life-targets-up-to-70-of-surplus-for-shareholder-returns-from-2027-5055025",
     "Watchlist|https://www.investing.com/news/analyst-ratings/logitech-stock-rating-cut-by-jpmorgan-on-revenue-and-margin-concerns-93CH-5055026",
     "SG Banks|/singapore/consumer-protection-panel-proposes-cooling-period-prepaid-packages-higher-cap-small-claims",
-    "Watchlist|/singapore/consumer-protection-panel-proposes-cooling-period-prepaid-packages-higher-cap-small-claims"
+    "Watchlist|/singapore/consumer-protection-panel-proposes-cooling-period-prepaid-packages-higher-cap-small-claims",
+    "SG Banks|/companies-markets/banking-finance/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-providers",
+    "Watchlist|/companies-markets/banking-finance/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-providers",
+    "War|25aa9abd-fd7b-30bd-bbe9-7c8df97a6ce0",
+    "War|d7193956-34fa-3b98-bf27-ebe99763be99",
+    "SG Banks|https://www.channelnewsasia.com/business/malaysias-stock-exchange-targeting-around-700-billion-in-total-equity-market-cap-2030-6592241",
+    "Crypto|ed54837a-6081-3bd9-8b95-f320f0d93014"
   ],
   "topic_error": "",
   "last_digest": "2026-11-30",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796023121.0954418,
+  "last_check": 1796024027.34396,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-29"
