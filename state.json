@@ -1,19 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.straitstimes.com/business/companies-markets/asian-stocks-tumble-as-ai-rally-fizzles-and-trump-tariff-fears-return",
-    "Watchlist|/companies-markets/telcos-media-tech/us-blacklists-alibaba-owned-company-setback-ai-ambitions",
-    "Watchlist|/companies-markets/telcos-media-tech/nvidia-option-trader-scores-1984-gain-after-ceo-huangs-return",
-    "War|8f47b867-c626-3dcf-963e-63fb0b461f41",
-    "SG Banks|https://www.straitstimes.com/business/australian-inflation-heats-up-in-october-core-hits-two-year-high",
-    "Watchlist|0a5641c3-b89b-3956-9cfd-4e7e13367214",
-    "Watchlist|dae947cb-7017-374a-a852-b97f2e354212",
-    "AI|6fe94718-c7af-310a-9058-f60fa78e4462",
-    "Watchlist|6fe94718-c7af-310a-9058-f60fa78e4462",
-    "War|6276b23a-7d14-357a-a7e5-4db5d1f4ca6f",
-    "AI|67a0fea1-9d1b-3679-bb02-e93697e92603",
-    "Watchlist|d2f5f852-00df-3bad-a485-505aa5383c9b",
-    "Watchlist|67a0fea1-9d1b-3679-bb02-e93697e92603",
     "SG Banks|/companies-markets/banking-finance/stanchart-probed-top-banker-after-complaints-about-his-conduct",
     "AI|605ee9ba-8c8c-3064-b07c-cb5d34ac65f7",
     "AI|65644193-56f7-35b8-a884-5db3003633b5",
@@ -5000,10 +4987,23 @@
     "War|757ad21b-f592-3075-ad4c-0ee4f50b3b3d",
     "AI|dddfd8a8-0ccd-34c4-885d-bbec808aec46",
     "Watchlist|dddfd8a8-0ccd-34c4-885d-bbec808aec46",
-    "Watchlist|4a63db26-6c15-3dfc-a9d6-b5fb6ab45abc"
+    "Watchlist|4a63db26-6c15-3dfc-a9d6-b5fb6ab45abc",
+    "Iran|https://www.iranintl.com/en/202611296376",
+    "AI|0f062f74-4149-37da-a8f1-f2398cfa4d0f",
+    "AI|https://www.investing.com/news/economy-news/centreright-leader-feijoo-spains-likely-next-prime-minister-5054757",
+    "AI|https://www.investing.com/news/insider-trading-news/grove-collaborative-director-stuart-landesberg-buys-5067-in-stock-93CH-5054759",
+    "Cybersecurity|https://www.investing.com/news/economy-news/centreright-leader-feijoo-spains-likely-next-prime-minister-5054757",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/grove-collaborative-director-stuart-landesberg-buys-5067-in-stock-93CH-5054759",
+    "SG Banks|https://www.investing.com/news/economy-news/centreright-leader-feijoo-spains-likely-next-prime-minister-5054757",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/grove-collaborative-director-stuart-landesberg-buys-5067-in-stock-93CH-5054759",
+    "Watchlist|0f062f74-4149-37da-a8f1-f2398cfa4d0f",
+    "Watchlist|https://www.investing.com/news/economy-news/centreright-leader-feijoo-spains-likely-next-prime-minister-5054757",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/grove-collaborative-director-stuart-landesberg-buys-5067-in-stock-93CH-5054759",
+    "SG Banks|/companies-markets/energy-commodities/oil-set-first-monthly-drop-june-global-supply-rises-nears-pre-iran-war-levels",
+    "Watchlist|/companies-markets/energy-commodities/oil-set-first-monthly-drop-june-global-supply-rises-nears-pre-iran-war-levels"
   ],
   "topic_error": "",
-  "last_digest": "2026-11-29",
+  "last_digest": "2026-11-30",
   "earnings": {
     "AMD": {
       "ts": 1801602000,
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1795996502.6043873,
+  "last_check": 1795997402.1114178,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-29"
