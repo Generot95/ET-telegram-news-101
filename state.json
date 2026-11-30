@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|79950181-0df5-35d5-be64-bedf0cb223f8",
-    "AI|7c8443e7-6f18-3fbc-a325-1203e262df24",
-    "SG Banks|https://www.channelnewsasia.com/business/tokyo-core-inflation-16-month-high-bolsters-case-boj-hike-6586101",
-    "Watchlist|79950181-0df5-35d5-be64-bedf0cb223f8",
-    "AI|https://www.investing.com/news/stock-market-news/new-zealand-election-result-shows-hung-parliament-93CH-5052831",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-hansoh-pharmaceutical-stock-rising-today-93CH-5052832",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/new-zealand-election-result-shows-hung-parliament-93CH-5052831",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-hansoh-pharmaceutical-stock-rising-today-93CH-5052832",
     "SG Banks|https://www.straitstimes.com/business/indonesia-central-bank-expects-to-keep-benchmark-rate-at-6-in-2027-governor-says",
@@ -5000,7 +4994,13 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/var-energi-starts-balder-phase-vi-output-in-north-sea-93CH-5054976",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-kioxia-stock-surging-today-93CH-5054979",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-busy-ming-stock-rallying-today-93CH-5054980",
-    "Watchlist|https://www.investing.com/news/stock-market-news/biomerieux-wins-ce-mark-for-new-aspergillus-detection-test-93CH-5054981"
+    "Watchlist|https://www.investing.com/news/stock-market-news/biomerieux-wins-ce-mark-for-new-aspergillus-detection-test-93CH-5054981",
+    "SG Banks|/companies-markets/banking-finance/australian-dollar-set-its-worst-month-four-years-kiwi-down-third-month",
+    "Watchlist|/companies-markets/banking-finance/australian-dollar-set-its-worst-month-four-years-kiwi-down-third-month",
+    "Crypto|218143a3-80ca-3592-9ea1-bffdacaaab28",
+    "AI|a78f2def-7824-3064-b79b-22a9f55e18a2",
+    "Watchlist|a78f2def-7824-3064-b79b-22a9f55e18a2",
+    "SG Banks|https://www.straitstimes.com/business/sustainability-reporting-largely-adopted-in-apac-but-gaps-remain-in-disclosure-quality-and-depth"
   ],
   "topic_error": "",
   "last_digest": "2026-11-30",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796020346.1706634,
+  "last_check": 1796021278.6991115,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-29"
