@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/exosens-shares-jump-6-on-german-army-night-vision-order-93CH-5053181",
-    "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-cathay-financial-posts-record-9m-2026-profit-on-broad-gains-93CH-5053182",
-    "Watchlist|https://www.investing.com/news/economic-indicators/zambia-holds-interest-rate-at-1075-as-inflation-stays-on-target-93CH-5053183",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-dottikon-es-stock-surging-today-93CH-5053184",
-    "Watchlist|https://www.investing.com/news/stock-market-news/bekaert-shares-jump-8-on-strong-q3-2026-sales-growth-5053185",
-    "Watchlist|https://www.investing.com/news/economic-indicators/ecb-survey-shows-rising-inflation-expectations-in-october-2026-93CH-5053186",
-    "Watchlist|https://www.investing.com/news/stock-market-news/em-equity-funds-pull-in-367b-led-by-china-and-taiwan-etfs-93CH-5053187",
-    "Crypto|dd4f9375-7cb9-3207-b9a0-99fd8c2cb342",
-    "SG Banks|/companies-markets/singapore-shares-continue-gains-thursday-sti-0-7",
-    "Watchlist|/companies-markets/singapore-shares-continue-gains-thursday-sti-0-7",
-    "SG Banks|https://www.straitstimes.com/business/2-singapore-tech-firms-previously-probed-over-unpaid-wages-pay-204000-towards-cpf-arrears",
-    "AI|03886050-6295-3cf4-a28c-28f26dc46bb2",
     "Watchlist|03886050-6295-3cf4-a28c-28f26dc46bb2",
     "Watchlist|987bc14c-6322-3b51-8749-c9c6ad9e3ac4",
     "War|WP-MKTW-0005364089",
@@ -5000,7 +4988,19 @@
     "Watchlist|76cf34a6-0b41-3dfd-82c4-bb2557e057cc",
     "Watchlist|8057664c-1197-3b6a-869a-138e3e98e77f",
     "Watchlist|7e06817c-0cee-3aab-bd5a-7f143aa799c9",
-    "Watchlist|75387eac-5630-3e5a-a151-639160e2a2c3"
+    "Watchlist|75387eac-5630-3e5a-a151-639160e2a2c3",
+    "War|c1ca94a8-a3eb-36ef-95bb-5e8e1ff3a31c",
+    "AI|6cfb9bd7-6fe4-37d0-83e2-3c8df641e3d1",
+    "Watchlist|6cfb9bd7-6fe4-37d0-83e2-3c8df641e3d1",
+    "Watchlist|e9665096-b138-343c-8beb-b7674196cadd",
+    "War|e9f4b68f-cf51-3e26-b394-288ed3fca638",
+    "AI|400ef2d7-73bc-364e-8d8e-1ac81bd3acb7",
+    "Watchlist|400ef2d7-73bc-364e-8d8e-1ac81bd3acb7",
+    "Watchlist|d9cb83ed-373f-337f-b55b-aec1972c07f2",
+    "SG Banks|/singapore/ocbc-raise-360-account-interest-5-25-annum-dec-1",
+    "Watchlist|/singapore/ocbc-raise-360-account-interest-5-25-annum-dec-1",
+    "SG Banks|/companies-markets/singapore-shares-continue-gains-thursday-sti-0-7",
+    "Watchlist|/companies-markets/singapore-shares-continue-gains-thursday-sti-0-7"
   ],
   "topic_error": "",
   "last_digest": "2026-11-30",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796035067.3720021,
+  "last_check": 1796035959.5904346,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-29"
