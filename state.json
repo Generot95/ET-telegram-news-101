@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|/companies-markets/high-costs-cautious-shoppers-dfi-food-empire-favour-sheng-siong-delfi-face-margin-squeeze",
-    "Watchlist|/companies-markets/high-costs-cautious-shoppers-dfi-food-empire-favour-sheng-siong-delfi-face-margin-squeeze",
-    "AI|e99a90eb-8f2b-3fc4-9edf-191b4af983a8",
-    "AI|9ca0d6cd-8f88-3f83-8f5b-3548ec3041da",
-    "Watchlist|e99a90eb-8f2b-3fc4-9edf-191b4af983a8",
-    "Watchlist|9ca0d6cd-8f88-3f83-8f5b-3548ec3041da",
-    "SG Banks|/companies-markets/banking-finance/european-leaders-dig-budget-disputes-talks-stall",
-    "Watchlist|/companies-markets/banking-finance/european-leaders-dig-budget-disputes-talks-stall",
-    "AI|9ba3fae0-6303-3af8-8165-cb0c1b48f559",
-    "Watchlist|9ba3fae0-6303-3af8-8165-cb0c1b48f559",
-    "AI|f5096f3d-43e9-3756-a2c0-f5c838d20403",
     "Watchlist|f5096f3d-43e9-3756-a2c0-f5c838d20403",
     "AI|589d949e-cd0f-3ceb-a3d5-6acaddaf3248",
     "Watchlist|589d949e-cd0f-3ceb-a3d5-6acaddaf3248",
@@ -5000,7 +4989,18 @@
     "Cybersecurity|https://www.investing.com/news/stock-market-news/taiwans-gigabyte-slides-amid-row-over-banned-nvidia-ai-chips-in-china-5054896",
     "SG Banks|https://www.investing.com/news/stock-market-news/taiwans-gigabyte-slides-amid-row-over-banned-nvidia-ai-chips-in-china-5054896",
     "Watchlist|https://www.investing.com/news/stock-market-news/taiwans-gigabyte-slides-amid-row-over-banned-nvidia-ai-chips-in-china-5054896",
-    "SG Banks|/international/asean/indonesia-central-bank-expects-keep-benchmark-rate-6-2027-governor"
+    "SG Banks|/international/asean/indonesia-central-bank-expects-keep-benchmark-rate-6-2027-governor",
+    "AI|68120fd6-a289-3317-8cc6-3701e5405403",
+    "Watchlist|68120fd6-a289-3317-8cc6-3701e5405403",
+    "SG Banks|/companies-markets/high-costs-cautious-shoppers-dfi-food-empire-favour-sheng-siong-delfi-face-margin-squeeze",
+    "Watchlist|/companies-markets/high-costs-cautious-shoppers-dfi-food-empire-favour-sheng-siong-delfi-face-margin-squeeze",
+    "War|4c1e41bf-c129-35e3-81ab-a5303c3e8bb2",
+    "AI|3d8ee98b-3591-3d05-a14e-9920bbd653b4",
+    "Watchlist|3d8ee98b-3591-3d05-a14e-9920bbd653b4",
+    "SG Banks|/companies-markets/banking-finance/european-leaders-dig-budget-disputes-talks-stall",
+    "Watchlist|/companies-markets/banking-finance/european-leaders-dig-budget-disputes-talks-stall",
+    "War|3065ae4b-faaf-32be-8c48-ad45bcfeda53",
+    "Watchlist|d48a1c52-c80f-34d8-bdc9-027da0adf845"
   ],
   "topic_error": "",
   "last_digest": "2026-11-30",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796013936.133212,
+  "last_check": 1796014841.4670146,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-29"
