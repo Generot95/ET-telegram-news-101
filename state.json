@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/economic-indicators/sweden-job-openings-rise-9500-in-q3-led-by-business-sector-93CH-5053054",
-    "AI|WP-MKTW-0005366423",
-    "Cybersecurity|WP-MKTW-0005366423",
-    "SG Banks|/companies-markets/starhub-m1-deal-could-add-keppels-special-dividends-analysts-flag-potential-wait",
-    "Watchlist|/international/global/chinas-huawei-convicted-sprawling-us-criminal-trial-over-iran-business",
-    "Watchlist|/companies-markets/starhub-m1-deal-could-add-keppels-special-dividends-analysts-flag-potential-wait",
-    "War|f741d0e2-5652-3885-bd31-6b82978696f6",
-    "Cybersecurity|f741d0e2-5652-3885-bd31-6b82978696f6",
-    "Crypto|e95cd02d-f4df-35a0-afd8-aee78de10149",
-    "Watchlist|f741d0e2-5652-3885-bd31-6b82978696f6",
-    "AI|https://www.investing.com/news/stock-market-news/trump-urged-venezuela-iraq-to-leave-opec-and-blocked-dues-reuters-reports-93CH-5053056",
-    "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-dellia-q3-2026-profit-falls-as-kirirom-deal-closes-93CH-5053062",
     "AI|https://www.investing.com/news/stock-market-news/indonesian-police-arrest-three-in-dian-swastatika-share-manipulation-case-93CH-5053063",
     "AI|https://www.investing.com/news/stock-market-news/goldman-sachs-upgrades-fresenius-to-buy-sees-27-upside-on-biosimilars-5053064",
     "AI|https://www.investing.com/news/economy-news/french-preliminary-inflation-at-32-in-november-5053065",
@@ -5000,7 +4988,19 @@
     "SG Banks|/international/asean/airasia-delays-staff-salary-payments-end-month-internal-email-shows",
     "Watchlist|/international/asean/airasia-delays-staff-salary-payments-end-month-internal-email-shows",
     "AI|0ae31d2e-42ba-3268-9788-38e915474d47",
-    "Watchlist|0ae31d2e-42ba-3268-9788-38e915474d47"
+    "Watchlist|0ae31d2e-42ba-3268-9788-38e915474d47",
+    "Crypto|2c8a96d8-63dc-3f87-a82e-132d7578efaf",
+    "SG Banks|https://www.straitstimes.com/business/us-claims-of-singapores-excess-capacity-are-misguided-and-wrong-pm-wong",
+    "AI|1c48e80b-ce42-376e-986b-4000e05a27a3",
+    "AI|3dfe81fb-ae28-379b-aa0c-d8f2f52b86cb",
+    "AI|WP-MKTW-0005366423",
+    "SG Banks|https://www.channelnewsasia.com/business/malaysia-stock-exchange-700-billion-total-equity-market-cap-2030-6592241",
+    "Watchlist|1c48e80b-ce42-376e-986b-4000e05a27a3",
+    "Watchlist|3dfe81fb-ae28-379b-aa0c-d8f2f52b86cb",
+    "Watchlist|a71945e4-d9e0-3c47-b0f6-625db4d0c34d",
+    "AI|84144fa9-f096-3d0d-8ded-1f9ba40436f4",
+    "Cybersecurity|WP-MKTW-0005366423",
+    "Watchlist|84144fa9-f096-3d0d-8ded-1f9ba40436f4"
   ],
   "topic_error": "",
   "last_digest": "2026-11-30",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796030471.7095935,
+  "last_check": 1796031387.5863976,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-29"
