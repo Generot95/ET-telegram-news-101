@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.channelnewsasia.com/business/brent-settles-higher-mine-strikes-refinery-attack-stoke-middle-east-supply-concerns-6583906",
-    "War|c0cdbbf8-fc6d-3b71-a79a-446eb585471e",
-    "Watchlist|29d56334-e63f-39ae-ab0b-c0df1379d076",
-    "AI|d4cacb4b-5c25-3eee-9cb0-f61f1aaf0e40",
-    "AI|0e753fb9-2085-3dfb-a746-da1c32527d46",
-    "Watchlist|0e753fb9-2085-3dfb-a746-da1c32527d46",
-    "Watchlist|016038c0-fb71-37a0-8b47-37b5410dd739",
-    "AI|a010be73-a28d-3219-8ca7-b5a985710f1a",
-    "Crypto|c20f31f0-4f5d-3d8f-9ebe-aa8e410b3f26",
     "Watchlist|a010be73-a28d-3219-8ca7-b5a985710f1a",
     "SG Banks|/international/asean/us-chip-curbs-wont-impact-malaysias-china-ties-pm-says",
     "AI|9b7459c3-96c0-31a9-930e-081329b6d225",
@@ -5000,7 +4991,16 @@
     "Watchlist|WP-MKTW-0003853112",
     "Watchlist|WP-MKTW-0004179843",
     "SG Banks|https://www.channelnewsasia.com/business/australias-financial-system-faces-rising-risks-ai-central-banker-says-6591786",
-    "Watchlist|WP-MKTW-0004255367"
+    "Watchlist|WP-MKTW-0004255367",
+    "Crypto|7ada9e9f-2db5-34d6-8140-a87bf4d5e51f",
+    "AI|https://www.investing.com/news/economy-news/australias-financial-system-faces-rising-risks-from-ai-central-banker-says-5054826",
+    "AI|https://www.investing.com/news/insider-trading-news/biocardia-ceo-peter-altman-buys-872-in-stock-93CH-5054836",
+    "Cybersecurity|https://www.investing.com/news/economy-news/australias-financial-system-faces-rising-risks-from-ai-central-banker-says-5054826",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/biocardia-ceo-peter-altman-buys-872-in-stock-93CH-5054836",
+    "SG Banks|https://www.investing.com/news/economy-news/australias-financial-system-faces-rising-risks-from-ai-central-banker-says-5054826",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/biocardia-ceo-peter-altman-buys-872-in-stock-93CH-5054836",
+    "Watchlist|https://www.investing.com/news/economy-news/australias-financial-system-faces-rising-risks-from-ai-central-banker-says-5054826",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/biocardia-ceo-peter-altman-buys-872-in-stock-93CH-5054836"
   ],
   "topic_error": "",
   "last_digest": "2026-11-30",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796005681.2779155,
+  "last_check": 1796006594.923406,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-29"
