@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/forex-news/loonie-weakens-amid-thanksgiving-holiday-lull-canadian-labor-market-data-5052729",
-    "Watchlist|d80e75e1-af19-3d21-97a7-f9d667cdf6fa",
-    "Watchlist|68008638-5416-324c-aef1-5501d70149df",
-    "Watchlist|https://www.investing.com/news/forex-news/loonie-weakens-amid-thanksgiving-holiday-lull-canadian-labor-market-data-5052729",
-    "SG Banks|/companies-markets/telcos-media-tech/sap-weighs-cutting-least-10000-positions-ai-restructuring",
-    "Watchlist|/companies-markets/telcos-media-tech/sap-weighs-cutting-least-10000-positions-ai-restructuring",
-    "AI|b1753379-aba0-3373-8f36-0d475bb8ad8f",
     "Watchlist|b1753379-aba0-3373-8f36-0d475bb8ad8f",
     "War|6574f4de-4291-341c-ac21-844b5a639453",
     "AI|d9eb27cc-7224-336e-a39e-9f5bb41173ea",
@@ -5000,7 +4993,14 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/horizon-kinetics-buys-texas-pacific-land-stock-for-366-93CH-5054882",
     "Iran|https://www.iranintl.com/en/202611267797",
     "SG Banks|/companies-markets/banking-finance/binance-lifts-withdrawal-suspension-after-us6-3-billion-crypto-heist",
-    "Watchlist|/companies-markets/banking-finance/binance-lifts-withdrawal-suspension-after-us6-3-billion-crypto-heist"
+    "Watchlist|/companies-markets/banking-finance/binance-lifts-withdrawal-suspension-after-us6-3-billion-crypto-heist",
+    "SG Banks|https://www.channelnewsasia.com/business/thai-october-factory-output-rises-035-yy-below-forecast-6591956",
+    "War|e088e936-3dca-30ea-b7b2-4bce7bf96b32",
+    "SG Banks|/companies-markets/aem-shares-slide-much-11-5-7-month-low-amid-trade-secrets-lawsuit",
+    "Watchlist|/companies-markets/aem-shares-slide-much-11-5-7-month-low-amid-trade-secrets-lawsuit",
+    "SG Banks|/international/viewers-uk-streaming-services-including-netflix-amazon-pay-bbc-licence-fee-sunday-times",
+    "Watchlist|/international/viewers-uk-streaming-services-including-netflix-amazon-pay-bbc-licence-fee-sunday-times",
+    "SG Banks|https://www.channelnewsasia.com/business/oil-heads-first-monthly-loss-in-five-middle-east-exports-6591711"
   ],
   "topic_error": "",
   "last_digest": "2026-11-30",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796012096.2164671,
+  "last_check": 1796013004.3107715,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-29"
