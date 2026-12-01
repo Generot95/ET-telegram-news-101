@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/insider-trading-news/donegal-group-ceo-kevin-burke-sells-461424-in-common-stock-93CH-5054402",
-    "AI|https://www.investing.com/news/stock-market-news/taiwans-ruling-party-gains-ground-in-local-elections-watched-by-china-93CH-5054403",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/donegal-group-ceo-kevin-burke-sells-461424-in-common-stock-93CH-5054402",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/taiwans-ruling-party-gains-ground-in-local-elections-watched-by-china-93CH-5054403",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/donegal-group-ceo-kevin-burke-sells-461424-in-common-stock-93CH-5054402",
     "SG Banks|https://www.investing.com/news/stock-market-news/taiwans-ruling-party-gains-ground-in-local-elections-watched-by-china-93CH-5054403",
     "Watchlist|https://www.investing.com/news/insider-trading-news/donegal-group-ceo-kevin-burke-sells-461424-in-common-stock-93CH-5054402",
     "Watchlist|https://www.investing.com/news/stock-market-news/taiwans-ruling-party-gains-ground-in-local-elections-watched-by-china-93CH-5054403",
@@ -5000,7 +4995,12 @@
     "Watchlist|https://www.investing.com/news/economic-indicators/japan-manufacturing-growth-picks-up-in-november-pmi-shows-5057190",
     "Watchlist|https://www.investing.com/news/transcripts/wesfarmers-at-asx-ceo-connect-december-conference-growth-beyond-retail-93CH-5057204",
     "Iran|https://www.iranintl.com/en/202611288195",
-    "AI|552c5da8-49a3-3039-9e41-5589acd66977"
+    "AI|552c5da8-49a3-3039-9e41-5589acd66977",
+    "AI|71598fd0-6320-32e4-aeed-22eff115d99d",
+    "Watchlist|71598fd0-6320-32e4-aeed-22eff115d99d",
+    "SG Banks|https://www.straitstimes.com/business/chinese-ev-maker-xpeng-says-robots-could-overtake-cars-in-profits-by-decades-end",
+    "Watchlist|53e5e1dd-2040-3cb0-b877-cdf800d07873",
+    "SG Banks|https://www.channelnewsasia.com/business/anthropic-says-mathematical-find-raises-questions-about-some-forms-post-quantum-encryption-6593406"
   ],
   "topic_error": "",
   "last_digest": "2026-12-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796086484.1947453,
+  "last_check": 1796087413.5922263,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-30"
