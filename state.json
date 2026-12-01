@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/forex-news/australian-dollar-set-for-worst-month-since-2013-on-tradeweighted-basis-5054934",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/remitly-director-joshua-hug-sells-271315-in-common-stock-93CH-5054942",
-    "SG Banks|https://www.investing.com/news/stock-market-news/uk-mod-signs-500-mln-bridgepoint-deal-to-scale-defence-firms--report-93CH-5054944",
-    "Watchlist|https://www.investing.com/news/economy-news/morning-bid-mr-huang-goes-to-washington-5054931",
-    "Watchlist|https://www.investing.com/news/forex-news/australian-dollar-set-for-worst-month-since-2013-on-tradeweighted-basis-5054934",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/remitly-director-joshua-hug-sells-271315-in-common-stock-93CH-5054942",
-    "Watchlist|https://www.investing.com/news/stock-market-news/uk-mod-signs-500-mln-bridgepoint-deal-to-scale-defence-firms--report-93CH-5054944",
     "Iran|https://www.iranintl.com/en/202611270476",
     "SG Banks|/international/cautious-consumers-gear-black-friday-inflation-woes-bite",
     "SG Banks|/international/trump-says-huang-excited-about-his-second-term-nvidia",
@@ -5000,7 +4993,14 @@
     "AI|e33e1ee6-4ad0-3f03-96c6-d207f3e2f343",
     "AI|b5fb409c-2394-3855-86ac-916b4d43ecc0",
     "Watchlist|e33e1ee6-4ad0-3f03-96c6-d207f3e2f343",
-    "Watchlist|b5fb409c-2394-3855-86ac-916b4d43ecc0"
+    "Watchlist|b5fb409c-2394-3855-86ac-916b4d43ecc0",
+    "SG Banks|/companies-markets/capital-markets-currencies/sti-0-2-against-mixed-regional-showing",
+    "Watchlist|/companies-markets/capital-markets-currencies/sti-0-2-against-mixed-regional-showing",
+    "AI|791c85c7-e3f6-3d1d-aa4d-6f469c08f7b4",
+    "AI|97bc6c36-f8c8-3575-97aa-3265df61ab86",
+    "Watchlist|97bc6c36-f8c8-3575-97aa-3265df61ab86",
+    "Watchlist|791c85c7-e3f6-3d1d-aa4d-6f469c08f7b4",
+    "SG Banks|https://www.channelnewsasia.com/business/lloyds-bank-ceo-says-lender-sees-no-fresh-ai-security-concerns-yet-recent-breakthroughs-6595806"
   ],
   "topic_error": "",
   "last_digest": "2026-12-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796120478.0630105,
+  "last_check": 1796121403.4370573,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-30"
