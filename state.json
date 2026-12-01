@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|1d2746c8-84f4-392c-b7ad-d8a32e347be1",
-    "SG Banks|/opinion-features/starhub-m1-merger-investors-should-not-hope-unchecked-windfall-increased-profitability",
-    "Watchlist|/opinion-features/starhub-m1-merger-investors-should-not-hope-unchecked-windfall-increased-profitability",
-    "AI|859ede59-c3c4-3238-8292-bb31eb903f40",
-    "Watchlist|859ede59-c3c4-3238-8292-bb31eb903f40",
-    "AI|76639eb7-4bb4-3d5d-bef6-0b7d2ca90e4a",
-    "Watchlist|76639eb7-4bb4-3d5d-bef6-0b7d2ca90e4a",
-    "Watchlist|610c8fef-03ad-30c9-98b5-2069d7c2c2cd",
-    "AI|bd519f70-4dbd-3090-908d-192f85efaf81",
     "Watchlist|bd519f70-4dbd-3090-908d-192f85efaf81",
     "AI|1ebc3e34-60e0-3142-8880-1a3391adef8a",
     "Watchlist|1ebc3e34-60e0-3142-8880-1a3391adef8a",
@@ -5000,7 +4991,16 @@
     "Iran|https://www.iranintl.com/en/202611294463",
     "SG Banks|/companies-markets/capital-markets-currencies/indias-markets-regulator-considering-platform-trading-pre-ipo-shares",
     "Watchlist|/companies-markets/capital-markets-currencies/indias-markets-regulator-considering-platform-trading-pre-ipo-shares",
-    "SG Banks|https://www.channelnewsasia.com/business/exclusive-airasia-gets-improved-payment-terms-petronas-airport-operator-sources-say-6595086"
+    "SG Banks|https://www.channelnewsasia.com/business/exclusive-airasia-gets-improved-payment-terms-petronas-airport-operator-sources-say-6595086",
+    "AI|52cab3e2-0c79-349d-88a3-13d485769ffc",
+    "AI|db70bf77-a5f4-33ae-a27e-d26d72d53909",
+    "AI|c301bbac-d99d-316e-b3b2-189f291cf178",
+    "Watchlist|c301bbac-d99d-316e-b3b2-189f291cf178",
+    "Watchlist|db70bf77-a5f4-33ae-a27e-d26d72d53909",
+    "Watchlist|52cab3e2-0c79-349d-88a3-13d485769ffc",
+    "SG Banks|/opinion-features/starhub-m1-merger-investors-should-not-hope-unchecked-windfall-increased-profitability",
+    "SG Banks|https://www.straitstimes.com/business/why-china-wants-to-slow-down-the-yuans-rise",
+    "Watchlist|/opinion-features/starhub-m1-merger-investors-should-not-hope-unchecked-windfall-increased-profitability"
   ],
   "topic_error": "",
   "last_digest": "2026-12-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796097521.7521708,
+  "last_check": 1796098426.268437,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-11-30"
