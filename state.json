@@ -1,44 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|814c0586-cc5e-3157-8f41-693d022ffe8e",
-    "Watchlist|97ec9284-1a75-3b06-9c49-dcd833e0b527",
-    "Watchlist|08b63aa7-0d4f-3371-b83d-7b236b7d87a2",
-    "Watchlist|54aa6521-8b12-4b1c-8a67-ed3cc6fc8741",
-    "AI|8a0b41da-4f8d-352e-939b-9c71f231dd53",
-    "AI|97ec9284-1a75-3b06-9c49-dcd833e0b527",
-    "AI|ade9a59f-3735-34e8-bee9-814220e73b09",
-    "AI|5e60809d-4186-37d0-8f72-2820d755f725",
-    "Watchlist|8a0b41da-4f8d-352e-939b-9c71f231dd53",
-    "Watchlist|ade9a59f-3735-34e8-bee9-814220e73b09",
-    "Watchlist|5e60809d-4186-37d0-8f72-2820d755f725",
-    "War|7df7b52f-0270-49ad-89c2-b6ee34fb6c8c",
-    "Iran|https://www.iranintl.com/en/202612014611",
-    "AI|e924b8fa-8c8f-30c1-bbbf-3bae386a5eef",
-    "Crypto|e924b8fa-8c8f-30c1-bbbf-3bae386a5eef",
-    "Watchlist|e924b8fa-8c8f-30c1-bbbf-3bae386a5eef",
-    "AI|4ae7d953-561e-3b8d-a810-f9111120ac72",
-    "AI|21153878-832a-32ce-bde2-63799797ef13",
-    "Crypto|d9e915d4-b1d2-38e9-a58f-5eb38d96b075",
-    "AI|754c6761-4f40-3f4d-bbcc-4fffc227d8dc",
-    "AI|e849c00c-6390-44d9-8e1c-aed573ac5f1a",
-    "Cybersecurity|e9191487-6564-353d-aa90-93f8d1af2949",
-    "Watchlist|4ae7d953-561e-3b8d-a810-f9111120ac72",
-    "Watchlist|21153878-832a-32ce-bde2-63799797ef13",
-    "Watchlist|754c6761-4f40-3f4d-bbcc-4fffc227d8dc",
-    "Watchlist|e849c00c-6390-44d9-8e1c-aed573ac5f1a",
-    "Iran|https://www.iranintl.com/en/202611277112",
-    "SG Banks|/companies-markets/capital-markets-currencies/european-shares-rise-tech-miners-strength-head-weekly-gains-despite-us-tariff-proposals",
-    "Watchlist|/companies-markets/capital-markets-currencies/european-shares-rise-tech-miners-strength-head-weekly-gains-despite-us-tariff-proposals",
-    "AI|c07cc4c6-68cb-33f0-91ed-ab9828598dbd",
-    "AI|1f523161-903c-3f2e-ac5e-7a04429f2802",
-    "AI|https://www.investing.com/news/earnings/donaldson-earnings-ahead-facet-deal-and-life-sciences-in-focus-93CH-5058985",
-    "AI|https://www.investing.com/news/transcripts/oscar-health-at-piper-sandler-conference-aca-strategy-lifts-outlook-93CH-5058986",
-    "AI|https://www.investing.com/news/stock-market-news/socgen-announces-americas-hires-targeting-usexpansion-5058987",
-    "AI|https://www.investing.com/news/economy-news/who-is-luiz-carlos-trabuco-the-banker-lula-tapped-to-steer-brazils-economy-5058988",
-    "AI|https://www.investing.com/news/earnings/what-to-watch-in-mongodb-earnings-ceo-search-and-atlas-growth-93CH-5058989",
-    "AI|https://www.investing.com/news/company-news/liberty-live-holdings-stock-hits-alltime-high-at-10877-usd-93CH-5058991",
-    "AI|https://www.investing.com/news/transcripts/alvotech-at-evercore-isi-healthconx-turnaround-hinges-on-launches-93CH-5058990",
     "AI|https://www.investing.com/news/earnings/netskope-earnings-in-the-spotlight-as-sase-competition-heats-up-93CH-5058992",
     "AI|https://www.investing.com/news/stock-market-news/amazon-stock-slips-after-13-billion-convertible-notes-offering-93CH-5058898",
     "AI|https://www.investing.com/news/stock-market-news/citi-says-these-are-the-3-most-shorted-indices-right-now-5058925",
@@ -5000,78 +4962,116 @@
     "Watchlist|https://www.investing.com/news/transcripts/dicks-sporting-goods-at-morgan-stanley-growth-bets-offset-cost-pressure-93CH-5062010",
     "Watchlist|https://www.investing.com/news/commodities-news/trump-to-sign-energy-permitting-bill-on-thursday-white-house-official-says-5062011",
     "Watchlist|https://www.investing.com/news/transcripts/protagonist-therapeutics-at-evercore-isi-healthconx-pipeline-widens-93CH-5062012",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/asana-stock-rating-maintained-neutral-by-da-davidson-on-earlystage-ai-growth-93CH-5062013"
+    "Watchlist|https://www.investing.com/news/analyst-ratings/asana-stock-rating-maintained-neutral-by-da-davidson-on-earlystage-ai-growth-93CH-5062013",
+    "SG Banks|/companies-markets/capital-markets-currencies/offer-privatise-hafary-closes-98-7-valid-acceptances",
+    "SG Banks|/opinion-features/diesel-prices-are-thing-watch-signs-hidden-inflation",
+    "SG Banks|https://www.straitstimes.com/business/big-box-linked-couple-owe-creditors-326m-court-rejects-their-offer-to-repay-0-5-cents-per-dollar",
+    "Watchlist|/companies-markets/capital-markets-currencies/offer-privatise-hafary-closes-98-7-valid-acceptances",
+    "Watchlist|/opinion-features/diesel-prices-are-thing-watch-signs-hidden-inflation",
+    "War|3af44d48-c5f2-35f2-b81c-4ef3a0072e3e",
+    "AI|f14943a6-e3a2-320b-9cd3-e245409ce84e",
+    "AI|55fffe76-0b39-37e5-90f8-45749867c94d",
+    "Cybersecurity|c88731b3-da98-4adb-a02f-667a60285aa8",
+    "Watchlist|f14943a6-e3a2-320b-9cd3-e245409ce84e",
+    "Watchlist|55fffe76-0b39-37e5-90f8-45749867c94d",
+    "Watchlist|fd8a84eb-8996-3385-9fbd-6fc97d88c1ef",
+    "War|255d8f78-a963-3348-af24-ff44d359a8ec",
+    "AI|ec61926b-5f58-3643-8d92-e20b5b2337db",
+    "Watchlist|ec61926b-5f58-3643-8d92-e20b5b2337db",
+    "Iran|https://www.iranintl.com/en/202612014611",
+    "AI|76fe845c-a581-493f-a784-af58cf8dd6e8",
+    "SG Banks|/companies-markets/business-insider-cut-around-25-staff-ai-upends-web-traffic",
+    "Watchlist|76fe845c-a581-493f-a784-af58cf8dd6e8",
+    "Watchlist|/companies-markets/business-insider-cut-around-25-staff-ai-upends-web-traffic",
+    "War|8069627e-ae4c-3ea7-9291-344da23de56f",
+    "War|25a21c98-b362-4995-8d1d-c96c544d31f5",
+    "Watchlist|5ba66b7f-0dcd-3739-be14-a31be3f8666e",
+    "Watchlist|8e5ef66c-ffd8-39af-86f8-c1632bf2a88b",
+    "AI|5ba66b7f-0dcd-3739-be14-a31be3f8666e",
+    "Cybersecurity|0d9f99d9-724f-3d05-89e4-ff6da3f9005b",
+    "AI|727b4cac-99b6-34c2-855b-c24d1b3074fa",
+    "AI|f782574f-0654-3a00-8161-1eeb11bf89fa",
+    "Watchlist|f782574f-0654-3a00-8161-1eeb11bf89fa",
+    "Watchlist|82847b3a-f302-35f6-b48c-8c99e3cff07b",
+    "War|453fb8ef-fa7c-379f-9486-fe50f5bed8ca",
+    "AI|0c4379fc-7749-3de9-bb7d-c8247919226c",
+    "SG Banks|https://www.channelnewsasia.com/business/scary-pace-ai-needs-more-intelligent-oversight-less-self-policing-says-kraft-heinz-ceo-6599781",
+    "War|52201b02-7087-3f37-a487-1e9c60ea3d5c",
+    "Watchlist|a0a2df0c-8233-32dd-b369-a382db054366",
+    "Watchlist|3d3e31ae-71fa-36fa-9d96-20021a3ead36",
+    "AI|d6e784e4-b248-3ef7-9d8e-7651745a6431",
+    "Watchlist|d6e784e4-b248-3ef7-9d8e-7651745a6431"
   ],
   "topic_error": "",
   "last_digest": "2026-12-02",
   "earnings": {
     "AMD": {
       "ts": 1801602000,
-      "fetched": 1796139155.7788613
+      "fetched": 1796225588.9814086
     },
     "NVDA": {
       "ts": 1803502800,
-      "fetched": 1796139155.7788613
+      "fetched": 1796225588.9814086
     },
     "CRWD": {
       "ts": 1803994200,
-      "fetched": 1796139155.7788613
+      "fetched": 1796225588.9814086
     },
     "MSFT": {
       "ts": 1801083600,
-      "fetched": 1796139155.7788613
+      "fetched": 1796225588.9814086
     },
     "INTU": {
       "ts": 1803589200,
-      "fetched": 1796139155.7788613
+      "fetched": 1796225588.9814086
     },
     "BRK-B": {
-      "ts": 1803934800,
-      "fetched": 1796139155.7788613
+      "ts": 1803895200,
+      "fetched": 1796225588.9814086
     },
     "AMZN": {
       "ts": 1801774800,
-      "fetched": 1796139155.7788613
+      "fetched": 1796225588.9814086
     },
     "GOOG": {
       "ts": 1801688400,
-      "fetched": 1796139155.7788613
+      "fetched": 1796225588.9814086
     },
     "ZTS": {
       "ts": 1802352600,
-      "fetched": 1796139155.7788613
+      "fetched": 1796225588.9814086
     },
     "LIN": {
       "ts": 1801747800,
-      "fetched": 1796139155.7788613
+      "fetched": 1796225588.9814086
     },
     "VLO": {
       "ts": 1801143000,
-      "fetched": 1796139155.7788613
+      "fetched": 1796225588.9814086
     },
     "D05.SI": {
-      "ts": 1802682000,
-      "fetched": 1796139155.7788613
+      "ts": 1802685600,
+      "fetched": 1796225588.9814086
     },
     "O39.SI": {
-      "ts": 1803632400,
-      "fetched": 1796139155.7788613
+      "ts": 1803636000,
+      "fetched": 1796225588.9814086
     },
     "U11.SI": {
-      "ts": 1803459600,
-      "fetched": 1796139155.7788613
+      "ts": 1803463200,
+      "fetched": 1796225588.9814086
     },
     "A17U.SI": {
-      "ts": 1801558800,
-      "fetched": 1796139155.7788613
+      "ts": 1801562400,
+      "fetched": 1796225588.9814086
     },
     "HMN.SI": {
-      "ts": null,
-      "fetched": 1796139155.7788613
+      "ts": 1801130400,
+      "fetched": 1796225588.9814086
     },
     "JYEU.SI": {
       "ts": null,
-      "fetched": 1796139155.7788613
+      "fetched": 1796225588.9814086
     }
   },
   "earnings_notified": [
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796225272.9637163,
+  "last_check": 1796226191.9466069,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-02"
