@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/sovereign-fund-danantara-indonesiaschief-investment-officer-steps-down-5057555",
-    "AI|https://www.investing.com/news/insider-trading-news/paycom-software-officer-sells-319136-in-company-stock-93CH-5057558",
-    "AI|https://www.investing.com/news/insider-trading-news/usa-compression-director-buys-119900-in-common-units-93CH-5057557",
-    "AI|https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-046-5057561",
-    "AI|https://www.investing.com/news/economic-indicators/uk-annual-house-price-growth-stalls-in-november-nationwide-says-5057562",
-    "AI|https://www.investing.com/news/stock-market-news/final-hour-get-investingpro-and-new-ai-picks-for-60-off-before-cyber-monday-ends-5057563",
-    "Crypto|906bff1b-bd6c-3d2d-911f-40adcf43793e",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/jefferies-assumes-hasbro-stock-coverage-with-buy-140-price-target-93CH-5057546",
     "Cybersecurity|https://www.investing.com/news/analyst-ratings/jefferies-downgrades-candel-therapeutics-stock-on-fda-filing-risk-93CH-5057548",
     "Cybersecurity|https://www.investing.com/news/analyst-ratings/jefferies-downgrades-mattel-stock-rating-to-hold-on-shrinking-brands-93CH-5057547",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/compagnie-des-alpes-posts-14-ebitda-rise-in-fiscal-2026-93CH-5057550",
@@ -5000,7 +4992,15 @@
     "Watchlist|https://www.investing.com/news/analyst-ratings/baird-upgrades-vestis-stock-rating-to-outperform-on-turnaround-progress-93CH-5060526",
     "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-fubon-financial-posts-record-9m26-profit-in-q3-2026-93CH-5060529",
     "SG Banks|/companies-markets/banking-finance/barclays-weighs-hong-kong-wealth-return-after-singapore-rebuild",
-    "Watchlist|/companies-markets/banking-finance/barclays-weighs-hong-kong-wealth-return-after-singapore-rebuild"
+    "Watchlist|/companies-markets/banking-finance/barclays-weighs-hong-kong-wealth-return-after-singapore-rebuild",
+    "AI|f0f7f570-8dee-3d55-a7c5-2f6277621037",
+    "Watchlist|f0f7f570-8dee-3d55-a7c5-2f6277621037",
+    "AI|a77cc165-8055-35fb-8ba3-7365edce422f",
+    "Watchlist|a77cc165-8055-35fb-8ba3-7365edce422f",
+    "AI|2c62c4ac-4130-3979-a030-ab39bc31e6f0",
+    "Watchlist|2c62c4ac-4130-3979-a030-ab39bc31e6f0",
+    "AI|eacecbea-5729-3fbd-aa9b-326708658fe2",
+    "Watchlist|eacecbea-5729-3fbd-aa9b-326708658fe2"
   ],
   "topic_error": "",
   "last_digest": "2026-12-02",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796197688.8161879,
+  "last_check": 1796198599.6467133,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-01"
