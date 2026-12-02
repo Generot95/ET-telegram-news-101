@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/earnings/gitlab-earnings-beat-by-004-revenue-topped-estimates-5059681",
-    "SG Banks|https://www.investing.com/news/company-news/stewart-information-services-declares-q4-2026-dividend-of-055-93CH-5059682",
-    "SG Banks|https://www.investing.com/news/company-news/mink-ventures-closes-private-placement-raises-521298-93CH-5059683",
-    "SG Banks|https://www.investing.com/news/company-news/bwxt-medical-rebrands-as-altevum-after-nordic-capital-deal-closes-93CH-5059684",
-    "SG Banks|https://www.investing.com/news/transcripts/sab-biotherapeutics-at-evercore-isi-healthconx-diabetes-bet-gains-clarity-93CH-5059687",
-    "SG Banks|https://www.investing.com/news/stock-market-news/afterhours-movers-gtlb-mdb-okta-ntap-mrvl-crdo-432SI-5059685",
-    "Watchlist|https://www.investing.com/news/earnings/credo-technology-earnings-beat-by-007-revenue-topped-estimates-5059678",
     "Watchlist|https://www.investing.com/news/earnings/box-inc-earnings-beat-by-005-revenue-topped-estimates-5059677",
     "Watchlist|https://www.investing.com/news/earnings/marvell-earnings-beat-by-001-revenue-topped-estimates-5059679",
     "Watchlist|https://www.investing.com/news/earnings/healthequity-inc-earnings-beat-by-013-revenue-topped-estimates-5059680",
@@ -5000,7 +4993,14 @@
     "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-salesforce-beats-q3-2026-estimates-shares-tumble-after-hours-93CH-5062889",
     "Watchlist|https://www.investing.com/news/company-news/ooma-q3-fy2027-slides-revenue-surges-27-telus-deal-boosts-airdial-93CH-5062893",
     "Watchlist|https://www.investing.com/news/insider-trading-news/hf-sinclair-executive-eric-kaysen-sells-18666-in-stock-93CH-5062900",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/docusign-director-sells-42996-in-common-stock-93CH-5062903"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/docusign-director-sells-42996-in-common-stock-93CH-5062903",
+    "SG Banks|https://www.channelnewsasia.com/business/imf-approves-340-million-program-funding-sri-lanka-6600621",
+    "AI|448a9e02-1029-3c21-9eea-1766eef99d05",
+    "Watchlist|448a9e02-1029-3c21-9eea-1766eef99d05",
+    "AI|8035970a-80ee-31ac-90e9-291c08d6b654",
+    "Watchlist|8035970a-80ee-31ac-90e9-291c08d6b654",
+    "SG Banks|/companies-markets/nvidias-jensen-huang-feted-gtc-while-top-company-lawyer-gets-probed",
+    "Watchlist|/companies-markets/nvidias-jensen-huang-feted-gtc-while-top-company-lawyer-gets-probed"
   ],
   "topic_error": "",
   "last_digest": "2026-12-02",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796254692.369221,
+  "last_check": 1796255593.3276505,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-02"
