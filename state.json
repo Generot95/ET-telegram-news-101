@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/company-news/cathie-woods-ark-adds-beam-therapeutics-stock-trims-illumina-93CH-5057219",
-    "Cybersecurity|https://www.investing.com/news/economy-news/us-senate-backs-replacement-for-alaska-federal-judge-toppled-by-misconduct-scandal-5057214",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/glaukos-director-aimee-s-weisner-sells-392m-in-company-stock-93CH-5057215",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/arthur-j-gallagher-general-counsel-sells-511-million-in-stock-93CH-5057216",
-    "Cybersecurity|https://www.investing.com/news/company-news/cathie-woods-ark-adds-beam-therapeutics-stock-trims-illumina-93CH-5057219",
     "SG Banks|https://www.investing.com/news/economy-news/us-senate-backs-replacement-for-alaska-federal-judge-toppled-by-misconduct-scandal-5057214",
     "SG Banks|https://www.investing.com/news/insider-trading-news/glaukos-director-aimee-s-weisner-sells-392m-in-company-stock-93CH-5057215",
     "SG Banks|https://www.investing.com/news/insider-trading-news/arthur-j-gallagher-general-counsel-sells-511-million-in-stock-93CH-5057216",
@@ -5000,7 +4995,12 @@
     "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-tripcom-beats-q3-2026-estimates-shares-slip-after-hours-93CH-5060126",
     "Iran|https://www.iranintl.com/en/202611288195",
     "SG Banks|https://www.straitstimes.com/business/chinese-ev-maker-xpeng-says-robots-could-overtake-cars-in-profits-by-decades-end",
-    "Watchlist|0bcd025f-a282-364b-b586-3c0498cf6e78"
+    "Watchlist|0bcd025f-a282-364b-b586-3c0498cf6e78",
+    "War|aa7ee21f-cd71-4bed-9823-14f50ac10719",
+    "SG Banks|https://www.channelnewsasia.com/business/openai-in-talks-put-its-jalapeno-ai-chips-in-sb-energy-data-center-information-reports-6597836",
+    "Watchlist|ac7f2e75-8e96-398b-8d9b-161e0e1f0939",
+    "Watchlist|9c644bbb-fd0e-3815-bbd3-946b880f97b8",
+    "Watchlist|961c1cd9-bd10-3c60-808d-f6deb7f87b95"
   ],
   "topic_error": "",
   "last_digest": "2026-12-02",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796173764.3811731,
+  "last_check": 1796174691.6297913,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-01"
