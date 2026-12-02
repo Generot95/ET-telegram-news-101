@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/insider-trading-news/fold-holdings-ceo-sells-5191-in-stock-to-cover-tax-obligations-93CH-5057322",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/carl-icahn-sells-558m-in-centuri-holdings-stock-93CH-5057323",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/major-owner-gary-magness-buys-150k-in-workhorse-group-stock-93CH-5057324",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/workhorse-director-paul-timothy-savoie-buys-10125-in-stock-93CH-5057330",
-    "Watchlist|https://www.investing.com/news/economic-indicators/asias-factory-activity-expands-outlook-clouded-by-ai-uncertainty-5057335",
-    "AI|2bbcc629-edfb-3066-8778-e629b4d69796",
-    "AI|087c45b0-d6db-3d94-b627-81ab204fd08d",
-    "Crypto|https://www.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-5054491",
-    "SG Banks|/companies-markets/banking-finance/bank-england-sees-growing-financial-risks-ai-borrowing-surges",
-    "SG Banks|/companies-markets/asias-affluent-turn-dubai-launch-pad-middle-east-africa-expansion",
-    "Watchlist|2bbcc629-edfb-3066-8778-e629b4d69796",
-    "Watchlist|087c45b0-d6db-3d94-b627-81ab204fd08d",
     "Watchlist|/companies-markets/asias-affluent-turn-dubai-launch-pad-middle-east-africa-expansion",
     "SG Banks|/companies-markets/telcos-media-tech/iran-used-spacexs-starlink-attacks-us-forces-washington-post-reports",
     "SG Banks|https://www.straitstimes.com/business/india-markets-regulator-considering-platform-for-trading-pre-ipo-shares",
@@ -5000,7 +4988,19 @@
     "SG Banks|/companies-markets/capital-markets-currencies/asian-stocks-rise-ai-trade-bonds-hold-losses",
     "SG Banks|https://www.straitstimes.com/business/asia-stocks-pause-dollar-supported-as-ai-fed-risks-in-focus",
     "SG Banks|https://www.straitstimes.com/business/sp-dow-jones-will-cut-closely-held-indonesian-shares-from-indexes",
-    "Watchlist|/companies-markets/capital-markets-currencies/asian-stocks-rise-ai-trade-bonds-hold-losses"
+    "Watchlist|/companies-markets/capital-markets-currencies/asian-stocks-rise-ai-trade-bonds-hold-losses",
+    "Crypto|8ed5b16d-50a3-3867-b4e4-3f2a868afbcc",
+    "AI|fd91baa1-b958-3bad-ae68-31badf67fada",
+    "Watchlist|fd91baa1-b958-3bad-ae68-31badf67fada",
+    "Watchlist|a72a45e9-bebf-3883-8201-ae26c4fea89f",
+    "AI|59005f49-8282-309f-a77d-4cfe6626afee",
+    "Watchlist|59005f49-8282-309f-a77d-4cfe6626afee",
+    "AI|13753b37-4a2e-35be-bfa4-142bbe47b7b6",
+    "Watchlist|13753b37-4a2e-35be-bfa4-142bbe47b7b6",
+    "Crypto|https://www.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-5054491",
+    "SG Banks|/companies-markets/banking-finance/bank-england-sees-growing-financial-risks-ai-borrowing-surges",
+    "SG Banks|/companies-markets/asias-affluent-turn-dubai-launch-pad-middle-east-africa-expansion",
+    "SG Banks|https://www.straitstimes.com/business/asian-stocks-bounce-while-dollar-climbs-on-hawkish-fed-bets"
   ],
   "topic_error": "",
   "last_digest": "2026-12-02",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796181117.6625316,
+  "last_check": 1796182060.6153438,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-01"
