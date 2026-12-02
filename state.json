@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/transcripts/lexicon-at-citi-annual-global-healthcare-conference-2026-hcm-readout-looms-93CH-5059545",
-    "Cybersecurity|https://www.investing.com/news/transcripts/phathom-at-evercore-isi-healthconx-voquezna-growth-offsets-legal-risk-93CH-5059547",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/viavi-solutions-coo-sells-352000-in-common-stock-93CH-5059552",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/citizens-financial-services-director-buys-16094-in-stock-93CH-5059553",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/amazon-settles-california-claims-over-hazardous-waste-disposal-to-pay-more-than-20-million-5059541",
-    "SG Banks|https://www.investing.com/news/transcripts/hemab-at-evercore-isi-healthconx-pipeline-nears-key-readouts-93CH-5059540",
-    "SG Banks|https://www.investing.com/news/transcripts/tarsus-at-piper-sandler-healthcare-conference-xdemvy-drives-growth-93CH-5059542",
-    "SG Banks|https://www.investing.com/news/transcripts/intuit-at-ubs-tech-and-ai-conference-growth-reset-ai-push-93CH-5059544",
-    "SG Banks|https://www.investing.com/news/transcripts/lexicon-at-citi-annual-global-healthcare-conference-2026-hcm-readout-looms-93CH-5059545",
-    "SG Banks|https://www.investing.com/news/transcripts/phathom-at-evercore-isi-healthconx-voquezna-growth-offsets-legal-risk-93CH-5059547",
     "SG Banks|https://www.investing.com/news/insider-trading-news/viavi-solutions-coo-sells-352000-in-common-stock-93CH-5059552",
     "SG Banks|https://www.investing.com/news/insider-trading-news/citizens-financial-services-director-buys-16094-in-stock-93CH-5059553",
     "SG Banks|https://www.investing.com/news/stock-market-news/amazon-settles-california-claims-over-hazardous-waste-disposal-to-pay-more-than-20-million-5059541",
@@ -5000,7 +4990,17 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/doximity-cfo-matthew-sonefeldt-sells-684545-in-company-stock-93CH-5062792",
     "Watchlist|https://www.investing.com/news/sec-filings/whitefiber-shareholders-reelect-board-and-approve-auditor-appointment-at-annual-meeting-93CH-5062796",
     "SG Banks|/companies-markets/reits-property/hong-leong-holdings-quek-kon-hui-road-ahead-property-giant",
-    "Watchlist|/companies-markets/reits-property/hong-leong-holdings-quek-kon-hui-road-ahead-property-giant"
+    "Watchlist|/companies-markets/reits-property/hong-leong-holdings-quek-kon-hui-road-ahead-property-giant",
+    "AI|aa3ff66c-7cfa-3306-96fb-f7e3dbb88210",
+    "AI|ef4480d2-ee99-387d-b127-9e675c48e676",
+    "Crypto|b37cb5a0-a937-3df7-9865-d8928c2b76ae",
+    "Watchlist|aa3ff66c-7cfa-3306-96fb-f7e3dbb88210",
+    "Watchlist|ef4480d2-ee99-387d-b127-9e675c48e676",
+    "AI|10d63ca7-5342-3991-9fe5-d69c88d1d150",
+    "Watchlist|10d63ca7-5342-3991-9fe5-d69c88d1d150",
+    "AI|5bd74b28-84c4-32ef-b079-695fb471068c",
+    "Watchlist|5bd74b28-84c4-32ef-b079-695fb471068c",
+    "Watchlist|4b947e5e-2bef-3821-afdc-e9916cdd9999"
   ],
   "topic_error": "",
   "last_digest": "2026-12-02",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796251008.839707,
+  "last_check": 1796251907.0524633,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-02"
