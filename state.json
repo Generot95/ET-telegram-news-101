@@ -1,43 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|cf64743c-7bd7-37d2-9b2b-494a8c96fdfc",
-    "Watchlist|75cd3600-b4d7-35ab-93d2-8395946c1357",
-    "AI|c7f178c8-8aec-3c49-9371-89381ae640d4",
-    "Cybersecurity|373019bd-fd50-3378-ba5b-e36661c845be",
-    "SG Banks|https://www.channelnewsasia.com/business/smbc-nikko-aims-hit-100-billion-yen-revenue-jefferies-jv-ceo-says-6599711",
-    "Watchlist|c7f178c8-8aec-3c49-9371-89381ae640d4",
-    "Watchlist|340dae80-bd5f-3341-b2d5-1d918df607e3",
-    "AI|66db99ae-f4a1-3284-a017-f6b7b9d83a2c",
-    "AI|340dae80-bd5f-3341-b2d5-1d918df607e3",
-    "Cybersecurity|e06dbb4e-2bbe-3348-9568-dbf04e6aa58b",
-    "War|eb5b19fb-c912-33db-82b4-fc30c2ba56b0",
-    "War|WP-MKTW-0005377531",
-    "AI|https://www.investing.com/news/transcripts/revvity-at-evercore-healthconx-ai-and-pharma-recovery-lift-outlook-93CH-5061953",
-    "AI|https://www.investing.com/news/company-news/royalty-pharma-stock-hits-alltime-high-at-7184-usd-93CH-5061954",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-coreweave-stock-gaining-today-93CH-5061955",
-    "AI|https://www.investing.com/news/stock-market-news/goldman-lifts-phillips-66-to-buy-cuts-marathon-petroleum-to-neutral-5061956",
-    "AI|https://www.investing.com/news/company-news/andersen-group-names-new-chair-for-andersen-tax-internal-board-93CH-5061958",
-    "AI|https://www.investing.com/news/transcripts/werner-enterprises-at-goldman-sachs-conference-sees-multiyear-pricing-lift-93CH-5061957",
-    "AI|https://www.investing.com/news/company-news/fluent-adds-two-advisors-to-its-commerce-media-board-93CH-5061959",
-    "AI|https://www.investing.com/news/stock-market-news/uber-motional-launch-driverless-robotaxis-in-las-vegas-on-uber-app-93CH-5061960",
-    "AI|https://www.investing.com/news/transcripts/pacbio-at-piper-sandler-healthcare-conference-pushing-long-reads-into-clinic-93CH-5061961",
-    "AI|https://www.investing.com/news/company-news/exponent-inc-stock-hits-52week-high-at-926-usd-93CH-5061962",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-ncino-stock-surging-today-93CH-5061939",
-    "AI|https://www.investing.com/news/stock-market-news/us-stocks-outlook-fed-rate-path-and-sp-500-targets-for-early-2027-93CH-5061942",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-iren-stock-rallying-in-morning-trading-today-93CH-5061943",
-    "AI|https://www.investing.com/news/stock-market-news/neptune-insurance-stock-falls-after-upsized-share-offering-priced-5061944",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-jersey-mikes-subs-stock-rallying-today-93CH-5061949",
-    "AI|https://www.investing.com/news/stock-market-news/kraft-heinz-ceo-says-ultraprocessed-foods-definition-should-be-based-on-science-5061963",
-    "AI|https://www.investing.com/news/company-news/amgen-stock-hits-alltime-high-at-48419-usd-93CH-5061919",
-    "AI|https://www.investing.com/news/company-news/sweetgreen-stock-hits-52week-high-at-139-usd-93CH-5061929",
-    "AI|https://www.investing.com/news/company-news/waters-corporation-stock-hits-alltime-high-at-4835-usd-93CH-5061932",
-    "AI|https://www.investing.com/news/company-news/cg-oncology-stock-reaches-alltime-high-at-9413-usd-93CH-5061940",
-    "AI|https://www.investing.com/news/company-news/elf-beauty-stock-hits-52week-high-at-12335-93CH-5061947",
-    "AI|https://www.investing.com/news/company-news/sinclair-inc-stock-hits-52week-high-at-1726-usd-93CH-5061951",
-    "AI|WP-MKTW-0005377531",
-    "Crypto|https://www.investing.com/news/cryptocurrency-news/btcc-gives-back-to-community-by-putting-messisigned-memorabilia-up-for-grabs-in-refer-like-a-legend-5061924",
-    "Cybersecurity|https://www.investing.com/news/transcripts/revvity-at-evercore-healthconx-ai-and-pharma-recovery-lift-outlook-93CH-5061953",
     "Cybersecurity|https://www.investing.com/news/company-news/royalty-pharma-stock-hits-alltime-high-at-7184-usd-93CH-5061954",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-coreweave-stock-gaining-today-93CH-5061955",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/goldman-lifts-phillips-66-to-buy-cuts-marathon-petroleum-to-neutral-5061956",
@@ -5000,78 +4963,115 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-lattice-semiconductor-stock-surging-today-93CH-5064967",
     "Watchlist|https://www.investing.com/news/stock-market-news/interlink-electronics-stock-surges-38-on-20m-emp-acquisition-5064968",
     "Watchlist|https://www.investing.com/news/company-news/air-products-and-chemicals-stock-hits-52week-high-at-32411-93CH-5064969",
-    "Watchlist|https://www.investing.com/news/stock-market-news/nvidia-shares-slip-ahead-of-huang-appearance-before-senate-committee-5064148"
+    "Watchlist|https://www.investing.com/news/stock-market-news/nvidia-shares-slip-ahead-of-huang-appearance-before-senate-committee-5064148",
+    "Iran|https://www.iranintl.com/en/202612020055",
+    "SG Banks|/companies-markets/us-companies-added-76000-jobs-november-adp-data",
+    "Watchlist|/companies-markets/us-companies-added-76000-jobs-november-adp-data",
+    "AI|cb5bc1c0-9dd8-498d-8b59-ada6841219f1",
+    "AI|25942443-0d91-3fda-817c-1565cec063cb",
+    "Crypto|67dbb479-2da5-429b-8bc5-2142fbc3713c",
+    "Watchlist|cb5bc1c0-9dd8-498d-8b59-ada6841219f1",
+    "War|WP-MKTW-0005380371",
+    "AI|dcc5cb6e-e9a7-3dd6-b1f8-797e15bd90bd",
+    "AI|WP-MKTW-0005380371",
+    "Cybersecurity|WP-MKTW-0005380371",
+    "Watchlist|dcc5cb6e-e9a7-3dd6-b1f8-797e15bd90bd",
+    "AI|49302e29-b20b-3c54-88dc-300c93bd22ea",
+    "Watchlist|49302e29-b20b-3c54-88dc-300c93bd22ea",
+    "Crypto|2935abd3-5767-4263-90ae-16ab0e5b530b",
+    "Cybersecurity|2935abd3-5767-4263-90ae-16ab0e5b530b",
+    "Watchlist|5e833d2c-3e66-3b09-893c-cc0e534e36b2",
+    "SG Banks|https://www.channelnewsasia.com/business/governments-central-banks-push-encryption-upgrade-plans-ai-risks-mount-6602886",
+    "War|072a5705-6d96-3f49-b90b-e5375eba4672",
+    "AI|98f454c1-b00c-3c82-9df6-54e7946141c0",
+    "AI|3e2af415-a84e-36b9-8be5-b6e63209091f",
+    "Watchlist|98f454c1-b00c-3c82-9df6-54e7946141c0",
+    "Watchlist|87fe1ee2-bc94-30a1-ab86-373e98cb0cda",
+    "Watchlist|3e2af415-a84e-36b9-8be5-b6e63209091f",
+    "War|bba8779d-e66b-3f05-aa6b-ced562098124",
+    "War|3b4c6965-7c0f-363a-9cb2-07d0af100c43",
+    "War|adb1d793-2e81-3cd6-a641-86a67442d7af",
+    "AI|1bc2da10-fbee-3cc1-b71a-89f202893dac",
+    "Watchlist|1bc2da10-fbee-3cc1-b71a-89f202893dac",
+    "Watchlist|9f14ba7a-08f2-32c8-84b8-8ab1c60af17e",
+    "Crypto|b42a4953-e969-3dcb-b305-c9d282faed47",
+    "Crypto|d3d6db74-cffb-3252-bbe4-a8a8422b12e2",
+    "Cybersecurity|3c80f1de-2f06-3f6b-9dfe-339fc2d2e5a0",
+    "Cybersecurity|d3d6db74-cffb-3252-bbe4-a8a8422b12e2",
+    "Watchlist|3c80f1de-2f06-3f6b-9dfe-339fc2d2e5a0",
+    "AI|165b5a4b-9d34-4c3f-9683-54d40973cee4",
+    "Watchlist|165b5a4b-9d34-4c3f-9683-54d40973cee4"
   ],
   "topic_error": "",
   "last_digest": "2026-12-03",
   "earnings": {
     "AMD": {
       "ts": 1801602000,
-      "fetched": 1796225588.9814086
+      "fetched": 1796311992.6882246
     },
     "NVDA": {
       "ts": 1803502800,
-      "fetched": 1796225588.9814086
+      "fetched": 1796311992.6882246
     },
     "CRWD": {
       "ts": 1803994200,
-      "fetched": 1796225588.9814086
+      "fetched": 1796311992.6882246
     },
     "MSFT": {
       "ts": 1801083600,
-      "fetched": 1796225588.9814086
+      "fetched": 1796311992.6882246
     },
     "INTU": {
       "ts": 1803589200,
-      "fetched": 1796225588.9814086
+      "fetched": 1796311992.6882246
     },
     "BRK-B": {
       "ts": 1803895200,
-      "fetched": 1796225588.9814086
+      "fetched": 1796311992.6882246
     },
     "AMZN": {
       "ts": 1801774800,
-      "fetched": 1796225588.9814086
+      "fetched": 1796311992.6882246
     },
     "GOOG": {
       "ts": 1801688400,
-      "fetched": 1796225588.9814086
+      "fetched": 1796311992.6882246
     },
     "ZTS": {
       "ts": 1802352600,
-      "fetched": 1796225588.9814086
+      "fetched": 1796311992.6882246
     },
     "LIN": {
       "ts": 1801747800,
-      "fetched": 1796225588.9814086
+      "fetched": 1796311992.6882246
     },
     "VLO": {
       "ts": 1801143000,
-      "fetched": 1796225588.9814086
+      "fetched": 1796311992.6882246
     },
     "D05.SI": {
       "ts": 1802685600,
-      "fetched": 1796225588.9814086
+      "fetched": 1796311992.6882246
     },
     "O39.SI": {
       "ts": 1803636000,
-      "fetched": 1796225588.9814086
+      "fetched": 1796311992.6882246
     },
     "U11.SI": {
       "ts": 1803463200,
-      "fetched": 1796225588.9814086
+      "fetched": 1796311992.6882246
     },
     "A17U.SI": {
       "ts": 1801562400,
-      "fetched": 1796225588.9814086
+      "fetched": 1796311992.6882246
     },
     "HMN.SI": {
       "ts": 1801130400,
-      "fetched": 1796225588.9814086
+      "fetched": 1796311992.6882246
     },
     "JYEU.SI": {
       "ts": null,
-      "fetched": 1796225588.9814086
+      "fetched": 1796311992.6882246
     }
   },
   "earnings_notified": [
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796311737.2367482,
+  "last_check": 1796312667.6433122,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-03"
