@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|/opinion-features/starhub-m1-merger-investors-should-not-hope-unchecked-windfall-increased-profitability",
-    "SG Banks|https://www.channelnewsasia.com/business/analysisai-debt-selloff-exposes-growing-divide-in-financing-its-growth-6598471",
-    "SG Banks|https://www.channelnewsasia.com/business/analysisfor-king-dollar-big-tech-friend-and-foe-6598466",
-    "Watchlist|22b3689b-f749-3213-a40a-d7da78949116",
-    "AI|fb172ff6-2728-3e66-9636-26959b14c5d7",
-    "Watchlist|fb172ff6-2728-3e66-9636-26959b14c5d7",
-    "War|50e7c0ac-a119-3af2-aac0-821984437757",
     "AI|50e7c0ac-a119-3af2-aac0-821984437757",
     "AI|4646fc44-a70b-3afd-a164-8122edf8252b",
     "SG Banks|https://www.channelnewsasia.com/business/india-weighs-system-authenticate-court-orders-after-forgeries-led-website-blocks-6598521",
@@ -5000,7 +4993,14 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/european-shares-pause-after-fiveday-streak-on-tech-fatigue-5063440",
     "Watchlist|https://www.investing.com/news/company-news/aj-bell-fy-2026-slides-profit-up-18-record-152k-customers-added-93CH-5063563",
     "Watchlist|https://www.investing.com/news/stock-market-news/deutsche-bank-initiates-buy-on-admiral-hold-on-sabre-amid-uk-motor-market-outlook-5063566",
-    "Iran|https://www.iranintl.com/en/202612029068"
+    "Iran|https://www.iranintl.com/en/202612029068",
+    "Crypto|08e79098-4863-3d97-84aa-69068891e429",
+    "SG Banks|/international/do-not-ignore-us-tech-firms-urge-adoption-advanced-encryption-soon-possible",
+    "Watchlist|/international/do-not-ignore-us-tech-firms-urge-adoption-advanced-encryption-soon-possible",
+    "SG Banks|/companies-markets/banking-finance/japans-yen-defence-faces-scrutiny-intervention-bar-rises",
+    "Watchlist|/companies-markets/banking-finance/japans-yen-defence-faces-scrutiny-intervention-bar-rises",
+    "AI|4810edba-54d0-3bb0-9b5e-050f6e2cc10d",
+    "Watchlist|4810edba-54d0-3bb0-9b5e-050f6e2cc10d"
   ],
   "topic_error": "",
   "last_digest": "2026-12-03",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796285941.7831047,
+  "last_check": 1796286865.810716,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-02"
