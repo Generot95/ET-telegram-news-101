@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|200125d0-cd4d-3027-98b6-b9d2a80b8721",
-    "Watchlist|200125d0-cd4d-3027-98b6-b9d2a80b8721",
-    "War|WP-MKTW-0005376892",
     "AI|WP-MKTW-0005376892",
     "Cybersecurity|WP-MKTW-0005376892",
     "Watchlist|ab529f3c-8720-4547-a4ac-d27ee326ae27",
@@ -5000,7 +4997,10 @@
     "Watchlist|https://www.investing.com/news/company-news/oge-energy-declares-q1-2027-dividend-of-042875-per-share-93CH-5063104",
     "Watchlist|https://www.investing.com/news/economic-indicators/japan-services-pmi-hits-sixmonth-low-in-november-5063105",
     "Watchlist|https://www.investing.com/news/insider-trading-news/sitime-executive-lionel-bonnot-sells-450000-in-company-stock-93CH-5063114",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/dcvc-sells-505-million-in-agility-robotics-stock-93CH-5063115"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/dcvc-sells-505-million-in-agility-robotics-stock-93CH-5063115",
+    "Watchlist|f4c514db-192a-3370-a63b-4e64b1866d99",
+    "Watchlist|27e4c6b7-6b6d-43a2-b357-1d96d59f0bfe",
+    "AI|27e4c6b7-6b6d-43a2-b357-1d96d59f0bfe"
   ],
   "topic_error": "",
   "last_digest": "2026-12-03",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796266656.392003,
+  "last_check": 1796267560.6126142,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-02"
