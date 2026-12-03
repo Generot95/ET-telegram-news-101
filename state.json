@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|53572dc2-776b-3f2b-b4b3-cc8d716b664b",
-    "Watchlist|53572dc2-776b-3f2b-b4b3-cc8d716b664b",
-    "War|f20532d7-7a5f-4319-833f-e7f12a2844b4",
-    "SG Banks|/companies-markets/capital-markets-currencies/wall-street-ends-led-rebounding-alphabet-other-ai-stocks",
-    "Watchlist|7b2ada29-5b46-3d20-aa64-108a194e63d6",
-    "Watchlist|43602a01-1c8b-3a26-9f22-8024ee5fe715",
-    "Iran|https://www.iranintl.com/en/202611304042",
     "Crypto|4c59edc6-4648-312e-af34-2030d64935a1",
     "Watchlist|/companies-markets/capital-markets-currencies/wall-street-ends-led-rebounding-alphabet-other-ai-stocks",
     "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-healthequity-tops-q3-2026-estimates-shares-slip-after-hours-93CH-5059923",
@@ -5000,7 +4993,14 @@
     "SG Banks|/companies-markets/hsbc-eyes-asean-stocks-new-eqdp-fund-it-scales-its-singapore-asset-management-business",
     "SG Banks|/companies-markets/binance-gets-preliminary-approval-establish-asia-hub-bhutan",
     "Watchlist|c54d365f-5955-31f3-ab78-b391edcf9928",
-    "Watchlist|005b9848-61de-3848-a5a2-bac92b7e2792"
+    "Watchlist|005b9848-61de-3848-a5a2-bac92b7e2792",
+    "SG Banks|/companies-markets/capital-markets-currencies/stocks-asia-post-modest-gains-oil-advances-markets-wrap",
+    "Watchlist|/companies-markets/capital-markets-currencies/stocks-asia-post-modest-gains-oil-advances-markets-wrap",
+    "War|44eafe6c-44d6-34a3-beee-d1bb659bf70d",
+    "War|6bfa89bc-67a9-3260-8687-7e4b0163fba9",
+    "SG Banks|/companies-markets/capital-markets-currencies/wall-street-ends-led-rebounding-alphabet-other-ai-stocks",
+    "SG Banks|https://www.channelnewsasia.com/business/japan-us-finance-chiefs-hold-online-meeting-thursday-yen-slumps-6600761",
+    "Watchlist|43602a01-1c8b-3a26-9f22-8024ee5fe715"
   ],
   "topic_error": "",
   "last_digest": "2026-12-03",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796262058.712525,
+  "last_check": 1796262966.7115016,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-02"
