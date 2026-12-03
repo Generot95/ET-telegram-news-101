@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Crypto|https://www.investing.com/news/cryptocurrency-news/bitcoin-price-hovers-near-59k-as-investor-losses-fuel-bottom-debate-5054491",
-    "SG Banks|/companies-markets/banking-finance/bank-england-sees-growing-financial-risks-ai-borrowing-surges",
-    "SG Banks|/companies-markets/asias-affluent-turn-dubai-launch-pad-middle-east-africa-expansion",
-    "SG Banks|https://www.straitstimes.com/business/asian-stocks-bounce-while-dollar-climbs-on-hawkish-fed-bets",
-    "AI|https://www.investing.com/news/insider-trading-news/clearlake-capital-sells-41416-million-in-blackbaud-stock-93CH-5060255",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/clearlake-capital-sells-41416-million-in-blackbaud-stock-93CH-5060255",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/clearlake-capital-sells-41416-million-in-blackbaud-stock-93CH-5060255",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/clearlake-capital-sells-41416-million-in-blackbaud-stock-93CH-5060255",
-    "SG Banks|/companies-markets/telcos-media-tech/iran-used-spacexs-starlink-attacks-us-forces-washington-post-reports",
     "Watchlist|/companies-markets/telcos-media-tech/iran-used-spacexs-starlink-attacks-us-forces-washington-post-reports",
     "Watchlist|/companies-markets/asias-affluent-turn-dubai-launch-pad-middle-east-africa-expansion",
     "SG Banks|/companies-markets/nine-months-middle-east-conflict-dubais-wealthy-stay-put-eye-asian-hubs-plan-b",
@@ -5000,7 +4991,16 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/uk-carmakers-mostly-on-track-for-ev-mandate-tesla-leads-surplus-93CH-5063439",
     "Iran|https://www.iranintl.com/en/202611301024",
     "SG Banks|/companies-markets/capital-markets-currencies/asian-stocks-rise-ai-trade-bonds-hold-losses",
-    "Watchlist|/companies-markets/capital-markets-currencies/asian-stocks-rise-ai-trade-bonds-hold-losses"
+    "Watchlist|/companies-markets/capital-markets-currencies/asian-stocks-rise-ai-trade-bonds-hold-losses",
+    "AI|022142dd-b44c-32b5-8034-09740cb02d4f",
+    "Watchlist|022142dd-b44c-32b5-8034-09740cb02d4f",
+    "SG Banks|/companies-markets/banking-finance/bank-england-sees-growing-financial-risks-ai-borrowing-surges",
+    "SG Banks|/companies-markets/asias-affluent-turn-dubai-launch-pad-middle-east-africa-expansion",
+    "SG Banks|https://www.straitstimes.com/business/asian-stocks-bounce-while-dollar-climbs-on-hawkish-fed-bets",
+    "SG Banks|https://www.channelnewsasia.com/business/stmicro-buy-portugals-picadvanced-bolster-silicon-photonics-ai-6601746",
+    "AI|4c301c9d-999d-3846-abc6-934e9119903a",
+    "Cybersecurity|4c301c9d-999d-3846-abc6-934e9119903a",
+    "Watchlist|4c301c9d-999d-3846-abc6-934e9119903a"
   ],
   "topic_error": "",
   "last_digest": "2026-12-03",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796282261.8580935,
+  "last_check": 1796283184.3332732,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-02"
