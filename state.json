@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/veho-yatsen-say-ai-tech-can-help-strengthen-consumers-trust-5059775",
-    "AI|https://www.investing.com/news/stock-market-news/amazon-taps-ai-startup-lila-sciences-to-find-new-materials-in-100-million-deal-5059757",
-    "AI|https://www.investing.com/news/stock-market-news/us-department-of-energy-approves-additional-lng-exports-from-cheniere-texas-plant-5059223",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-helus-pharma-stock-sliding-today-93CH-5059781",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-mongodb-stock-sliding-today-93CH-5059793",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-netapp-stock-sliding-today-93CH-5059797",
-    "AI|https://www.investing.com/news/stock-market-news/kansas-reaches-67m-pcb-settlement-with-bayers-monsanto-93CH-5059799",
-    "AI|https://www.investing.com/news/company-news/mastercard-raises-dividend-15-approves-16b-buyback-program-93CH-5059776",
-    "AI|https://www.investing.com/news/company-news/enhanced-group-names-new-president-and-interim-cfo-ahead-of-deag-deal-93CH-5059777",
-    "AI|https://www.investing.com/news/company-news/pennsylvania-american-water-acquires-rock-spring-via-eminent-domain-93CH-5059800",
     "AI|https://www.investing.com/news/company-news/rgc-resources-raises-quarterly-dividend-46-marks-23rd-annual-hike-93CH-5059801",
     "Cybersecurity|https://www.investing.com/news/transcripts/altimmune-at-9th-annual-evercore-isi-healthconx-conference-cash-trials-and-a-stock-gap-93CH-5059806",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/investors-see-geopolitics-moving-markets-in-2027-5059814",
@@ -5000,7 +4990,17 @@
     "Watchlist|/companies-markets/capital-markets-currencies/wall-street-ends-higher-bruised-ai-trade-steadies",
     "AI|882bb6e6-45d3-3b63-8026-c6ae31902e28",
     "Watchlist|151b1cab-a915-3acc-96de-3c81abd64ea2",
-    "Watchlist|32adff88-53b1-3437-82ed-f9560a3c8907"
+    "Watchlist|32adff88-53b1-3437-82ed-f9560a3c8907",
+    "SG Banks|https://www.channelnewsasia.com/business/ai-cyberattacks-stir-business-leaders-who-should-shoulder-costs-6600731",
+    "SG Banks|https://www.channelnewsasia.com/business/japans-services-expansion-slows-six-month-low-in-november-pmi-shows-6600746",
+    "War|fef3c7eb-8653-4f2d-b665-f2875de34f2a",
+    "AI|41e769ca-f165-3572-b759-be73f732acb5",
+    "SG Banks|/companies-markets/stocks-watch-thomson-medical-geo-energy-resources-mpact",
+    "SG Banks|https://www.channelnewsasia.com/business/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-6600756",
+    "SG Banks|https://www.channelnewsasia.com/business/japans-katayama-us-treasurys-bessent-hold-online-meeting-thursday-source-says-6600761",
+    "Watchlist|41e769ca-f165-3572-b759-be73f732acb5",
+    "Watchlist|/companies-markets/stocks-watch-thomson-medical-geo-energy-resources-mpact",
+    "Watchlist|7aa46713-88f3-3a56-a81a-8a1029fa513d"
   ],
   "topic_error": "",
   "last_digest": "2026-12-03",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796258355.013365,
+  "last_check": 1796259283.1457121,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-02"
