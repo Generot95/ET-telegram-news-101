@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|a666b841-25d4-3947-ab23-855ae4f13eac",
-    "AI|91b799fe-7b3e-354b-9e2d-41539dcac03d",
-    "Watchlist|91b799fe-7b3e-354b-9e2d-41539dcac03d",
-    "AI|b24261d3-0d9a-3f68-8666-0e67cdd24687",
-    "Crypto|91d2a887-d703-324d-892f-553e2f8afcf5",
-    "Watchlist|b24261d3-0d9a-3f68-8666-0e67cdd24687",
-    "SG Banks|/companies-markets/sia-shares-dip-3-3-after-larger-expected-air-india-cash-call",
     "Watchlist|/companies-markets/sia-shares-dip-3-3-after-larger-expected-air-india-cash-call",
     "SG Banks|https://www.channelnewsasia.com/business/buffett-big-bet-japan-trading-companies-nikkei-rally-6597881",
     "War|https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200",
@@ -5000,7 +4993,14 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/generac-executive-kyle-andrew-raabe-sells-137320-in-stock-93CH-5063366",
     "Watchlist|https://www.investing.com/news/insider-trading-news/workday-major-owner-david-duffield-sells-1815m-in-stock-93CH-5063367",
     "Watchlist|https://www.investing.com/news/stock-market-news/novo-nordisk-wins-fda-approval-for-higher-25-mg-ozempic-pill-dose-93CH-5063368",
-    "Watchlist|https://www.investing.com/news/stock-market-news/nvidia-agreed-to-keep-key-tech-outside-us-to-secure-chinas-approval-of-mellanox-deal-lawmaker-says-5063373"
+    "Watchlist|https://www.investing.com/news/stock-market-news/nvidia-agreed-to-keep-key-tech-outside-us-to-secure-chinas-approval-of-mellanox-deal-lawmaker-says-5063373",
+    "Iran|https://www.iranintl.com/en/202611292989",
+    "SG Banks|/companies-markets/banking-finance/stancharts-crypto-unit-zodia-custody-hit-security-breach-some-client-data-exposed",
+    "SG Banks|/companies-markets/banking-finance/us-dollar-rally-takes-pause-thanksgiving",
+    "Watchlist|c53e29c2-58a4-36d3-bba0-a225e662c5ad",
+    "Watchlist|5b72e1fb-5a74-3f33-a59f-020ea5e6431b",
+    "War|997a75ce-1437-37b4-a37f-916ad23fe954",
+    "SG Banks|https://www.channelnewsasia.com/business/do-not-ignore-us-tech-companies-urge-adoption-advanced-encryption-soon-possible-6601501"
   ],
   "topic_error": "",
   "last_digest": "2026-12-03",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796278581.5477474,
+  "last_check": 1796279495.2864006,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-02"
