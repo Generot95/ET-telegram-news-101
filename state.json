@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/bmw-to-pay-237-million-over-us-customs-duties-on-x7-roof-rails-5059893",
-    "Watchlist|https://www.investing.com/news/stock-market-news/then-and-now-warren-buffetts-america-in-1956-5060016",
     "AI|861b6b42-b96b-3015-b3ad-e2824330aea4",
     "Crypto|6ff9a648-290c-333a-bc83-47e3074eb964",
     "Watchlist|861b6b42-b96b-3015-b3ad-e2824330aea4",
@@ -5000,7 +4998,9 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/tepco-shares-rise-on-report-of-nonnuclear-unit-spinoff-plan-93CH-5063174",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-food--life-companies-stock-tumbling-today-93CH-5063175",
     "Watchlist|https://www.investing.com/news/company-news/crescent-biopharma-prices-250m-public-share-offering-93CH-5063176",
-    "Crypto|7f5e90c8-feb0-3b1e-9d45-9c28275cf20a"
+    "Crypto|7f5e90c8-feb0-3b1e-9d45-9c28275cf20a",
+    "SG Banks|https://www.straitstimes.com/business/ringgit-opens-lower-against-greenback-on-resilient-us-labour-market",
+    "SG Banks|https://www.channelnewsasia.com/business/anthropic-others-support-us-post-quantum-encryption-guidance-6601261"
   ],
   "topic_error": "",
   "last_digest": "2026-12-03",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796270312.0764372,
+  "last_check": 1796271236.8577976,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-02"
