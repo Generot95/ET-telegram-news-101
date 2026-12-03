@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Crypto|4c59edc6-4648-312e-af34-2030d64935a1",
-    "Watchlist|/companies-markets/capital-markets-currencies/wall-street-ends-led-rebounding-alphabet-other-ai-stocks",
-    "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-healthequity-tops-q3-2026-estimates-shares-slip-after-hours-93CH-5059923",
-    "AI|https://www.investing.com/news/transcripts/qualcomm-at-ubs-global-technology-and-ai-conference-a-broader-platform-push-93CH-5059924",
-    "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-gitlab-surges-on-q3-2026-beat-and-raised-outlook-93CH-5059925",
-    "AI|https://www.investing.com/news/transcripts/nxp-at-ubs-tech-conference-growth-margins-and-physical-ai-93CH-5059926",
-    "AI|https://www.investing.com/news/sec-filings/nasdaq-grants-generation-income-properties-extension-to-meet-minimum-bid-price-93CH-5059929",
-    "AI|https://www.investing.com/news/transcripts/outfront-media-at-bofa-securities-leveraged-finance-conference-2027-outlook-93CH-5059930",
-    "AI|https://www.investing.com/news/sec-filings/venhub-global-amends-ceo-contract-with-new-preferred-stock-for-cash-waiver-93CH-5059934",
-    "AI|https://www.investing.com/news/transcripts/uniti-group-at-bofa-leveraged-finance-conference-fiber-growth-offsets-pressure-93CH-5059939",
     "AI|https://www.investing.com/news/insider-trading-news/qualys-chief-legal-officer-sells-256250-in-stock-93CH-5059940",
     "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-ncino-tops-revenue-forecast-in-q3-2026-as-shares-fall-93CH-5059941",
     "AI|https://www.investing.com/news/stock-market-news/midland-states-bancorp-stock-rises-on-45m-buyback-approval-5059894",
@@ -5000,7 +4990,17 @@
     "War|6bfa89bc-67a9-3260-8687-7e4b0163fba9",
     "SG Banks|/companies-markets/capital-markets-currencies/wall-street-ends-led-rebounding-alphabet-other-ai-stocks",
     "SG Banks|https://www.channelnewsasia.com/business/japan-us-finance-chiefs-hold-online-meeting-thursday-yen-slumps-6600761",
-    "Watchlist|43602a01-1c8b-3a26-9f22-8024ee5fe715"
+    "Watchlist|43602a01-1c8b-3a26-9f22-8024ee5fe715",
+    "Iran|https://www.iranintl.com/en/202611304042",
+    "AI|https://www.investing.com/news/insider-trading-news/marvell-coo-sells-15-million-in-company-shares-93CH-5063052",
+    "AI|https://www.investing.com/news/economy-news/asian-market-rebound-battles-into-sixth-day-as-nvidia-and-fed-loom-large-5063053",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/marvell-coo-sells-15-million-in-company-shares-93CH-5063052",
+    "Cybersecurity|https://www.investing.com/news/economy-news/asian-market-rebound-battles-into-sixth-day-as-nvidia-and-fed-loom-large-5063053",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/marvell-coo-sells-15-million-in-company-shares-93CH-5063052",
+    "SG Banks|https://www.investing.com/news/economy-news/asian-market-rebound-battles-into-sixth-day-as-nvidia-and-fed-loom-large-5063053",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/marvell-coo-sells-15-million-in-company-shares-93CH-5063052",
+    "Watchlist|https://www.investing.com/news/economy-news/asian-market-rebound-battles-into-sixth-day-as-nvidia-and-fed-loom-large-5063053",
+    "Watchlist|/companies-markets/capital-markets-currencies/wall-street-ends-led-rebounding-alphabet-other-ai-stocks"
   ],
   "topic_error": "",
   "last_digest": "2026-12-03",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796262966.7115016,
+  "last_check": 1796263872.7842495,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-02"
