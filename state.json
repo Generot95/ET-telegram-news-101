@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/tepco-shares-rise-on-report-of-nonnuclear-unit-spinoff-plan-93CH-5063174",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-food--life-companies-stock-tumbling-today-93CH-5063175",
-    "SG Banks|https://www.investing.com/news/company-news/crescent-biopharma-prices-250m-public-share-offering-93CH-5063176",
-    "Watchlist|https://www.investing.com/news/stock-market-news/81-41-38-see-which-stocks-our-ai-kept-and-added-as-health-care-leads-5063156",
-    "Watchlist|https://www.investing.com/news/transcripts/westlake-at-goldman-sachs-conference-selfhelp-drives-earnings-upside-93CH-5063160",
     "Watchlist|https://www.investing.com/news/insider-trading-news/genelux-director-john-thomas-sells-21350-in-company-stock-93CH-5063169",
     "Watchlist|https://www.investing.com/news/insider-trading-news/saba-capital-sells-3849-of-blackrock-esg-capital-term-trust-93CH-5063167",
     "Watchlist|https://www.investing.com/news/insider-trading-news/ringcentral-accounting-chief-sells-254198-in-company-stock-93CH-5063170",
@@ -5000,7 +4995,12 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-metaplanet-stock-sliding-today-93CH-5066113",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-softbank-stock-sliding-today-93CH-5066114",
     "Watchlist|https://www.investing.com/news/economy-news/india-central-bank-surprises-with-outsized-50basispoint-hike-as-inflation-risks-grow-5066118",
-    "Watchlist|https://www.investing.com/news/economy-news/rbi-raises-repo-rate-by-50-bps-to-6-keeps-calibrated-tightening-stance-5066119"
+    "Watchlist|https://www.investing.com/news/economy-news/rbi-raises-repo-rate-by-50-bps-to-6-keeps-calibrated-tightening-stance-5066119",
+    "AI|6897c14f-f52a-36e6-9cd2-7c58b3b31ba1",
+    "Watchlist|6897c14f-f52a-36e6-9cd2-7c58b3b31ba1",
+    "AI|8a62e7bf-3593-3aab-8e98-a2da144bb6f4",
+    "Watchlist|8a62e7bf-3593-3aab-8e98-a2da144bb6f4",
+    "SG Banks|https://www.channelnewsasia.com/business/australian-cyber-breaches-mount-in-2026-6603826"
   ],
   "topic_error": "",
   "last_digest": "2026-12-04",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796359773.5410376,
+  "last_check": 1796360675.7453413,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-03"
