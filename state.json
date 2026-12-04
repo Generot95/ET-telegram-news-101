@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/insider-trading-news/baker-bros-advisors-buys-293440-in-vtv-therapeutics-shares-93CH-5063504",
-    "AI|https://www.investing.com/news/stock-market-news/avanza-adds-14400-customers-in-november-assets-reach-record-93CH-5063474",
-    "AI|https://www.investing.com/news/stock-market-news/warren-buffetts-road-to-investing-glory-5060014",
-    "Cybersecurity|https://www.investing.com/news/transcripts/earnings-call-transcript-aj-bell-lifts-fy-2026-profit-flags-softer-margin-outlook-93CH-5063480",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/byd-to-boost-hungary-investment-and-expand-local-suppliers-93CH-5063481",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/ubs-upgrades-valeo-to-buy-raises-price-target-on-inflation-and-ai-opportunities-5063484",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/stmicroelectronics-to-acquire-portugals-picadvanced-93CH-5063485",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/xeris-biopharma-coo-sells-274791-in-company-stock-93CH-5063487",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/xeris-biopharma-officer-beth-hecht-sells-458027-in-common-stock-93CH-5063486",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/xeris-biopharma-cfo-sells-91623-in-company-stock-93CH-5063488",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/ies-holdings-director-john-louis-fouts-buys-485475-in-stock-93CH-5063489",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/nwpx-infrastructure-director-richard-roman-sells-360674-in-stock-93CH-5063503",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/baker-bros-advisors-buys-293440-in-vtv-therapeutics-shares-93CH-5063504",
     "SG Banks|https://www.investing.com/news/transcripts/earnings-call-transcript-aj-bell-lifts-fy-2026-profit-flags-softer-margin-outlook-93CH-5063480",
@@ -5000,7 +4989,18 @@
     "SG Banks|/international/asean/airasia-can-emerge-slump-its-own-says-co-founder-tony-fernandes",
     "Watchlist|/companies-markets/transport-logistics/shanghai-tunnel-engineering-wins-s433-1-million-contract-thomson-east-coast-line-extension",
     "Watchlist|/international/nvidia-ignored-warning-signs-chinese-chip-smuggling-fears-rose",
-    "Watchlist|/international/asean/airasia-can-emerge-slump-its-own-says-co-founder-tony-fernandes"
+    "Watchlist|/international/asean/airasia-can-emerge-slump-its-own-says-co-founder-tony-fernandes",
+    "Crypto|7fd6e782-7da6-3423-a71b-208e27213f4a",
+    "AI|45615a1d-315c-32be-b937-b75052f29d4c",
+    "Watchlist|45615a1d-315c-32be-b937-b75052f29d4c",
+    "AI|93d9143e-5d6c-34bf-8cbd-4a277243bd54",
+    "Crypto|a80588cb-422a-3f16-a1c2-021fd0df062a",
+    "Watchlist|93d9143e-5d6c-34bf-8cbd-4a277243bd54",
+    "War|68d86408-79ef-33dd-a41e-a661a0b4debc",
+    "AI|0934995c-ec6d-35f5-90e6-8c1e6dec0a20",
+    "AI|7f5c2839-01c9-3c6f-a88d-e761c14da739",
+    "Watchlist|0934995c-ec6d-35f5-90e6-8c1e6dec0a20",
+    "Watchlist|7f5c2839-01c9-3c6f-a88d-e761c14da739"
   ],
   "topic_error": "",
   "last_digest": "2026-12-04",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796373548.2379727,
+  "last_check": 1796374476.959288,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-03"
