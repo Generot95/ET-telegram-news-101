@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/insider-trading-news/crowdstrike-ceo-george-kurtz-sells-465m-in-company-stock-93CH-5063033",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/tyra-biosciences-vp-of-finance-sells-618490-in-stock-93CH-5063034",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/monolithic-power-systems-cfo-sells-28000-in-stock-93CH-5063022",
-    "Watchlist|https://www.investing.com/news/company-news/cintas-vows-to-fight-ftc-canada-bid-to-block-unifirst-deal-93CH-5063023",
-    "Watchlist|https://www.investing.com/news/stock-market-news/openai-reverses-plan-to-cut-spacexowned-grok-build-access-to-its-models-5063024",
-    "Watchlist|https://www.investing.com/news/stock-market-news/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-the-information-reports-5062978",
-    "Watchlist|https://www.investing.com/news/economy-news/south-korea-approves-record-budget-increase-for-next-year-5063025",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/crowdstrike-director-sameer-gandhi-sells-327m-in-company-stock-93CH-5063031",
     "Watchlist|https://www.investing.com/news/insider-trading-news/major-cv-sciences-owner-buys-3698-in-company-stock-93CH-5063032",
     "Watchlist|https://www.investing.com/news/insider-trading-news/crowdstrike-ceo-george-kurtz-sells-465m-in-company-stock-93CH-5063033",
     "Watchlist|https://www.investing.com/news/insider-trading-news/tyra-biosciences-vp-of-finance-sells-618490-in-stock-93CH-5063034",
@@ -5000,7 +4992,15 @@
     "SG Banks|/companies-markets/only-third-asia-pacific-ipos-above-debut-price-after-3-months-capital-group",
     "SG Banks|https://www.straitstimes.com/business/fitch-revises-malaysias-outlook-to-positive-affirms-bbb-rating",
     "Watchlist|/companies-markets/energy-commodities/oil-jumps-mideast-attacks-loom-over-warnings-surplus",
-    "Watchlist|/companies-markets/only-third-asia-pacific-ipos-above-debut-price-after-3-months-capital-group"
+    "Watchlist|/companies-markets/only-third-asia-pacific-ipos-above-debut-price-after-3-months-capital-group",
+    "Iran|https://www.iranintl.com/en/202612040201",
+    "AI|14638cba-ef49-336d-876a-fd24d75bdf70",
+    "Watchlist|14638cba-ef49-336d-876a-fd24d75bdf70",
+    "Crypto|68f6ab14-1bb3-3491-913e-85f5ffade1d4",
+    "AI|184c09ab-f9c4-3225-8cb4-e4fe2f4b608b",
+    "Crypto|184c09ab-f9c4-3225-8cb4-e4fe2f4b608b",
+    "Watchlist|184c09ab-f9c4-3225-8cb4-e4fe2f4b608b",
+    "SG Banks|https://www.straitstimes.com/business/starhub-to-sell-remaining-38-9-stake-in-ensign-to-temasek-subsidiary-for-330-million"
   ],
   "topic_error": "",
   "last_digest": "2026-12-04",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796352438.5674818,
+  "last_check": 1796353343.7380998,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-03"
