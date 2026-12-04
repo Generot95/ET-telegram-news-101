@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-decline-further-5064579",
-    "Cybersecurity|https://www.investing.com/news/economy-news/brazil-fiscal-overhaul-would-rein-in-health-education-spending-growth-source-says-5065138",
-    "Cybersecurity|https://www.investing.com/news/company-news/sciencesoft-releases-q3-2026-investment-ai-trend-watch-revealing-key-adoption-trends-across-the-industry-5065139",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/portugals-caixa-geral-enters-bidding-for-bnp-paribass-cetelem-unit--bloomberg-5065142",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/american-eagle-falls-as-concerns-around-womens-denim-business-linger-5064016",
-    "Cybersecurity|https://www.investing.com/news/transcripts/bioage-at-piper-sandler-conference-pipeline-leans-on-bge102-93CH-5065143",
-    "SG Banks|https://www.investing.com/news/transcripts/minimed-at-piper-sandler-growth-accelerates-as-fit-nears-launch-93CH-5065137",
-    "SG Banks|https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-decline-further-5064579",
-    "SG Banks|https://www.investing.com/news/economy-news/brazil-fiscal-overhaul-would-rein-in-health-education-spending-growth-source-says-5065138",
-    "SG Banks|https://www.investing.com/news/company-news/sciencesoft-releases-q3-2026-investment-ai-trend-watch-revealing-key-adoption-trends-across-the-industry-5065139",
     "SG Banks|https://www.investing.com/news/stock-market-news/portugals-caixa-geral-enters-bidding-for-bnp-paribass-cetelem-unit--bloomberg-5065142",
     "SG Banks|https://www.investing.com/news/stock-market-news/american-eagle-falls-as-concerns-around-womens-denim-business-linger-5064016",
     "SG Banks|https://www.investing.com/news/transcripts/bioage-at-piper-sandler-conference-pipeline-leans-on-bge102-93CH-5065143",
@@ -5000,7 +4990,17 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/oracle-avago-among-market-cap-stock-movers-on-friday-93CH-5067874",
     "Crypto|684d68f3-9541-34a9-8c62-4338e7faf905",
     "Crypto|84178e21-301e-38e6-85c5-b93360480e69",
-    "Watchlist|be80940d-d385-3ce6-87ef-66d0b5953442"
+    "Watchlist|be80940d-d385-3ce6-87ef-66d0b5953442",
+    "AI|0412ddc9-931a-3b32-a5a7-11a00a893798",
+    "AI|010817dc-6b7e-34dc-9e71-bf93f44452f6",
+    "Crypto|08bb6c66-fccb-3e29-ac27-7c6071a8dad3",
+    "Watchlist|0412ddc9-931a-3b32-a5a7-11a00a893798",
+    "Watchlist|010817dc-6b7e-34dc-9e71-bf93f44452f6",
+    "AI|a51b5600-3ca4-3ff4-b404-d591f60f8f63",
+    "Watchlist|a51b5600-3ca4-3ff4-b404-d591f60f8f63",
+    "AI|f077f158-a194-3758-95c4-5ba3ad0340b2",
+    "Watchlist|f077f158-a194-3758-95c4-5ba3ad0340b2",
+    "Watchlist|9690cd84-d509-3317-b91f-6a2ed7428c88"
   ],
   "topic_error": "",
   "last_digest": "2026-12-04",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796411239.6985114,
+  "last_check": 1796412135.8013587,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-04"
