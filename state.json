@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/insider-trading-news/generac-ceo-sells-112-million-in-company-stock-93CH-5063318",
-    "SG Banks|https://www.investing.com/news/stock-market-news/walmartowned-flipkart-appoints-rohit-bhagat-as-group-ceo-and-executive-chair-93CH-5063319",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/stryker-group-president-sells-315745-in-company-stock-93CH-5063320",
-    "SG Banks|https://www.investing.com/news/economic-indicators/japan-services-pmi-slips-to-sixmonth-low-in-november-93CH-5063321",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/aurora-innovation-stock-gets-jpmorgan-coverage-initiation-with-7-target-93CH-5063329",
-    "SG Banks|https://www.investing.com/news/company-news/jefferson-capital-prices-6m-share-secondary-offering-at-1925-93CH-5063337",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-north-chemical-industries-stock-surging-today-93CH-5063306",
     "Watchlist|https://www.investing.com/news/economic-indicators/singapore-pmi-rises-to-570-in-november-on-stronger-demand-93CH-5063308",
     "Watchlist|https://www.investing.com/news/economic-indicators/irish-services-pmi-rises-to-3month-high-of-545-in-november-93CH-5063309",
@@ -5000,7 +4994,13 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/neighborhood-restaurants-run-on-toastnow-profit-is-set-to-jump-145-5063923",
     "Watchlist|https://www.investing.com/news/stock-market-news/kids-spend-hours-on-roblox-every-dayyet-the-stock-remains-unprofitable-5063927",
     "Watchlist|https://www.investing.com/news/stock-market-news/holiday-gift-buyers-are-hunting-handmadeyet-etsy-trades-at-11x-pe-5063957",
-    "Iran|https://www.iranintl.com/en/202612010026"
+    "Iran|https://www.iranintl.com/en/202612010026",
+    "SG Banks|/companies-markets/wealth-manager-noah-taps-ai-90-client-servicing-singapore-says-advisers-could-serve-500-clients-each",
+    "Watchlist|/companies-markets/wealth-manager-noah-taps-ai-90-client-servicing-singapore-says-advisers-could-serve-500-clients-each",
+    "Crypto|f1fc4220-eead-3401-a139-11b34cb447a8",
+    "SG Banks|https://www.straitstimes.com/business/cantor-backed-bgc-alerts-police-over-unusual-trades",
+    "AI|3d76db3e-4b12-3f9f-9bbf-575e4625b26f",
+    "Watchlist|3d76db3e-4b12-3f9f-9bbf-575e4625b26f"
   ],
   "topic_error": "",
   "last_digest": "2026-12-04",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796367128.1966915,
+  "last_check": 1796368049.3988583,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-03"
