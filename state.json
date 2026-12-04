@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|f4dcdd6d-21ea-3b6a-b90e-da98ee815aa5",
-    "Watchlist|a0a1bc73-deed-3daf-9e8f-58da8ff4cd14",
-    "Watchlist|1ec371ed-4b92-372b-a346-a0519f6f57d0",
-    "War|152d9067-ef81-3f69-b993-7e880d947fb1",
-    "Watchlist|ed901f04-a63c-34b2-9a18-4d9b44e1b140",
-    "AI|ed901f04-a63c-34b2-9a18-4d9b44e1b140",
-    "AI|https://www.investing.com/news/insider-trading-news/sibone-cfo-anshul-maheshwari-sells-50230-in-stock-93CH-5062880",
-    "AI|https://www.investing.com/news/company-news/boston-scientific-wins-fda-approval-for-coronary-calcium-catheter-93CH-5062881",
-    "AI|https://www.investing.com/news/company-news/snowflake-q3-fy27-slides-product-revenue-surges-45-ai-drives-acceleration-93CH-5062882",
-    "AI|https://www.investing.com/news/transcripts/mcgraw-hill-at-ubs-tech-conference-growth-bets-build-93CH-5062884",
-    "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-netskope-tops-q3-2026-estimates-shares-jump-93CH-5062888",
     "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-salesforce-beats-q3-2026-estimates-shares-tumble-after-hours-93CH-5062889",
     "AI|https://www.investing.com/news/company-news/ooma-q3-fy2027-slides-revenue-surges-27-telus-deal-boosts-airdial-93CH-5062893",
     "AI|https://www.investing.com/news/insider-trading-news/hf-sinclair-executive-eric-kaysen-sells-18666-in-stock-93CH-5062900",
@@ -5000,7 +4989,18 @@
     "Crypto|ab47880c-a691-30ae-a0f5-d114591bccd9",
     "Crypto|e982dcb0-faf4-3de3-83c4-6f1c09c83c0a",
     "Cybersecurity|ab47880c-a691-30ae-a0f5-d114591bccd9",
-    "SG Banks|788968a0-6057-3765-bc1e-af560d330fdf"
+    "SG Banks|788968a0-6057-3765-bc1e-af560d330fdf",
+    "SG Banks|f414d233-875a-32b0-a036-1713b71c7549",
+    "SG Banks|/companies-markets/anthropic-ipo-delivers-1-billion-income-tax-boost-california",
+    "Watchlist|/companies-markets/anthropic-ipo-delivers-1-billion-income-tax-boost-california",
+    "AI|58d2e9c7-39d9-33de-8e2d-6970cd2f5635",
+    "SG Banks|/companies-markets/anthropic-ipo-delivers-us1-billion-income-tax-boost-california",
+    "Watchlist|58d2e9c7-39d9-33de-8e2d-6970cd2f5635",
+    "Watchlist|/companies-markets/anthropic-ipo-delivers-us1-billion-income-tax-boost-california",
+    "Crypto|4e32ec95-b974-31cc-bc41-1a3a336ef0e1",
+    "Cybersecurity|60739e61-b56b-374c-848c-63827df7ebf4",
+    "SG Banks|/companies-markets/starhub-sell-remaining-38-9-stake-ensign-temasek-subsidiary-s330-million",
+    "Watchlist|/companies-markets/starhub-sell-remaining-38-9-stake-ensign-temasek-subsidiary-s330-million"
   ],
   "topic_error": "",
   "last_digest": "2026-12-04",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796343003.2610583,
+  "last_check": 1796343936.5215287,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-03"
