@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/safran-to-buy-nightvision-maker-theon-in-365-billion-deal-at-62-premium-5063402",
-    "SG Banks|https://www.investing.com/news/economy-news/denmark-and-france-sign-nuclear-deterrence-declaration-93CH-5063403",
-    "SG Banks|https://www.investing.com/news/stock-market-news/japans-rapidus-delays-production-start-for-some-cuttingedge-chips-5063404",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/comfort-systems-usa-officer-sells-221592-in-stock-93CH-5063413",
     "SG Banks|https://www.investing.com/news/economic-indicators/russia-services-sector-contracts-in-november-pmi-falls-to-492-93CH-5063414",
     "Watchlist|https://www.investing.com/news/stock-market-news/safran-to-buy-nightvision-maker-theon-in-365-billion-deal-at-62-premium-5063402",
     "Watchlist|https://www.investing.com/news/economy-news/denmark-and-france-sign-nuclear-deterrence-declaration-93CH-5063403",
@@ -5000,7 +4996,11 @@
     "SG Banks|https://www.straitstimes.com/business/airasia-can-emerge-from-slump-on-its-own-co-founder-tony-fernandes-says",
     "SG Banks|https://www.channelnewsasia.com/business/kioxia-files-draft-registration-list-shares-in-us-6604506",
     "Watchlist|/companies-markets/sias-larger-expected-lifeline-air-india-could-weigh-sentiment-dbs",
-    "Watchlist|705f2ab2-dd76-3aa8-b200-f8ca1b00bea6"
+    "Watchlist|705f2ab2-dd76-3aa8-b200-f8ca1b00bea6",
+    "SG Banks|/companies-markets/global-brokerage-bgc-sacks-singapore-based-trader-alerts-mas-police-over-unusual-trades",
+    "Watchlist|/companies-markets/global-brokerage-bgc-sacks-singapore-based-trader-alerts-mas-police-over-unusual-trades",
+    "AI|aa41f083-dfa5-3eb9-a5ff-18e401cca488",
+    "Watchlist|aa41f083-dfa5-3eb9-a5ff-18e401cca488"
   ],
   "topic_error": "",
   "last_digest": "2026-12-04",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796369880.215634,
+  "last_check": 1796370799.7067642,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-03"
