@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|dfefa554-fb32-3462-bd6e-ef92a9a0072c",
-    "War|b859a36c-ac77-3bd3-bebd-f6db1a392d48",
-    "Watchlist|ba7f5271-ed04-3129-9349-f197aac22cb3",
-    "Crypto|380c1ea3-d549-35b6-b07c-f0f06b878beb",
-    "Crypto|f0b24c91-9e0d-3abb-9532-1293819754fb",
-    "AI|https://www.investing.com/news/insider-trading-news/wex-director-lauren-taylor-wolfe-sells-206-million-in-stock-93CH-5066170",
-    "AI|https://www.investing.com/news/insider-trading-news/arcus-biosciences-accounting-chief-sells-shares-worth-2984-93CH-5066171",
-    "AI|https://www.investing.com/news/insider-trading-news/life-time-founder-and-ceo-sells-385-million-in-company-stock-93CH-5066172",
-    "AI|https://www.investing.com/news/insider-trading-news/tutor-perini-chairman-sells-over-30m-in-company-stock-93CH-5066173",
     "AI|https://www.investing.com/news/stock-market-news/brookfield-faces-uk-tax-probe-over-intragroup-loans-ft-93CH-5066174",
     "AI|https://www.investing.com/news/insider-trading-news/guardant-health-chief-legal-officer-sells-568m-in-stock-93CH-5066179",
     "AI|https://www.investing.com/news/stock-market-news/openai-trails-internal-fourthquarter-revenue-targets-wsj-reports-5066184",
@@ -5000,7 +4991,16 @@
     "Crypto|0e3a51d7-1f0f-34f5-910f-e234dad8b461",
     "Crypto|1c67d3df-a9e9-3d23-b6d3-7ef1419a932b",
     "Cybersecurity|0e3a51d7-1f0f-34f5-910f-e234dad8b461",
-    "Watchlist|4d9cc003-a3db-34ee-9ac5-9e9d378b63b8"
+    "Watchlist|4d9cc003-a3db-34ee-9ac5-9e9d378b63b8",
+    "AI|f1512974-9b66-3f2c-a9a4-ae8fa3b09520",
+    "AI|0bad597e-ef81-3e95-9559-2641f49f2e6a",
+    "Watchlist|f1512974-9b66-3f2c-a9a4-ae8fa3b09520",
+    "Watchlist|0bad597e-ef81-3e95-9559-2641f49f2e6a",
+    "AI|d5d3f1fa-3f38-30e3-874e-8335b66eeb7e",
+    "AI|59f39a61-0233-30f3-a9f6-38201acb172a",
+    "Crypto|d5d3f1fa-3f38-30e3-874e-8335b66eeb7e",
+    "Watchlist|d5d3f1fa-3f38-30e3-874e-8335b66eeb7e",
+    "Watchlist|59f39a61-0233-30f3-a9f6-38201acb172a"
   ],
   "topic_error": "",
   "last_digest": "2026-12-05",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796485656.2530754,
+  "last_check": 1796486557.5780385,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
