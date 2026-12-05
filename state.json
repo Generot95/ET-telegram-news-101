@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/insider-trading-news/godaddy-accounting-chief-sells-54469-in-common-stock-93CH-5066489",
-    "AI|https://www.investing.com/news/insider-trading-news/grindr-director-george-raymond-zage-iii-sells-75m-in-stock-93CH-5066491",
-    "AI|https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5066493",
-    "AI|https://www.investing.com/news/analyst-ratings/eaglerock-land-stock-rating-downgraded-by-texas-capital-on-tpl-acquisition-deal-93CH-5066499",
-    "AI|https://www.investing.com/news/analyst-ratings/ge-vernova-stock-rating-cut-to-neutral-by-rothschild-redburn-on-supply-concerns-93CH-5066500",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/pvh-stock-rating-downgraded-by-jefferies-on-balanced-riskreward-after-rally-93CH-5066486",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/godaddy-accounting-chief-sells-54469-in-common-stock-93CH-5066489",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/grindr-director-george-raymond-zage-iii-sells-75m-in-stock-93CH-5066491",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5066493",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-lpp-stock-surging-today-93CH-5066498",
     "Cybersecurity|https://www.investing.com/news/analyst-ratings/eaglerock-land-stock-rating-downgraded-by-texas-capital-on-tpl-acquisition-deal-93CH-5066499",
     "Cybersecurity|https://www.investing.com/news/analyst-ratings/ge-vernova-stock-rating-cut-to-neutral-by-rothschild-redburn-on-supply-concerns-93CH-5066500",
@@ -5000,7 +4991,16 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/bv-financial-director-sells-20800-in-common-stock-93CH-5069325",
     "AI|2d2cedf8-63da-39f1-ad0b-88ca386248b8",
     "Watchlist|2d2cedf8-63da-39f1-ad0b-88ca386248b8",
-    "Watchlist|6ba64557-22b8-3759-a3ce-67a3ad69fbaf"
+    "Watchlist|6ba64557-22b8-3759-a3ce-67a3ad69fbaf",
+    "AI|8ae05ade-f962-393c-aaf6-1c8413e9632a",
+    "AI|6d78d3e2-1995-3655-9cbc-580ff46b31fc",
+    "Watchlist|8ae05ade-f962-393c-aaf6-1c8413e9632a",
+    "Watchlist|6d78d3e2-1995-3655-9cbc-580ff46b31fc",
+    "AI|8aec4e95-5456-3531-a265-6d09389bf8e4",
+    "Watchlist|8aec4e95-5456-3531-a265-6d09389bf8e4",
+    "AI|58ba56e6-aeb8-3587-bc81-89f727b104ab",
+    "Watchlist|58ba56e6-aeb8-3587-bc81-89f727b104ab",
+    "Watchlist|ae384014-d553-36f8-ba0c-d60cfe907e4a"
   ],
   "topic_error": "",
   "last_digest": "2026-12-05",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796514092.0452104,
+  "last_check": 1796515013.8296776,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
