@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-guidewire-beats-q1-2026-estimates-shares-fall-after-hours-93CH-5065797",
     "Watchlist|https://www.investing.com/news/company-news/samsara-q3-fy27-slides-arr-hits-23b-margins-expand-on-aidriven-growth-93CH-5065799",
     "Watchlist|https://www.investing.com/news/company-news/sentinelone-q3-fy2027-slides-record-margins-and-arr-fuel-stock-surge-93CH-5065800",
     "AI|984e6a7b-e184-303b-b165-4675874568cd",
@@ -5000,7 +4999,8 @@
     "AI|https://www.investing.com/news/economy-news/japan-weighs-188-billion-annual-household-support-program--nikkei-5068631",
     "Cybersecurity|https://www.investing.com/news/economy-news/japan-weighs-188-billion-annual-household-support-program--nikkei-5068631",
     "SG Banks|https://www.investing.com/news/economy-news/japan-weighs-188-billion-annual-household-support-program--nikkei-5068631",
-    "Watchlist|https://www.investing.com/news/economy-news/japan-weighs-188-billion-annual-household-support-program--nikkei-5068631"
+    "Watchlist|https://www.investing.com/news/economy-news/japan-weighs-188-billion-annual-household-support-program--nikkei-5068631",
+    "Crypto|5592f0af-f7e6-3e3d-ae41-80b15a6d0f03"
   ],
   "topic_error": "",
   "last_digest": "2026-12-05",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796451660.6739106,
+  "last_check": 1796452579.3573081,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-04"
