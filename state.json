@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-indigo-paints-stock-rallying-today-93CH-5066256",
-    "SG Banks|https://www.investing.com/news/stock-market-news/indigo-paints-board-approves-200-crore-share-buyback-93CH-5066257",
-    "SG Banks|https://www.investing.com/news/stock-market-news/neighborhood-restaurants-run-on-toastnow-profit-is-set-to-jump-145-5063923",
-    "SG Banks|https://www.investing.com/news/stock-market-news/kids-spend-hours-on-roblox-every-dayyet-the-stock-remains-unprofitable-5063927",
-    "SG Banks|https://www.investing.com/news/stock-market-news/holiday-gift-buyers-are-hunting-handmadeyet-etsy-trades-at-11x-pe-5063957",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/fox-director-paul-ryan-sells-350609-in-company-stock-93CH-5066248",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/snowflake-director-benoit-dageville-sells-149m-in-company-stock-93CH-5066249",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/snowflake-evp-sells-295m-in-company-shares-93CH-5066250",
-    "Watchlist|https://www.investing.com/news/economic-indicators/thailand-cpi-inflation-cools-in-nov-but-stays-above-cbank-target-5066252",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-indigo-paints-stock-rallying-today-93CH-5066256",
     "Watchlist|https://www.investing.com/news/stock-market-news/indigo-paints-board-approves-200-crore-share-buyback-93CH-5066257",
     "Watchlist|https://www.investing.com/news/stock-market-news/neighborhood-restaurants-run-on-toastnow-profit-is-set-to-jump-145-5063923",
     "Watchlist|https://www.investing.com/news/stock-market-news/kids-spend-hours-on-roblox-every-dayyet-the-stock-remains-unprofitable-5063927",
@@ -5000,7 +4990,17 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/yelp-chief-people-officer-sells-9680-in-company-stock-93CH-5069072",
     "Watchlist|https://www.investing.com/news/insider-trading-news/cavco-industries-officer-sells-23364-in-company-stock-93CH-5069073",
     "Watchlist|https://www.investing.com/news/stock-market-news/mercedesbenz-seals-7-bln-german-investment-deal-with-unions-5069078",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/an2-therapeutics-officer-sells-1454-in-stock-93CH-5069088"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/an2-therapeutics-officer-sells-1454-in-stock-93CH-5069088",
+    "AI|ddc69171-0310-3eda-8b83-91f007271e41",
+    "Watchlist|ebd27cbb-69af-3361-beb9-a6e393139e5b",
+    "AI|210ee291-89ec-3188-976a-2817af5180c5",
+    "Watchlist|210ee291-89ec-3188-976a-2817af5180c5",
+    "War|WP-MKTW-0005385773",
+    "AI|ed1bc47f-c460-3d8f-80d0-a9f1a5e3ee88",
+    "AI|WP-MKTW-0005385773",
+    "Cybersecurity|WP-MKTW-0005385773",
+    "War|f6c26372-bbd7-3a79-9403-e8851c5ae8fa",
+    "Watchlist|ed1bc47f-c460-3d8f-80d0-a9f1a5e3ee88"
   ],
   "topic_error": "",
   "last_digest": "2026-12-05",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796492968.8947043,
+  "last_check": 1796493890.4163826,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
