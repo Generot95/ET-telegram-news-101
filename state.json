@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/economy-news/ai-adoption-could-boost-euro-zone-productivity-sharply-ecbs-vujcic-says-5066437",
-    "Watchlist|https://www.investing.com/news/stock-market-news/morgan-stanley-starts-nexi-at-underweight-warns-bank-ties-are-curbing-growth-5066438",
-    "Watchlist|https://www.investing.com/news/company-news/spar-group-fy2026-slides-heps-halved-but-h2-signals-turnaround-traction-93CH-5066439",
-    "Watchlist|https://www.investing.com/news/earnings/dieteren-shares-fall-3-after-2026-profit-outlook-cut-on-automotive-weakness-5066469",
     "Watchlist|https://www.investing.com/news/insider-trading-news/godaddy-director-sigal-zarmi-sells-35850-in-company-stock-93CH-5066474",
     "Watchlist|https://www.investing.com/news/insider-trading-news/godaddy-executive-jared-sine-sells-221730-in-company-stock-93CH-5066475",
     "Watchlist|https://www.investing.com/news/insider-trading-news/godaddy-cfo-mark-mccaffrey-sells-602152-in-company-stock-93CH-5066476",
@@ -5000,7 +4996,11 @@
     "AI|2276632b-e79a-3b95-995b-28783c67ba3e",
     "AI|6046746a-5723-3b74-a84a-b13cc58bc341",
     "Watchlist|2276632b-e79a-3b95-995b-28783c67ba3e",
-    "Watchlist|6046746a-5723-3b74-a84a-b13cc58bc341"
+    "Watchlist|6046746a-5723-3b74-a84a-b13cc58bc341",
+    "AI|https://www.investing.com/news/world-news/us-army-prepares-to-execute-fort-hood-shooternidal-hasan-5068638",
+    "Cybersecurity|https://www.investing.com/news/world-news/us-army-prepares-to-execute-fort-hood-shooternidal-hasan-5068638",
+    "SG Banks|https://www.investing.com/news/world-news/us-army-prepares-to-execute-fort-hood-shooternidal-hasan-5068638",
+    "Watchlist|https://www.investing.com/news/world-news/us-army-prepares-to-execute-fort-hood-shooternidal-hasan-5068638"
   ],
   "topic_error": "",
   "last_digest": "2026-12-05",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796506740.407678,
+  "last_check": 1796507663.8885634,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
