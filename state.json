@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/citigroup-sees-further-gains-for-european-equities-despite-uncertain-outlook-5066205",
-    "AI|https://www.investing.com/news/economy-news/china-to-showcase-stealth-jets-robot-soldiers-at-its-biggest-air-show-5066199",
-    "AI|https://www.investing.com/news/insider-trading-news/pulmonx-officer-sells-38301-in-common-stock-93CH-5066206",
-    "AI|https://www.investing.com/news/insider-trading-news/c3ai-ceo-thomas-siebel-sells-183676-in-stock-for-taxes-93CH-5066207",
-    "AI|https://www.investing.com/news/insider-trading-news/apple-general-counsel-sells-841530-in-company-stock-93CH-5066208",
-    "AI|https://www.investing.com/news/insider-trading-news/symbotic-director-charles-kane-sells-83269-in-company-stock-93CH-5066209",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-samsung-electronics-stock-sliding-today-93CH-5066210",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-sk-hynix-stock-sliding-today-93CH-5066211",
     "AI|https://www.investing.com/news/stock-market-news/citi-names-top-picks-as-european-utilities-enter-a-year-of-relative-winners-5066212",
     "AI|https://www.investing.com/news/stock-market-news/bitcoin-price-outlook-how-will-quantum-cryptography-concerns-play-out-93CH-5066183",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/citigroup-sees-further-gains-for-european-equities-despite-uncertain-outlook-5066205",
@@ -5000,7 +4992,15 @@
     "Watchlist|5346c66a-5a00-360f-aade-dcd5f954985d",
     "Watchlist|135d2705-0bde-3727-b199-608e7d6b962f",
     "SG Banks|https://www.straitstimes.com/business/airasia-to-enforce-up-to-4-60-carbon-surcharge-on-international-flights-from-jan-15-2027",
-    "War|fb0513c8-8ecb-319b-b41e-f906284c9805"
+    "War|fb0513c8-8ecb-319b-b41e-f906284c9805",
+    "AI|077304c9-a749-35da-9563-2ac778932198",
+    "Watchlist|077304c9-a749-35da-9563-2ac778932198",
+    "AI|f92385cd-dd40-3bb0-985e-f94d79cc277f",
+    "AI|7e82c483-ca1b-399b-9d9f-98fa275076c2",
+    "Watchlist|f92385cd-dd40-3bb0-985e-f94d79cc277f",
+    "AI|f10e505e-f334-3fad-a4a2-d72448234feb",
+    "Watchlist|f10e505e-f334-3fad-a4a2-d72448234feb",
+    "Crypto|851235da-3169-30dd-8ee6-5ff5f5515f36"
   ],
   "topic_error": "",
   "last_digest": "2026-12-05",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796488398.3707664,
+  "last_check": 1796489304.4116929,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
