@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|8a62e7bf-3593-3aab-8e98-a2da144bb6f4",
-    "SG Banks|https://www.channelnewsasia.com/business/australian-cyber-breaches-mount-in-2026-6603826",
-    "AI|https://www.investing.com/news/insider-trading-news/jack-in-the-box-officer-sells-13301-in-common-stock-93CH-5066127",
-    "AI|https://www.investing.com/news/insider-trading-news/jack-in-the-box-officer-sells-5186-in-stock-93CH-5066128",
-    "AI|https://www.investing.com/news/insider-trading-news/jack-in-the-box-executive-sells-15907-in-common-stock-93CH-5066129",
-    "AI|https://www.investing.com/news/company-news/aridge-completes-first-southeast-asia-flight-signs-garuda-mou-93CH-5066135",
-    "AI|https://www.investing.com/news/economy-news/india-raises-policy-rate-by-a-surprise-50-bps-as-inflation-risks-grow-5066130",
-    "AI|https://www.investing.com/news/insider-trading-news/arista-networks-cfo-sells-114750-in-company-stock-93CH-5066145",
     "AI|https://www.investing.com/news/insider-trading-news/arista-networks-director-mark-templeton-sells-959338-in-stock-93CH-5066146",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/jack-in-the-box-officer-sells-13301-in-common-stock-93CH-5066127",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/jack-in-the-box-officer-sells-5186-in-stock-93CH-5066128",
@@ -5000,7 +4992,15 @@
     "Watchlist|5e460b8a-a8c3-3d73-9cb2-e5f49148ace2",
     "Watchlist|0aa93e4a-9f98-3c12-a764-92e85ec86e3e",
     "AI|3193b44f-dc5f-34a8-a3f0-f70625fdfd35",
-    "Watchlist|3193b44f-dc5f-34a8-a3f0-f70625fdfd35"
+    "Watchlist|3193b44f-dc5f-34a8-a3f0-f70625fdfd35",
+    "AI|46a729b2-9307-3c0e-ad08-2687fc69fcf4",
+    "AI|https://www.investing.com/news/insider-trading-news/teledyne-director-michael-t-smith-sells-202m-in-common-stock-93CH-5068967",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/teledyne-director-michael-t-smith-sells-202m-in-common-stock-93CH-5068967",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/teledyne-director-michael-t-smith-sells-202m-in-common-stock-93CH-5068967",
+    "Watchlist|46a729b2-9307-3c0e-ad08-2687fc69fcf4",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/teledyne-director-michael-t-smith-sells-202m-in-common-stock-93CH-5068967",
+    "AI|eded6f9f-a932-3e0f-9227-150afec1561b",
+    "Watchlist|eded6f9f-a932-3e0f-9227-150afec1561b"
   ],
   "topic_error": "",
   "last_digest": "2026-12-05",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796479199.2871766,
+  "last_check": 1796480142.473053,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
