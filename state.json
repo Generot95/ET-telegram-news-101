@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|WP-MKTW-0005382228",
-    "SG Banks|https://www.investing.com/news/company-news/salesforce-declares-044-quarterly-dividend-payable-jan-7-93CH-5065783",
-    "SG Banks|https://www.investing.com/news/transcripts/earnings-call-transcript-wealthfront-posts-mixed-q3-2027-results-as-shares-swing-93CH-5065784",
-    "SG Banks|https://www.investing.com/news/transcripts/earnings-call-transcript-idt-tops-q1-2026-estimates-shares-rise-after-hours-93CH-5065793",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/chime-financial-general-counsel-sells-404234-in-company-stock-93CH-5065794",
-    "SG Banks|https://www.investing.com/news/company-news/veeva-q3-fy2027-slides-beats-estimates-but-shares-slide-on-growth-mix-93CH-5065795",
-    "SG Banks|https://www.investing.com/news/company-news/docusign-q3-fy2027-slides-record-margins-as-ai-platform-gains-traction-93CH-5065796",
-    "SG Banks|https://www.investing.com/news/transcripts/earnings-call-transcript-guidewire-beats-q1-2026-estimates-shares-fall-after-hours-93CH-5065797",
-    "SG Banks|https://www.investing.com/news/company-news/samsara-q3-fy27-slides-arr-hits-23b-margins-expand-on-aidriven-growth-93CH-5065799",
-    "SG Banks|https://www.investing.com/news/company-news/sentinelone-q3-fy2027-slides-record-margins-and-arr-fuel-stock-surge-93CH-5065800",
     "Watchlist|https://www.investing.com/news/company-news/salesforce-declares-044-quarterly-dividend-payable-jan-7-93CH-5065783",
     "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-wealthfront-posts-mixed-q3-2027-results-as-shares-swing-93CH-5065784",
     "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-idt-tops-q1-2026-estimates-shares-rise-after-hours-93CH-5065793",
@@ -5000,7 +4990,17 @@
     "SG Banks|https://www.investing.com/news/insider-trading-news/chime-cofounder-ryan-king-sells-125m-in-stock-93CH-5068602",
     "SG Banks|https://www.investing.com/news/insider-trading-news/docler-holding-buys-16-million-of-playboy-stock-93CH-5068603",
     "Watchlist|https://www.investing.com/news/insider-trading-news/chime-cofounder-ryan-king-sells-125m-in-stock-93CH-5068602",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/docler-holding-buys-16-million-of-playboy-stock-93CH-5068603"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/docler-holding-buys-16-million-of-playboy-stock-93CH-5068603",
+    "AI|908953ff-bfdb-31e4-8915-1a921dca87f8",
+    "Watchlist|989c01e3-b737-32c2-9675-bbfc1ecb009c",
+    "AI|https://www.investing.com/news/economy-news/trump-appoints-un-ambassador-mike-waltz-as-white-house-press-secretary-5068610",
+    "AI|https://www.investing.com/news/insider-trading-news/ptc-therapeutics-ceo-sells-191695-in-stock-for-taxes-93CH-5068611",
+    "Cybersecurity|https://www.investing.com/news/economy-news/trump-appoints-un-ambassador-mike-waltz-as-white-house-press-secretary-5068610",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/ptc-therapeutics-ceo-sells-191695-in-stock-for-taxes-93CH-5068611",
+    "SG Banks|https://www.investing.com/news/economy-news/trump-appoints-un-ambassador-mike-waltz-as-white-house-press-secretary-5068610",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/ptc-therapeutics-ceo-sells-191695-in-stock-for-taxes-93CH-5068611",
+    "Watchlist|https://www.investing.com/news/economy-news/trump-appoints-un-ambassador-mike-waltz-as-white-house-press-secretary-5068610",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/ptc-therapeutics-ceo-sells-191695-in-stock-for-taxes-93CH-5068611"
   ],
   "topic_error": "",
   "last_digest": "2026-12-05",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796448898.996542,
+  "last_check": 1796449817.6742127,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-04"
