@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/insider-trading-news/illumina-officer-sells-278925-in-company-stock-93CH-5066111",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/stepstone-group-director-thomas-keck-sells-279m-in-stock-93CH-5066112",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-metaplanet-stock-sliding-today-93CH-5066113",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-softbank-stock-sliding-today-93CH-5066114",
-    "Watchlist|https://www.investing.com/news/economy-news/india-central-bank-surprises-with-outsized-50basispoint-hike-as-inflation-risks-grow-5066118",
-    "Watchlist|https://www.investing.com/news/economy-news/rbi-raises-repo-rate-by-50-bps-to-6-keeps-calibrated-tightening-stance-5066119",
-    "AI|6897c14f-f52a-36e6-9cd2-7c58b3b31ba1",
-    "Watchlist|6897c14f-f52a-36e6-9cd2-7c58b3b31ba1",
-    "AI|8a62e7bf-3593-3aab-8e98-a2da144bb6f4",
     "Watchlist|8a62e7bf-3593-3aab-8e98-a2da144bb6f4",
     "SG Banks|https://www.channelnewsasia.com/business/australian-cyber-breaches-mount-in-2026-6603826",
     "AI|https://www.investing.com/news/insider-trading-news/jack-in-the-box-officer-sells-13301-in-common-stock-93CH-5066127",
@@ -5000,7 +4991,16 @@
     "Watchlist|66d87cd5-ac9f-35f2-9ec1-54a0fbe585aa",
     "Watchlist|8d9efc6d-4bad-356f-89a7-bb5f1fd0dc89",
     "Watchlist|882e4540-a340-35e6-8bcc-d67a0bdde6e5",
-    "AI|f0698239-ba66-363f-bc1a-e33eb5a29bd2"
+    "AI|f0698239-ba66-363f-bc1a-e33eb5a29bd2",
+    "AI|0f319613-0db2-36e2-92dd-6c224780a7b1",
+    "Crypto|01fa1ee5-a675-35af-ab0c-bc56008264cf",
+    "Watchlist|f0698239-ba66-363f-bc1a-e33eb5a29bd2",
+    "Watchlist|0f319613-0db2-36e2-92dd-6c224780a7b1",
+    "AI|5e460b8a-a8c3-3d73-9cb2-e5f49148ace2",
+    "Watchlist|5e460b8a-a8c3-3d73-9cb2-e5f49148ace2",
+    "Watchlist|0aa93e4a-9f98-3c12-a764-92e85ec86e3e",
+    "AI|3193b44f-dc5f-34a8-a3f0-f70625fdfd35",
+    "Watchlist|3193b44f-dc5f-34a8-a3f0-f70625fdfd35"
   ],
   "topic_error": "",
   "last_digest": "2026-12-05",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796478281.484503,
+  "last_check": 1796479199.2871766,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
