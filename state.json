@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|2d1ffd71-1736-314a-bf19-f83075c9f47f",
-    "Watchlist|545961fb-cae2-3db7-b0f7-96da099e10f4",
-    "Watchlist|8446ee3b-2008-3595-ba18-94a69b03814f",
-    "Watchlist|abe75521-a947-3af8-a924-07059971c28f",
-    "AI|88fec177-495b-3776-8527-a149a4bd27a6",
-    "AI|66c471e7-aee7-37d7-a23b-b238b18a437c",
-    "AI|https://www.investing.com/news/company-news/cboe-november-trading-volume-hits-records-across-options-fx-93CH-5065643",
-    "AI|https://www.investing.com/news/earnings/coopercompanies-meets-q4-estimates-but-guides-q1-below-consensus-5065644",
-    "AI|https://www.investing.com/news/economy-news/trading-day-ai-tech-doubts-swirl-5065646",
-    "AI|https://www.investing.com/news/sec-filings/cryoport-repays-1862-million-in-convertible-notes-at-maturity-93CH-5065649",
     "AI|https://www.investing.com/news/transcripts/heliostar-metals-at-precious-metals--critical-minerals-virtual-conference-growth-path-93CH-5065651",
     "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-smith--wesson-tops-q2-2026-estimates-shares-jump-93CH-5065652",
     "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-torrid-q3-2026-misses-estimates-as-shares-slide-23-93CH-5065653",
@@ -5000,7 +4990,17 @@
     "Watchlist|ab92534a-22c9-3b2a-bd83-bc39641e912b",
     "Watchlist|f4829c72-2172-34aa-a7b2-a343f7095ba5",
     "Watchlist|97ad465a-fa70-3cc7-b040-440b9b448a49",
-    "Watchlist|/companies-markets/us-stocks-wall-street-ends-mixed-after-us-senators-grill-nvidia-ceo"
+    "Watchlist|/companies-markets/us-stocks-wall-street-ends-mixed-after-us-senators-grill-nvidia-ceo",
+    "Watchlist|1d69e740-b8cb-3b2c-bb27-bc2ae92d65cc",
+    "SG Banks|/international/nvidia-delays-quarterly-filing-admits-management-failings-scrutiny-over-ceo-jensen-huang-mounts",
+    "Watchlist|/international/nvidia-delays-quarterly-filing-admits-management-failings-scrutiny-over-ceo-jensen-huang-mounts",
+    "AI|000a5898-7340-311a-b07a-c54f00a4239d",
+    "Watchlist|000a5898-7340-311a-b07a-c54f00a4239d",
+    "SG Banks|https://www.channelnewsasia.com/world/christine-ladarde-world-economic-forum-6606351",
+    "SG Banks|/international/nvidia-ceo-jensen-huang-asserted-lack-knowledge-about-megaspeed-chips",
+    "Watchlist|/international/nvidia-ceo-jensen-huang-asserted-lack-knowledge-about-megaspeed-chips",
+    "AI|d000c154-0c68-3b72-9792-ba8c4042ac3e",
+    "Watchlist|d000c154-0c68-3b72-9792-ba8c4042ac3e"
   ],
   "topic_error": "",
   "last_digest": "2026-12-05",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796434202.3662844,
+  "last_check": 1796435109.244374,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-04"
