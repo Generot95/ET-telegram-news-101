@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/insider-trading-news/godaddy-director-sigal-zarmi-sells-35850-in-company-stock-93CH-5066474",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/godaddy-executive-jared-sine-sells-221730-in-company-stock-93CH-5066475",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/godaddy-cfo-mark-mccaffrey-sells-602152-in-company-stock-93CH-5066476",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/godaddy-ceo-amanpal-bhutani-sells-13-million-in-stock-93CH-5066477",
-    "AI|45c34a11-3344-3890-a32a-007211d2a254",
-    "SG Banks|/companies-markets/transport-logistics/shanghai-tunnel-engineering-wins-s433-1-million-contract-thomson-east-coast-line-extension",
-    "SG Banks|/international/nvidia-ignored-warning-signs-chinese-chip-smuggling-fears-rose",
-    "SG Banks|/international/asean/airasia-can-emerge-slump-its-own-says-co-founder-tony-fernandes",
-    "Watchlist|/companies-markets/transport-logistics/shanghai-tunnel-engineering-wins-s433-1-million-contract-thomson-east-coast-line-extension",
-    "Watchlist|/international/nvidia-ignored-warning-signs-chinese-chip-smuggling-fears-rose",
-    "Watchlist|/international/asean/airasia-can-emerge-slump-its-own-says-co-founder-tony-fernandes",
-    "Crypto|7fd6e782-7da6-3423-a71b-208e27213f4a",
     "AI|45615a1d-315c-32be-b937-b75052f29d4c",
     "Watchlist|45615a1d-315c-32be-b937-b75052f29d4c",
     "AI|93d9143e-5d6c-34bf-8cbd-4a277243bd54",
@@ -5000,7 +4988,19 @@
     "AI|https://www.investing.com/news/world-news/us-army-prepares-to-execute-fort-hood-shooternidal-hasan-5068638",
     "Cybersecurity|https://www.investing.com/news/world-news/us-army-prepares-to-execute-fort-hood-shooternidal-hasan-5068638",
     "SG Banks|https://www.investing.com/news/world-news/us-army-prepares-to-execute-fort-hood-shooternidal-hasan-5068638",
-    "Watchlist|https://www.investing.com/news/world-news/us-army-prepares-to-execute-fort-hood-shooternidal-hasan-5068638"
+    "Watchlist|https://www.investing.com/news/world-news/us-army-prepares-to-execute-fort-hood-shooternidal-hasan-5068638",
+    "AI|7c5b72c0-5f67-3861-80f2-d429a6a78c89",
+    "AI|https://www.investing.com/news/insider-trading-news/airo-group-holdings-cfo-sells-30931-in-common-stock-93CH-5069255",
+    "AI|https://www.investing.com/news/insider-trading-news/teladoc-health-officer-fernando-rodrigues-sells-117810-in-stock-93CH-5069256",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/airo-group-holdings-cfo-sells-30931-in-common-stock-93CH-5069255",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/teladoc-health-officer-fernando-rodrigues-sells-117810-in-stock-93CH-5069256",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/airo-group-holdings-cfo-sells-30931-in-common-stock-93CH-5069255",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/teladoc-health-officer-fernando-rodrigues-sells-117810-in-stock-93CH-5069256",
+    "Watchlist|7c5b72c0-5f67-3861-80f2-d429a6a78c89",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/airo-group-holdings-cfo-sells-30931-in-common-stock-93CH-5069255",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/teladoc-health-officer-fernando-rodrigues-sells-117810-in-stock-93CH-5069256",
+    "SG Banks|/international/asean/airasia-can-emerge-slump-its-own-says-co-founder-tony-fernandes",
+    "Watchlist|/international/asean/airasia-can-emerge-slump-its-own-says-co-founder-tony-fernandes"
   ],
   "topic_error": "",
   "last_digest": "2026-12-05",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796507663.8885634,
+  "last_check": 1796508584.8131745,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
