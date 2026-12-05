@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-dieteren-stock-sliding-today-93CH-5066520",
-    "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-cheetah-mobile-posts-mixed-q3-2026-results-as-stock-falls-93CH-5066501",
-    "Watchlist|https://www.investing.com/news/cryptocurrency-news/bitcoin-slumps-to-28mth-low-as-ai-security-risks-rate-fears-weigh-5066163",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/halozyme-therapeutics-ceo-helen-torley-sells-475m-in-common-stock-93CH-5066512",
-    "Watchlist|https://www.investing.com/news/economy-news/openai-reportedly-trails-internal-targets-bitcoin-slumps--whats-moving-markets-5066513",
-    "Watchlist|https://www.investing.com/news/transcripts/jack-henry-at-ubs-tech-conference-cloud-ai-and-growth-push-93CH-5066514",
-    "Watchlist|https://www.investing.com/news/transcripts/york-space-systems-at-goldman-sachs-conference-scale-cost-edge-93CH-5066515",
-    "Watchlist|https://www.investing.com/news/stock-market-news/hamborner-reit-shares-fall-5-as-2027-ffo-outlook-cut-by-a-third-93CH-5066516",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-m-winkworth-stock-surging-today-93CH-5066517",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-derichebourg-stock-surging-today-93CH-5066519",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-dieteren-stock-sliding-today-93CH-5066520",
@@ -5000,7 +4992,15 @@
     "AI|864fa767-d3d7-3e49-9c11-d163fd9bdab9",
     "Watchlist|864fa767-d3d7-3e49-9c11-d163fd9bdab9",
     "Cybersecurity|2c0d816c-2f0c-31ae-af49-e5d734ed2168",
-    "Watchlist|2c0d816c-2f0c-31ae-af49-e5d734ed2168"
+    "Watchlist|2c0d816c-2f0c-31ae-af49-e5d734ed2168",
+    "AI|https://www.investing.com/news/insider-trading-news/cerus-chief-legal-officer-sells-63315-in-common-stock-93CH-5069313",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/cerus-chief-legal-officer-sells-63315-in-common-stock-93CH-5069313",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/cerus-chief-legal-officer-sells-63315-in-common-stock-93CH-5069313",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/cerus-chief-legal-officer-sells-63315-in-common-stock-93CH-5069313",
+    "AI|26a8be92-336e-38ba-a920-c8952b3d9cab",
+    "Crypto|53e2bc98-b29b-3039-bbe2-85d02d1e6268",
+    "Cybersecurity|53e2bc98-b29b-3039-bbe2-85d02d1e6268",
+    "Watchlist|26a8be92-336e-38ba-a920-c8952b3d9cab"
   ],
   "topic_error": "",
   "last_digest": "2026-12-05",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796512266.0131197,
+  "last_check": 1796513171.2976768,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
