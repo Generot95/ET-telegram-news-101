@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|b31a6e42-50a0-3fbe-9a96-848ce1c4b3a9",
-    "Watchlist|12761f0b-38fc-3261-96db-be2c0b2a9a98",
-    "Watchlist|c1039eca-7f02-3f2e-8ccc-7fc703ae9a1d",
-    "Watchlist|/companies-markets/energy-commodities/gold-holds-advance-ai-wary-traders-look-payrolls-data",
-    "Crypto|66949309-7014-3356-be11-2a608e292cd5",
-    "AI|b037e7b8-757e-3421-83c6-56e8e30e5eb6",
-    "AI|ced427dd-111a-3bbb-aa30-def177a1521f",
-    "AI|3d85b15c-2fab-3966-bfb0-0d0aede89002",
-    "Cybersecurity|3d85b15c-2fab-3966-bfb0-0d0aede89002",
-    "Watchlist|b037e7b8-757e-3421-83c6-56e8e30e5eb6",
-    "Watchlist|ced427dd-111a-3bbb-aa30-def177a1521f",
-    "Watchlist|3d85b15c-2fab-3966-bfb0-0d0aede89002",
     "War|4ecbceab-2043-3beb-89cc-11cb5a208a62",
     "Watchlist|4d9cc003-a3db-34ee-9ac5-9e9d378b63b8",
     "AI|dfefa554-fb32-3462-bd6e-ef92a9a0072c",
@@ -5000,7 +4988,19 @@
     "Crypto|ea75c1ef-e649-307a-9318-2fa85c8e760f",
     "Watchlist|14551cda-03c6-3fc3-b623-e1495da09d0f",
     "Watchlist|55d26e80-51df-3ac8-b3ed-6e9cbde62b5c",
-    "Watchlist|c6db0d01-af7f-3cde-a6fb-ae78fa4f2727"
+    "Watchlist|c6db0d01-af7f-3cde-a6fb-ae78fa4f2727",
+    "AI|ee798a38-61bd-349c-ba0e-f8b7b89de68c",
+    "Watchlist|ee798a38-61bd-349c-ba0e-f8b7b89de68c",
+    "AI|49f54ec3-e9ea-3519-aa0f-264d14d707f6",
+    "Cybersecurity|49f54ec3-e9ea-3519-aa0f-264d14d707f6",
+    "Watchlist|49f54ec3-e9ea-3519-aa0f-264d14d707f6",
+    "Watchlist|8fa64b79-976b-38b5-9e18-b9f135788fa9",
+    "Watchlist|/companies-markets/energy-commodities/gold-holds-advance-ai-wary-traders-look-payrolls-data",
+    "AI|f81d9a9e-fae8-3a24-ba03-5675bdfc8868",
+    "AI|af725747-9bea-34ba-835f-fcc0904406a3",
+    "Cybersecurity|f81d9a9e-fae8-3a24-ba03-5675bdfc8868",
+    "Watchlist|af725747-9bea-34ba-835f-fcc0904406a3",
+    "Watchlist|04de67ca-b20a-3075-b492-d130d06209ee"
   ],
   "topic_error": "",
   "last_digest": "2026-12-05",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796483775.083435,
+  "last_check": 1796484724.5221255,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
