@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/insider-trading-news/billiontoone-director-firat-ileri-sells-182817-in-company-stock-93CH-5066274",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/ubs-upgrades-victorias-secret-stock-rating-to-buy-raises-price-target-to-110-93CH-5066278",
     "SG Banks|https://www.investing.com/news/stock-market-news/roche-activates-cyber-incident-response-after-hack-claims-5066279",
     "SG Banks|https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-276-5066284",
     "SG Banks|https://www.investing.com/news/insider-trading-news/saba-capital-buys-12782-in-gabelli-healthcare--wellnessrx-trust-93CH-5066293",
@@ -5000,7 +4998,9 @@
     "AI|https://www.investing.com/news/stock-market-news/anthropic-and-openai-say-ai-models-found-encryption-flaws-5069107",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/anthropic-and-openai-say-ai-models-found-encryption-flaws-5069107",
     "SG Banks|https://www.investing.com/news/stock-market-news/anthropic-and-openai-say-ai-models-found-encryption-flaws-5069107",
-    "Watchlist|https://www.investing.com/news/stock-market-news/anthropic-and-openai-say-ai-models-found-encryption-flaws-5069107"
+    "Watchlist|https://www.investing.com/news/stock-market-news/anthropic-and-openai-say-ai-models-found-encryption-flaws-5069107",
+    "AI|5c731607-eccb-3f6d-97be-32dd4bfaea49",
+    "Watchlist|5c731607-eccb-3f6d-97be-32dd4bfaea49"
   ],
   "topic_error": "",
   "last_digest": "2026-12-05",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796495720.806369,
+  "last_check": 1796496637.7654536,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
