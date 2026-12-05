@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/company-news/samsara-q3-fy27-slides-arr-hits-23b-margins-expand-on-aidriven-growth-93CH-5065799",
-    "Watchlist|https://www.investing.com/news/company-news/sentinelone-q3-fy2027-slides-record-margins-and-arr-fuel-stock-surge-93CH-5065800",
-    "AI|984e6a7b-e184-303b-b165-4675874568cd",
-    "SG Banks|/companies-markets/reits-property/hong-leong-holdings-quek-kon-hui-road-ahead-property-giant",
-    "Watchlist|984e6a7b-e184-303b-b165-4675874568cd",
-    "Watchlist|/companies-markets/reits-property/hong-leong-holdings-quek-kon-hui-road-ahead-property-giant",
-    "Cybersecurity|5d81cc2e-1529-3d48-9284-c8b3253adab6",
-    "Watchlist|209eec12-e7ab-384a-979e-c74705874599",
-    "War|c08d9b30-93e4-472d-91d8-aed13aafba24",
-    "Watchlist|cedd88a3-3a60-3b2c-ab2e-3ff339c39f7c",
-    "War|d41da138-a9b0-4846-ac82-8043f0d50922",
-    "AI|c6c5f0af-0246-31fa-a2b8-b5ba7f5beac1",
     "Watchlist|c6c5f0af-0246-31fa-a2b8-b5ba7f5beac1",
     "Watchlist|b18ac39b-2a1d-36f3-b60d-ed24c3ad3419",
     "AI|https://www.investing.com/news/company-news/altiplano-metals-plans-c1m-private-placement-at-c001share-93CH-5065802",
@@ -5000,7 +4988,19 @@
     "Cybersecurity|https://www.investing.com/news/economy-news/japan-weighs-188-billion-annual-household-support-program--nikkei-5068631",
     "SG Banks|https://www.investing.com/news/economy-news/japan-weighs-188-billion-annual-household-support-program--nikkei-5068631",
     "Watchlist|https://www.investing.com/news/economy-news/japan-weighs-188-billion-annual-household-support-program--nikkei-5068631",
-    "Crypto|5592f0af-f7e6-3e3d-ae41-80b15a6d0f03"
+    "Crypto|5592f0af-f7e6-3e3d-ae41-80b15a6d0f03",
+    "AI|4a712fad-0992-3450-81e5-83add5922822",
+    "Watchlist|4a712fad-0992-3450-81e5-83add5922822",
+    "Crypto|9e8ff300-3403-36c4-8c5a-21ffa1892ec0",
+    "Watchlist|7e46dde1-476e-31e6-882d-d4f861f220dc",
+    "AI|https://www.investing.com/news/insider-trading-news/fastly-cto-artur-bergman-sells-138355-in-company-stock-93CH-5068646",
+    "AI|https://www.investing.com/news/insider-trading-news/anglogold-ashanti-legal-chief-sells-shares-for-407900-93CH-5068645",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/fastly-cto-artur-bergman-sells-138355-in-company-stock-93CH-5068646",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/anglogold-ashanti-legal-chief-sells-shares-for-407900-93CH-5068645",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/fastly-cto-artur-bergman-sells-138355-in-company-stock-93CH-5068646",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/anglogold-ashanti-legal-chief-sells-shares-for-407900-93CH-5068645",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/fastly-cto-artur-bergman-sells-138355-in-company-stock-93CH-5068646",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/anglogold-ashanti-legal-chief-sells-shares-for-407900-93CH-5068645"
   ],
   "topic_error": "",
   "last_digest": "2026-12-05",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796452579.3573081,
+  "last_check": 1796453492.3334484,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-04"
