@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/insider-trading-news/agora-ceo-bin-zhao-buys-400024-in-company-stock-93CH-5065870",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/vaxcyte-president-sells-164-million-in-common-stock-93CH-5065871",
-    "SG Banks|https://www.investing.com/news/company-news/uipath-q3-fy2027-slides-beats-estimates-but-shares-sink-on-outlook-93CH-5065872",
     "Watchlist|https://www.investing.com/news/insider-trading-news/agora-ceo-bin-zhao-buys-400024-in-company-stock-93CH-5065870",
     "Watchlist|https://www.investing.com/news/insider-trading-news/vaxcyte-president-sells-164-million-in-common-stock-93CH-5065871",
     "Watchlist|https://www.investing.com/news/company-news/uipath-q3-fy2027-slides-beats-estimates-but-shares-sink-on-outlook-93CH-5065872",
@@ -5000,7 +4997,10 @@
     "SG Banks|/companies-markets/nvidias-jensen-huang-feted-gtc-while-top-company-lawyer-gets-probed",
     "SG Banks|https://www.straitstimes.com/business/faxes-and-analogue-phones-europes-largest-fund-manager-readies-for-cyberrisks",
     "SG Banks|https://www.straitstimes.com/business/gold-surges-as-bitcoin-selloff-sparks-investor-flight-to-safety",
-    "Watchlist|/companies-markets/nvidias-jensen-huang-feted-gtc-while-top-company-lawyer-gets-probed"
+    "Watchlist|/companies-markets/nvidias-jensen-huang-feted-gtc-while-top-company-lawyer-gets-probed",
+    "AI|b69a2ea0-5a6d-33e1-a583-78d54fcb3d36",
+    "Watchlist|b69a2ea0-5a6d-33e1-a583-78d54fcb3d36",
+    "Watchlist|2b98c2fe-e007-3f5c-b454-21e54391cae0"
   ],
   "topic_error": "",
   "last_digest": "2026-12-05",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796461786.554778,
+  "last_check": 1796462688.0013852,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-04"
