@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|/companies-markets/indonesias-bahlil-proposes-price-us0-27-kwh-electricity-exports-singapore",
-    "SG Banks|/companies-markets/transport-logistics/malaysias-airasia-add-carbon-surcharge-international-routes",
-    "Watchlist|/companies-markets/transport-logistics/malaysias-airasia-add-carbon-surcharge-international-routes",
-    "AI|08cac809-dcc3-3a6f-9b48-037a6fd9797e",
-    "AI|29683929-dd97-3bbc-977e-1cde5ff78b93",
-    "AI|9d0d03a7-f833-3de9-b7d6-b33356310dc6",
-    "Watchlist|08cac809-dcc3-3a6f-9b48-037a6fd9797e",
     "Watchlist|29683929-dd97-3bbc-977e-1cde5ff78b93",
     "Watchlist|9d0d03a7-f833-3de9-b7d6-b33356310dc6",
     "AI|4187c956-093b-484d-aac9-748509e26c8c",
@@ -5000,7 +4993,14 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/mongodb-director-sells-526m-in-stock-under-trading-plan-93CH-5069192",
     "Watchlist|https://www.investing.com/news/insider-trading-news/major-arhaus-shareholder-sells-119-million-in-common-stock-93CH-5069193",
     "Watchlist|https://www.investing.com/news/insider-trading-news/perella-weinberg-partners-director-sells-977k-in-stock-93CH-5069194",
-    "SG Banks|/companies-markets/indonesias-bahlil-proposes-price-us0-27-kwh-electricity-exports-singapore"
+    "SG Banks|/companies-markets/indonesias-bahlil-proposes-price-us0-27-kwh-electricity-exports-singapore",
+    "AI|bd46bd8a-7dd7-3a9c-b39d-fd9dafff9051",
+    "AI|bf212d74-2ec6-3829-9fa3-750f72fcf17b",
+    "Watchlist|bd46bd8a-7dd7-3a9c-b39d-fd9dafff9051",
+    "Watchlist|bf212d74-2ec6-3829-9fa3-750f72fcf17b",
+    "SG Banks|/companies-markets/transport-logistics/malaysias-airasia-add-carbon-surcharge-international-routes",
+    "Watchlist|/companies-markets/indonesias-bahlil-proposes-price-us0-27-kwh-electricity-exports-singapore",
+    "Watchlist|/companies-markets/transport-logistics/malaysias-airasia-add-carbon-surcharge-international-routes"
   ],
   "topic_error": "",
   "last_digest": "2026-12-05",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796503089.2062123,
+  "last_check": 1796504002.226637,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
