@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/economy-news/clock-ticking-us-senators-see-path-to-deal-to-avoid-government-shutdown-5065557",
-    "Cybersecurity|https://www.investing.com/news/company-news/tmobile-declares-117-quarterly-cash-dividend-93CH-5065564",
-    "Cybersecurity|https://www.investing.com/news/company-news/ecolab-raises-quarterly-dividend-14-for-35th-straight-year-93CH-5065568",
-    "Cybersecurity|https://www.investing.com/news/company-news/idexx-boosts-share-buyback-by-5-million-shares-93CH-5065567",
-    "Cybersecurity|https://www.investing.com/news/company-news/solstice-boosts-buyback-program-to-15b-total-93CH-5065566",
-    "Cybersecurity|https://www.investing.com/news/company-news/mdu-resources-files-ferc-application-for-3b-bakken-pipeline-93CH-5065570",
-    "SG Banks|https://www.investing.com/news/company-news/rmcf-strategic-review-ongoing-as-ceo-extends-tenure-six-months-93CH-5065569",
-    "SG Banks|https://www.investing.com/news/company-news/guardian-pharmacy-opens-new-locations-in-alabama-and-texas-93CH-5065571",
-    "SG Banks|https://www.investing.com/news/company-news/bd-and-serve-robotics-to-demo-pharmacy-robotics-at-ashp-meeting-93CH-5065572",
-    "SG Banks|https://www.investing.com/news/company-news/humacyte-reaches-preliminary-settlement-in-stockholder-lawsuit-93CH-5065573",
     "SG Banks|https://www.investing.com/news/company-news/lithiumbank-plans-c5m-flowthrough-share-private-placement-93CH-5065574",
     "SG Banks|https://www.investing.com/news/earnings/cooper-earnings-matched-revenue-was-in-line-with-estimates-5065576",
     "SG Banks|https://www.investing.com/news/economy-news/trump-says-fed-chair-warsh-called-him-ahead-of-rate-decision-5065577",
@@ -5000,7 +4990,17 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/us-lawmakers-release-transcript-of-nvidia-ceo-huangs-tuesday-testimony-5068359",
     "Watchlist|https://www.investing.com/news/economy-news/is-the-global-power-gridlock-easing-5068375",
     "Watchlist|https://www.investing.com/news/sec-filings/aci-worldwide-adjusts-executive-compensation-and-grants-equity-awards-93CH-5068376",
-    "AI|3ed3a8e1-1297-43a9-8cce-ca0ddcc052a9"
+    "AI|3ed3a8e1-1297-43a9-8cce-ca0ddcc052a9",
+    "AI|bdb6c3ac-ca9c-3fa4-9f67-56dbd2af4a16",
+    "AI|dab52bca-ff96-3cf0-8e58-58a8f5e2d2e5",
+    "AI|99c095b4-2a05-326c-9548-903b22ae68ca",
+    "Watchlist|bdb6c3ac-ca9c-3fa4-9f67-56dbd2af4a16",
+    "Watchlist|dab52bca-ff96-3cf0-8e58-58a8f5e2d2e5",
+    "Watchlist|99c095b4-2a05-326c-9548-903b22ae68ca",
+    "Watchlist|450e47bb-9357-3edd-9364-54c795232546",
+    "War|f73c02da-45df-394b-9bb4-6db8ebb3f579",
+    "AI|e5ec4bef-64ad-37cf-b3fd-997adbdc6683",
+    "Watchlist|e5ec4bef-64ad-37cf-b3fd-997adbdc6683"
   ],
   "topic_error": "",
   "last_digest": "2026-12-05",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796430503.2932377,
+  "last_check": 1796431417.473564,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-04"
