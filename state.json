@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/rackspace-technology-executive-sells-144462-in-common-stock-93CH-5066002",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/rackspace-technology-cfo-sells-99105-in-common-stock-93CH-5066008",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/rackspace-technology-ceo-sells-15933-in-common-stock-93CH-5066007",
-    "Cybersecurity|https://www.investing.com/news/commodities-news/oil-set-for-strongest-weekly-gain-since-october-as-hormuz-tensions-persist-5066012",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/fold-holdings-cto-thomas-j-dickman-sells-2-in-stock-to-cover-taxes-93CH-5066017",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/fold-holdings-ceo-sells-1834-in-stock-for-taxes-93CH-5066018",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/fold-holdings-cfo-sells-464-in-stock-for-taxes-93CH-5066019",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/spyre-therapeutics-officer-sells-195-million-in-common-stock-93CH-5066021",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/music-investments-sells-205-million-of-claritev-shares-93CH-5066000",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/hf-entities-sell-205-million-in-claritev-shares-93CH-5066001",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/rackspace-technology-executive-sells-144462-in-common-stock-93CH-5066002",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/rackspace-technology-cfo-sells-99105-in-common-stock-93CH-5066008",
     "SG Banks|https://www.investing.com/news/insider-trading-news/rackspace-technology-ceo-sells-15933-in-common-stock-93CH-5066007",
     "SG Banks|https://www.investing.com/news/commodities-news/oil-set-for-strongest-weekly-gain-since-october-as-hormuz-tensions-persist-5066012",
     "SG Banks|https://www.investing.com/news/insider-trading-news/fold-holdings-cto-thomas-j-dickman-sells-2-in-stock-to-cover-taxes-93CH-5066017",
@@ -5000,7 +4988,19 @@
     "Watchlist|9478e319-8489-3e85-b676-0f4df953fd40",
     "Watchlist|67dd5a39-abf9-37d6-8558-f955040e133f",
     "Watchlist|5e68e5a9-a3a1-3f2a-9185-daf6fdf51604",
-    "Watchlist|5e476e06-3afc-3cc5-96f7-ee868befe252"
+    "Watchlist|5e476e06-3afc-3cc5-96f7-ee868befe252",
+    "AI|73813709-9f2b-33d2-a47a-2aae634aa5ef",
+    "AI|eca5ebcc-7a48-3da8-8c62-f0b2c1a50a2f",
+    "Watchlist|eca5ebcc-7a48-3da8-8c62-f0b2c1a50a2f",
+    "Watchlist|73813709-9f2b-33d2-a47a-2aae634aa5ef",
+    "AI|https://www.investing.com/news/insider-trading-news/winchester-bancorp-director-buys-39066-in-company-stock-93CH-5068878",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/winchester-bancorp-director-buys-39066-in-company-stock-93CH-5068878",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/winchester-bancorp-director-buys-39066-in-company-stock-93CH-5068878",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/winchester-bancorp-director-buys-39066-in-company-stock-93CH-5068878",
+    "Crypto|0e50e1f9-204c-3e22-8677-877a4c6db165",
+    "Cybersecurity|0e50e1f9-204c-3e22-8677-877a4c6db165",
+    "Crypto|218b4a0d-550c-33c5-9667-a072913872d9",
+    "Cybersecurity|6d18211f-d594-3502-ac2e-5043f6f28b24"
   ],
   "topic_error": "",
   "last_digest": "2026-12-05",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796470936.0527477,
+  "last_check": 1796471861.258504,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
