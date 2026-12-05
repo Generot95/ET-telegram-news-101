@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/company-news/salesforce-declares-044-quarterly-dividend-payable-jan-7-93CH-5065783",
-    "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-wealthfront-posts-mixed-q3-2027-results-as-shares-swing-93CH-5065784",
-    "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-idt-tops-q1-2026-estimates-shares-rise-after-hours-93CH-5065793",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/chime-financial-general-counsel-sells-404234-in-company-stock-93CH-5065794",
-    "Watchlist|https://www.investing.com/news/company-news/veeva-q3-fy2027-slides-beats-estimates-but-shares-slide-on-growth-mix-93CH-5065795",
-    "Watchlist|https://www.investing.com/news/company-news/docusign-q3-fy2027-slides-record-margins-as-ai-platform-gains-traction-93CH-5065796",
     "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-guidewire-beats-q1-2026-estimates-shares-fall-after-hours-93CH-5065797",
     "Watchlist|https://www.investing.com/news/company-news/samsara-q3-fy27-slides-arr-hits-23b-margins-expand-on-aidriven-growth-93CH-5065799",
     "Watchlist|https://www.investing.com/news/company-news/sentinelone-q3-fy2027-slides-record-margins-and-arr-fuel-stock-surge-93CH-5065800",
@@ -5000,7 +4994,13 @@
     "SG Banks|https://www.investing.com/news/economy-news/trump-appoints-un-ambassador-mike-waltz-as-white-house-press-secretary-5068610",
     "SG Banks|https://www.investing.com/news/insider-trading-news/ptc-therapeutics-ceo-sells-191695-in-stock-for-taxes-93CH-5068611",
     "Watchlist|https://www.investing.com/news/economy-news/trump-appoints-un-ambassador-mike-waltz-as-white-house-press-secretary-5068610",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/ptc-therapeutics-ceo-sells-191695-in-stock-for-taxes-93CH-5068611"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/ptc-therapeutics-ceo-sells-191695-in-stock-for-taxes-93CH-5068611",
+    "AI|5575cf1f-99a0-3df9-81fd-dda71d6d2d94",
+    "Watchlist|5575cf1f-99a0-3df9-81fd-dda71d6d2d94",
+    "AI|https://www.investing.com/news/economy-news/japan-weighs-188-billion-annual-household-support-program--nikkei-5068631",
+    "Cybersecurity|https://www.investing.com/news/economy-news/japan-weighs-188-billion-annual-household-support-program--nikkei-5068631",
+    "SG Banks|https://www.investing.com/news/economy-news/japan-weighs-188-billion-annual-household-support-program--nikkei-5068631",
+    "Watchlist|https://www.investing.com/news/economy-news/japan-weighs-188-billion-annual-household-support-program--nikkei-5068631"
   ],
   "topic_error": "",
   "last_digest": "2026-12-05",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796450741.5636833,
+  "last_check": 1796451660.6739106,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-04"
