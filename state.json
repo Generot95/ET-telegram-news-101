@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/company-news/salesforce-declares-044-quarterly-dividend-payable-jan-7-93CH-5065783",
-    "Cybersecurity|https://www.investing.com/news/transcripts/earnings-call-transcript-wealthfront-posts-mixed-q3-2027-results-as-shares-swing-93CH-5065784",
-    "Cybersecurity|https://www.investing.com/news/transcripts/earnings-call-transcript-idt-tops-q1-2026-estimates-shares-rise-after-hours-93CH-5065793",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/chime-financial-general-counsel-sells-404234-in-company-stock-93CH-5065794",
-    "Cybersecurity|https://www.investing.com/news/company-news/veeva-q3-fy2027-slides-beats-estimates-but-shares-slide-on-growth-mix-93CH-5065795",
-    "Cybersecurity|https://www.investing.com/news/company-news/docusign-q3-fy2027-slides-record-margins-as-ai-platform-gains-traction-93CH-5065796",
-    "Cybersecurity|https://www.investing.com/news/transcripts/earnings-call-transcript-guidewire-beats-q1-2026-estimates-shares-fall-after-hours-93CH-5065797",
-    "Cybersecurity|https://www.investing.com/news/company-news/samsara-q3-fy27-slides-arr-hits-23b-margins-expand-on-aidriven-growth-93CH-5065799",
-    "Cybersecurity|https://www.investing.com/news/company-news/sentinelone-q3-fy2027-slides-record-margins-and-arr-fuel-stock-surge-93CH-5065800",
     "Cybersecurity|WP-MKTW-0005382228",
     "SG Banks|https://www.investing.com/news/company-news/salesforce-declares-044-quarterly-dividend-payable-jan-7-93CH-5065783",
     "SG Banks|https://www.investing.com/news/transcripts/earnings-call-transcript-wealthfront-posts-mixed-q3-2027-results-as-shares-swing-93CH-5065784",
@@ -5000,7 +4991,16 @@
     "Watchlist|https://www.investing.com/news/company-news/nvidia-delays-quarterly-filing-after-uncovering-internal-control-weaknesses-5068583",
     "Watchlist|https://www.investing.com/news/insider-trading-news/axon-enterprise-director-jeri-williams-sells-75672-in-stock-93CH-5068591",
     "Watchlist|https://www.investing.com/news/insider-trading-news/wex-executive-sells-453600-in-company-shares-93CH-5068592",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/fair-isaac-executive-sells-nearly-6m-in-company-stock-93CH-5068593"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/fair-isaac-executive-sells-nearly-6m-in-company-stock-93CH-5068593",
+    "Crypto|db95b4ea-689a-38ff-9371-34c5579a39a1",
+    "AI|https://www.investing.com/news/insider-trading-news/chime-cofounder-ryan-king-sells-125m-in-stock-93CH-5068602",
+    "AI|https://www.investing.com/news/insider-trading-news/docler-holding-buys-16-million-of-playboy-stock-93CH-5068603",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/chime-cofounder-ryan-king-sells-125m-in-stock-93CH-5068602",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/docler-holding-buys-16-million-of-playboy-stock-93CH-5068603",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/chime-cofounder-ryan-king-sells-125m-in-stock-93CH-5068602",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/docler-holding-buys-16-million-of-playboy-stock-93CH-5068603",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/chime-cofounder-ryan-king-sells-125m-in-stock-93CH-5068602",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/docler-holding-buys-16-million-of-playboy-stock-93CH-5068603"
   ],
   "topic_error": "",
   "last_digest": "2026-12-05",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796447998.0069127,
+  "last_check": 1796448898.996542,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-04"
