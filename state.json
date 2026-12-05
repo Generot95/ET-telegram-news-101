@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/nvidia-issues-fastvesting-stock-grants-to-retain-staff-after-rout-bloomberg-says-5065733",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-guidewire-software-stock-tumbling-today-93CH-5065746",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-pagerduty-stock-surging-today-93CH-5065747",
     "AI|https://www.investing.com/news/stock-market-news/why-is-sentinelone-stock-surging-today-93CH-5065748",
     "AI|https://www.investing.com/news/stock-market-news/why-is-veeva-systems-stock-sliding-today-93CH-5065750",
     "AI|https://www.investing.com/news/company-news/ulta-beauty-q3-2026-slides-beats-estimates-raises-fullyear-guidance-93CH-5065741",
@@ -5000,7 +4997,10 @@
     "SG Banks|https://www.investing.com/news/insider-trading-news/solid-biosciences-officer-sells-41192-in-common-stock-93CH-5068539",
     "SG Banks|https://www.investing.com/news/company-news/allegiance-resources-plans-250k-private-placement-names-new-director-93CH-5068540",
     "Watchlist|https://www.investing.com/news/insider-trading-news/solid-biosciences-officer-sells-41192-in-common-stock-93CH-5068539",
-    "Watchlist|https://www.investing.com/news/company-news/allegiance-resources-plans-250k-private-placement-names-new-director-93CH-5068540"
+    "Watchlist|https://www.investing.com/news/company-news/allegiance-resources-plans-250k-private-placement-names-new-director-93CH-5068540",
+    "Watchlist|ff8db74f-d24d-362c-b4e9-99051aa08cb7",
+    "AI|7f77cdd0-bd4f-3096-9d79-2a60af864d88",
+    "Watchlist|7f77cdd0-bd4f-3096-9d79-2a60af864d88"
   ],
   "topic_error": "",
   "last_digest": "2026-12-05",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796442462.644647,
+  "last_check": 1796443396.5307848,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-04"
