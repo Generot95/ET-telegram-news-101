@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/forex-news/dollar-at-20mth-high-ahead-of-payrolls-test-asia-fx-falls-on-rate-hike-jitters-5066151",
-    "SG Banks|https://www.investing.com/news/stock-market-news/fear-ai-could-break-encryption-sends-investors-chasing-quantumsafe-assets-5066152",
-    "Watchlist|https://www.investing.com/news/economy-news/slower-pace-of-us-job-growth-anticipated-in-november-after-octobers-surge-5066149",
-    "Watchlist|https://www.investing.com/news/forex-news/dollar-at-20mth-high-ahead-of-payrolls-test-asia-fx-falls-on-rate-hike-jitters-5066151",
-    "Watchlist|https://www.investing.com/news/stock-market-news/fear-ai-could-break-encryption-sends-investors-chasing-quantumsafe-assets-5066152",
-    "AI|b31a6e42-50a0-3fbe-9a96-848ce1c4b3a9",
-    "AI|12761f0b-38fc-3261-96db-be2c0b2a9a98",
-    "AI|c1039eca-7f02-3f2e-8ccc-7fc703ae9a1d",
     "Watchlist|b31a6e42-50a0-3fbe-9a96-848ce1c4b3a9",
     "Watchlist|12761f0b-38fc-3261-96db-be2c0b2a9a98",
     "Watchlist|c1039eca-7f02-3f2e-8ccc-7fc703ae9a1d",
@@ -5000,7 +4992,15 @@
     "Watchlist|cc942802-1cfb-35df-a58c-a6684e6ff3e6",
     "Watchlist|/companies-markets/energy-commodities/gold-falls-along-stocks-after-crypto-driven-haven-rally",
     "Watchlist|/companies-markets/telcos-media-tech/openai-falling-behind-internal-revenue-target-report",
-    "SG Banks|/companies-markets/energy-commodities/gold-holds-advance-ai-wary-traders-look-payrolls-data"
+    "SG Banks|/companies-markets/energy-commodities/gold-holds-advance-ai-wary-traders-look-payrolls-data",
+    "War|422c0d05-3ef8-332f-baf4-b876aa722710",
+    "AI|55d26e80-51df-3ac8-b3ed-6e9cbde62b5c",
+    "AI|422c0d05-3ef8-332f-baf4-b876aa722710",
+    "AI|14551cda-03c6-3fc3-b623-e1495da09d0f",
+    "Crypto|ea75c1ef-e649-307a-9318-2fa85c8e760f",
+    "Watchlist|14551cda-03c6-3fc3-b623-e1495da09d0f",
+    "Watchlist|55d26e80-51df-3ac8-b3ed-6e9cbde62b5c",
+    "Watchlist|c6db0d01-af7f-3cde-a6fb-ae78fa4f2727"
   ],
   "topic_error": "",
   "last_digest": "2026-12-05",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796482874.191908,
+  "last_check": 1796483775.083435,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
