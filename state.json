@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-zumiez-posts-q3-2026-eps-beat-but-sales-miss-93CH-5065696",
-    "Crypto|0c160695-06d8-35e2-a875-88cd18f6f2ce",
-    "Cybersecurity|42106bd7-3b67-313e-af84-8ae9e74ea1e3",
-    "SG Banks|/companies-markets/capital-markets-currencies/us-stocks-wall-street-ends-mixed-nvidia-weighs-nasdaq",
-    "Watchlist|b2b2bb71-512d-3432-9a59-da7e27ea9021",
-    "Watchlist|/companies-markets/capital-markets-currencies/us-stocks-wall-street-ends-mixed-nvidia-weighs-nasdaq",
-    "SG Banks|/companies-markets/capital-markets-currencies/europes-stoxx-600-ends-slightly-higher-defence-tech-offset-financials-slide",
-    "SG Banks|https://www.channelnewsasia.com/business/archaeologists-find-two-royal-tombs-maya-sites-in-guatemala-6603431",
-    "Watchlist|/companies-markets/capital-markets-currencies/europes-stoxx-600-ends-slightly-higher-defence-tech-offset-financials-slide",
-    "AI|ec36e103-e87b-3e42-8f83-02544d9d8c57",
-    "Crypto|defbad0d-e69b-3ea2-b5e0-6735b57c54fb",
     "Crypto|ec36e103-e87b-3e42-8f83-02544d9d8c57",
     "Cybersecurity|f0d5210d-864d-3a38-94e7-d60249756f0a",
     "Watchlist|ec36e103-e87b-3e42-8f83-02544d9d8c57",
@@ -5000,7 +4989,18 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/energizer-evp-robin-vauth-sells-322730-in-company-stock-93CH-5068481",
     "Watchlist|https://www.investing.com/news/insider-trading-news/moderna-president-stephen-hoge-sells-220m-in-stock-93CH-5068482",
     "Watchlist|https://www.investing.com/news/company-news/tsmc-says-arizona-investment-remains-at-265-billion-contradicting-trump-5068483",
-    "Watchlist|https://www.investing.com/news/stock-market-news/takeaways-from-nvidia-ceo-huangs-us-house-testimony-5068485"
+    "Watchlist|https://www.investing.com/news/stock-market-news/takeaways-from-nvidia-ceo-huangs-us-house-testimony-5068485",
+    "AI|1fc9e7e2-710b-3e7b-9698-bafa2c6be4fe",
+    "Watchlist|1fc9e7e2-710b-3e7b-9698-bafa2c6be4fe",
+    "War|ad8160e2-7001-3247-8c68-623f90784968",
+    "AI|https://www.investing.com/news/insider-trading-news/sotera-health-director-sells-135-million-in-common-stock-93CH-5068493",
+    "AI|https://www.investing.com/news/insider-trading-news/lifestance-health-ceo-sells-nearly-3-million-in-company-stock-93CH-5068494",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/sotera-health-director-sells-135-million-in-common-stock-93CH-5068493",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/lifestance-health-ceo-sells-nearly-3-million-in-company-stock-93CH-5068494",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/sotera-health-director-sells-135-million-in-common-stock-93CH-5068493",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/lifestance-health-ceo-sells-nearly-3-million-in-company-stock-93CH-5068494",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/sotera-health-director-sells-135-million-in-common-stock-93CH-5068493",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/lifestance-health-ceo-sells-nearly-3-million-in-company-stock-93CH-5068494"
   ],
   "topic_error": "",
   "last_digest": "2026-12-05",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796437850.9564443,
+  "last_check": 1796438781.651738,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-04"
