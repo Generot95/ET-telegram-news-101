@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|4ecbceab-2043-3beb-89cc-11cb5a208a62",
-    "Watchlist|4d9cc003-a3db-34ee-9ac5-9e9d378b63b8",
-    "AI|dfefa554-fb32-3462-bd6e-ef92a9a0072c",
-    "Crypto|dfefa554-fb32-3462-bd6e-ef92a9a0072c",
-    "Cybersecurity|77ae630d-5824-3b32-8737-82984a96a498",
     "Watchlist|dfefa554-fb32-3462-bd6e-ef92a9a0072c",
     "War|b859a36c-ac77-3bd3-bebd-f6db1a392d48",
     "Watchlist|ba7f5271-ed04-3129-9349-f197aac22cb3",
@@ -5000,78 +4995,83 @@
     "AI|af725747-9bea-34ba-835f-fcc0904406a3",
     "Cybersecurity|f81d9a9e-fae8-3a24-ba03-5675bdfc8868",
     "Watchlist|af725747-9bea-34ba-835f-fcc0904406a3",
-    "Watchlist|04de67ca-b20a-3075-b492-d130d06209ee"
+    "Watchlist|04de67ca-b20a-3075-b492-d130d06209ee",
+    "War|4e8a0c09-97ef-4340-a4e5-242aeb338d40",
+    "Crypto|0e3a51d7-1f0f-34f5-910f-e234dad8b461",
+    "Crypto|1c67d3df-a9e9-3d23-b6d3-7ef1419a932b",
+    "Cybersecurity|0e3a51d7-1f0f-34f5-910f-e234dad8b461",
+    "Watchlist|4d9cc003-a3db-34ee-9ac5-9e9d378b63b8"
   ],
   "topic_error": "",
   "last_digest": "2026-12-05",
   "earnings": {
     "AMD": {
       "ts": 1801602000,
-      "fetched": 1796398418.468233
+      "fetched": 1796484839.2774572
     },
     "NVDA": {
       "ts": 1803502800,
-      "fetched": 1796398418.468233
+      "fetched": 1796484839.2774572
     },
     "CRWD": {
       "ts": 1803994200,
-      "fetched": 1796398418.468233
+      "fetched": 1796484839.2774572
     },
     "MSFT": {
       "ts": 1801083600,
-      "fetched": 1796398418.468233
+      "fetched": 1796484839.2774572
     },
     "INTU": {
       "ts": 1803589200,
-      "fetched": 1796398418.468233
+      "fetched": 1796484839.2774572
     },
     "BRK-B": {
       "ts": 1803895200,
-      "fetched": 1796398418.468233
+      "fetched": 1796484839.2774572
     },
     "AMZN": {
       "ts": 1801774800,
-      "fetched": 1796398418.468233
+      "fetched": 1796484839.2774572
     },
     "GOOG": {
       "ts": 1801688400,
-      "fetched": 1796398418.468233
+      "fetched": 1796484839.2774572
     },
     "ZTS": {
       "ts": 1802352600,
-      "fetched": 1796398418.468233
+      "fetched": 1796484839.2774572
     },
     "LIN": {
       "ts": 1801747800,
-      "fetched": 1796398418.468233
+      "fetched": 1796484839.2774572
     },
     "VLO": {
       "ts": 1801143000,
-      "fetched": 1796398418.468233
+      "fetched": 1796484839.2774572
     },
     "D05.SI": {
       "ts": 1802685600,
-      "fetched": 1796398418.468233
+      "fetched": 1796484839.2774572
     },
     "O39.SI": {
       "ts": 1803636000,
-      "fetched": 1796398418.468233
+      "fetched": 1796484839.2774572
     },
     "U11.SI": {
       "ts": 1803463200,
-      "fetched": 1796398418.468233
+      "fetched": 1796484839.2774572
     },
     "A17U.SI": {
       "ts": 1801562400,
-      "fetched": 1796398418.468233
+      "fetched": 1796484839.2774572
     },
     "HMN.SI": {
       "ts": 1801130400,
-      "fetched": 1796398418.468233
+      "fetched": 1796484839.2774572
     },
     "JYEU.SI": {
       "ts": null,
-      "fetched": 1796398418.468233
+      "fetched": 1796484839.2774572
     }
   },
   "earnings_notified": [
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796484724.5221255,
+  "last_check": 1796485656.2530754,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
