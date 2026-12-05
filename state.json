@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/economy-news/indonesia-central-bank-remains-in-the-market-tostabilise-rupiah-after-new-record-low-5065934",
-    "SG Banks|/companies-markets/capital-markets-currencies/wall-street-ends-higher-bruised-ai-trade-steadies",
-    "Watchlist|/companies-markets/capital-markets-currencies/wall-street-ends-higher-bruised-ai-trade-steadies",
-    "Crypto|5ba49556-8076-3612-a2e6-4de6b447592c",
-    "SG Banks|/singapore/singapore-autonomous-vehicles-complete-35600-rides-accident-free-9m-2026-lta",
-    "Watchlist|/singapore/singapore-autonomous-vehicles-complete-35600-rides-accident-free-9m-2026-lta",
-    "AI|https://www.investing.com/news/stock-market-news/anthropic-to-join-nasdaq100under-fast-entry-rule-a-month-after-record-ipo-5065945",
-    "AI|https://www.investing.com/news/stock-market-news/us-stock-futures-flat-amid-cybersecurity-rate-hike-risks-payrolls-awaited-5065957",
-    "AI|https://www.investing.com/news/insider-trading-news/better-home--finance-general-counsel-sells-24715-in-company-stock-93CH-5065944",
-    "AI|https://www.investing.com/news/economy-news/chinese-cybersecurity-stocks-surgeamid-growing-fears-about-data-security-5065958",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/better-home--finance-general-counsel-sells-24715-in-company-stock-93CH-5065944",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/anthropic-to-join-nasdaq100under-fast-entry-rule-a-month-after-record-ipo-5065945",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/us-stock-futures-flat-amid-cybersecurity-rate-hike-risks-payrolls-awaited-5065957",
     "Cybersecurity|https://www.investing.com/news/economy-news/chinese-cybersecurity-stocks-surgeamid-growing-fears-about-data-security-5065958",
     "SG Banks|https://www.investing.com/news/insider-trading-news/better-home--finance-general-counsel-sells-24715-in-company-stock-93CH-5065944",
@@ -5000,7 +4988,19 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/globalfoundries-legal-chief-sells-13497-in-ordinary-shares-93CH-5068794",
     "Watchlist|https://www.investing.com/news/insider-trading-news/ameren-executive-ajay-k-arora-sells-229920-in-company-stock-93CH-5068795",
     "Watchlist|https://www.investing.com/news/insider-trading-news/steven-a-shaw-buys-13353-in-mastech-digital-stock-93CH-5068796",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/motorola-solutions-ceo-sells-169-million-in-company-stock-93CH-5068797"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/motorola-solutions-ceo-sells-169-million-in-company-stock-93CH-5068797",
+    "SG Banks|https://www.straitstimes.com/business/binance-launches-us10-million-programme-to-help-crypto-prepare-for-ai-driven-encryption-threats",
+    "AI|346e63f1-e453-3390-9dc5-0be7b84e85b3",
+    "Watchlist|346e63f1-e453-3390-9dc5-0be7b84e85b3",
+    "Watchlist|a50f5e30-5718-3b78-bfb9-40bd9c58958a",
+    "AI|60a82531-8bea-3398-b9c6-be6a94c08dc7",
+    "Watchlist|60a82531-8bea-3398-b9c6-be6a94c08dc7",
+    "Watchlist|d18e6029-d861-389f-a8d9-3365792b2a02",
+    "AI|0d19ebed-3866-3a28-af2b-b0303ff180f3",
+    "Cybersecurity|9c09e22b-fdab-3cbb-8552-32bf0b1da205",
+    "SG Banks|/singapore/singapore-autonomous-vehicles-complete-35600-rides-accident-free-9m-2026-lta",
+    "Watchlist|0d19ebed-3866-3a28-af2b-b0303ff180f3",
+    "Watchlist|/singapore/singapore-autonomous-vehicles-complete-35600-rides-accident-free-9m-2026-lta"
   ],
   "topic_error": "",
   "last_digest": "2026-12-05",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796466370.2927032,
+  "last_check": 1796467281.5594592,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-04"
