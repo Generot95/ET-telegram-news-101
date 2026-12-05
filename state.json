@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/cryptocurrency-news/bitcoin-slumps-to-28mth-low-as-ai-security-risks-rate-fears-weigh-5066163",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/halozyme-therapeutics-ceo-helen-torley-sells-475m-in-common-stock-93CH-5066512",
-    "SG Banks|https://www.investing.com/news/economy-news/openai-reportedly-trails-internal-targets-bitcoin-slumps--whats-moving-markets-5066513",
-    "SG Banks|https://www.investing.com/news/transcripts/jack-henry-at-ubs-tech-conference-cloud-ai-and-growth-push-93CH-5066514",
-    "SG Banks|https://www.investing.com/news/transcripts/york-space-systems-at-goldman-sachs-conference-scale-cost-edge-93CH-5066515",
-    "SG Banks|https://www.investing.com/news/stock-market-news/hamborner-reit-shares-fall-5-as-2027-ffo-outlook-cut-by-a-third-93CH-5066516",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-m-winkworth-stock-surging-today-93CH-5066517",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-derichebourg-stock-surging-today-93CH-5066519",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-dieteren-stock-sliding-today-93CH-5066520",
     "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-cheetah-mobile-posts-mixed-q3-2026-results-as-stock-falls-93CH-5066501",
     "Watchlist|https://www.investing.com/news/cryptocurrency-news/bitcoin-slumps-to-28mth-low-as-ai-security-risks-rate-fears-weigh-5066163",
@@ -5000,7 +4992,15 @@
     "SG Banks|https://www.investing.com/news/insider-trading-news/airo-group-holdings-coo-sells-25784-in-stock-to-cover-taxes-93CH-5069294",
     "Watchlist|https://www.investing.com/news/insider-trading-news/teladoc-health-executive-sells-57023-in-common-stock-93CH-5069282",
     "Watchlist|https://www.investing.com/news/insider-trading-news/teladoc-health-officer-sells-2118-in-stock-to-cover-taxes-93CH-5069283",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/airo-group-holdings-coo-sells-25784-in-stock-to-cover-taxes-93CH-5069294"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/airo-group-holdings-coo-sells-25784-in-stock-to-cover-taxes-93CH-5069294",
+    "AI|https://www.investing.com/news/insider-trading-news/vaxcyte-officer-jim-wassil-sells-112835-in-company-stock-93CH-5069305",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/vaxcyte-officer-jim-wassil-sells-112835-in-company-stock-93CH-5069305",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/vaxcyte-officer-jim-wassil-sells-112835-in-company-stock-93CH-5069305",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/vaxcyte-officer-jim-wassil-sells-112835-in-company-stock-93CH-5069305",
+    "AI|864fa767-d3d7-3e49-9c11-d163fd9bdab9",
+    "Watchlist|864fa767-d3d7-3e49-9c11-d163fd9bdab9",
+    "Cybersecurity|2c0d816c-2f0c-31ae-af49-e5d734ed2168",
+    "Watchlist|2c0d816c-2f0c-31ae-af49-e5d734ed2168"
   ],
   "topic_error": "",
   "last_digest": "2026-12-05",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796511336.1384735,
+  "last_check": 1796512266.0131197,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
