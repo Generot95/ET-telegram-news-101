@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-advanced-micro-devices-stock-sliding-today-93CH-5067244",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/chord-energy-stock-rating-downgraded-by-william-blair-on-bakken-risks-93CH-5067245",
-    "SG Banks|https://www.investing.com/news/economy-news/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns-5066825",
-    "Watchlist|https://www.investing.com/news/commodities-news/why-is-crude-oil-wti-futures-sliding-today-93CH-5067210",
-    "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-jiayin-group-posts-steep-q3-2026-revenue-drop-93CH-5067213",
-    "Watchlist|https://www.investing.com/news/stock-market-news/premarket-movers-ai-stocks-fall-on-openai-revenue-concerns-sentinelone-jumps-5067181",
-    "Watchlist|https://www.investing.com/news/commodities-news/why-are-brent-oil-futures-sliding-today-93CH-5067217",
-    "Watchlist|https://www.investing.com/news/stock-market-news/deutsche-bank-cuts-hm-ab-foods-kingfisher-to-sell-on-consumer-risk-5067243",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-advanced-micro-devices-stock-sliding-today-93CH-5067244",
     "Watchlist|https://www.investing.com/news/analyst-ratings/chord-energy-stock-rating-downgraded-by-william-blair-on-bakken-risks-93CH-5067245",
     "Watchlist|https://www.investing.com/news/economy-news/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns-5066825",
     "Iran|https://www.iranintl.com/en/202612018619",
@@ -5000,7 +4991,16 @@
     "AI|6e85b09d-85c4-334b-8bf3-297f89687160",
     "Watchlist|6e85b09d-85c4-334b-8bf3-297f89687160",
     "Watchlist|1932694b-c713-3cea-b1ba-af2d012a7b65",
-    "AI|1932694b-c713-3cea-b1ba-af2d012a7b65"
+    "AI|1932694b-c713-3cea-b1ba-af2d012a7b65",
+    "AI|be13b57f-22b4-3e61-87ac-5ecc6340362a",
+    "AI|https://www.investing.com/news/economy-news/ecb-will-likely-need-to-hike-rates-at-upcoming-meeting-saysmoulin-5069763",
+    "Cybersecurity|https://www.investing.com/news/economy-news/ecb-will-likely-need-to-hike-rates-at-upcoming-meeting-saysmoulin-5069763",
+    "SG Banks|https://www.investing.com/news/economy-news/ecb-will-likely-need-to-hike-rates-at-upcoming-meeting-saysmoulin-5069763",
+    "Watchlist|be13b57f-22b4-3e61-87ac-5ecc6340362a",
+    "Watchlist|https://www.investing.com/news/economy-news/ecb-will-likely-need-to-hike-rates-at-upcoming-meeting-saysmoulin-5069763",
+    "Crypto|a4ce7874-227f-38a3-9ce0-f442d65532ed",
+    "SG Banks|/companies-markets/meta-says-australia-social-media-ban-hit-1-5-million-teen-accounts-first-year",
+    "Watchlist|/companies-markets/meta-says-australia-social-media-ban-hit-1-5-million-teen-accounts-first-year"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796595787.8529775,
+  "last_check": 1796596691.878777,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
