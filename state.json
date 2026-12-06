@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|bb602d75-82ed-327f-9acd-65131f664af1",
-    "Crypto|bb602d75-82ed-327f-9acd-65131f664af1",
-    "Watchlist|f8435e45-81be-3f26-9f9c-cda44356c95e",
-    "Watchlist|b265705e-3458-31ff-83ce-99e12f73a23f",
-    "Watchlist|bb602d75-82ed-327f-9acd-65131f664af1",
-    "AI|f0363f37-a907-3488-80bd-cb1c375d4eb1",
-    "Watchlist|f0363f37-a907-3488-80bd-cb1c375d4eb1",
-    "AI|40d5d254-d112-4cb3-aa68-d81f9eb6c55b",
-    "AI|7940caad-ea53-3ab3-98e0-bc8b37ecf5fb",
-    "Crypto|40d5d254-d112-4cb3-aa68-d81f9eb6c55b",
     "Watchlist|40d5d254-d112-4cb3-aa68-d81f9eb6c55b",
     "Watchlist|7940caad-ea53-3ab3-98e0-bc8b37ecf5fb",
     "War|https://www.investing.com/news/world-news/in-shadow-of-new-trump-term-japan-and-skorea-join-us-in-asian-naval-drill-3722456",
@@ -5000,7 +4990,17 @@
     "SG Banks|/singapore/economy-policy/singapore-expand-overseas-medisave-scheme-include-diagnostic-scans-mid-2027",
     "Watchlist|/singapore/economy-policy/singapore-expand-overseas-medisave-scheme-include-diagnostic-scans-mid-2027",
     "Crypto|005e4b4c-9345-3428-9183-829682f83f29",
-    "SG Banks|dce860f4-4c7b-3a84-9723-a6ee29913f15"
+    "SG Banks|dce860f4-4c7b-3a84-9723-a6ee29913f15",
+    "War|https://www.investing.com/news/world-news/chinas-brazen-weapon-test-lifts-veil-on-space-warfare-us-admiral-says-5069296",
+    "War|https://www.investing.com/news/world-news/brazil-expresident-bolsonaro-released-from-hospital-5069340",
+    "War|https://www.investing.com/news/world-news/russia-unlikely-to-weigh-deal-to-end-ukraine-war-until-spring-cia-chief-says-5069380",
+    "War|https://www.investing.com/news/world-news/the-execution-of-nidal-hasan-a-reuters-eyewitness-account-5069428",
+    "AI|https://www.investing.com/news/world-news/the-execution-of-nidal-hasan-a-reuters-eyewitness-account-5069428",
+    "Cybersecurity|https://www.investing.com/news/world-news/the-execution-of-nidal-hasan-a-reuters-eyewitness-account-5069428",
+    "SG Banks|/companies-markets/capital-markets-currencies/healthcare-robotics-where-chinas-top-fund-managers-see-opportunities-2027-after-ai-sell",
+    "SG Banks|https://www.investing.com/news/world-news/the-execution-of-nidal-hasan-a-reuters-eyewitness-account-5069428",
+    "Watchlist|/companies-markets/capital-markets-currencies/healthcare-robotics-where-chinas-top-fund-managers-see-opportunities-2027-after-ai-sell",
+    "Watchlist|https://www.investing.com/news/world-news/the-execution-of-nidal-hasan-a-reuters-eyewitness-account-5069428"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796535201.4904408,
+  "last_check": 1796536132.6419988,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
