@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/sec-filings/amplify-energy-increases-credit-facility-commitments-to-20-million-93CH-5066944",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/servicetitan-stock-rating-reiterated-by-needham-on-q3-results-max-adoption-93CH-5066946",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/rivian-stock-rating-upgraded-by-morgan-stanley-on-r2-demand-confidence-93CH-5066947",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/cooper-companies-stock-price-target-cut-by-needham-on-fx-headwinds-weak-guidance-93CH-5066950",
-    "Watchlist|https://www.investing.com/news/economy-news/boe-survey-shows-uk-firms-raise-inflation-expectations-and-cut-jobs-faster-5066948",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/neonc-technologies-ceo-buys-80920-in-company-stock-93CH-5066956",
-    "AI|72792fcc-2385-389f-be8b-43f23502d910",
-    "Iran|https://www.iranintl.com/en/202612024006",
-    "Crypto|a0722230-f221-3853-8901-546a3fa44ce3",
     "SG Banks|/companies-markets/starhub-m1-merger-command-53-singapores-home-broadband-market-third-mobile-market",
     "SG Banks|/international/us-dollar-set-sixth-weekly-gain-ai-jitters-fed-outlook-drive-demand",
     "Watchlist|/companies-markets/starhub-m1-merger-command-53-singapores-home-broadband-market-third-mobile-market",
@@ -5000,7 +4991,16 @@
     "Watchlist|54ccd556-e333-33e8-b73f-e7526dec5fb0",
     "AI|54ccd556-e333-33e8-b73f-e7526dec5fb0",
     "AI|198259cd-6829-347a-a853-5fdb29364337",
-    "War|b8cc2336-daea-3df3-8c57-8da75e9feed9"
+    "War|b8cc2336-daea-3df3-8c57-8da75e9feed9",
+    "Cybersecurity|b5b4ad3d-15f3-375c-8d54-6787d49e951a",
+    "War|ffa2f87e-f32d-3397-a8e5-80d79d87eca4",
+    "SG Banks|https://www.channelnewsasia.com/business/blanche-says-us-investigating-nvidia-because-who-they-are-6607936",
+    "AI|e2aad12b-64bd-34b8-a136-78a16656974c",
+    "AI|https://www.investing.com/news/insider-trading-news/gladstone-commercial-director-sells-100364-in-stock-93CH-5069654",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/gladstone-commercial-director-sells-100364-in-stock-93CH-5069654",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/gladstone-commercial-director-sells-100364-in-stock-93CH-5069654",
+    "Watchlist|e2aad12b-64bd-34b8-a136-78a16656974c",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/gladstone-commercial-director-sells-100364-in-stock-93CH-5069654"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796568238.2171733,
+  "last_check": 1796569159.0210912,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
