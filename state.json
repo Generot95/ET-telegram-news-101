@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/company-news/zenatech-highlights-quantum-os-for-postquantum-cybersecurity-93CH-5067094",
-    "Cybersecurity|https://www.investing.com/news/company-news/edwards-lifesciences-sets-2027-sales-target-of-715755-billion-93CH-5067093",
-    "Cybersecurity|https://www.investing.com/news/company-news/aprea-therapeutics-sets-1for8-reverse-stock-split-for-dec-8-93CH-5067095",
-    "Cybersecurity|https://www.investing.com/news/company-news/highway-holdings-regains-nasdaq-minimum-bid-price-compliance-93CH-5067114",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-core-scientific-stock-sliding-today-93CH-5067132",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-nebius-stock-sliding-today-93CH-5067134",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-cerebras-systems-stock-sliding-today-93CH-5067135",
@@ -5000,7 +4996,11 @@
     "Crypto|0c801d44-f8e7-3f89-b232-e5ec6a50580c",
     "Watchlist|3c7054ff-829e-3cb7-b1fd-a77fe2015888",
     "AI|38068687-b131-306b-b686-596276e08279",
-    "Watchlist|38068687-b131-306b-b686-596276e08279"
+    "Watchlist|38068687-b131-306b-b686-596276e08279",
+    "AI|ad2b16cd-a694-3e6f-910d-e9ec67ca8de1",
+    "Watchlist|ad2b16cd-a694-3e6f-910d-e9ec67ca8de1",
+    "AI|e4bd8a5b-bcc6-49ae-be06-e42367f2eb6a",
+    "Watchlist|e4bd8a5b-bcc6-49ae-be06-e42367f2eb6a"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796582921.119038,
+  "last_check": 1796583840.4371412,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
