@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|/companies-markets/starhub-m1-merger-command-53-singapores-home-broadband-market-third-mobile-market",
-    "SG Banks|/international/us-dollar-set-sixth-weekly-gain-ai-jitters-fed-outlook-drive-demand",
-    "Watchlist|/companies-markets/starhub-m1-merger-command-53-singapores-home-broadband-market-third-mobile-market",
-    "Watchlist|/international/us-dollar-set-sixth-weekly-gain-ai-jitters-fed-outlook-drive-demand",
-    "AI|cc61fcfa-6f51-3dc7-b126-fcc291a5ef8e",
-    "Watchlist|743d93b2-ca97-37b5-b9bc-af9813ea9b55",
-    "AI|61368f56-8916-3e60-b060-beb7c4056e0d",
-    "AI|4d6b429d-421c-328d-bf27-0c0c5eaa9a15",
-    "Crypto|51931317-0707-31fd-bde3-4cd4c159f067",
-    "SG Banks|/international/buffetts-fund-manager-fans-remember-his-personal-touch",
-    "Watchlist|61368f56-8916-3e60-b060-beb7c4056e0d",
     "Watchlist|4d6b429d-421c-328d-bf27-0c0c5eaa9a15",
     "War|3a4faaec-e8ad-3021-be20-7f316197ba63",
     "War|d0fe9eb2-59a1-38f9-8139-98da48239ef7",
@@ -5000,7 +4989,18 @@
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/gladstone-commercial-director-sells-100364-in-stock-93CH-5069654",
     "SG Banks|https://www.investing.com/news/insider-trading-news/gladstone-commercial-director-sells-100364-in-stock-93CH-5069654",
     "Watchlist|e2aad12b-64bd-34b8-a136-78a16656974c",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/gladstone-commercial-director-sells-100364-in-stock-93CH-5069654"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/gladstone-commercial-director-sells-100364-in-stock-93CH-5069654",
+    "Iran|https://www.iranintl.com/en/202612024006",
+    "SG Banks|/companies-markets/starhub-m1-merger-command-53-singapores-home-broadband-market-third-mobile-market",
+    "SG Banks|/international/us-dollar-set-sixth-weekly-gain-ai-jitters-fed-outlook-drive-demand",
+    "AI|db145a0c-fd6e-3932-a93e-56b2575db7eb",
+    "Watchlist|db145a0c-fd6e-3932-a93e-56b2575db7eb",
+    "Watchlist|28e83473-7f68-37f4-9a6f-6b619f715fa9",
+    "Watchlist|/companies-markets/starhub-m1-merger-command-53-singapores-home-broadband-market-third-mobile-market",
+    "Watchlist|/international/us-dollar-set-sixth-weekly-gain-ai-jitters-fed-outlook-drive-demand",
+    "Watchlist|44eeeaf5-dfe0-3077-9de0-6c130194dceb",
+    "Watchlist|51b5012d-796e-3181-b3fe-ff670a1bca44",
+    "SG Banks|/international/buffetts-fund-manager-fans-remember-his-personal-touch"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796569159.0210912,
+  "last_check": 1796570061.0186775,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
