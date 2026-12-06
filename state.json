@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/economy-news/us-money-market-fund-inflows-hit-a-612year-high-on-expectations-of-fed-rate-hikes-5067137",
-    "AI|https://www.investing.com/news/sec-filings/sotera-health-announces-resignation-of-director-ruoxi-chen-effective-next-week-93CH-5067138",
-    "AI|https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762",
-    "AI|https://www.investing.com/news/company-news/coppercorp-revises-private-placement-to-raise-up-to-c1m-93CH-5067139",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-coherent-stock-sliding-today-93CH-5067156",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-cleanspark-stock-sliding-today-93CH-5067115",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-iren-stock-sliding-today-93CH-5067116",
     "AI|https://www.investing.com/news/stock-market-news/why-is-hut-8-stock-sliding-today-93CH-5067117",
     "AI|https://www.investing.com/news/company-news/sachem-capital-declares-preferred-stock-dividend-of-0484375-93CH-5067089",
     "AI|https://www.investing.com/news/company-news/j--j-snack-foods-declares-080-quarterly-dividend-93CH-5067091",
@@ -5000,7 +4993,14 @@
     "AI|be857e75-52eb-3570-ab5b-bea0a985934c",
     "AI|469e79f1-701d-3b23-8a4a-7c16762ffc86",
     "Watchlist|469e79f1-701d-3b23-8a4a-7c16762ffc86",
-    "Watchlist|112671f4-4e92-3687-b1fb-b817d3d373ad"
+    "Watchlist|112671f4-4e92-3687-b1fb-b817d3d373ad",
+    "AI|https://www.investing.com/news/insider-trading-news/chemung-financial-director-sells-369737-in-company-stock-93CH-5069696",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/chemung-financial-director-sells-369737-in-company-stock-93CH-5069696",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/chemung-financial-director-sells-369737-in-company-stock-93CH-5069696",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/chemung-financial-director-sells-369737-in-company-stock-93CH-5069696",
+    "AI|c6dcd5de-f561-3e19-ab96-3e57bd593023",
+    "Watchlist|c6dcd5de-f561-3e19-ab96-3e57bd593023",
+    "Iran|https://www.iranintl.com/en/202612053903"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796580178.9968464,
+  "last_check": 1796581097.203032,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
