@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/forex-news/sterling-today-pound-at-19month-low-as-riskoff-lifts-dollar-us-payrolls-loom-5066644",
-    "AI|https://www.investing.com/news/analyst-ratings/upstart-holdings-stock-rating-upgraded-by-citizens-on-fair-valuation-93CH-5066645",
-    "AI|https://www.investing.com/news/analyst-ratings/central-garden--pet-stock-gets-hold-rating-36-target-from-truist-93CH-5066654",
-    "AI|https://www.investing.com/news/analyst-ratings/truist-initiates-freshpet-stock-with-hold-rating-on-slowing-growth-93CH-5066655",
-    "AI|https://www.investing.com/news/insider-trading-news/on-semiconductor-director-bruce-e-kiddoo-sells-248500-in-stock-93CH-5066666",
-    "AI|https://www.investing.com/news/insider-trading-news/paycom-ceo-chad-richison-sells-985-million-in-company-stock-93CH-5066667",
-    "AI|https://www.investing.com/news/economy-news/analysisunder-fire-in-washington-nvidias-huang-finds-sympathy-in-china-5066649",
     "AI|https://www.investing.com/news/stock-market-news/uk-new-car-sales-log-strongest-november-since-2017smmt-data-shows-5066669",
     "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-schroders-european-real-estate-h2-2026-nav-falls-as-sales-progress-93CH-5066674",
     "AI|https://www.investing.com/news/stock-market-news/why-is-docusign-stock-rallying-today-93CH-5066639",
@@ -5000,7 +4993,14 @@
     "War|https://www.investing.com/news/world-news/borderless-europe-fights-brain-drain-as-talent-heads-north-3722224",
     "AI|6843a6fe-1cae-3072-a9a6-c437d0e2189c",
     "Watchlist|6843a6fe-1cae-3072-a9a6-c437d0e2189c",
-    "Watchlist|2b403b96-8bb0-3da3-aea6-ae307f9ed1c6"
+    "Watchlist|2b403b96-8bb0-3da3-aea6-ae307f9ed1c6",
+    "War|08796d2d-bfdd-3485-9881-efbbb1ed3c9e",
+    "AI|47fbee46-ca8e-3342-9f19-adb1ab767d19",
+    "Watchlist|47fbee46-ca8e-3342-9f19-adb1ab767d19",
+    "Crypto|fad1bb16-02eb-3b0b-b6ef-5978bab340ef",
+    "AI|55b2269d-614e-3a9b-8745-350f58c259a8",
+    "Crypto|e965f39a-f480-320c-a08b-0850f48534b5",
+    "Watchlist|55b2269d-614e-3a9b-8745-350f58c259a8"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796527867.887115,
+  "last_check": 1796528787.3893514,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
