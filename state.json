@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/insider-trading-news/on-semiconductor-director-bruce-e-kiddoo-sells-248500-in-stock-93CH-5066666",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/paycom-ceo-chad-richison-sells-985-million-in-company-stock-93CH-5066667",
-    "SG Banks|https://www.investing.com/news/economy-news/analysisunder-fire-in-washington-nvidias-huang-finds-sympathy-in-china-5066649",
-    "SG Banks|https://www.investing.com/news/stock-market-news/uk-new-car-sales-log-strongest-november-since-2017smmt-data-shows-5066669",
-    "SG Banks|https://www.investing.com/news/transcripts/earnings-call-transcript-schroders-european-real-estate-h2-2026-nav-falls-as-sales-progress-93CH-5066674",
-    "Watchlist|849a20ca-e0b5-39f2-b0b2-3b68b7b1f4ee",
     "Watchlist|/companies-markets/starhub-sell-remaining-38-9-stake-ensign-temasek-unit-s330-million",
     "Watchlist|https://www.investing.com/news/forex-news/sterling-today-pound-at-19month-low-as-riskoff-lifts-dollar-us-payrolls-loom-5066644",
     "Watchlist|https://www.investing.com/news/analyst-ratings/upstart-holdings-stock-rating-upgraded-by-citizens-on-fair-valuation-93CH-5066645",
@@ -5000,7 +4994,13 @@
     "SG Banks|https://www.investing.com/news/economy-news/hegseth-urges-japan-to-boost-defense-spending-ahead-of-security-review-5069421",
     "Watchlist|92ceae6e-75ac-3a6a-9817-7a5a4854bf4a",
     "Watchlist|https://www.investing.com/news/economy-news/hegseth-urges-japan-to-boost-defense-spending-ahead-of-security-review-5069421",
-    "SG Banks|/companies-markets/starhub-sell-remaining-38-9-stake-ensign-temasek-unit-s330-million"
+    "SG Banks|/companies-markets/starhub-sell-remaining-38-9-stake-ensign-temasek-unit-s330-million",
+    "SG Banks|/companies-markets/attika-all-link-ultragreen-ai-and-aem-directors-raise-stakes",
+    "Watchlist|/companies-markets/attika-all-link-ultragreen-ai-and-aem-directors-raise-stakes",
+    "AI|https://www.investing.com/news/insider-trading-news/amneal-pharmaceuticals-director-sells-208m-in-stock-93CH-5069434",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/amneal-pharmaceuticals-director-sells-208m-in-stock-93CH-5069434",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/amneal-pharmaceuticals-director-sells-208m-in-stock-93CH-5069434",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/amneal-pharmaceuticals-director-sells-208m-in-stock-93CH-5069434"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796532455.208353,
+  "last_check": 1796533367.3653505,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
