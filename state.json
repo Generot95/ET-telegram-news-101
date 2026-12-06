@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/analyst-ratings/alpha-tau-medical-stock-buy-rating-reiterated-by-hc-wainwright-on-facility-buy-93CH-5067021",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/hc-wainwright-reiterates-buy-on-citius-pharmaceuticals-stock-amid-lymphir-sales-surge-93CH-5067022",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/arrowhead-pharma-stock-buy-rating-reiterated-by-hc-wainwright-on-obesity-data-93CH-5067023",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/helus-pharma-stock-rating-reiterated-by-hc-wainwright-after-phase-3-trial-readout-93CH-5067026",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/tyra-biosciences-stock-buy-rating-reiterated-by-hc-wainwright-on-fgfri-data-93CH-5067025",
     "Watchlist|https://www.investing.com/news/analyst-ratings/meiragtx-stock-holds-buy-rating-at-hc-wainwright-after-eu-filing-for-gene-therapy-93CH-5067024",
     "Watchlist|https://www.investing.com/news/analyst-ratings/kodiak-sciences-stock-price-target-raised-to-130-by-hc-wainwright-ahead-of-trial-data-93CH-5067027",
     "Watchlist|https://www.investing.com/news/analyst-ratings/tfi-international-stock-rating-cut-by-bofa-on-us-ltl-network-challenges-93CH-5067028",
@@ -5000,7 +4995,12 @@
     "AI|https://www.investing.com/news/insider-trading-news/provident-financial-services-evp-sells-104761-in-stock-93CH-5069677",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/provident-financial-services-evp-sells-104761-in-stock-93CH-5069677",
     "SG Banks|https://www.investing.com/news/insider-trading-news/provident-financial-services-evp-sells-104761-in-stock-93CH-5069677",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/provident-financial-services-evp-sells-104761-in-stock-93CH-5069677"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/provident-financial-services-evp-sells-104761-in-stock-93CH-5069677",
+    "Watchlist|b65719e2-d5fe-35ca-b739-9de8ab062e18",
+    "AI|ba65605a-92e9-3784-bb4b-12be80e070c1",
+    "Watchlist|ba65605a-92e9-3784-bb4b-12be80e070c1",
+    "AI|c2aaa2fb-7343-3a9a-9faa-04075c476eda",
+    "Watchlist|c2aaa2fb-7343-3a9a-9faa-04075c476eda"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796575587.2027533,
+  "last_check": 1796576509.1443627,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
