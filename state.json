@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/sec-filings/tesla-shareholders-approve-directors-executive-pay-and-auditor-at-annual-meeting-93CH-5066940",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/chargepoint-stock-rating-reiterated-by-oppenheimer-on-ebitda-milestone-93CH-5066945",
     "Watchlist|https://www.investing.com/news/sec-filings/amplify-energy-increases-credit-facility-commitments-to-20-million-93CH-5066944",
     "Watchlist|https://www.investing.com/news/analyst-ratings/servicetitan-stock-rating-reiterated-by-needham-on-q3-results-max-adoption-93CH-5066946",
     "Watchlist|https://www.investing.com/news/analyst-ratings/rivian-stock-rating-upgraded-by-morgan-stanley-on-r2-demand-confidence-93CH-5066947",
@@ -5000,7 +4998,9 @@
     "Watchlist|58cb795b-fe87-365f-80a9-273c51548d6c",
     "Crypto|0fb699c0-8506-30f1-9e9b-fefc89909e53",
     "Watchlist|54ccd556-e333-33e8-b73f-e7526dec5fb0",
-    "AI|54ccd556-e333-33e8-b73f-e7526dec5fb0"
+    "AI|54ccd556-e333-33e8-b73f-e7526dec5fb0",
+    "AI|198259cd-6829-347a-a853-5fdb29364337",
+    "War|b8cc2336-daea-3df3-8c57-8da75e9feed9"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796567319.774458,
+  "last_check": 1796568238.2171733,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
