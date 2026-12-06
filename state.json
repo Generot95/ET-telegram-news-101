@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|aaf9e002-9b33-3440-861e-9a0f8fc27da2",
-    "Cybersecurity|4ecec25c-5c0b-3bc7-a1b1-1122a35b34a3",
-    "Cybersecurity|bee337c7-89de-3a88-bb94-e0512d381574",
-    "Watchlist|687285af-d297-347d-890b-82d6db23893e",
-    "Watchlist|217c431d-824a-39e3-b77b-9ad2818e69c1",
     "Watchlist|aaf9e002-9b33-3440-861e-9a0f8fc27da2",
     "Watchlist|bee337c7-89de-3a88-bb94-e0512d381574",
     "Watchlist|e98c5011-76d1-398c-87f9-b9eea379c628",
@@ -5000,7 +4995,12 @@
     "AI|https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732",
     "Cybersecurity|https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732",
     "SG Banks|https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732",
-    "Watchlist|https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732"
+    "Watchlist|https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732",
+    "AI|553596d4-5f49-3833-b303-74dd78295f40",
+    "Watchlist|553596d4-5f49-3833-b303-74dd78295f40",
+    "Crypto|78fd18a1-06aa-3be7-85e9-76a3518a31a6",
+    "Crypto|0401bedc-85dd-3df2-be44-e477bb9ca2df",
+    "AI|5e48787e-2b28-37d8-a08d-88fdff06685b"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796587530.026766,
+  "last_check": 1796588451.1010754,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
