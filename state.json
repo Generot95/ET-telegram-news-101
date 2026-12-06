@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/economy-news/analysisunder-fire-in-washington-nvidias-huang-finds-sympathy-in-china-5066649",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/uk-new-car-sales-log-strongest-november-since-2017smmt-data-shows-5066669",
-    "Cybersecurity|https://www.investing.com/news/transcripts/earnings-call-transcript-schroders-european-real-estate-h2-2026-nav-falls-as-sales-progress-93CH-5066674",
-    "SG Banks|/companies-markets/starhub-sell-remaining-38-9-stake-ensign-temasek-unit-s330-million",
-    "SG Banks|https://www.investing.com/news/forex-news/sterling-today-pound-at-19month-low-as-riskoff-lifts-dollar-us-payrolls-loom-5066644",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/upstart-holdings-stock-rating-upgraded-by-citizens-on-fair-valuation-93CH-5066645",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/central-garden--pet-stock-gets-hold-rating-36-target-from-truist-93CH-5066654",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/truist-initiates-freshpet-stock-with-hold-rating-on-slowing-growth-93CH-5066655",
     "SG Banks|https://www.investing.com/news/insider-trading-news/on-semiconductor-director-bruce-e-kiddoo-sells-248500-in-stock-93CH-5066666",
     "SG Banks|https://www.investing.com/news/insider-trading-news/paycom-ceo-chad-richison-sells-985-million-in-company-stock-93CH-5066667",
     "SG Banks|https://www.investing.com/news/economy-news/analysisunder-fire-in-washington-nvidias-huang-finds-sympathy-in-china-5066649",
@@ -5000,7 +4992,15 @@
     "Watchlist|https://www.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-5069409",
     "Watchlist|b0726ed8-6bdf-3c10-b869-5cc9b4fa261c",
     "AI|b0726ed8-6bdf-3c10-b869-5cc9b4fa261c",
-    "Watchlist|b58f6b20-68cc-3ac3-9bfa-0f627f19afd9"
+    "Watchlist|b58f6b20-68cc-3ac3-9bfa-0f627f19afd9",
+    "Crypto|eb41b261-3e43-31e7-9485-82581494070c",
+    "AI|92ceae6e-75ac-3a6a-9817-7a5a4854bf4a",
+    "AI|https://www.investing.com/news/economy-news/hegseth-urges-japan-to-boost-defense-spending-ahead-of-security-review-5069421",
+    "Cybersecurity|https://www.investing.com/news/economy-news/hegseth-urges-japan-to-boost-defense-spending-ahead-of-security-review-5069421",
+    "SG Banks|https://www.investing.com/news/economy-news/hegseth-urges-japan-to-boost-defense-spending-ahead-of-security-review-5069421",
+    "Watchlist|92ceae6e-75ac-3a6a-9817-7a5a4854bf4a",
+    "Watchlist|https://www.investing.com/news/economy-news/hegseth-urges-japan-to-boost-defense-spending-ahead-of-security-review-5069421",
+    "SG Banks|/companies-markets/starhub-sell-remaining-38-9-stake-ensign-temasek-unit-s330-million"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796531531.5832102,
+  "last_check": 1796532455.208353,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
