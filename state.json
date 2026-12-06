@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|WP-MKTW-0003041256",
-    "AI|WP-MKTW-0003055784",
-    "AI|WP-MKTW-0003509216",
-    "AI|WP-MKTW-0003509284",
-    "AI|WP-MKTW-0003805099",
-    "AI|WP-MKTW-0003805097",
-    "AI|WP-MKTW-0003853114",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-fortinet-stock-slipping-today-93CH-5066717",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/global-ai-chip-stocks-fall-on-report-openai-revenue-missed-internal-target-5066719",
-    "Cybersecurity|https://www.investing.com/news/economy-news/oecd-raises-its-growth-forecasts-for-the-uk-economy-5066720",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/exclusivechinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-5066705",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/paccar-stock-rating-upgraded-to-buy-by-jefferies-on-epa2027-outlook-93CH-5066721",
     "Cybersecurity|https://www.investing.com/news/analyst-ratings/ww-grainger-stock-rating-upgraded-by-jefferies-on-broadening-demand-share-gains-93CH-5066723",
     "Cybersecurity|https://www.investing.com/news/analyst-ratings/madison-air-solutions-stock-rating-upgraded-by-jefferies-on-valuation-ebmpapst-deal-upside-93CH-5066724",
     "Cybersecurity|https://www.investing.com/news/analyst-ratings/jefferies-cuts-wab-stock-rating-to-hold-on-valuation-concerns-93CH-5066726",
@@ -5000,7 +4988,19 @@
     "SG Banks|https://www.investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471",
     "Watchlist|https://www.investing.com/news/insider-trading-news/national-bank-holdings-director-sells-35528-in-stock-93CH-5069469",
     "Watchlist|https://www.investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471",
-    "Cybersecurity|dff36864-318b-3e6a-9f9f-aa70bd7d3bc5"
+    "Cybersecurity|dff36864-318b-3e6a-9f9f-aa70bd7d3bc5",
+    "AI|https://www.investing.com/news/insider-trading-news/raymond-james-evp-vincent-campagnoli-sells-818090-in-stock-93CH-5069478",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/raymond-james-evp-vincent-campagnoli-sells-818090-in-stock-93CH-5069478",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/raymond-james-evp-vincent-campagnoli-sells-818090-in-stock-93CH-5069478",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/raymond-james-evp-vincent-campagnoli-sells-818090-in-stock-93CH-5069478",
+    "AI|WP-MKTW-0003041256",
+    "AI|WP-MKTW-0003055784",
+    "AI|WP-MKTW-0003509216",
+    "AI|WP-MKTW-0003509284",
+    "AI|WP-MKTW-0003805099",
+    "AI|WP-MKTW-0003805097",
+    "AI|WP-MKTW-0003853114",
+    "Crypto|4a73a8e5-82b8-3615-a681-3f4ef9aea01f"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796538879.596183,
+  "last_check": 1796539816.719106,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
