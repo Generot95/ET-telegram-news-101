@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|184c09ab-f9c4-3225-8cb4-e4fe2f4b608b",
-    "Iran|https://www.iranintl.com/en/202612044234",
-    "SG Banks|/companies-markets/singapore-stocks-fall-banks-sia-close-lower-sti-down-0-5",
-    "AI|1962dfc8-0ee7-4a91-a7d8-b14a75024f80",
-    "Watchlist|1962dfc8-0ee7-4a91-a7d8-b14a75024f80",
-    "Watchlist|384aae5d-aa24-355b-9261-7db545a0e7f7",
-    "Watchlist|ed958562-c202-381b-85f1-7f7e9d1b440d",
-    "Watchlist|/companies-markets/singapore-stocks-fall-banks-sia-close-lower-sti-down-0-5",
-    "AI|ed958562-c202-381b-85f1-7f7e9d1b440d",
-    "AI|647201d0-d30f-3b0a-91e1-736d6214e9f4",
-    "Watchlist|647201d0-d30f-3b0a-91e1-736d6214e9f4",
     "Iran|https://www.iranintl.com/en/202612035841",
     "SG Banks|/companies-markets/transport-logistics/tesla-deliver-assisted-driving-upgrade-china",
     "Watchlist|/companies-markets/transport-logistics/tesla-deliver-assisted-driving-upgrade-china",
@@ -5000,7 +4989,18 @@
     "AI|https://www.investing.com/news/stock-market-news/standard-chartered-suspends-digital-banking-in-parts-of-asia-on-security-upgrades-5069675",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/standard-chartered-suspends-digital-banking-in-parts-of-asia-on-security-upgrades-5069675",
     "SG Banks|https://www.investing.com/news/stock-market-news/standard-chartered-suspends-digital-banking-in-parts-of-asia-on-security-upgrades-5069675",
-    "Watchlist|https://www.investing.com/news/stock-market-news/standard-chartered-suspends-digital-banking-in-parts-of-asia-on-security-upgrades-5069675"
+    "Watchlist|https://www.investing.com/news/stock-market-news/standard-chartered-suspends-digital-banking-in-parts-of-asia-on-security-upgrades-5069675",
+    "War|4309ffa2-790a-454c-814f-bb00448b6f40",
+    "AI|7000a804-fc28-3b1c-b66f-af6fd932ea17",
+    "AI|e033c289-110a-306d-aa11-2ddcb85ccc5d",
+    "Crypto|4602b021-3f24-35bc-9044-e5f93d823dc6",
+    "Iran|https://www.iranintl.com/en/202612044234",
+    "Watchlist|7000a804-fc28-3b1c-b66f-af6fd932ea17",
+    "Watchlist|e033c289-110a-306d-aa11-2ddcb85ccc5d",
+    "AI|7a0e8ee8-bc1c-3e3e-b29d-22d32241b7b4",
+    "Crypto|0fb0d3fd-25f6-3e22-a5e1-6bccbecbb811",
+    "Crypto|9bdbfa92-5e59-3810-817f-7d5dc58800bc",
+    "Watchlist|7a0e8ee8-bc1c-3e3e-b29d-22d32241b7b4"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796578346.2091384,
+  "last_check": 1796579259.3922503,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
