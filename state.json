@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/earnings/derichebourg-shares-jump-to-11week-high-after-ebitda-rises-27-5066565",
-    "SG Banks|https://www.investing.com/news/transcripts/ovid-therapeutics-at-piper-sandler-conference-two-cns-bets-advance-93CH-5066566",
-    "SG Banks|https://www.investing.com/news/economy-news/ofgem-eyes-early-curtailment-rules-for-scottish-wind-farms--report-93CH-5066582",
-    "SG Banks|https://www.investing.com/news/transcripts/acm-research-at-ubs-tech-conference-growth-plan-leans-on-china-and-abroad-93CH-5066583",
     "SG Banks|https://www.investing.com/news/transcripts/earnings-call-transcript-innovative-food-holdings-sinks-on-weak-q3-2026-sales-93CH-5066584",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-hamborner-reit-stock-sliding-today-93CH-5066538",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-eramet-stock-sliding-today-93CH-5066539",
@@ -5000,7 +4996,11 @@
     "SG Banks|/international/asean/sia-malaysia-airlines-let-travellers-switch-earlier-flights-singapore-kl-route-2027",
     "Watchlist|/companies-markets/banking-finance/japans-yen-defence-faces-scrutiny-intervention-bar-rises",
     "Watchlist|/companies-markets/cantor-backed-bgc-alerts-singapore-police-mas-over-suspicious-trades-bloomberg",
-    "Watchlist|/international/asean/sia-malaysia-airlines-let-travellers-switch-earlier-flights-singapore-kl-route-2027"
+    "Watchlist|/international/asean/sia-malaysia-airlines-let-travellers-switch-earlier-flights-singapore-kl-route-2027",
+    "AI|052e8d02-d80f-3370-b132-b256465e0131",
+    "Watchlist|052e8d02-d80f-3370-b132-b256465e0131",
+    "AI|00ab7968-e2f2-3c77-8bb0-8b7e477879fd",
+    "Watchlist|00ab7968-e2f2-3c77-8bb0-8b7e477879fd"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796517780.7255445,
+  "last_check": 1796518688.4333053,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
