@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/guidewire-stock-price-target-cut-to-200-from-215-by-raymond-james-93CH-5066854",
-    "Cybersecurity|https://www.investing.com/news/economy-news/take-five-a-final-rate-reckoning-5066855",
-    "Cybersecurity|https://www.investing.com/news/economic-indicators/oecd-lifts-global-growth-forecasts-as-economy-weathers-energy-shock-5066702",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-ast-spacemobile-stock-sliding-today-93CH-5066858",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/needham-resumes-realloys-stock-coverage-with-buy-rating-8-target-93CH-5066860",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/ulta-beauty-stock-price-target-raised-to-640-from-500-by-briley-93CH-5066859",
-    "Cybersecurity|https://www.investing.com/news/economic-indicators/italy-construction-pmi-falls-to-469-in-november-as-activity-drops-93CH-5066861",
     "SG Banks|https://www.investing.com/news/analyst-ratings/uipath-stock-buy-rating-reiterated-by-needham-on-solid-q3-results-93CH-5066853",
     "SG Banks|https://www.investing.com/news/analyst-ratings/guidewire-stock-price-target-cut-to-200-from-215-by-raymond-james-93CH-5066854",
     "SG Banks|https://www.investing.com/news/economy-news/take-five-a-final-rate-reckoning-5066855",
@@ -5000,7 +4993,14 @@
     "SG Banks|https://www.investing.com/news/economy-news/china-finds-ai-training-data-compliance-issues-at-over-60-of-inspected-firms-5069562",
     "Watchlist|https://www.investing.com/news/economy-news/china-finds-ai-training-data-compliance-issues-at-over-60-of-inspected-firms-5069562",
     "AI|5d20a8e9-c2de-38ea-bb03-2721257feb79",
-    "Watchlist|5d20a8e9-c2de-38ea-bb03-2721257feb79"
+    "Watchlist|5d20a8e9-c2de-38ea-bb03-2721257feb79",
+    "AI|5f67619e-65ca-3bdb-a0bd-04c84f0c1860",
+    "AI|a9150fdf-2a2b-370e-8601-4991a5d0f843",
+    "Watchlist|a9150fdf-2a2b-370e-8601-4991a5d0f843",
+    "AI|https://www.investing.com/news/stock-market-news/street-calls-weekly-hottest-analyst-rating-changes-nov-30-to-dec-4-2026-93CH-5066672",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/street-calls-weekly-hottest-analyst-rating-changes-nov-30-to-dec-4-2026-93CH-5066672",
+    "SG Banks|https://www.investing.com/news/stock-market-news/street-calls-weekly-hottest-analyst-rating-changes-nov-30-to-dec-4-2026-93CH-5066672",
+    "Watchlist|https://www.investing.com/news/stock-market-news/street-calls-weekly-hottest-analyst-rating-changes-nov-30-to-dec-4-2026-93CH-5066672"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796550801.960001,
+  "last_check": 1796551725.2955508,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
