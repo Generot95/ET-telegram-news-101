@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|WP-MKTW-0005381932",
-    "AI|61e01d14-c605-3190-95a8-76541920c633",
     "AI|WP-MKTW-0005381932",
     "Cybersecurity|WP-MKTW-0005381932",
     "SG Banks|/singapore/singapore-unlikely-import-electricity-indonesia-proposed-price-us0-27kwh-meti",
@@ -5000,7 +4998,9 @@
     "SG Banks|https://www.investing.com/news/insider-trading-news/first-keystone-director-buys-17271-in-company-stock-93CH-5069783",
     "Watchlist|https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5069782",
     "Watchlist|https://www.investing.com/news/insider-trading-news/first-keystone-director-buys-17271-in-company-stock-93CH-5069783",
-    "Watchlist|/companies-markets/banking-finance/hkex-takes-first-formal-step-extend-equity-trading-hours"
+    "Watchlist|/companies-markets/banking-finance/hkex-takes-first-formal-step-extend-equity-trading-hours",
+    "AI|7202d95f-95c6-3492-b828-60be3e517fbb",
+    "Watchlist|7202d95f-95c6-3492-b828-60be3e517fbb"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796598517.1529934,
+  "last_check": 1796599444.955505,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
