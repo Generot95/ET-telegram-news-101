@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/sec-filings/sotera-health-announces-resignation-of-director-ruoxi-chen-effective-next-week-93CH-5067138",
-    "SG Banks|https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762",
-    "SG Banks|https://www.investing.com/news/company-news/coppercorp-revises-private-placement-to-raise-up-to-c1m-93CH-5067139",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-coherent-stock-sliding-today-93CH-5067156",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-core-scientific-stock-sliding-today-93CH-5067132",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-nebius-stock-sliding-today-93CH-5067134",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-cerebras-systems-stock-sliding-today-93CH-5067135",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-oracle-stock-sliding-today-93CH-5067136",
     "Watchlist|https://www.investing.com/news/economy-news/us-money-market-fund-inflows-hit-a-612year-high-on-expectations-of-fed-rate-hikes-5067137",
     "Watchlist|https://www.investing.com/news/sec-filings/sotera-health-announces-resignation-of-director-ruoxi-chen-effective-next-week-93CH-5067138",
@@ -5000,7 +4993,14 @@
     "Cybersecurity|14832d97-d3af-371f-bf91-e23c9400cb11",
     "Watchlist|96251886-eabe-36df-bf74-301b50b0a4e2",
     "AI|96251886-eabe-36df-bf74-301b50b0a4e2",
-    "Crypto|e7c41985-3e52-36a5-a04e-c631dc3a6a31"
+    "Crypto|e7c41985-3e52-36a5-a04e-c631dc3a6a31",
+    "Watchlist|d02d93c2-18d6-380e-a7b4-bb5824dfb0ec",
+    "AI|683055f7-a62c-3fb2-8e00-3ae6f12161e8",
+    "Crypto|135f3a67-c158-3984-b0e5-4d398903a583",
+    "Watchlist|683055f7-a62c-3fb2-8e00-3ae6f12161e8",
+    "War|58993eee-668d-378b-9901-c79afdc2e9d7",
+    "AI|9e638fd4-a947-3020-9504-4d0637ac845b",
+    "Watchlist|9e638fd4-a947-3020-9504-4d0637ac845b"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796584758.6044312,
+  "last_check": 1796585681.9780304,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
