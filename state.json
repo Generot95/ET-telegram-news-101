@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/economy-news/us-money-market-fund-inflows-hit-a-612year-high-on-expectations-of-fed-rate-hikes-5067137",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/sotera-health-announces-resignation-of-director-ruoxi-chen-effective-next-week-93CH-5067138",
-    "Cybersecurity|https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762",
-    "Cybersecurity|https://www.investing.com/news/company-news/coppercorp-revises-private-placement-to-raise-up-to-c1m-93CH-5067139",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-coherent-stock-sliding-today-93CH-5067156",
-    "Cybersecurity|https://www.investing.com/news/company-news/sachem-capital-declares-preferred-stock-dividend-of-0484375-93CH-5067089",
-    "Cybersecurity|https://www.investing.com/news/company-news/j--j-snack-foods-declares-080-quarterly-dividend-93CH-5067091",
-    "Cybersecurity|https://www.investing.com/news/company-news/ttm-technologies-launches-21-new-rf-surfacemount-components-93CH-5067090",
-    "Cybersecurity|https://www.investing.com/news/company-news/enersys-extends-ultralife-tender-offer-deadline-to-dec-30-93CH-5067092",
     "Cybersecurity|https://www.investing.com/news/company-news/zenatech-highlights-quantum-os-for-postquantum-cybersecurity-93CH-5067094",
     "Cybersecurity|https://www.investing.com/news/company-news/edwards-lifesciences-sets-2027-sales-target-of-715755-billion-93CH-5067093",
     "Cybersecurity|https://www.investing.com/news/company-news/aprea-therapeutics-sets-1for8-reverse-stock-split-for-dec-8-93CH-5067095",
@@ -5000,7 +4991,16 @@
     "Watchlist|af2c1f4c-f564-3688-852d-c3f469264e07",
     "War|WP-MKTW-0005372431",
     "AI|WP-MKTW-0005372431",
-    "Cybersecurity|WP-MKTW-0005372431"
+    "Cybersecurity|WP-MKTW-0005372431",
+    "AI|01ce0480-666d-3c23-b1c6-146526d9bee2",
+    "Crypto|18dbc797-1e3e-36f3-b46e-eb3242c2bddd",
+    "Crypto|bf032a88-a194-3d20-bf86-81c66b39615f",
+    "Watchlist|01ce0480-666d-3c23-b1c6-146526d9bee2",
+    "AI|3c7054ff-829e-3cb7-b1fd-a77fe2015888",
+    "Crypto|0c801d44-f8e7-3f89-b232-e5ec6a50580c",
+    "Watchlist|3c7054ff-829e-3cb7-b1fd-a77fe2015888",
+    "AI|38068687-b131-306b-b686-596276e08279",
+    "Watchlist|38068687-b131-306b-b686-596276e08279"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796582004.8612266,
+  "last_check": 1796582921.119038,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
