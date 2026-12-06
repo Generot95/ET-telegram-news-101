@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|d0fe9eb2-59a1-38f9-8139-98da48239ef7",
-    "AI|bf5b923b-d008-3307-9d79-655449b5cbc5",
-    "Crypto|bf5b923b-d008-3307-9d79-655449b5cbc5",
-    "Crypto|d0fe9eb2-59a1-38f9-8139-98da48239ef7",
-    "Cybersecurity|bf5b923b-d008-3307-9d79-655449b5cbc5",
-    "SG Banks|/companies-markets/sti-portfolio-calculator",
-    "Watchlist|/companies-markets/sti-portfolio-calculator",
     "Watchlist|/international/buffetts-fund-manager-fans-remember-his-personal-touch",
     "AI|c95276ab-d71c-43f0-8cc3-15e617d1dcd4",
     "Watchlist|c95276ab-d71c-43f0-8cc3-15e617d1dcd4",
@@ -5000,78 +4993,85 @@
     "Watchlist|51b5012d-796e-3181-b3fe-ff670a1bca44",
     "SG Banks|/international/buffetts-fund-manager-fans-remember-his-personal-touch",
     "SG Banks|/companies-markets/bitcoin-steadies-after-reassurances-over-ai-encryption-threats",
-    "Watchlist|/companies-markets/bitcoin-steadies-after-reassurances-over-ai-encryption-threats"
+    "Watchlist|/companies-markets/bitcoin-steadies-after-reassurances-over-ai-encryption-threats",
+    "SG Banks|/companies-markets/multi-currency-mobile-wallet-ichange-hit-cyber-breach-card-services-remain-down",
+    "Watchlist|/companies-markets/multi-currency-mobile-wallet-ichange-hit-cyber-breach-card-services-remain-down",
+    "Watchlist|4775a86e-4a5d-32c0-b070-d06141137bd2",
+    "Watchlist|aef7823c-b6b9-33ee-9828-b4caad0557a4",
+    "AI|aef7823c-b6b9-33ee-9828-b4caad0557a4",
+    "AI|0cdf190e-d432-3d02-b5ac-ae374d89e452",
+    "Watchlist|0cdf190e-d432-3d02-b5ac-ae374d89e452"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
   "earnings": {
     "AMD": {
       "ts": 1801602000,
-      "fetched": 1796484839.2774572
+      "fetched": 1796571294.2573917
     },
     "NVDA": {
       "ts": 1803502800,
-      "fetched": 1796484839.2774572
+      "fetched": 1796571294.2573917
     },
     "CRWD": {
       "ts": 1803994200,
-      "fetched": 1796484839.2774572
+      "fetched": 1796571294.2573917
     },
     "MSFT": {
       "ts": 1801083600,
-      "fetched": 1796484839.2774572
+      "fetched": 1796571294.2573917
     },
     "INTU": {
       "ts": 1803589200,
-      "fetched": 1796484839.2774572
+      "fetched": 1796571294.2573917
     },
     "BRK-B": {
       "ts": 1803895200,
-      "fetched": 1796484839.2774572
+      "fetched": 1796571294.2573917
     },
     "AMZN": {
       "ts": 1801774800,
-      "fetched": 1796484839.2774572
+      "fetched": 1796571294.2573917
     },
     "GOOG": {
       "ts": 1801688400,
-      "fetched": 1796484839.2774572
+      "fetched": 1796571294.2573917
     },
     "ZTS": {
       "ts": 1802352600,
-      "fetched": 1796484839.2774572
+      "fetched": 1796571294.2573917
     },
     "LIN": {
       "ts": 1801747800,
-      "fetched": 1796484839.2774572
+      "fetched": 1796571294.2573917
     },
     "VLO": {
       "ts": 1801143000,
-      "fetched": 1796484839.2774572
+      "fetched": 1796571294.2573917
     },
     "D05.SI": {
       "ts": 1802685600,
-      "fetched": 1796484839.2774572
+      "fetched": 1796571294.2573917
     },
     "O39.SI": {
       "ts": 1803636000,
-      "fetched": 1796484839.2774572
+      "fetched": 1796571294.2573917
     },
     "U11.SI": {
       "ts": 1803463200,
-      "fetched": 1796484839.2774572
+      "fetched": 1796571294.2573917
     },
     "A17U.SI": {
       "ts": 1801562400,
-      "fetched": 1796484839.2774572
+      "fetched": 1796571294.2573917
     },
     "HMN.SI": {
       "ts": 1801130400,
-      "fetched": 1796484839.2774572
+      "fetched": 1796571294.2573917
     },
     "JYEU.SI": {
       "ts": null,
-      "fetched": 1796484839.2774572
+      "fetched": 1796571294.2573917
     }
   },
   "earnings_notified": [
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796570978.9014006,
+  "last_check": 1796571904.475591,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
