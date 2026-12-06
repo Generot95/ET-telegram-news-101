@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/economic-indicators/eurozone-construction-pmi-holds-near-425-in-november-93CH-5066872",
-    "SG Banks|https://www.investing.com/news/economic-indicators/sp-global-tech-leads-new-orders-growth-in-november-pmi-93CH-5066873",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/needham-reiterates-sezzle-stock-buy-rating-on-bank-charter-sezzlecash-growth-93CH-5066874",
-    "SG Banks|https://www.investing.com/news/economy-news/oecd-sees-uk-inflation-staying-higher-for-longer-on-energy-price-shock-5066879",
-    "SG Banks|https://www.investing.com/news/stock-market-news/us-warns-britain-not-to-extend-bbc-tv-licence-to-streaming-users-5066863",
     "Watchlist|a9637c5b-90e2-3aa3-9cc0-b6a8b3b6349f",
     "Watchlist|https://www.investing.com/news/economic-indicators/france-construction-pmi-hits-lowest-since-august-in-november-93CH-5066865",
     "Watchlist|https://www.investing.com/news/stock-market-news/exclusiveonline-travel-agency-airasia-move-to-cut-up-to-30-of-staff-sources-say-5066871",
@@ -5000,7 +4995,12 @@
     "AI|04b133c8-0200-3db1-9d18-4ddc57a9d77c",
     "Watchlist|04b133c8-0200-3db1-9d18-4ddc57a9d77c",
     "AI|81f1ac4f-c0be-419d-a118-8eb45e74a164",
-    "Watchlist|81f1ac4f-c0be-419d-a118-8eb45e74a164"
+    "Watchlist|81f1ac4f-c0be-419d-a118-8eb45e74a164",
+    "AI|a3047184-08f0-3650-b333-7a70b2905017",
+    "Watchlist|a3047184-08f0-3650-b333-7a70b2905017",
+    "SG Banks|/companies-markets/china-regulator-pushes-return-us2-9-billion-firm-funds",
+    "Watchlist|/companies-markets/china-regulator-pushes-return-us2-9-billion-firm-funds",
+    "Iran|https://www.iranintl.com/en/202612062225"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796555403.3826675,
+  "last_check": 1796556317.6264787,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
