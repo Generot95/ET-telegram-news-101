@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Iran|https://www.iranintl.com/en/202612032368",
-    "SG Banks|/companies-markets/banking-finance/barclays-weighs-hong-kong-wealth-return-after-singapore-rebuild",
-    "SG Banks|/companies-markets/consumer-healthcare/thomson-medical-group-confirms-cassandra-loh-ceo-its-singapore-operations",
-    "Watchlist|/companies-markets/consumer-healthcare/thomson-medical-group-confirms-cassandra-loh-ceo-its-singapore-operations",
-    "AI|58950524-898d-320a-89f7-6324f29de500",
-    "Watchlist|58950524-898d-320a-89f7-6324f29de500",
-    "Watchlist|f02211cb-578f-3dc1-9bba-bf8f01c71ebd",
-    "Iran|https://www.iranintl.com/en/202612047580",
-    "Watchlist|4f86fb5e-4991-3ddd-93f3-b4d1c6dc7357",
     "AI|263b0f37-b250-30f4-bd8e-8cb302cf47c2",
     "Watchlist|263b0f37-b250-30f4-bd8e-8cb302cf47c2",
     "War|2227df6a-22e7-3bae-87b3-82a673eb543f",
@@ -5000,7 +4991,16 @@
     "AI|b86f5400-b46d-3899-9b4f-aa1eaf6b514a",
     "Watchlist|b86f5400-b46d-3899-9b4f-aa1eaf6b514a",
     "SG Banks|/international/asean/ringgit-slides-one-year-low-trumps-ai-chip-backlash",
-    "Crypto|32436235-a6ef-31d3-9548-859751de2ed7"
+    "Crypto|32436235-a6ef-31d3-9548-859751de2ed7",
+    "Crypto|e2773b9d-ea92-3787-a0c6-c01583bfb38c",
+    "Iran|https://www.iranintl.com/en/202612032368",
+    "SG Banks|/companies-markets/banking-finance/barclays-weighs-hong-kong-wealth-return-after-singapore-rebuild",
+    "SG Banks|/companies-markets/consumer-healthcare/thomson-medical-group-confirms-cassandra-loh-ceo-its-singapore-operations",
+    "Watchlist|/companies-markets/consumer-healthcare/thomson-medical-group-confirms-cassandra-loh-ceo-its-singapore-operations",
+    "Watchlist|d7f25a85-a609-3bb5-a84c-22b8b8bd2eab",
+    "War|d7f25a85-a609-3bb5-a84c-22b8b8bd2eab",
+    "AI|a4de11fd-b1a2-36e6-b845-06d951d45258",
+    "Watchlist|a4de11fd-b1a2-36e6-b845-06d951d45258"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796548045.9704773,
+  "last_check": 1796548971.0787277,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
