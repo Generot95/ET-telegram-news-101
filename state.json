@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/why-is-ishares-msci-south-korea-etf-stock-sliding-today-93CH-5067184",
-    "AI|https://www.investing.com/news/stock-market-news/tsx-futures-inch-higher-ahead-of-us-canadian-jobs-data-5067195",
-    "AI|https://www.investing.com/news/company-news/therma-bright-closes-500k-private-placement-issues-167m-shares-93CH-5067157",
-    "AI|https://www.investing.com/news/company-news/legacy-gold-closes-c447m-private-placement-for-idaho-drilling-93CH-5067158",
-    "Cybersecurity|https://www.investing.com/news/commodities-news/why-is-crude-oil-wti-futures-sliding-today-93CH-5067210",
-    "Cybersecurity|https://www.investing.com/news/transcripts/earnings-call-transcript-jiayin-group-posts-steep-q3-2026-revenue-drop-93CH-5067213",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/premarket-movers-ai-stocks-fall-on-openai-revenue-concerns-sentinelone-jumps-5067181",
     "Cybersecurity|https://www.investing.com/news/commodities-news/why-are-brent-oil-futures-sliding-today-93CH-5067217",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/deutsche-bank-cuts-hm-ab-foods-kingfisher-to-sell-on-consumer-risk-5067243",
@@ -5000,7 +4994,13 @@
     "AI|6cf5c329-0e27-3742-8dd4-72f2bb317319",
     "AI|3a81bf48-1486-3255-8da1-ed042d400cab",
     "Crypto|47ff69dc-d9f5-347a-be52-b5da2a5291c5",
-    "Watchlist|3a81bf48-1486-3255-8da1-ed042d400cab"
+    "Watchlist|3a81bf48-1486-3255-8da1-ed042d400cab",
+    "AI|20ae3ce8-592b-3a53-a99f-6be6f160b793",
+    "Watchlist|20ae3ce8-592b-3a53-a99f-6be6f160b793",
+    "AI|https://www.investing.com/news/insider-trading-news/aura-minerals-director-reports-2-million-stock-sale-93CH-5069758",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/aura-minerals-director-reports-2-million-stock-sale-93CH-5069758",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/aura-minerals-director-reports-2-million-stock-sale-93CH-5069758",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/aura-minerals-director-reports-2-million-stock-sale-93CH-5069758"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796593037.0369089,
+  "last_check": 1796593946.547629,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
