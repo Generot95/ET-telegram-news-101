@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/why-is-argan-stock-surging-today-93CH-5066605",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-guidewire-software-stock-tumbling-today-93CH-5066617",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/indonesia-stocks-lower-at-close-of-trade-idx-composite-index-down-029-5066618",
-    "Cybersecurity|https://www.investing.com/news/economy-news/world-food-prices-extend-monthly-fall-in-november-5066624",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-samsara-stock-sliding-today-93CH-5066626",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/erasca-director-julie-hambleton-sells-158m-in-common-stock-93CH-5066628",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/erasca-chief-legal-officer-sells-247-million-in-stock-93CH-5066629",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/kyntra-bio-ceo-buys-nearly-2000-in-common-stock-93CH-5066630",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/citi-names-carlsberg-diageo-and-bat-as-top-beverage-stocks-for-2027-5066631",
@@ -5000,7 +4994,13 @@
     "Watchlist|37a0be49-a26e-3f78-9034-5fce51f6eb7a",
     "AI|37a0be49-a26e-3f78-9034-5fce51f6eb7a",
     "SG Banks|/companies-markets/banking-finance/standard-chartered-singapores-online-mobile-banking-services-remain-unavailable-dec-6",
-    "Watchlist|/companies-markets/banking-finance/standard-chartered-singapores-online-mobile-banking-services-remain-unavailable-dec-6"
+    "Watchlist|/companies-markets/banking-finance/standard-chartered-singapores-online-mobile-banking-services-remain-unavailable-dec-6",
+    "Crypto|e5251127-e63f-3193-b813-fe8de708c1c6",
+    "SG Banks|https://www.straitstimes.com/business/us-federal-reserve-expected-to-raise-rates-as-inflation-bites",
+    "AI|https://www.investing.com/news/stock-market-news/chinas-leading-fund-managers-diversify-beyond-ai-after-sharp-tech-selloff-5069377",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/chinas-leading-fund-managers-diversify-beyond-ai-after-sharp-tech-selloff-5069377",
+    "SG Banks|https://www.investing.com/news/stock-market-news/chinas-leading-fund-managers-diversify-beyond-ai-after-sharp-tech-selloff-5069377",
+    "Watchlist|https://www.investing.com/news/stock-market-news/chinas-leading-fund-managers-diversify-beyond-ai-after-sharp-tech-selloff-5069377"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796521446.918705,
+  "last_check": 1796522359.9534516,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
