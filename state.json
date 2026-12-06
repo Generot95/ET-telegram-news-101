@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/company-news/vinfast-vf-8-backed-by-10year-warranty-in-canada-holiday-push-93CH-5066904",
-    "SG Banks|/international/global/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing",
-    "SG Banks|https://www.investing.com/news/stock-market-news/equinor-sells-30-bay-du-nord-stake-to-petronas-93CH-5066907",
-    "SG Banks|https://www.investing.com/news/investment-ideas/investingpros-fair-value-called-fluors-68-surge-18-months-early-93CH-5066909",
-    "SG Banks|https://www.investing.com/news/economy-news/oecd-raises-global-growth-forecast-citing-resilience-despite-energy-shock-5066920",
-    "SG Banks|https://www.investing.com/news/sec-filings/powerfleet-amends-credit-agreement-and-repays-prior-facilities-totaling-2281-million-93CH-5066921",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/freedom-broker-upgrades-globus-medical-stock-rating-to-buy-on-valuation-93CH-5066925",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/needham-reiterates-ciena-stock-buy-rating-ahead-of-f4q-earnings-93CH-5066926",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/visteon-stock-rating-upgraded-by-morgan-stanley-on-growth-outlook-93CH-5066927",
     "SG Banks|https://www.investing.com/news/analyst-ratings/morgan-stanley-upgrades-ford-stock-rating-raises-price-target-to-15-93CH-5066928",
     "SG Banks|https://www.investing.com/news/analyst-ratings/ulta-beauty-stock-price-target-raised-to-730-by-da-davidson-on-growth-93CH-5066929",
     "Watchlist|/international/global/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing",
@@ -5000,7 +4991,16 @@
     "Watchlist|95c44310-4eb7-3702-9a17-5446c7ac9c47",
     "SG Banks|/companies-markets/authentic-brands-lines-banks-new-york-ipo-sky-news-reports",
     "Watchlist|/companies-markets/authentic-brands-lines-banks-new-york-ipo-sky-news-reports",
-    "War|73d1652a-ff6e-38c6-9db6-ae824ef2c1ce"
+    "War|73d1652a-ff6e-38c6-9db6-ae824ef2c1ce",
+    "AI|82f7ec65-84f9-3712-9725-a0edfbe2071a",
+    "AI|bedf2aad-f0b9-3616-9f2d-1f0734c994b5",
+    "SG Banks|/international/global/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing",
+    "Watchlist|82f7ec65-84f9-3712-9725-a0edfbe2071a",
+    "Watchlist|bedf2aad-f0b9-3616-9f2d-1f0734c994b5",
+    "AI|6a77605d-cf41-3538-a140-0a7e3db6ad11",
+    "Cybersecurity|0361ea3b-a186-3748-908a-52bbe28366a0",
+    "Cybersecurity|6a77605d-cf41-3538-a140-0a7e3db6ad11",
+    "Watchlist|6a77605d-cf41-3538-a140-0a7e3db6ad11"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796559074.242541,
+  "last_check": 1796559989.2076814,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
