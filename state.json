@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/analyst-ratings/paccar-stock-rating-upgraded-to-buy-by-jefferies-on-epa2027-outlook-93CH-5066721",
-    "AI|https://www.investing.com/news/analyst-ratings/ww-grainger-stock-rating-upgraded-by-jefferies-on-broadening-demand-share-gains-93CH-5066723",
-    "AI|https://www.investing.com/news/analyst-ratings/madison-air-solutions-stock-rating-upgraded-by-jefferies-on-valuation-ebmpapst-deal-upside-93CH-5066724",
-    "AI|https://www.investing.com/news/analyst-ratings/jefferies-cuts-wab-stock-rating-to-hold-on-valuation-concerns-93CH-5066726",
-    "AI|https://www.investing.com/news/analyst-ratings/jefferies-downgrades-fastenal-stock-rating-to-hold-on-valuation-93CH-5066725",
-    "AI|https://www.investing.com/news/analyst-ratings/meta-platforms-stock-price-target-held-at-880-by-barclays-on-ai-revenue-outlook-93CH-5066727",
-    "AI|https://www.investing.com/news/stock-market-news/up-106-premarket-this-aipicked-software-stock-crushed-q3-and-raised-guidance-5066701",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-cocacola-stock-climbing-today-93CH-5066713",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-church--dwight-stock-gaining-today-93CH-5066714",
     "AI|https://www.investing.com/news/stock-market-news/why-is-primo-brands-stock-climbing-today-93CH-5066716",
     "AI|WP-MKTW-0003041256",
     "AI|WP-MKTW-0003055784",
@@ -5000,7 +4991,16 @@
     "War|WP-MKTW-0003853114",
     "War|WP-MKTW-0003853112",
     "War|WP-MKTW-0004179843",
-    "War|WP-MKTW-0004255367"
+    "War|WP-MKTW-0004255367",
+    "Crypto|709436ba-3baf-3519-bb6a-55dbdfd4eafd",
+    "AI|https://www.investing.com/news/insider-trading-news/national-bank-holdings-director-sells-35528-in-stock-93CH-5069469",
+    "AI|https://www.investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/national-bank-holdings-director-sells-35528-in-stock-93CH-5069469",
+    "Cybersecurity|https://www.investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/national-bank-holdings-director-sells-35528-in-stock-93CH-5069469",
+    "SG Banks|https://www.investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/national-bank-holdings-director-sells-35528-in-stock-93CH-5069469",
+    "Watchlist|https://www.investing.com/news/economy-news/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-in-first-year-5069471"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796537041.760552,
+  "last_check": 1796537967.511219,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
