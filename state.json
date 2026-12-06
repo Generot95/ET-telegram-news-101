@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Crypto|https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-10-in-bearish-trade-5063770",
-    "SG Banks|/international/asean/ringgit-slides-one-year-low-trumps-ai-chip-backlash",
-    "SG Banks|https://www.channelnewsasia.com/business/oil-extends-decline-rising-us-inventories-offset-middle-east-disruptions-6603811",
-    "Watchlist|/international/asean/ringgit-slides-one-year-low-trumps-ai-chip-backlash",
     "Iran|https://www.iranintl.com/en/202612032368",
     "SG Banks|/companies-markets/banking-finance/barclays-weighs-hong-kong-wealth-return-after-singapore-rebuild",
     "SG Banks|/companies-markets/consumer-healthcare/thomson-medical-group-confirms-cassandra-loh-ceo-its-singapore-operations",
@@ -5000,7 +4996,11 @@
     "Watchlist|/companies-markets/bank-japan-tells-japan-government-it-plans-raise-rate-1-5-next-week-kyodo",
     "AI|24db689e-e1c3-35a0-be6d-1c8df5164c55",
     "Watchlist|24db689e-e1c3-35a0-be6d-1c8df5164c55",
-    "Crypto|e7e1b5fd-6e6b-3b12-8be2-d562f268edec"
+    "Crypto|e7e1b5fd-6e6b-3b12-8be2-d562f268edec",
+    "AI|b86f5400-b46d-3899-9b4f-aa1eaf6b514a",
+    "Watchlist|b86f5400-b46d-3899-9b4f-aa1eaf6b514a",
+    "SG Banks|/international/asean/ringgit-slides-one-year-low-trumps-ai-chip-backlash",
+    "Crypto|32436235-a6ef-31d3-9548-859751de2ed7"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796547136.7795005,
+  "last_check": 1796548045.9704773,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
