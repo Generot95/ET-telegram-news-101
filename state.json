@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|263b0f37-b250-30f4-bd8e-8cb302cf47c2",
-    "Watchlist|263b0f37-b250-30f4-bd8e-8cb302cf47c2",
-    "War|2227df6a-22e7-3bae-87b3-82a673eb543f",
-    "AI|2227df6a-22e7-3bae-87b3-82a673eb543f",
-    "Watchlist|2227df6a-22e7-3bae-87b3-82a673eb543f",
-    "Crypto|d7c2b675-7753-4d17-a77f-3165e0553e4e",
-    "AI|https://www.investing.com/news/analyst-ratings/uipath-stock-buy-rating-reiterated-by-needham-on-solid-q3-results-93CH-5066853",
-    "AI|https://www.investing.com/news/analyst-ratings/guidewire-stock-price-target-cut-to-200-from-215-by-raymond-james-93CH-5066854",
     "AI|https://www.investing.com/news/economy-news/take-five-a-final-rate-reckoning-5066855",
     "AI|https://www.investing.com/news/economic-indicators/oecd-lifts-global-growth-forecasts-as-economy-weathers-energy-shock-5066702",
     "AI|https://www.investing.com/news/stock-market-news/why-is-ast-spacemobile-stock-sliding-today-93CH-5066858",
@@ -5000,7 +4992,15 @@
     "Watchlist|d7f25a85-a609-3bb5-a84c-22b8b8bd2eab",
     "War|d7f25a85-a609-3bb5-a84c-22b8b8bd2eab",
     "AI|a4de11fd-b1a2-36e6-b845-06d951d45258",
-    "Watchlist|a4de11fd-b1a2-36e6-b845-06d951d45258"
+    "Watchlist|a4de11fd-b1a2-36e6-b845-06d951d45258",
+    "Iran|https://www.iranintl.com/en/202612047580",
+    "AI|https://www.investing.com/news/stock-market-news/bank-of-japan-informs-government-of-plans-to-raise-rates-to-15--kyodo-5069555",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/bank-of-japan-informs-government-of-plans-to-raise-rates-to-15--kyodo-5069555",
+    "SG Banks|https://www.investing.com/news/stock-market-news/bank-of-japan-informs-government-of-plans-to-raise-rates-to-15--kyodo-5069555",
+    "Watchlist|https://www.investing.com/news/stock-market-news/bank-of-japan-informs-government-of-plans-to-raise-rates-to-15--kyodo-5069555",
+    "SG Banks|/companies-markets/koh-brothers-eco-engineering-says-it-can-pay-arbitration-award-without-jv-or-rights-funds",
+    "Watchlist|/companies-markets/koh-brothers-eco-engineering-says-it-can-pay-arbitration-award-without-jv-or-rights-funds",
+    "Watchlist|de619c3f-d305-395f-9ef3-306eda17adc6"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796548971.0787277,
+  "last_check": 1796549880.013986,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
