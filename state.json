@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Crypto|https://www.investing.com/news/cryptocurrency-news/cardano-falls-11-in-bearish-trade-5064101",
-    "AI|d75d760e-e2fb-38cd-b9d5-147cbee52d4f",
     "Watchlist|d75d760e-e2fb-38cd-b9d5-147cbee52d4f",
     "War|ae695fc3-4c7c-3062-88ab-af9e39971408",
     "AI|db9dcbc8-5d98-3fd2-ae34-cdad4a765303",
@@ -5000,7 +4998,9 @@
     "AI|1e3362e4-f5bc-3fa8-9c22-c0dcaa5399fe",
     "AI|644ccc33-7fa7-3117-ab52-5704f2eca702",
     "Watchlist|1e3362e4-f5bc-3fa8-9c22-c0dcaa5399fe",
-    "Watchlist|644ccc33-7fa7-3117-ab52-5704f2eca702"
+    "Watchlist|644ccc33-7fa7-3117-ab52-5704f2eca702",
+    "SG Banks|https://www.straitstimes.com/business/singapore-mortgage-rates-may-have-further-to-rise-with-fed-widely-expected-to-hike-this-week",
+    "SG Banks|https://www.straitstimes.com/singapore/jobs/askst-jobs-is-it-okay-to-attend-job-interviews-even-if-i-have-no-intention-of-leaving-my-job"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796590273.8655953,
+  "last_check": 1796591204.5646048,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
