@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/ww-grainger-stock-rating-upgraded-by-jefferies-on-broadening-demand-share-gains-93CH-5066723",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/madison-air-solutions-stock-rating-upgraded-by-jefferies-on-valuation-ebmpapst-deal-upside-93CH-5066724",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/jefferies-cuts-wab-stock-rating-to-hold-on-valuation-concerns-93CH-5066726",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/jefferies-downgrades-fastenal-stock-rating-to-hold-on-valuation-93CH-5066725",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/meta-platforms-stock-price-target-held-at-880-by-barclays-on-ai-revenue-outlook-93CH-5066727",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-fortinet-stock-slipping-today-93CH-5066717",
     "SG Banks|https://www.investing.com/news/stock-market-news/global-ai-chip-stocks-fall-on-report-openai-revenue-missed-internal-target-5066719",
     "SG Banks|https://www.investing.com/news/economy-news/oecd-raises-its-growth-forecasts-for-the-uk-economy-5066720",
@@ -5000,7 +4995,12 @@
     "AI|WP-MKTW-0003805099",
     "AI|WP-MKTW-0003805097",
     "AI|WP-MKTW-0003853114",
-    "Crypto|4a73a8e5-82b8-3615-a681-3f4ef9aea01f"
+    "Crypto|4a73a8e5-82b8-3615-a681-3f4ef9aea01f",
+    "Watchlist|175ab709-c6eb-38df-ba42-a2a4f47f6c6e",
+    "AI|3ac2dffe-7882-3efb-95e6-838a36d67950",
+    "AI|ac3ccc70-90f4-3c9a-9aa3-e2e1bfd5d848",
+    "Watchlist|3ac2dffe-7882-3efb-95e6-838a36d67950",
+    "Watchlist|ac3ccc70-90f4-3c9a-9aa3-e2e1bfd5d848"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796539816.719106,
+  "last_check": 1796540716.2780669,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
