@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/truist-initiates-freshpet-stock-with-hold-rating-on-slowing-growth-93CH-5066655",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/on-semiconductor-director-bruce-e-kiddoo-sells-248500-in-stock-93CH-5066666",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/paycom-ceo-chad-richison-sells-985-million-in-company-stock-93CH-5066667",
     "Cybersecurity|https://www.investing.com/news/economy-news/analysisunder-fire-in-washington-nvidias-huang-finds-sympathy-in-china-5066649",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/uk-new-car-sales-log-strongest-november-since-2017smmt-data-shows-5066669",
     "Cybersecurity|https://www.investing.com/news/transcripts/earnings-call-transcript-schroders-european-real-estate-h2-2026-nav-falls-as-sales-progress-93CH-5066674",
@@ -5000,7 +4997,10 @@
     "Cybersecurity|https://www.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-5069409",
     "SG Banks|https://www.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-5069409",
     "Watchlist|b68b2e5c-d5f6-325d-896f-e552953aacab",
-    "Watchlist|https://www.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-5069409"
+    "Watchlist|https://www.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-5069409",
+    "Watchlist|b0726ed8-6bdf-3c10-b869-5cc9b4fa261c",
+    "AI|b0726ed8-6bdf-3c10-b869-5cc9b4fa261c",
+    "Watchlist|b58f6b20-68cc-3ac3-9bfa-0f627f19afd9"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796529688.9514272,
+  "last_check": 1796530614.9421518,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
