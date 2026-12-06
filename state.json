@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/company-news/telo-genomics-seeks-to-extend-convertible-debenture-maturity-93CH-5066966",
-    "AI|https://www.investing.com/news/company-news/bullish-reports-531b-in-total-trading-volume-for-november-2026-93CH-5067009",
-    "AI|https://www.investing.com/news/company-news/miax-options-market-share-hits-181-in-november-2026-93CH-5067011",
-    "Cybersecurity|https://www.investing.com/news/company-news/ameren-missouri-files-for-1225-mw-of-solar-and-battery-projects-93CH-5067010",
-    "Cybersecurity|https://www.investing.com/news/company-news/kkr-sells-215m-brightview-shares-at-910-in-secondary-offering-93CH-5067020",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/alpha-tau-medical-stock-buy-rating-reiterated-by-hc-wainwright-on-facility-buy-93CH-5067021",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/hc-wainwright-reiterates-buy-on-citius-pharmaceuticals-stock-amid-lymphir-sales-surge-93CH-5067022",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/arrowhead-pharma-stock-buy-rating-reiterated-by-hc-wainwright-on-obesity-data-93CH-5067023",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/helus-pharma-stock-rating-reiterated-by-hc-wainwright-after-phase-3-trial-readout-93CH-5067026",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/tyra-biosciences-stock-buy-rating-reiterated-by-hc-wainwright-on-fgfri-data-93CH-5067025",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/meiragtx-stock-holds-buy-rating-at-hc-wainwright-after-eu-filing-for-gene-therapy-93CH-5067024",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/kodiak-sciences-stock-price-target-raised-to-130-by-hc-wainwright-ahead-of-trial-data-93CH-5067027",
     "Cybersecurity|https://www.investing.com/news/analyst-ratings/tfi-international-stock-rating-cut-by-bofa-on-us-ltl-network-challenges-93CH-5067028",
     "Cybersecurity|https://www.investing.com/news/company-news/telo-genomics-seeks-to-extend-convertible-debenture-maturity-93CH-5066966",
     "Cybersecurity|https://www.investing.com/news/company-news/bullish-reports-531b-in-total-trading-volume-for-november-2026-93CH-5067009",
@@ -5000,7 +4988,19 @@
     "Watchlist|https://www.investing.com/news/cryptocurrency-news/xrp-climbs-10-in-a-green-day-5069669",
     "AI|c8a4c294-3711-391d-9389-15740c91a3ee",
     "Watchlist|c8a4c294-3711-391d-9389-15740c91a3ee",
-    "War|fc06bcde-c2a0-4187-9cef-5e7cc7e8d77c"
+    "War|fc06bcde-c2a0-4187-9cef-5e7cc7e8d77c",
+    "AI|https://www.investing.com/news/insider-trading-news/synaptics-executive-vikram-gupta-sells-298186-in-company-stock-93CH-5069670",
+    "AI|https://www.investing.com/news/insider-trading-news/community-west-bancshares-director-buys-155675-in-stock-93CH-5069672",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/synaptics-executive-vikram-gupta-sells-298186-in-company-stock-93CH-5069670",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/community-west-bancshares-director-buys-155675-in-stock-93CH-5069672",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/synaptics-executive-vikram-gupta-sells-298186-in-company-stock-93CH-5069670",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/community-west-bancshares-director-buys-155675-in-stock-93CH-5069672",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/synaptics-executive-vikram-gupta-sells-298186-in-company-stock-93CH-5069670",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/community-west-bancshares-director-buys-155675-in-stock-93CH-5069672",
+    "AI|e5dfe2d9-d4d9-341e-abdd-8b58c3473158",
+    "AI|c2fc90f1-7442-387a-a1b6-aa53010f0bff",
+    "Watchlist|c2fc90f1-7442-387a-a1b6-aa53010f0bff",
+    "War|fdc1cf10-34b6-38ae-a2c3-7f3cea8714d7"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796572815.1977212,
+  "last_check": 1796573741.7811236,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
