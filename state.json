@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|dce860f4-4c7b-3a84-9723-a6ee29913f15",
-    "AI|f8435e45-81be-3f26-9f9c-cda44356c95e",
     "AI|bb602d75-82ed-327f-9acd-65131f664af1",
     "Crypto|bb602d75-82ed-327f-9acd-65131f664af1",
     "Watchlist|f8435e45-81be-3f26-9f9c-cda44356c95e",
@@ -5000,7 +4998,9 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era-5069441",
     "Watchlist|https://www.investing.com/news/economy-news/putin-unlikely-to-consider-ukraine-peace-deal-before-spring-cia-chief-says-5069442",
     "SG Banks|/singapore/economy-policy/singapore-expand-overseas-medisave-scheme-include-diagnostic-scans-mid-2027",
-    "Watchlist|/singapore/economy-policy/singapore-expand-overseas-medisave-scheme-include-diagnostic-scans-mid-2027"
+    "Watchlist|/singapore/economy-policy/singapore-expand-overseas-medisave-scheme-include-diagnostic-scans-mid-2027",
+    "Crypto|005e4b4c-9345-3428-9183-829682f83f29",
+    "SG Banks|dce860f4-4c7b-3a84-9723-a6ee29913f15"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796534289.6669679,
+  "last_check": 1796535201.4904408,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
