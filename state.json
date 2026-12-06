@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-uipath-stock-tumbling-today-93CH-5066633",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/biogen-stock-rating-upgraded-by-bmo-capital-on-leqembi-uptake-pipeline-outlook-93CH-5066632",
-    "Crypto|1b2c737d-4520-34d8-8870-02623d92f7a2",
-    "War|https://www.investing.com/news/world-news/bob-menendez-jury-was-mistakenly-shown-improper-evidence-prosecutors-say-3721212",
-    "War|https://www.investing.com/news/world-news/taiwan-has-no-arms-shopping-list-for-trump-but-keen-to-discuss-taiwan-security-officials-say-3722013",
     "Crypto|0f609396-06be-3980-b703-bfa623d3018b",
     "War|https://www.investing.com/news/world-news/china-clears-memorial-to-mass-killing-victims-as-government-scrambles-to-respond-3718914",
     "War|https://www.investing.com/news/world-news/human-rights-watch-accuses-israel-of-war-crimes-over-gaza-displacements-3722151",
@@ -5000,7 +4995,12 @@
     "AI|7e4aa29a-db57-36ce-8a79-36f4bd4d6d74",
     "Watchlist|7e4aa29a-db57-36ce-8a79-36f4bd4d6d74",
     "SG Banks|/companies-markets/capital-markets-currencies/buying-nvidia-lunchtime-what-wall-streets-23-hour-trading-day-means-asia",
-    "Watchlist|/companies-markets/capital-markets-currencies/buying-nvidia-lunchtime-what-wall-streets-23-hour-trading-day-means-asia"
+    "Watchlist|/companies-markets/capital-markets-currencies/buying-nvidia-lunchtime-what-wall-streets-23-hour-trading-day-means-asia",
+    "AI|5ec2d099-56a2-3e77-80a8-1cc0f548a202",
+    "Crypto|5ec2d099-56a2-3e77-80a8-1cc0f548a202",
+    "Watchlist|5ec2d099-56a2-3e77-80a8-1cc0f548a202",
+    "SG Banks|/companies-markets/telcos-media-tech/openai-anthropic-speed-efforts-prevent-cryptography-attacks",
+    "Watchlist|/companies-markets/telcos-media-tech/openai-anthropic-speed-efforts-prevent-cryptography-attacks"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796526045.0224864,
+  "last_check": 1796526946.0060778,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
