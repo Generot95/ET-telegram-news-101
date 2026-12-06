@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|2d83ee68-4abe-37c1-8d93-5a5ab403d5d3",
-    "Cybersecurity|713916d9-85d1-46be-b12c-b0ff124c9cdc",
-    "Watchlist|2d83ee68-4abe-37c1-8d93-5a5ab403d5d3",
-    "Watchlist|713916d9-85d1-46be-b12c-b0ff124c9cdc",
-    "Crypto|4916b1fb-e973-4954-930a-9098cf68d1cb",
     "AI|d2163eef-3c4e-3df9-ae1b-29db39c92c22",
     "Watchlist|d2163eef-3c4e-3df9-ae1b-29db39c92c22",
     "Watchlist|bf89e446-b1cb-3893-b9e6-676053c2ed69",
@@ -5000,7 +4995,12 @@
     "Watchlist|e63de446-4f65-33f7-bac3-337700f253a1",
     "Watchlist|92d063ae-df31-3fd5-a8d6-2101813b7fec",
     "Watchlist|e1731be8-8538-3bcd-b3d6-095a8f26e3c2",
-    "Watchlist|520a5376-3dd0-31f4-9c8e-2324af0dadf9"
+    "Watchlist|520a5376-3dd0-31f4-9c8e-2324af0dadf9",
+    "AI|https://www.investing.com/news/insider-trading-news/viva-industries-buys-120000-in-rainmaker-worldwide-stock-93CH-5069583",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/viva-industries-buys-120000-in-rainmaker-worldwide-stock-93CH-5069583",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/viva-industries-buys-120000-in-rainmaker-worldwide-stock-93CH-5069583",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/viva-industries-buys-120000-in-rainmaker-worldwide-stock-93CH-5069583",
+    "Crypto|c24475a1-3857-3a3f-b967-75a5f00f68d8"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796553565.3256056,
+  "last_check": 1796554480.3632164,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
