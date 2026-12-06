@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-sliding-today-93CH-5066810",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/rogers-communications-stock-rating-upgraded-by-morgan-stanley-on-sports-asset-monetization-93CH-5066766",
     "SG Banks|https://www.investing.com/news/analyst-ratings/dollar-general-stock-rating-reiterated-by-telsey-after-q3-earnings-beat-93CH-5066770",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-intel-stock-sliding-today-93CH-5066771",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-arm-stock-sliding-today-93CH-5066786",
@@ -5000,7 +4998,9 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/ceribell-director-josef-parvizi-sells-736981-in-company-stock-93CH-5069537",
     "SG Banks|/companies-markets/singapore-stocks-fall-amid-regional-downturn-sti-down-0-1",
     "SG Banks|https://www.straitstimes.com/business/sembcorp-unit-enters-agreement-with-malaysias-petronas-to-trade-lng",
-    "Watchlist|/companies-markets/singapore-stocks-fall-amid-regional-downturn-sti-down-0-1"
+    "Watchlist|/companies-markets/singapore-stocks-fall-amid-regional-downturn-sti-down-0-1",
+    "SG Banks|/international/global/lawyers-suing-nvidia-seize-gold-mine-ceo-jensen-huangs-us-senate-testimony",
+    "Watchlist|/international/global/lawyers-suing-nvidia-seize-gold-mine-ceo-jensen-huangs-us-senate-testimony"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796544393.7309105,
+  "last_check": 1796545311.32232,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
