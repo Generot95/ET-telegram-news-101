@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|WP-MKTW-0005379063",
-    "Cybersecurity|WP-MKTW-0005379063",
-    "AI|64dd4f09-58b4-36e3-9d58-bf334d3c7e0c",
-    "Watchlist|64dd4f09-58b4-36e3-9d58-bf334d3c7e0c",
-    "War|WP-MKTW-0005374058",
-    "War|WP-MKTW-0005380701",
-    "AI|WP-MKTW-0005374058",
-    "AI|WP-MKTW-0005380701",
-    "Cybersecurity|WP-MKTW-0005374058",
-    "Cybersecurity|WP-MKTW-0005380701",
-    "Crypto|1962dfc8-0ee7-4a91-a7d8-b14a75024f80",
-    "Cybersecurity|1962dfc8-0ee7-4a91-a7d8-b14a75024f80",
     "War|184c09ab-f9c4-3225-8cb4-e4fe2f4b608b",
     "Iran|https://www.iranintl.com/en/202612044234",
     "SG Banks|/companies-markets/singapore-stocks-fall-banks-sia-close-lower-sti-down-0-5",
@@ -5000,7 +4988,19 @@
     "Watchlist|4c0c01e9-60a6-3d85-9459-96cc0e655def",
     "Watchlist|8b1b2b6a-0d84-3b58-a5c5-f4aefd7408f8",
     "Watchlist|fe97ddbd-ed69-3bc8-9e7f-60f01f6019c1",
-    "AI|fe97ddbd-ed69-3bc8-9e7f-60f01f6019c1"
+    "AI|fe97ddbd-ed69-3bc8-9e7f-60f01f6019c1",
+    "AI|https://www.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-5069668",
+    "Cybersecurity|https://www.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-5069668",
+    "SG Banks|https://www.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-5069668",
+    "Watchlist|https://www.investing.com/news/most-popular-news/trump-demands-giant-fed-rate-cut-blames-central-bank-for-dead-housing-market-5069668",
+    "AI|a8bb9654-7662-3119-b1f3-c01de69db7a2",
+    "Watchlist|a8bb9654-7662-3119-b1f3-c01de69db7a2",
+    "AI|adbb446e-799a-314d-92a5-bf856c2a22ba",
+    "Watchlist|adbb446e-799a-314d-92a5-bf856c2a22ba",
+    "AI|https://www.investing.com/news/stock-market-news/standard-chartered-suspends-digital-banking-in-parts-of-asia-on-security-upgrades-5069675",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/standard-chartered-suspends-digital-banking-in-parts-of-asia-on-security-upgrades-5069675",
+    "SG Banks|https://www.investing.com/news/stock-market-news/standard-chartered-suspends-digital-banking-in-parts-of-asia-on-security-upgrades-5069675",
+    "Watchlist|https://www.investing.com/news/stock-market-news/standard-chartered-suspends-digital-banking-in-parts-of-asia-on-security-upgrades-5069675"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796577444.2866051,
+  "last_check": 1796578346.2091384,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
