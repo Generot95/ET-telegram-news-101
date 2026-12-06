@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/insider-trading-news/erasca-chief-legal-officer-sells-247-million-in-stock-93CH-5066629",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/kyntra-bio-ceo-buys-nearly-2000-in-common-stock-93CH-5066630",
-    "SG Banks|https://www.investing.com/news/stock-market-news/citi-names-carlsberg-diageo-and-bat-as-top-beverage-stocks-for-2027-5066631",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-uipath-stock-tumbling-today-93CH-5066633",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/biogen-stock-rating-upgraded-by-bmo-capital-on-leqembi-uptake-pipeline-outlook-93CH-5066632",
-    "Watchlist|7296264a-a803-3954-96a1-5663cc8c7bbc",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-guidewire-software-stock-tumbling-today-93CH-5066617",
-    "Watchlist|https://www.investing.com/news/stock-market-news/indonesia-stocks-lower-at-close-of-trade-idx-composite-index-down-029-5066618",
-    "Watchlist|https://www.investing.com/news/economy-news/world-food-prices-extend-monthly-fall-in-november-5066624",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-samsara-stock-sliding-today-93CH-5066626",
     "Watchlist|https://www.investing.com/news/insider-trading-news/erasca-director-julie-hambleton-sells-158m-in-common-stock-93CH-5066628",
     "Watchlist|https://www.investing.com/news/insider-trading-news/erasca-chief-legal-officer-sells-247-million-in-stock-93CH-5066629",
@@ -5000,7 +4991,16 @@
     "AI|https://www.investing.com/news/earnings/imperial-petroleum-earnings-beat-by-057-revenue-topped-estimates-5069379",
     "Cybersecurity|https://www.investing.com/news/earnings/imperial-petroleum-earnings-beat-by-057-revenue-topped-estimates-5069379",
     "SG Banks|https://www.investing.com/news/earnings/imperial-petroleum-earnings-beat-by-057-revenue-topped-estimates-5069379",
-    "Watchlist|https://www.investing.com/news/earnings/imperial-petroleum-earnings-beat-by-057-revenue-topped-estimates-5069379"
+    "Watchlist|https://www.investing.com/news/earnings/imperial-petroleum-earnings-beat-by-057-revenue-topped-estimates-5069379",
+    "AI|https://www.investing.com/news/company-news/standard-chartered-hit-by-digital-banking-outages-across-asia-and-africa-5069384",
+    "AI|https://www.investing.com/news/insider-trading-news/ciena-ceo-gary-smith-sells-859935-in-company-stock-93CH-5069390",
+    "Cybersecurity|https://www.investing.com/news/company-news/standard-chartered-hit-by-digital-banking-outages-across-asia-and-africa-5069384",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/ciena-ceo-gary-smith-sells-859935-in-company-stock-93CH-5069390",
+    "SG Banks|https://www.investing.com/news/company-news/standard-chartered-hit-by-digital-banking-outages-across-asia-and-africa-5069384",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/ciena-ceo-gary-smith-sells-859935-in-company-stock-93CH-5069390",
+    "Watchlist|https://www.investing.com/news/company-news/standard-chartered-hit-by-digital-banking-outages-across-asia-and-africa-5069384",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/ciena-ceo-gary-smith-sells-859935-in-company-stock-93CH-5069390",
+    "Iran|https://www.iranintl.com/en/202612065876"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796524187.171781,
+  "last_check": 1796525095.6798198,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
