@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/insider-trading-news/kyntra-bio-ceo-buys-nearly-2000-in-common-stock-93CH-5066630",
-    "AI|https://www.investing.com/news/stock-market-news/citi-names-carlsberg-diageo-and-bat-as-top-beverage-stocks-for-2027-5066631",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-uipath-stock-tumbling-today-93CH-5066633",
-    "AI|https://www.investing.com/news/analyst-ratings/biogen-stock-rating-upgraded-by-bmo-capital-on-leqembi-uptake-pipeline-outlook-93CH-5066632",
-    "AI|https://www.investing.com/news/stock-market-news/major-insurers-pull-vistry-supplier-coverage-amid-fundraising--report-93CH-5066596",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-idt-stock-climbing-today-93CH-5066597",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-sentinelone-stock-surging-today-93CH-5066603",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-pagerduty-stock-surging-today-93CH-5066604",
     "AI|https://www.investing.com/news/stock-market-news/why-is-argan-stock-surging-today-93CH-5066605",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-guidewire-software-stock-tumbling-today-93CH-5066617",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/indonesia-stocks-lower-at-close-of-trade-idx-composite-index-down-029-5066618",
@@ -5000,7 +4992,15 @@
     "Watchlist|9364a9c7-6e6d-3c1b-ab1c-2251e2a388f8",
     "Watchlist|/companies-markets/energy-commodities/nea-appoints-canada-based-company-study-nuclear-safety",
     "Watchlist|/companies-markets/banking-finance/india-central-bank-surprises-outsized-50-bps-hike-stays-hawkish-inflation-risks-grow",
-    "War|62105736-2d9c-3dae-bc98-f0178dfd0a62"
+    "War|62105736-2d9c-3dae-bc98-f0178dfd0a62",
+    "Crypto|9e6ada86-dfcd-3674-b75d-8511f19b20f9",
+    "Watchlist|41e33517-2fcf-30f8-9858-e1cafe38d1b7",
+    "AI|e6be0c0a-00ab-3f63-9112-557aeb39dbe2",
+    "Watchlist|e6be0c0a-00ab-3f63-9112-557aeb39dbe2",
+    "Watchlist|37a0be49-a26e-3f78-9034-5fce51f6eb7a",
+    "AI|37a0be49-a26e-3f78-9034-5fce51f6eb7a",
+    "SG Banks|/companies-markets/banking-finance/standard-chartered-singapores-online-mobile-banking-services-remain-unavailable-dec-6",
+    "Watchlist|/companies-markets/banking-finance/standard-chartered-singapores-online-mobile-banking-services-remain-unavailable-dec-6"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796520546.3022177,
+  "last_check": 1796521446.918705,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-05"
