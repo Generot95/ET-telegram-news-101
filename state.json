@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/company-news/byrg-reports-silver-enrichment-at-wyoming-project-rhodium-unconfirmed-93CH-5067328",
-    "Cybersecurity|https://www.investing.com/news/company-news/mira-pharma-reports-preclinical-stability-data-for-mira55-pain-drug-93CH-5067318",
     "Cybersecurity|https://www.investing.com/news/company-news/ofa-group-regains-nasdaq-minimum-bid-price-compliance-93CH-5067317",
     "Cybersecurity|https://www.investing.com/news/company-news/parvis-invest-names-new-cfo-shifts-to-semiannual-reporting-93CH-5067316",
     "Cybersecurity|https://www.investing.com/news/company-news/air-products-names-ben-hussa-as-cfo-starting-january-2027-93CH-5067320",
@@ -5000,7 +4998,9 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/lb-foster-officer-sells-466517-in-company-stock-93CH-5069788",
     "Watchlist|https://www.investing.com/news/stock-market-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china-5069794",
     "Watchlist|https://www.investing.com/news/insider-trading-news/lb-foster-executive-sells-over-569000-in-common-stock-93CH-5069795",
-    "AI|a9536a78-aa01-38da-ba8d-69b44f85624a"
+    "AI|a9536a78-aa01-38da-ba8d-69b44f85624a",
+    "Watchlist|a9536a78-aa01-38da-ba8d-69b44f85624a",
+    "Watchlist|94f7b537-3518-3b8d-a2b9-c90ce72697f1"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796600367.427919,
+  "last_check": 1796601264.3743424,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
