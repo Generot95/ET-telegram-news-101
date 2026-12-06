@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|4d6b429d-421c-328d-bf27-0c0c5eaa9a15",
-    "War|3a4faaec-e8ad-3021-be20-7f316197ba63",
     "War|d0fe9eb2-59a1-38f9-8139-98da48239ef7",
     "AI|bf5b923b-d008-3307-9d79-655449b5cbc5",
     "Crypto|bf5b923b-d008-3307-9d79-655449b5cbc5",
@@ -5000,7 +4998,9 @@
     "Watchlist|/international/us-dollar-set-sixth-weekly-gain-ai-jitters-fed-outlook-drive-demand",
     "Watchlist|44eeeaf5-dfe0-3077-9de0-6c130194dceb",
     "Watchlist|51b5012d-796e-3181-b3fe-ff670a1bca44",
-    "SG Banks|/international/buffetts-fund-manager-fans-remember-his-personal-touch"
+    "SG Banks|/international/buffetts-fund-manager-fans-remember-his-personal-touch",
+    "SG Banks|/companies-markets/bitcoin-steadies-after-reassurances-over-ai-encryption-threats",
+    "Watchlist|/companies-markets/bitcoin-steadies-after-reassurances-over-ai-encryption-threats"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796570061.0186775,
+  "last_check": 1796570978.9014006,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
