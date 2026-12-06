@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/analyst-ratings/servicetitan-stock-rating-reiterated-by-needham-on-q3-results-max-adoption-93CH-5066946",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/rivian-stock-rating-upgraded-by-morgan-stanley-on-r2-demand-confidence-93CH-5066947",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/cooper-companies-stock-price-target-cut-by-needham-on-fx-headwinds-weak-guidance-93CH-5066950",
-    "SG Banks|https://www.investing.com/news/economy-news/boe-survey-shows-uk-firms-raise-inflation-expectations-and-cut-jobs-faster-5066948",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/neonc-technologies-ceo-buys-80920-in-company-stock-93CH-5066956",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/ptc-therapeutics-director-sells-147-million-in-stock-93CH-5066937",
     "Watchlist|https://www.investing.com/news/sec-filings/tesla-shareholders-approve-directors-executive-pay-and-auditor-at-annual-meeting-93CH-5066940",
     "Watchlist|https://www.investing.com/news/analyst-ratings/chargepoint-stock-rating-reiterated-by-oppenheimer-on-ebitda-milestone-93CH-5066945",
     "Watchlist|https://www.investing.com/news/sec-filings/amplify-energy-increases-credit-facility-commitments-to-20-million-93CH-5066944",
@@ -5000,7 +4994,13 @@
     "Watchlist|45030bbe-6a14-33c2-a37f-c8179f70d771",
     "Watchlist|https://www.investing.com/news/economy-news/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound-5069645",
     "Watchlist|8aab1af3-0795-3fd9-8d12-8a445c1b965b",
-    "AI|8aab1af3-0795-3fd9-8d12-8a445c1b965b"
+    "AI|8aab1af3-0795-3fd9-8d12-8a445c1b965b",
+    "Crypto|4de01f32-13cd-3cce-8c1c-ffba25c72a53",
+    "AI|58cb795b-fe87-365f-80a9-273c51548d6c",
+    "Watchlist|58cb795b-fe87-365f-80a9-273c51548d6c",
+    "Crypto|0fb699c0-8506-30f1-9e9b-fefc89909e53",
+    "Watchlist|54ccd556-e333-33e8-b73f-e7526dec5fb0",
+    "AI|54ccd556-e333-33e8-b73f-e7526dec5fb0"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796566402.8626974,
+  "last_check": 1796567319.774458,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
