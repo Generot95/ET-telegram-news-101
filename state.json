@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/premarket-movers-ai-stocks-fall-on-openai-revenue-concerns-sentinelone-jumps-5067181",
-    "Cybersecurity|https://www.investing.com/news/commodities-news/why-are-brent-oil-futures-sliding-today-93CH-5067217",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/deutsche-bank-cuts-hm-ab-foods-kingfisher-to-sell-on-consumer-risk-5067243",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-advanced-micro-devices-stock-sliding-today-93CH-5067244",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/chord-energy-stock-rating-downgraded-by-william-blair-on-bakken-risks-93CH-5067245",
-    "Cybersecurity|https://www.investing.com/news/economy-news/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns-5066825",
-    "Cybersecurity|https://www.investing.com/news/company-news/therma-bright-closes-500k-private-placement-issues-167m-shares-93CH-5067157",
-    "Cybersecurity|https://www.investing.com/news/company-news/legacy-gold-closes-c447m-private-placement-for-idaho-drilling-93CH-5067158",
-    "SG Banks|https://www.investing.com/news/commodities-news/why-is-crude-oil-wti-futures-sliding-today-93CH-5067210",
-    "SG Banks|https://www.investing.com/news/transcripts/earnings-call-transcript-jiayin-group-posts-steep-q3-2026-revenue-drop-93CH-5067213",
-    "SG Banks|https://www.investing.com/news/stock-market-news/premarket-movers-ai-stocks-fall-on-openai-revenue-concerns-sentinelone-jumps-5067181",
     "SG Banks|https://www.investing.com/news/commodities-news/why-are-brent-oil-futures-sliding-today-93CH-5067217",
     "SG Banks|https://www.investing.com/news/stock-market-news/deutsche-bank-cuts-hm-ab-foods-kingfisher-to-sell-on-consumer-risk-5067243",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-advanced-micro-devices-stock-sliding-today-93CH-5067244",
@@ -5000,7 +4989,18 @@
     "AI|https://www.investing.com/news/insider-trading-news/aura-minerals-director-reports-2-million-stock-sale-93CH-5069758",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/aura-minerals-director-reports-2-million-stock-sale-93CH-5069758",
     "SG Banks|https://www.investing.com/news/insider-trading-news/aura-minerals-director-reports-2-million-stock-sale-93CH-5069758",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/aura-minerals-director-reports-2-million-stock-sale-93CH-5069758"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/aura-minerals-director-reports-2-million-stock-sale-93CH-5069758",
+    "Watchlist|4afe4c1d-3f4b-3fe6-adee-ae5e221367af",
+    "Watchlist|89171edf-2a5e-3d93-b3a3-bd57f5371acf",
+    "AI|89171edf-2a5e-3d93-b3a3-bd57f5371acf",
+    "AI|4afe4c1d-3f4b-3fe6-adee-ae5e221367af",
+    "SG Banks|https://www.straitstimes.com/business/us-stock-markets-to-extend-trading-to-overnight-hours-from-dec-6-evening",
+    "AI|https://www.investing.com/news/insider-trading-news/yum-brands-ceo-christopher-turner-sells-39712-in-stock-93CH-5069761",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/yum-brands-ceo-christopher-turner-sells-39712-in-stock-93CH-5069761",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/yum-brands-ceo-christopher-turner-sells-39712-in-stock-93CH-5069761",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/yum-brands-ceo-christopher-turner-sells-39712-in-stock-93CH-5069761",
+    "AI|6e85b09d-85c4-334b-8bf3-297f89687160",
+    "Watchlist|6e85b09d-85c4-334b-8bf3-297f89687160"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796593946.547629,
+  "last_check": 1796594870.7410824,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
