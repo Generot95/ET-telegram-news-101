@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/commodities-news/why-are-brent-oil-futures-sliding-today-93CH-5067217",
-    "SG Banks|https://www.investing.com/news/stock-market-news/deutsche-bank-cuts-hm-ab-foods-kingfisher-to-sell-on-consumer-risk-5067243",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-advanced-micro-devices-stock-sliding-today-93CH-5067244",
     "SG Banks|https://www.investing.com/news/analyst-ratings/chord-energy-stock-rating-downgraded-by-william-blair-on-bakken-risks-93CH-5067245",
     "SG Banks|https://www.investing.com/news/economy-news/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns-5066825",
@@ -5000,7 +4998,9 @@
     "SG Banks|https://www.investing.com/news/insider-trading-news/yum-brands-ceo-christopher-turner-sells-39712-in-stock-93CH-5069761",
     "Watchlist|https://www.investing.com/news/insider-trading-news/yum-brands-ceo-christopher-turner-sells-39712-in-stock-93CH-5069761",
     "AI|6e85b09d-85c4-334b-8bf3-297f89687160",
-    "Watchlist|6e85b09d-85c4-334b-8bf3-297f89687160"
+    "Watchlist|6e85b09d-85c4-334b-8bf3-297f89687160",
+    "Watchlist|1932694b-c713-3cea-b1ba-af2d012a7b65",
+    "AI|1932694b-c713-3cea-b1ba-af2d012a7b65"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796594870.7410824,
+  "last_check": 1796595787.8529775,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
