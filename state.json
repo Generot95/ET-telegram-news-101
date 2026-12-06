@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/tfi-international-stock-rating-cut-by-bofa-on-us-ltl-network-challenges-93CH-5067028",
-    "Cybersecurity|https://www.investing.com/news/company-news/telo-genomics-seeks-to-extend-convertible-debenture-maturity-93CH-5066966",
-    "Cybersecurity|https://www.investing.com/news/company-news/bullish-reports-531b-in-total-trading-volume-for-november-2026-93CH-5067009",
-    "Cybersecurity|https://www.investing.com/news/company-news/miax-options-market-share-hits-181-in-november-2026-93CH-5067011",
-    "SG Banks|https://www.investing.com/news/company-news/ameren-missouri-files-for-1225-mw-of-solar-and-battery-projects-93CH-5067010",
-    "SG Banks|https://www.investing.com/news/company-news/kkr-sells-215m-brightview-shares-at-910-in-secondary-offering-93CH-5067020",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/alpha-tau-medical-stock-buy-rating-reiterated-by-hc-wainwright-on-facility-buy-93CH-5067021",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/hc-wainwright-reiterates-buy-on-citius-pharmaceuticals-stock-amid-lymphir-sales-surge-93CH-5067022",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/arrowhead-pharma-stock-buy-rating-reiterated-by-hc-wainwright-on-obesity-data-93CH-5067023",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/helus-pharma-stock-rating-reiterated-by-hc-wainwright-after-phase-3-trial-readout-93CH-5067026",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/tyra-biosciences-stock-buy-rating-reiterated-by-hc-wainwright-on-fgfri-data-93CH-5067025",
     "SG Banks|https://www.investing.com/news/analyst-ratings/meiragtx-stock-holds-buy-rating-at-hc-wainwright-after-eu-filing-for-gene-therapy-93CH-5067024",
     "SG Banks|https://www.investing.com/news/analyst-ratings/kodiak-sciences-stock-price-target-raised-to-130-by-hc-wainwright-ahead-of-trial-data-93CH-5067027",
     "SG Banks|https://www.investing.com/news/analyst-ratings/tfi-international-stock-rating-cut-by-bofa-on-us-ltl-network-challenges-93CH-5067028",
@@ -5000,7 +4989,18 @@
     "AI|e5dfe2d9-d4d9-341e-abdd-8b58c3473158",
     "AI|c2fc90f1-7442-387a-a1b6-aa53010f0bff",
     "Watchlist|c2fc90f1-7442-387a-a1b6-aa53010f0bff",
-    "War|fdc1cf10-34b6-38ae-a2c3-7f3cea8714d7"
+    "War|fdc1cf10-34b6-38ae-a2c3-7f3cea8714d7",
+    "Crypto|a42bffaa-d04f-30f7-9dbb-285ef731d61c",
+    "War|df518e6a-f994-442d-ad30-b464baedda1d",
+    "AI|0c5689e9-b6c0-3d7e-8cdb-f950af2b85d6",
+    "Watchlist|0c5689e9-b6c0-3d7e-8cdb-f950af2b85d6",
+    "AI|9e11e689-6abd-3ad2-aa34-e09a56fb4951",
+    "Crypto|fa036380-1616-383d-ab47-eefabeb42967",
+    "Watchlist|9e11e689-6abd-3ad2-aa34-e09a56fb4951",
+    "Crypto|a4637621-d0a2-30de-8e2c-44638cfbeb94",
+    "AI|7c27ec24-3acd-3089-bd77-00824c215af3",
+    "AI|f1538077-1852-386e-a10d-3a0e03709466",
+    "Watchlist|f1538077-1852-386e-a10d-3a0e03709466"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796573741.7811236,
+  "last_check": 1796574676.3766987,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
