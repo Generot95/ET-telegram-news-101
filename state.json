@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/analyst-ratings/morgan-stanley-upgrades-ford-stock-rating-raises-price-target-to-15-93CH-5066928",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/ulta-beauty-stock-price-target-raised-to-730-by-da-davidson-on-growth-93CH-5066929",
-    "Watchlist|/international/global/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing",
     "Watchlist|https://www.investing.com/news/stock-market-news/equinor-sells-30-bay-du-nord-stake-to-petronas-93CH-5066907",
     "Watchlist|https://www.investing.com/news/investment-ideas/investingpros-fair-value-called-fluors-68-surge-18-months-early-93CH-5066909",
     "Watchlist|https://www.investing.com/news/economy-news/oecd-raises-global-growth-forecast-citing-resilience-despite-energy-shock-5066920",
@@ -5000,7 +4997,10 @@
     "AI|6a77605d-cf41-3538-a140-0a7e3db6ad11",
     "Cybersecurity|0361ea3b-a186-3748-908a-52bbe28366a0",
     "Cybersecurity|6a77605d-cf41-3538-a140-0a7e3db6ad11",
-    "Watchlist|6a77605d-cf41-3538-a140-0a7e3db6ad11"
+    "Watchlist|6a77605d-cf41-3538-a140-0a7e3db6ad11",
+    "War|4cc82bc7-e606-3b12-8e9b-f2d0193c4346",
+    "SG Banks|/companies-markets/transport-logistics/indias-spicejet-auditors-flag-significant-doubt-over-airlines-survival",
+    "Watchlist|/companies-markets/transport-logistics/indias-spicejet-auditors-flag-significant-doubt-over-airlines-survival"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796559989.2076814,
+  "last_check": 1796560894.2649927,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
