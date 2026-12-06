@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Iran|https://www.iranintl.com/en/202612035841",
-    "SG Banks|/companies-markets/transport-logistics/tesla-deliver-assisted-driving-upgrade-china",
-    "Watchlist|/companies-markets/transport-logistics/tesla-deliver-assisted-driving-upgrade-china",
-    "Crypto|bde1088b-a4f0-3293-82fb-e6484f579249",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-core-scientific-stock-sliding-today-93CH-5067132",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-nebius-stock-sliding-today-93CH-5067134",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-cerebras-systems-stock-sliding-today-93CH-5067135",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-oracle-stock-sliding-today-93CH-5067136",
     "AI|https://www.investing.com/news/economy-news/us-money-market-fund-inflows-hit-a-612year-high-on-expectations-of-fed-rate-hikes-5067137",
     "AI|https://www.investing.com/news/sec-filings/sotera-health-announces-resignation-of-director-ruoxi-chen-effective-next-week-93CH-5067138",
     "AI|https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762",
@@ -5000,7 +4992,15 @@
     "AI|7a0e8ee8-bc1c-3e3e-b29d-22d32241b7b4",
     "Crypto|0fb0d3fd-25f6-3e22-a5e1-6bccbecbb811",
     "Crypto|9bdbfa92-5e59-3810-817f-7d5dc58800bc",
-    "Watchlist|7a0e8ee8-bc1c-3e3e-b29d-22d32241b7b4"
+    "Watchlist|7a0e8ee8-bc1c-3e3e-b29d-22d32241b7b4",
+    "Crypto|4f545205-3705-3789-89ab-d5c2339775ee",
+    "Iran|https://www.iranintl.com/en/202612035841",
+    "SG Banks|/companies-markets/transport-logistics/tesla-deliver-assisted-driving-upgrade-china",
+    "Watchlist|/companies-markets/transport-logistics/tesla-deliver-assisted-driving-upgrade-china",
+    "AI|be857e75-52eb-3570-ab5b-bea0a985934c",
+    "AI|469e79f1-701d-3b23-8a4a-7c16762ffc86",
+    "Watchlist|469e79f1-701d-3b23-8a4a-7c16762ffc86",
+    "Watchlist|112671f4-4e92-3687-b1fb-b817d3d373ad"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796579259.3922503,
+  "last_check": 1796580178.9968464,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
