@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|b2482202-127a-3569-92d3-319bf576b3d1",
-    "Cybersecurity|b2482202-127a-3569-92d3-319bf576b3d1",
-    "Watchlist|5fd37d49-4fac-3590-9401-cabc02585c14",
-    "Watchlist|b2482202-127a-3569-92d3-319bf576b3d1",
-    "War|8e12ee55-7d0b-46bd-8409-2c761effde37",
-    "Crypto|https://www.investing.com/news/cryptocurrency-news/ethereum-falls-10-in-selloff-5064090",
     "Crypto|https://www.investing.com/news/cryptocurrency-news/cardano-falls-11-in-bearish-trade-5064101",
     "AI|d75d760e-e2fb-38cd-b9d5-147cbee52d4f",
     "Watchlist|d75d760e-e2fb-38cd-b9d5-147cbee52d4f",
@@ -5000,7 +4994,13 @@
     "Iran|https://www.iranintl.com/en/202612026707",
     "Watchlist|111b412d-7391-3f3c-b24b-63d40e5fdaf3",
     "AI|111b412d-7391-3f3c-b24b-63d40e5fdaf3",
-    "War|81d64084-d558-3076-8197-a352c2c82874"
+    "War|81d64084-d558-3076-8197-a352c2c82874",
+    "AI|5afbb4bb-e45e-3c18-8114-f601361c4260",
+    "Watchlist|5afbb4bb-e45e-3c18-8114-f601361c4260",
+    "AI|1e3362e4-f5bc-3fa8-9c22-c0dcaa5399fe",
+    "AI|644ccc33-7fa7-3117-ab52-5704f2eca702",
+    "Watchlist|1e3362e4-f5bc-3fa8-9c22-c0dcaa5399fe",
+    "Watchlist|644ccc33-7fa7-3117-ab52-5704f2eca702"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796589349.66576,
+  "last_check": 1796590273.8655953,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
