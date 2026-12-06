@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|687285af-d297-347d-890b-82d6db23893e",
-    "AI|217c431d-824a-39e3-b77b-9ad2818e69c1",
-    "AI|aaf9e002-9b33-3440-861e-9a0f8fc27da2",
-    "AI|e98c5011-76d1-398c-87f9-b9eea379c628",
-    "AI|60f6c90d-4586-3110-b03b-b48beb173e96",
-    "Crypto|46f74810-b583-333b-bb99-30cd7a72be97",
-    "Crypto|e49b84dc-efc7-3265-8574-c24718d06096",
-    "Crypto|c6b2a96f-f76f-387e-949f-c2fcb8076d38",
-    "Cybersecurity|e98c5011-76d1-398c-87f9-b9eea379c628",
-    "Cybersecurity|5cb79b11-c5d9-3fce-b967-3650fb436c23",
-    "Cybersecurity|cbfe5aa8-bc51-32da-9f8d-0cbbcb77123e",
     "Cybersecurity|aaf9e002-9b33-3440-861e-9a0f8fc27da2",
     "Cybersecurity|4ecec25c-5c0b-3bc7-a1b1-1122a35b34a3",
     "Cybersecurity|bee337c7-89de-3a88-bb94-e0512d381574",
@@ -5000,7 +4989,18 @@
     "Watchlist|WP-MKTW-0004179843",
     "Watchlist|WP-MKTW-0004255367",
     "Crypto|b8e8e1a4-ee46-32b4-b62f-3aa8eef90100",
-    "SG Banks|/companies-markets/reits-property/capitaland-ascott-trust-sell-sydney-hotel-hotel-grand-central-us139-6-million"
+    "SG Banks|/companies-markets/reits-property/capitaland-ascott-trust-sell-sydney-hotel-hotel-grand-central-us139-6-million",
+    "War|78222d93-4d9f-3714-a7af-9331e3f8f0e1",
+    "AI|012f281a-6b34-3ccc-9af9-3270622141c5",
+    "Watchlist|012f281a-6b34-3ccc-9af9-3270622141c5",
+    "Watchlist|/companies-markets/reits-property/capitaland-ascott-trust-sell-sydney-hotel-hotel-grand-central-us139-6-million",
+    "Crypto|d1fcc256-1a31-3fd8-bdc7-02d6b1676e42",
+    "SG Banks|https://www.straitstimes.com/business/redesigning-jobs-building-skills-getting-more-value-from-ai-sap",
+    "Watchlist|da537204-a26a-3c05-be9d-1a610dd2f987",
+    "AI|https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732",
+    "Cybersecurity|https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732",
+    "SG Banks|https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732",
+    "Watchlist|https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732"
   ],
   "topic_error": "",
   "last_digest": "2026-12-06",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796586621.891245,
+  "last_check": 1796587530.026766,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
