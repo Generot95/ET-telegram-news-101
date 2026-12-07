@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|724b8742-8eff-3656-9427-e71a8c9474a7",
-    "SG Banks|/companies-markets/banking-finance/us-dollar-retreats-20-month-high-labour-data",
-    "Watchlist|724b8742-8eff-3656-9427-e71a8c9474a7",
-    "Watchlist|fab1f711-aaf3-3326-a226-7ef504b09464",
-    "AI|5aee3593-1dce-3388-ba50-0c953ed1d84b",
-    "AI|https://www.investing.com/news/company-news/progyny-stock-hits-52week-high-at-3731-usd-93CH-5067573",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-moderna-stock-rallying-today-93CH-5067574",
-    "AI|https://www.investing.com/news/company-news/jm-smucker-stock-hits-52week-high-at-13639-usd-93CH-5067575",
-    "AI|https://www.investing.com/news/company-news/arthur-j-gallagher--co-stock-hits-52week-high-at-29516-usd-93CH-5067576",
     "AI|https://www.investing.com/news/stock-market-news/why-is-snowflake-stock-rallying-today-93CH-5067577",
     "AI|https://www.investing.com/news/company-news/oracle-stock-hits-52week-low-at-9923-usd-93CH-5067578",
     "AI|https://www.investing.com/news/economy-news/fed-seen-sticking-to-rate-hike-next-week-5067579",
@@ -5000,7 +4991,16 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/australia-stocks-lower-at-close-of-trade-spasx-200-down-022-5069957",
     "Watchlist|https://www.investing.com/news/stock-market-news/chinas-moore-threads-shares-jump-on-record-20000chip-delivery-5069959",
     "Watchlist|https://www.investing.com/news/stock-market-news/openai-to-launch-korea-popup-for-dots-agentic-service--reports-5069960",
-    "Watchlist|https://www.investing.com/news/economy-news/morning-bid-great-now-we-have-to-watch-nvidia-23-hours-a-day-5069961"
+    "Watchlist|https://www.investing.com/news/economy-news/morning-bid-great-now-we-have-to-watch-nvidia-23-hours-a-day-5069961",
+    "SG Banks|/companies-markets/banking-finance/hong-kongs-bear-turn-leaves-mega-stock-listings-under-water",
+    "SG Banks|/property/ioi-properties-due-diligence-buy-frasers-50-stake-frasers-tower-sources",
+    "Watchlist|/property/ioi-properties-due-diligence-buy-frasers-50-stake-frasers-tower-sources",
+    "SG Banks|/companies-markets/banking-finance/us-dollar-retreats-20-month-high-labour-data",
+    "Crypto|57c9512a-5112-3411-81ad-d2a783c6620c",
+    "Crypto|390d35dd-3d1a-3dd1-a819-db279fcb9366",
+    "AI|89b59680-1f0a-310c-86ca-5eeead80a08e",
+    "Crypto|5c637c76-aa73-3cda-9a04-90b4add3d6cc",
+    "Watchlist|89b59680-1f0a-310c-86ca-5eeead80a08e"
   ],
   "topic_error": "",
   "last_digest": "2026-12-07",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796622425.2522485,
+  "last_check": 1796623334.687565,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
