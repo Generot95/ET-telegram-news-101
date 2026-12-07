@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|90d67efb-6ccc-3450-8d2a-d7b261861db7",
-    "Watchlist|1fd849c7-f23b-3eec-bfba-cc0deafdfa96",
-    "Watchlist|cc51aff2-fad6-318f-ae3a-918f5f4b6449",
-    "Watchlist|81d3f315-c9ba-33ca-9fcd-39e0a848741c",
-    "Watchlist|90d67efb-6ccc-3450-8d2a-d7b261861db7",
-    "AI|993f45b2-3ba1-320e-8670-f797b01b1a23",
-    "Crypto|81d3f315-c9ba-33ca-9fcd-39e0a848741c",
-    "Crypto|519c9187-dded-3bce-bdf4-6c17e0dea2e0",
-    "Watchlist|993f45b2-3ba1-320e-8670-f797b01b1a23",
-    "Watchlist|76bad217-84c3-3e06-80ff-80ce033c01c9",
     "War|2f5eee79-4350-36f0-bfd8-ef49cb2e38d1",
     "Crypto|dff43c33-03c5-31d7-8d4f-1fd0ebac8491",
     "Watchlist|93326f42-7ad2-4465-949b-c1c52eb6fefc",
@@ -5000,7 +4990,17 @@
     "SG Banks|https://www.investing.com/news/insider-trading-news/seneca-bancorp-ceo-buys-25700-in-common-stock-93CH-5069913",
     "Watchlist|https://www.investing.com/news/stock-market-news/omnivision-shares-slide-on-regulatory-enquiry-into-13-bln-deal-5069909",
     "Watchlist|https://www.investing.com/news/stock-market-news/anthropic-ceo-amodei-calls-for-global-verifiable-ai-pause-including-china-5069910",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/seneca-bancorp-ceo-buys-25700-in-common-stock-93CH-5069913"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/seneca-bancorp-ceo-buys-25700-in-common-stock-93CH-5069913",
+    "AI|60d1870e-e728-3674-8f0b-d9402eed161c",
+    "Watchlist|60d1870e-e728-3674-8f0b-d9402eed161c",
+    "SG Banks|https://www.straitstimes.com/business/us-stocks-begin-23-hour-trading-in-new-era-for-wall-street",
+    "SG Banks|/companies-markets/banking-finance/bank-singapore-targets-taiwanese-wealth-boom-banker-hires",
+    "Watchlist|/companies-markets/banking-finance/bank-singapore-targets-taiwanese-wealth-boom-banker-hires",
+    "AI|37cf4862-94ff-3c69-8208-16d3c596cd37",
+    "Watchlist|37cf4862-94ff-3c69-8208-16d3c596cd37",
+    "SG Banks|/companies-markets/cnmc-goldmine-rises-5-2-gold-decouples-bitcoin-amid-warnings-post-quantum-encryption-risks",
+    "Watchlist|/companies-markets/cnmc-goldmine-rises-5-2-gold-decouples-bitcoin-amid-warnings-post-quantum-encryption-risks",
+    "SG Banks|https://www.channelnewsasia.com/business/economists-lift-india-peak-rate-forecasts-after-rbis-jumbo-hike-6609181"
   ],
   "topic_error": "",
   "last_digest": "2026-12-07",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796617805.9592721,
+  "last_check": 1796618730.1175323,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
