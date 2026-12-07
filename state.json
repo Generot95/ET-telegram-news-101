@@ -1,45 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|8dbde570-d1e9-3d8a-9491-62c2a0e03e1f",
-    "Watchlist|8dbde570-d1e9-3d8a-9491-62c2a0e03e1f",
-    "AI|b34e0214-e6f4-345d-a960-1da42cee42c1",
-    "AI|ef1fe263-ccbf-3962-905b-817704682fc6",
-    "AI|c5fa87a0-ffb4-46d3-9f82-9ff116be7ddc",
-    "Watchlist|b34e0214-e6f4-345d-a960-1da42cee42c1",
-    "Watchlist|ef1fe263-ccbf-3962-905b-817704682fc6",
-    "Watchlist|c5fa87a0-ffb4-46d3-9f82-9ff116be7ddc",
-    "SG Banks|https://www.channelnewsasia.com/business/trump-media-transfers-25-million-cover-blockchaincom-margin-call-source-says-6606276",
-    "AI|77cb51a3-c2dc-3788-b534-0006350f94b0",
-    "AI|765dedca-3249-3335-81c4-66dc2101f9b6",
-    "AI|0f8e1b06-92dc-3a16-8d5d-bf51abf72a17",
-    "AI|82fd964d-1afb-3d1b-a4dd-e1b6dddfc287",
-    "AI|98ef54f5-01ae-3b65-b1d2-6d523d9282e3",
-    "AI|01908b1f-d163-30a9-8952-e0d8d9bf591f",
-    "Cybersecurity|ed0b6655-92d0-32ba-95e9-abd5e20a6827",
-    "Watchlist|765dedca-3249-3335-81c4-66dc2101f9b6",
-    "Watchlist|0f8e1b06-92dc-3a16-8d5d-bf51abf72a17",
-    "Watchlist|82fd964d-1afb-3d1b-a4dd-e1b6dddfc287",
-    "Watchlist|11262bf6-00a0-32af-9f8b-f8dbec54560f",
-    "Watchlist|77cb51a3-c2dc-3788-b534-0006350f94b0",
-    "Watchlist|98ef54f5-01ae-3b65-b1d2-6d523d9282e3",
-    "Watchlist|01908b1f-d163-30a9-8952-e0d8d9bf591f",
-    "War|WP-MKTW-0005385360",
-    "AI|WP-MKTW-0005385360",
-    "Cybersecurity|WP-MKTW-0005385360",
-    "Crypto|69c77408-d2e8-3390-a2b8-ee3802f297c8",
-    "War|https://www.investing.com/news/world-news/north-koreas-kim-heads-to-beijing-for-state-visit-seeking-deeper-china-ties-5057439",
-    "War|https://www.investing.com/news/world-news/un-report-shows-historic-low-in-progress-on-human-development-5057453",
-    "War|https://www.investing.com/news/world-news/explainerinside-the-slow-and-secure-armoured-train-that-took-kim-jong-un-to-beijing-5057517",
-    "War|https://www.investing.com/news/world-news/israels-eisenkot-speaks-with-trump-as-coalition-talks-gain-steam-5057497",
-    "War|https://www.investing.com/news/world-news/escalating-ukrainian-drone-attacks-shrink-traffic-at-moscow-airports-5057565",
-    "War|https://www.investing.com/news/world-news/israeli-settlers-set-fire-to-church-in-palestinian-christian-village-5057564",
-    "War|b4809975-f47d-45ff-9b15-4bf71829aa61",
-    "AI|https://www.investing.com/news/sec-filings/ftc-grants-early-termination-of-waiting-period-for-adt-merger-with-abode-parent-93CH-5068308",
-    "AI|https://www.investing.com/news/insider-trading-news/ross-stores-executive-sells-733710-in-common-stock-93CH-5068309",
-    "AI|https://www.investing.com/news/insider-trading-news/porch-group-cfo-shawn-tabak-sells-85624-in-common-stock-93CH-5068310",
-    "AI|https://www.investing.com/news/insider-trading-news/stubhub-officer-sells-219m-in-class-a-stock-93CH-5068311",
-    "AI|https://www.investing.com/news/insider-trading-news/porch-group-director-maurice-tulloch-sells-218m-in-common-stock-93CH-5068312",
     "AI|https://www.investing.com/news/sec-filings/xenergy-announces-director-resignation-and-amends-authorized-share-structure-93CH-5068314",
     "AI|https://www.investing.com/news/insider-trading-news/rush-street-interactive-cfo-kyle-sauers-sells-276000-in-stock-93CH-5068319",
     "AI|https://www.investing.com/news/sec-filings/starfighters-space-appoints-piercarlo-ciacchi-as-chief-operations-officer-93CH-5068322",
@@ -5000,78 +4961,117 @@
     "Watchlist|https://www.investing.com/news/company-news/fb-financial-stock-hits-52week-low-at-4911-usd-93CH-5071384",
     "AI|dffd86e6-e441-38b8-b364-8986d99ec5a6",
     "AI|e0bbbb91-47da-3334-987d-b3759d1d92fb",
-    "Crypto|1b4c69e7-8b73-3816-80bb-29387cc3db5f"
+    "Crypto|1b4c69e7-8b73-3816-80bb-29387cc3db5f",
+    "Cybersecurity|5c922e6d-3c28-33a2-b6af-e120aee814e2",
+    "AI|2393c845-61c0-3b35-8dde-6f1e3327c9c9",
+    "Watchlist|2393c845-61c0-3b35-8dde-6f1e3327c9c9",
+    "War|0159fcab-6a13-3200-9520-d8a6c425a759",
+    "AI|a7ffced5-500f-3835-9d52-9d53472e0ed3",
+    "AI|6978ec50-fab9-32b8-8ab8-023f81219271",
+    "War|5c4df6c1-0c4e-467e-8759-9157b1bd30ed",
+    "Crypto|3f854068-b524-3f40-93c7-e0d9353e9f4b",
+    "Watchlist|a7ffced5-500f-3835-9d52-9d53472e0ed3",
+    "Watchlist|6978ec50-fab9-32b8-8ab8-023f81219271",
+    "AI|97c99ba6-4763-4804-98cf-0550aa004e4c",
+    "Crypto|97c99ba6-4763-4804-98cf-0550aa004e4c",
+    "Watchlist|97c99ba6-4763-4804-98cf-0550aa004e4c",
+    "War|7afb9394-fe6b-3131-a011-4fc9ea5f6b32",
+    "War|addf255b-cf25-3f9a-ac75-db7e801db358",
+    "AI|36499570-fbc8-311b-9fe7-b00eb554bf82",
+    "AI|00d19403-8056-3921-afb4-6ace006611de",
+    "AI|4bc84a3a-1cb4-310a-9593-fd31554e694a",
+    "AI|9affa691-9a09-355d-b264-999f022b03b8",
+    "Watchlist|36499570-fbc8-311b-9fe7-b00eb554bf82",
+    "Watchlist|10418c54-79db-3757-8cf4-c15c47bff2bb",
+    "Watchlist|4bc84a3a-1cb4-310a-9593-fd31554e694a",
+    "Watchlist|9affa691-9a09-355d-b264-999f022b03b8",
+    "Watchlist|00d19403-8056-3921-afb4-6ace006611de",
+    "AI|f97beb71-81e1-3c5d-9721-2809127a697a",
+    "AI|60aaf58d-eaef-36db-b57e-b1b20f0f888a",
+    "AI|bdb6df33-0382-356d-b417-e0fb940038e3",
+    "AI|10418c54-79db-3757-8cf4-c15c47bff2bb",
+    "Watchlist|60aaf58d-eaef-36db-b57e-b1b20f0f888a",
+    "Watchlist|bdb6df33-0382-356d-b417-e0fb940038e3",
+    "Watchlist|f97beb71-81e1-3c5d-9721-2809127a697a",
+    "Watchlist|9f1a4d01-f4e1-3106-b4e9-54111f41d5c0",
+    "War|WP-MKTW-0005386362",
+    "AI|WP-MKTW-0005386362",
+    "Crypto|7c044548-60e1-35fc-bb40-b74856a50832",
+    "Cybersecurity|WP-MKTW-0005386362",
+    "Watchlist|0b832322-e2cc-39ee-a98d-b09e7ee63320",
+    "War|1b3245ab-37f0-3fb4-8575-78081dfdd677",
+    "AI|9ad784eb-1e8a-442c-8533-27bcd77de55b"
   ],
   "topic_error": "",
   "last_digest": "2026-12-07",
   "earnings": {
     "AMD": {
       "ts": 1801602000,
-      "fetched": 1796571294.2573917
+      "fetched": 1796657751.3598144
     },
     "NVDA": {
       "ts": 1803502800,
-      "fetched": 1796571294.2573917
+      "fetched": 1796657751.3598144
     },
     "CRWD": {
       "ts": 1803994200,
-      "fetched": 1796571294.2573917
+      "fetched": 1796657751.3598144
     },
     "MSFT": {
       "ts": 1801083600,
-      "fetched": 1796571294.2573917
+      "fetched": 1796657751.3598144
     },
     "INTU": {
       "ts": 1803589200,
-      "fetched": 1796571294.2573917
+      "fetched": 1796657751.3598144
     },
     "BRK-B": {
       "ts": 1803895200,
-      "fetched": 1796571294.2573917
+      "fetched": 1796657751.3598144
     },
     "AMZN": {
       "ts": 1801774800,
-      "fetched": 1796571294.2573917
+      "fetched": 1796657751.3598144
     },
     "GOOG": {
       "ts": 1801688400,
-      "fetched": 1796571294.2573917
+      "fetched": 1796657751.3598144
     },
     "ZTS": {
       "ts": 1802352600,
-      "fetched": 1796571294.2573917
+      "fetched": 1796657751.3598144
     },
     "LIN": {
       "ts": 1801747800,
-      "fetched": 1796571294.2573917
+      "fetched": 1796657751.3598144
     },
     "VLO": {
       "ts": 1801143000,
-      "fetched": 1796571294.2573917
+      "fetched": 1796657751.3598144
     },
     "D05.SI": {
       "ts": 1802685600,
-      "fetched": 1796571294.2573917
+      "fetched": 1796657751.3598144
     },
     "O39.SI": {
       "ts": 1803636000,
-      "fetched": 1796571294.2573917
+      "fetched": 1796657751.3598144
     },
     "U11.SI": {
       "ts": 1803463200,
-      "fetched": 1796571294.2573917
+      "fetched": 1796657751.3598144
     },
     "A17U.SI": {
       "ts": 1801562400,
-      "fetched": 1796571294.2573917
+      "fetched": 1796657751.3598144
     },
     "HMN.SI": {
       "ts": 1801130400,
-      "fetched": 1796571294.2573917
+      "fetched": 1796657751.3598144
     },
     "JYEU.SI": {
       "ts": null,
-      "fetched": 1796571294.2573917
+      "fetched": 1796657751.3598144
     }
   },
   "earnings_notified": [
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796657382.8554723,
+  "last_check": 1796658299.736281,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-07"
