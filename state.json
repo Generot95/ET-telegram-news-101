@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|1199594e-efa9-379e-8d33-3fb3a9cf8cd0",
-    "Watchlist|041705f2-aad9-3635-953e-5e530bd83251",
-    "Watchlist|85aa555e-2b9e-39aa-a53b-da038169a655",
-    "Watchlist|2313e79a-e581-3ee6-b936-e19326288003",
-    "War|c9198230-67d8-3b47-9092-aa0f46a89cbd",
-    "War|https://www.investing.com/news/world-news/trump-to-meet-board-of-peace-officials-on-gaza-plan-says-source-5056426",
-    "War|https://www.investing.com/news/world-news/exphilippine-leader-duterte-faces-icc-murder-trial-5054762",
     "War|https://www.investing.com/news/world-news/southern-california-braces-for-widespread-flooding-from-cyclonic-storm-5057244",
     "AI|c9198230-67d8-3b47-9092-aa0f46a89cbd",
     "AI|4180fa23-0bfa-3dd4-a8e5-2b06000694e6",
@@ -5000,7 +4993,14 @@
     "SG Banks|/companies-markets/capital-markets-currencies/south-korea-japan-shares-down-asian-stocks-erase-early-gains",
     "SG Banks|https://www.channelnewsasia.com/business/australia-woolworths-customer-data-published-online-cyber-attack-6608581",
     "Watchlist|/companies-markets/capital-markets-currencies/south-korea-japan-shares-down-asian-stocks-erase-early-gains",
-    "Iran|https://www.iranintl.com/en/202612040939"
+    "Iran|https://www.iranintl.com/en/202612040939",
+    "Crypto|f5ca8419-7332-3dc2-8029-32cacb33b64c",
+    "AI|2ed97933-385a-388d-bdbc-aa54b88d5ae9",
+    "Crypto|2ed97933-385a-388d-bdbc-aa54b88d5ae9",
+    "Watchlist|2ed97933-385a-388d-bdbc-aa54b88d5ae9",
+    "SG Banks|/companies-markets/banking-finance/stanchart-restores-mobile-banking-services-after-major-outage",
+    "SG Banks|https://www.straitstimes.com/business/malaysian-ringgit-seen-extending-drop-as-chip-curbs-fed-worries-mount",
+    "Watchlist|/companies-markets/banking-finance/stanchart-restores-mobile-banking-services-after-major-outage"
   ],
   "topic_error": "",
   "last_digest": "2026-12-07",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796613209.3741543,
+  "last_check": 1796614120.5940366,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
