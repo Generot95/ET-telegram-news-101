@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/sec-filings/ss-innovations-names-dr-vishwajyoti-srivastava-president-with-new-compensation-terms-93CH-5067430",
-    "Watchlist|https://www.investing.com/news/economy-news/sp-500-futures-trim-losses-after-november-jobs-data-5067431",
-    "Watchlist|https://www.investing.com/news/company-news/yellowai-and-bluerock-file-s4-for-planned-spac-merger-93CH-5067432",
-    "Watchlist|https://www.investing.com/news/company-news/eigenq-responds-to-nsa-postquantum-cryptography-advisory-93CH-5067433",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-alvotech-stock-surging-today-93CH-5067434",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-ingram-micro-stock-sliding-today-93CH-5067435",
-    "AI|7f3e1ae2-70f0-35a2-b9ce-2b0f1576031e",
-    "AI|f670493e-5814-3648-896e-d9ae6c23253d",
-    "AI|5c3c084a-6a35-32d8-a113-924573c7f0f9",
-    "Crypto|d0e39ca0-f3cc-3680-aa47-77592bb5b72f",
     "Watchlist|5c3c084a-6a35-32d8-a113-924573c7f0f9",
     "Watchlist|f670493e-5814-3648-896e-d9ae6c23253d",
     "Watchlist|7f3e1ae2-70f0-35a2-b9ce-2b0f1576031e",
@@ -5000,7 +4990,17 @@
     "SG Banks|68937ba2-ad02-3caf-8a2a-e01bb86220a9",
     "SG Banks|https://www.straitstimes.com/business/banking/standard-chartered-restores-mobile-banking-services-after-major-outage",
     "SG Banks|https://www.channelnewsasia.com/business/battery-maker-lg-energy-solution-suspends-global-production-after-cyberattack-6608521",
-    "SG Banks|https://www.channelnewsasia.com/business/us-stocks-begin-23-hour-trading-6608686"
+    "SG Banks|https://www.channelnewsasia.com/business/us-stocks-begin-23-hour-trading-6608686",
+    "AI|https://www.investing.com/news/insider-trading-news/cocacola-executive-henrique-braun-sells-91m-in-company-stock-93CH-5069859",
+    "AI|https://www.investing.com/news/stock-market-news/bank-of-singapore-targets-taiwanese-wealth-boom-with-banker-hires-5069861",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/cocacola-executive-henrique-braun-sells-91m-in-company-stock-93CH-5069859",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/bank-of-singapore-targets-taiwanese-wealth-boom-with-banker-hires-5069861",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/cocacola-executive-henrique-braun-sells-91m-in-company-stock-93CH-5069859",
+    "SG Banks|https://www.investing.com/news/stock-market-news/bank-of-singapore-targets-taiwanese-wealth-boom-with-banker-hires-5069861",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/cocacola-executive-henrique-braun-sells-91m-in-company-stock-93CH-5069859",
+    "Watchlist|https://www.investing.com/news/stock-market-news/bank-of-singapore-targets-taiwanese-wealth-boom-with-banker-hires-5069861",
+    "SG Banks|https://www.straitstimes.com/business/why-even-bitcoin-diehards-are-bailing-on-crypto",
+    "Crypto|d2eff931-4690-303d-b423-063eac6ccae7"
   ],
   "topic_error": "",
   "last_digest": "2026-12-07",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796611372.6710107,
+  "last_check": 1796612282.6161954,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
