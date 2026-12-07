@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/economy-news/trump-says-told-republicans-to-do-what-they-want-to-do-on-nvidias-huang-5067465",
-    "Cybersecurity|https://www.investing.com/news/company-news/cn-sets-monthly-record-for-grain-movement-in-november-93CH-5067621",
-    "Cybersecurity|https://www.investing.com/news/company-news/hormel-foods-names-new-foodservice-leadership-after-brakebush-deal-93CH-5067622",
-    "Cybersecurity|https://www.investing.com/news/company-news/frontier-group-holdings-stock-hits-52week-high-at-873-93CH-5067630",
-    "Cybersecurity|https://www.investing.com/news/company-news/teleflex-stock-hits-52week-high-at-16969-usd-93CH-5067633",
-    "Cybersecurity|https://www.investing.com/news/company-news/kgi-financial-9m-2026-slides-net-income-doubles-stock-retreats-93CH-5067634",
     "SG Banks|https://www.investing.com/news/company-news/intapp-stock-hits-52week-high-at-4819-93CH-5067643",
     "SG Banks|https://www.investing.com/news/economic-indicators/canadas-ivey-pmi-falls-to-fourmonth-low-in-november-5067644",
     "SG Banks|https://www.investing.com/news/economy-news/canadas-economy-swings-back-to-job-growth-after-three-months-of-losses-5067418",
@@ -5000,7 +4994,13 @@
     "Watchlist|https://www.investing.com/news/economy-news/boj-set-to-raise-rates-in-december-cautious-of-backtoback-hike-sources-say-5070070",
     "Watchlist|https://www.investing.com/news/analyst-ratings/sunoco-stock-initiated-at-buy-by-ubs-on-acquisition-growth-89-target-93CH-5070098",
     "SG Banks|https://www.channelnewsasia.com/business/cd-projekt-red-plans-boost-developer-workforce-over-1300-end-2027-6612316",
-    "Watchlist|b04ed09b-dbc5-3a3a-8cf5-a3a2d2bd2e5f"
+    "Watchlist|b04ed09b-dbc5-3a3a-8cf5-a3a2d2bd2e5f",
+    "AI|b04ed09b-dbc5-3a3a-8cf5-a3a2d2bd2e5f",
+    "SG Banks|/international/global/us-federal-reserve-bank-canada-kick-year-end-round-rate-hikes",
+    "Watchlist|/international/global/us-federal-reserve-bank-canada-kick-year-end-round-rate-hikes",
+    "Cybersecurity|55a37804-1f52-3b64-8335-615ce03857af",
+    "Watchlist|55a37804-1f52-3b64-8335-615ce03857af",
+    "AI|6328f74d-f8ad-33d5-a2fd-f4a426159f55"
   ],
   "topic_error": "",
   "last_digest": "2026-12-07",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796631602.0951293,
+  "last_check": 1796632527.2944374,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
