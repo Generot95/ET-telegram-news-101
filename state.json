@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|28ca1f36-9e01-350c-b029-99b27078f243",
-    "AI|5feda24d-d3fd-3cc6-9d2f-473d19e7e10a",
-    "AI|b3de095a-5acc-3938-9541-2531c41d14a2",
-    "Crypto|831fdb2b-ea05-39dd-8ed0-a5dc5d6d5ebe",
-    "Cybersecurity|c12242f8-ac5e-3c96-bbd8-736ef63ffe78",
-    "SG Banks|https://www.channelnewsasia.com/business/crypto-rout-unlikely-fuel-unwind-stablecoin-treasury-holdings-6605691",
-    "Watchlist|b3de095a-5acc-3938-9541-2531c41d14a2",
-    "Watchlist|5feda24d-d3fd-3cc6-9d2f-473d19e7e10a",
-    "Iran|https://www.iranintl.com/en/202612020055",
-    "SG Banks|/companies-markets/us-companies-added-76000-jobs-november-adp-data",
-    "Watchlist|/companies-markets/us-companies-added-76000-jobs-november-adp-data",
     "Watchlist|b57f898c-d478-39bd-bd6c-2310781cf842",
     "War|a425df8b-7627-3f5c-b4ee-b63db629fbba",
     "AI|b57f898c-d478-39bd-bd6c-2310781cf842",
@@ -5000,7 +4989,18 @@
     "Watchlist|https://www.investing.com/news/economy-news/ubs-sees-earlier-boe-rate-hike-expects-move-in-december-5070292",
     "Watchlist|https://www.investing.com/news/stock-market-news/mercedes-shares-get-boost-from-labour-deal-seen-as-blueprint-for-vw-5070287",
     "Watchlist|https://www.investing.com/news/insider-trading-news/paysign-chief-technology-officer-sells-106424-in-company-stock-93CH-5070293",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-renk-stock-sliding-today-93CH-5070294"
+    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-renk-stock-sliding-today-93CH-5070294",
+    "SG Banks|https://www.channelnewsasia.com/business/us-banks-face-pushback-efforts-shift-liability-ai-agents-consumers-6615651",
+    "AI|f9ae76a6-374e-3d67-bafb-d2cc73027026",
+    "SG Banks|https://www.straitstimes.com/business/china-property-stocks-jump-as-politburo-pledges-support-for-housing-capital-markets",
+    "War|WP-MKTW-0005386008",
+    "AI|WP-MKTW-0005386008",
+    "Cybersecurity|WP-MKTW-0005386008",
+    "Watchlist|b7cbbf81-c193-3ce1-8e40-bf629bedf990",
+    "SG Banks|/companies-markets/singapore-stocks-fall-further-banks-close-lower-sti-down-1-3",
+    "Watchlist|/companies-markets/singapore-stocks-fall-further-banks-close-lower-sti-down-1-3",
+    "Iran|https://www.iranintl.com/en/202612020055",
+    "AI|ca74b4ed-9254-36b3-bf1c-612e4e3aaae1"
   ],
   "topic_error": "",
   "last_digest": "2026-12-07",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796638034.7002277,
+  "last_check": 1796638965.375941,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
