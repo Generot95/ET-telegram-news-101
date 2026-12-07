@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/company-news/vishays-power-mosfet-wins-best-discrete-at-2026-ee-awards-asia-93CH-5067325",
-    "Watchlist|https://www.investing.com/news/company-news/guerrilla-rf-prices-1625m-public-offering-at-650-per-share-93CH-5067327",
-    "Crypto|https://www.investing.com/news/cryptocurrency-news/bitrue-research-december-outlook-finds-xrp-funds-held-firm-in-selloff-5064254",
-    "Crypto|https://www.investing.com/news/cryptocurrency-news/simpleswap-launches-investor-diary-a-free-portfolio-diary-for-selfcustody-wallets-5064253",
-    "Cybersecurity|ec37065c-36b3-3b1f-8ad0-afe75dbe1d3d",
-    "Cybersecurity|2cf31b9e-e3ed-3f88-87d9-8c35a2df9f65",
-    "SG Banks|1d6598f9-60a9-3843-a77f-89db24e2c99d",
-    "SG Banks|/companies-markets/banking-finance/bank-japans-ueda-speech-reinforces-december-rate-hike-bets",
-    "SG Banks|/companies-markets/education-enrichment-firm-tafa-raise-s6-million-placement-ahead-dec-8-catalist-debut",
-    "Watchlist|1d6598f9-60a9-3843-a77f-89db24e2c99d",
-    "Watchlist|/companies-markets/education-enrichment-firm-tafa-raise-s6-million-placement-ahead-dec-8-catalist-debut",
     "Crypto|b7ce8a2c-686f-3afe-b022-7769c145e408",
     "Crypto|dca29ffc-c313-3832-b61c-8b5e8b47f6c7",
     "AI|0ccee048-840e-3d9e-bb3f-9d872c20f611",
@@ -5000,7 +4989,18 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/doj-investigates-alice-huang-over-alleged-foreign-agent-ties-cbs-reports-5069808",
     "Watchlist|https://www.investing.com/news/economy-news/uk-jobs-market-weakens-again-recruiters-say-5069809",
     "SG Banks|/companies-markets/stocks-watch-wilmar-koh-brothers-eco-engineering-intraco-zheneng-jinjiang-environment",
-    "Watchlist|/companies-markets/stocks-watch-wilmar-koh-brothers-eco-engineering-intraco-zheneng-jinjiang-environment"
+    "Watchlist|/companies-markets/stocks-watch-wilmar-koh-brothers-eco-engineering-intraco-zheneng-jinjiang-environment",
+    "Watchlist|9fbc6cda-fd55-381b-94cf-39fd0e7f76f6",
+    "AI|9c2bc00b-548d-3777-b47a-19c66b361019",
+    "Cybersecurity|9c2bc00b-548d-3777-b47a-19c66b361019",
+    "Cybersecurity|05315721-10f2-3795-a702-3faec67f1a6b",
+    "Watchlist|9c2bc00b-548d-3777-b47a-19c66b361019",
+    "SG Banks|/companies-markets/energy-commodities/gold-steadies-traders-assess-feds-appetite-rate-hikes",
+    "Watchlist|/companies-markets/energy-commodities/gold-steadies-traders-assess-feds-appetite-rate-hikes",
+    "SG Banks|1d6598f9-60a9-3843-a77f-89db24e2c99d",
+    "SG Banks|/companies-markets/banking-finance/bank-japans-ueda-speech-reinforces-december-rate-hike-bets",
+    "AI|5d3af3ac-99c6-3cf9-a04b-16174642a98a",
+    "Watchlist|5d3af3ac-99c6-3cf9-a04b-16174642a98a"
   ],
   "topic_error": "",
   "last_digest": "2026-12-07",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796603121.4928315,
+  "last_check": 1796604030.8288698,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
