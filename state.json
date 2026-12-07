@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|45073fc0-2390-3aae-8fd0-e9d8cb8c486c",
-    "Watchlist|2793e8e0-84fa-3743-b923-c10321203107",
-    "Watchlist|45073fc0-2390-3aae-8fd0-e9d8cb8c486c",
-    "AI|2793e8e0-84fa-3743-b923-c10321203107",
-    "AI|2b29c74d-9f26-4937-9c7b-4e44318d11f3",
-    "Watchlist|2b29c74d-9f26-4937-9c7b-4e44318d11f3",
-    "Crypto|ffb65bf2-08a5-3d74-a9f1-3f17bed59edf",
-    "Crypto|d811a3f6-d47f-34b9-acb3-08bfeef41cb6",
     "AI|5f5c988d-979a-3543-b8bd-ce30dfafa52a",
     "AI|3dd19d87-1fea-35ed-a7d4-b5694c5d3a4b",
     "SG Banks|https://www.straitstimes.com/business/economy/us-economy-unexpectedly-shed-jobs-in-november-unemployment-rate-falls-to-4-0",
@@ -5000,7 +4992,15 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/brighthouse-ends-41-bln-aquarian-deal-as-buyer-misses-funding-deadline-5069985",
     "Watchlist|https://www.investing.com/news/stock-market-news/lonza-launches-chf-500-million-share-buyback-program-93CH-5070003",
     "Watchlist|https://www.investing.com/news/analyst-ratings/murphy-usa-stock-gets-neutral-rating-540-target-from-ubs-at-initiation-93CH-5070004",
-    "Watchlist|https://www.investing.com/news/economy-news/japan-us-will-coordinate-closely-on-recent-yen-falls-pm-takaichi-says-5070007"
+    "Watchlist|https://www.investing.com/news/economy-news/japan-us-will-coordinate-closely-on-recent-yen-falls-pm-takaichi-says-5070007",
+    "Crypto|d9464d84-b483-3ca5-8f65-9344dd1b2eaa",
+    "Crypto|7361739b-ee13-3f19-b257-84da55d6419e",
+    "SG Banks|/companies-markets/banking-finance/why-even-bitcoin-diehards-are-bailing-crypto",
+    "Watchlist|/companies-markets/banking-finance/why-even-bitcoin-diehards-are-bailing-crypto",
+    "AI|bbf38ccc-219f-3a0a-a498-3427ad70086b",
+    "Watchlist|bbf38ccc-219f-3a0a-a498-3427ad70086b",
+    "SG Banks|/property/ioi-properties-due-diligence-buy-50-stake-frasers-tower-s1-billion-sources",
+    "Watchlist|/property/ioi-properties-due-diligence-buy-50-stake-frasers-tower-s1-billion-sources"
   ],
   "topic_error": "",
   "last_digest": "2026-12-07",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796626101.0157177,
+  "last_check": 1796626996.8051584,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
