@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|https://www.investing.com/news/world-news/southern-california-braces-for-widespread-flooding-from-cyclonic-storm-5057244",
-    "AI|c9198230-67d8-3b47-9092-aa0f46a89cbd",
-    "AI|4180fa23-0bfa-3dd4-a8e5-2b06000694e6",
-    "AI|e4f37757-f411-3faa-a5ec-ce6545b2f536",
-    "AI|61cbb354-a015-312d-8cc4-6db5ddbb4204",
     "AI|https://www.investing.com/news/stock-market-news/why-is-farmland-partners-stock-rallying-today-93CH-5067444",
     "AI|https://www.investing.com/news/stock-market-news/why-is-trade-desk-stock-surging-today-93CH-5067445",
     "AI|https://www.investing.com/news/stock-market-news/how-much-regulatory-risk-does-nvidia-face-after-huangs-senate-testimony-5067447",
@@ -5000,7 +4995,12 @@
     "Watchlist|2ed97933-385a-388d-bdbc-aa54b88d5ae9",
     "SG Banks|/companies-markets/banking-finance/stanchart-restores-mobile-banking-services-after-major-outage",
     "SG Banks|https://www.straitstimes.com/business/malaysian-ringgit-seen-extending-drop-as-chip-curbs-fed-worries-mount",
-    "Watchlist|/companies-markets/banking-finance/stanchart-restores-mobile-banking-services-after-major-outage"
+    "Watchlist|/companies-markets/banking-finance/stanchart-restores-mobile-banking-services-after-major-outage",
+    "AI|8a4b46f1-6af5-3903-ac43-f603ba3bbecb",
+    "Watchlist|8a4b46f1-6af5-3903-ac43-f603ba3bbecb",
+    "Crypto|0aab2b8b-2817-3f8f-88e5-15af23907cdc",
+    "Crypto|2c269d32-2891-387d-9581-f77034814bc2",
+    "Crypto|aae68044-f34a-370b-a0be-fde8b404225a"
   ],
   "topic_error": "",
   "last_digest": "2026-12-07",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796614120.5940366,
+  "last_check": 1796615048.6474779,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
