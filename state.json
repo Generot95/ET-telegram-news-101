@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york-sources-5067332",
-    "Cybersecurity|https://www.investing.com/news/transcripts/natera-at-piper-sandler-conference-growth-plan-leans-on-oncology-93CH-5067373",
-    "Cybersecurity|https://www.investing.com/news/company-news/weyerhaeuser-sells-oklahoma-timberlands-cuts-q4-output-outlook-93CH-5067374",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/archer-aviation-to-cut-workforce-by-20-following-recent-acquisitions-93CH-5067375",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/india-sets-new-rules-for-foreign-investors-seeking-tax-treaty-benefits-93CH-5067376",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/us-money-market-funds-see-biggest-inflows-since-april-2020-93CH-5067377",
-    "Cybersecurity|https://www.investing.com/news/company-news/zjk-industrial-wins-patent-for-quickrelease-server-support-base-93CH-5067351",
-    "Cybersecurity|https://www.investing.com/news/company-news/nakamoto-cuts-kraken-loan-balance-to-150m-usdt-93CH-5067352",
-    "Cybersecurity|https://www.investing.com/news/company-news/asp-isotopes-ships-first-commercial-silicon28-batch-to-us-lab-93CH-5067353",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/antero-midstream-officer-sheri-pearce-sells-45945-in-stock-93CH-5067363",
     "SG Banks|https://www.investing.com/news/sec-filings/interdigital-enters-warrant-termination-agreements-for-16-million-warrants-93CH-5067365",
     "SG Banks|https://www.investing.com/news/stock-market-news/sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york-sources-5067332",
     "SG Banks|https://www.investing.com/news/transcripts/natera-at-piper-sandler-conference-growth-plan-leans-on-oncology-93CH-5067373",
@@ -5000,7 +4990,17 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/princeton-bancorp-coo-sells-250k-in-common-stock-93CH-5069823",
     "Watchlist|https://www.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-5069824",
     "SG Banks|/companies-markets/telcos-media-tech/sk-hynix-drops-plans-us45-billion-nand-factory-plan-upstate-new-york-sources",
-    "Watchlist|/companies-markets/telcos-media-tech/sk-hynix-drops-plans-us45-billion-nand-factory-plan-upstate-new-york-sources"
+    "Watchlist|/companies-markets/telcos-media-tech/sk-hynix-drops-plans-us45-billion-nand-factory-plan-upstate-new-york-sources",
+    "War|f0c711a7-2ce3-31c0-8728-4232b2ce8293",
+    "AI|0680cdb3-91a0-3c02-b6dd-7db8e0e279e8",
+    "Crypto|58c5f6d9-9436-3eb6-81dd-fffd904d1726",
+    "Watchlist|0680cdb3-91a0-3c02-b6dd-7db8e0e279e8",
+    "SG Banks|https://www.channelnewsasia.com/business/asia-shares-edge-down-wary-eye-nvidia-6608511",
+    "SG Banks|/companies-markets/energy-commodities/oil-steady-after-two-day-drop-middle-east-hostilities-persist",
+    "Watchlist|/companies-markets/energy-commodities/oil-steady-after-two-day-drop-middle-east-hostilities-persist",
+    "SG Banks|https://www.channelnewsasia.com/business/india-spicejet-auditors-doubt-airlines-survival-6608516",
+    "SG Banks|https://www.channelnewsasia.com/business/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack-6608521",
+    "SG Banks|https://www.straitstimes.com/business/multi-currency-mobile-wallet-ichange-hit-by-cyber-breach-card-services-remain-down"
   ],
   "topic_error": "",
   "last_digest": "2026-12-07",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796605858.851898,
+  "last_check": 1796606803.9492724,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
