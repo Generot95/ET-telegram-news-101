@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|e98cecd4-ddd1-3efa-b478-28aeaaa2189b",
-    "Watchlist|7325f8cf-ae6d-3e25-a41b-4f4b34e4414f",
-    "War|ddd38fb0-a49a-4f37-b33a-22b60082d116",
-    "War|bd658b8b-fdde-3411-9f4d-d8d23838add6",
     "War|WP-MKTW-0005379859",
     "War|WP-MKTW-0005376272",
     "AI|ddd38fb0-a49a-4f37-b33a-22b60082d116",
@@ -5000,7 +4996,11 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/bytes-technology-names-andrew-kelly-as-new-cfo-93CH-5070051",
     "Watchlist|https://www.investing.com/news/analyst-ratings/barclays-initiates-extreme-networks-stock-at-equalweight-sets-31-target-93CH-5070058",
     "Watchlist|https://www.investing.com/news/stock-market-news/uk-house-prices-rise-02-in-november-first-monthly-gain-since-june-lloyds-93CH-5070059",
-    "Watchlist|https://www.investing.com/news/stock-market-news/shell-sets-q3-dividend-at-03906-per-share-93CH-5070061"
+    "Watchlist|https://www.investing.com/news/stock-market-news/shell-sets-q3-dividend-at-03906-per-share-93CH-5070061",
+    "Iran|https://www.iranintl.com/en/202612048657",
+    "Watchlist|/companies-markets/banking-finance/uob-kay-hian-and-azalea-hit-data-breaches-over-80000-individuals-affected-each",
+    "SG Banks|https://www.channelnewsasia.com/business/boj-set-raise-rates-in-december-cautious-back-back-hike-sources-say-6611781",
+    "Iran|https://www.iranintl.com/en/202612074174"
   ],
   "topic_error": "",
   "last_digest": "2026-12-07",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796629755.2879412,
+  "last_check": 1796630689.5958111,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-06"
