@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|WP-MKTW-0005372390",
-    "Watchlist|b54a59bc-2da5-384b-b43a-54ddc38f8747",
-    "AI|https://www.investing.com/news/insider-trading-news/enanta-pharmaceuticals-officer-sells-4290-in-common-stock-93CH-5069127",
-    "AI|https://www.investing.com/news/insider-trading-news/equinix-executive-sells-158300-in-company-shares-93CH-5069128",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/enanta-pharmaceuticals-officer-sells-4290-in-common-stock-93CH-5069127",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/equinix-executive-sells-158300-in-company-shares-93CH-5069128",
     "SG Banks|https://www.investing.com/news/insider-trading-news/enanta-pharmaceuticals-officer-sells-4290-in-common-stock-93CH-5069127",
@@ -5000,7 +4996,11 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/gen-digital-coo-sells-104-million-in-company-stock-93CH-5072519",
     "Watchlist|https://www.investing.com/news/insider-trading-news/main-street-capital-officer-sells-119m-in-company-stock-93CH-5072520",
     "SG Banks|/companies-markets/wealth-manager-noah-taps-ai-90-client-servicing-singapore-says-advisers-could-serve-500-clients-each",
-    "Watchlist|/companies-markets/wealth-manager-noah-taps-ai-90-client-servicing-singapore-says-advisers-could-serve-500-clients-each"
+    "Watchlist|/companies-markets/wealth-manager-noah-taps-ai-90-client-servicing-singapore-says-advisers-could-serve-500-clients-each",
+    "SG Banks|https://www.channelnewsasia.com/business/south-koreas-nhn-payco-says-data-breach-exposed-personal-information-about-6-million-users-6627271",
+    "SG Banks|https://www.channelnewsasia.com/business/india-markets-regulator-partners-whatsapp-scam-alerts-6629181",
+    "AI|00ef0ae9-db4f-3180-bcfd-5846af0d9fb0",
+    "Watchlist|00ef0ae9-db4f-3180-bcfd-5846af0d9fb0"
   ],
   "topic_error": "",
   "last_digest": "2026-12-08",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796708206.6609464,
+  "last_check": 1796709116.38314,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-07"
