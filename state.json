@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/ceribell-cfo-scott-blumberg-sells-258716-in-company-stock-93CH-5068973",
-    "SG Banks|https://www.investing.com/news/stock-market-news/morgan-stanleys-bull-signal-why-european-stocks-could-be-set-for-a-rebound-5068969",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/ceribell-ceo-sells-over-522000-in-company-stock-93CH-5068974",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/ceribell-cfo-scott-blumberg-sells-258716-in-company-stock-93CH-5068973",
-    "Watchlist|https://www.investing.com/news/stock-market-news/morgan-stanleys-bull-signal-why-european-stocks-could-be-set-for-a-rebound-5068969",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/ceribell-ceo-sells-over-522000-in-company-stock-93CH-5068974",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/ceribell-cfo-scott-blumberg-sells-258716-in-company-stock-93CH-5068973",
-    "Watchlist|83f67993-e662-3f17-834b-e8203ce1b2a0",
-    "AI|298ced64-422f-35c6-8472-36aa3fc73dd9",
-    "Watchlist|298ced64-422f-35c6-8472-36aa3fc73dd9",
-    "War|19e38f8b-0447-3f46-b10d-6e7de2378bd3",
-    "AI|b0b5991e-ee63-38d7-a65e-425b610ecbf7",
     "AI|6e275dc3-ddae-3363-945c-ae53e4d09b55",
     "Watchlist|b0b5991e-ee63-38d7-a65e-425b610ecbf7",
     "Watchlist|6e275dc3-ddae-3363-945c-ae53e4d09b55",
@@ -5000,7 +4988,19 @@
     "Watchlist|https://www.investing.com/news/economy-news/trump-says-kennedy-center-with-neoclassical-columns-just-one-concept-under-consideration-5072357",
     "AI|b7209dcf-ff06-3fca-8169-458e47ce2929",
     "Crypto|b7209dcf-ff06-3fca-8169-458e47ce2929",
-    "Watchlist|b7209dcf-ff06-3fca-8169-458e47ce2929"
+    "Watchlist|b7209dcf-ff06-3fca-8169-458e47ce2929",
+    "AI|7c02e125-27f8-37f3-b6be-14c8ac785478",
+    "Watchlist|7c02e125-27f8-37f3-b6be-14c8ac785478",
+    "AI|8de5d7ec-0d30-3412-b823-a8e8c5a94a4f",
+    "Watchlist|8de5d7ec-0d30-3412-b823-a8e8c5a94a4f",
+    "War|https://www.investing.com/news/world-news/more-than-100-states-sign-declaration-to-uphold-rules-of-war-amid-rising-global-violations-5071618",
+    "War|https://www.investing.com/news/world-news/us-state-department-payment-tool-shifts-breached-in-hack-nbc-news-reports-5072146",
+    "War|https://www.investing.com/news/world-news/chinese-newspaper-says-space-weapon-assertions-are-us-hype-to-justify-defence-spending-5072246",
+    "War|https://www.investing.com/news/world-news/vance-says-us-told-nvidias-jensen-huang-he-is-not-under-investigation-5071732",
+    "War|https://www.investing.com/news/world-news/exclusivehasans-remains-transferred-to-aunt-interred-after-fort-hood-execution-army-official-says-5072243",
+    "War|https://www.investing.com/news/world-news/new-york-city-teens-charged-with-murder-on-subway-china-protests-killing-5072160",
+    "War|https://www.investing.com/news/world-news/us-state-health-officials-agree-on-measles-death-definition-after-kennedy-controversy-5072272",
+    "War|https://www.investing.com/news/world-news/district-attorney-to-launch-separate-probe-into-ice-agents-shooting-of-man-in-texas-5072306"
   ],
   "topic_error": "",
   "last_digest": "2026-12-08",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796698057.4454327,
+  "last_check": 1796699004.4842703,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-07"
