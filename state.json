@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-711-2026-5069001",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/joby-aviation-cfo-sells-over-187000-in-company-stock-93CH-5069005",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/amc-robotics-ceo-shengwei-da-buys-10980-in-company-stock-93CH-5068998",
-    "Watchlist|https://www.investing.com/news/stock-market-news/musk-says-large-ai-chip-rental-prices-are-rising-as-smallcluster-rates-fall-5069000",
-    "Watchlist|https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-711-2026-5069001",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/joby-aviation-cfo-sells-over-187000-in-company-stock-93CH-5069005",
-    "Crypto|https://www.investing.com/news/cryptocurrency-news/bitcoin-slumps-to-28mth-low-as-ai-security-risks-rate-fears-weigh-5066163",
-    "AI|8ee3f88f-6d4e-3c9e-8cec-2ea15f8f50dd",
     "Watchlist|8ee3f88f-6d4e-3c9e-8cec-2ea15f8f50dd",
     "AI|a1d717b4-2a46-33f9-b03b-771eddeeb9d4",
     "Watchlist|a1d717b4-2a46-33f9-b03b-771eddeeb9d4",
@@ -5000,7 +4992,15 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/navan-president-michael-eric-sindicich-sells-814m-in-stock-93CH-5072397",
     "Watchlist|4d9cc003-a3db-34ee-9ac5-9e9d378b63b8",
     "AI|0576bfd3-3fb5-3ccc-a45d-75b45a560308",
-    "Watchlist|0576bfd3-3fb5-3ccc-a45d-75b45a560308"
+    "Watchlist|0576bfd3-3fb5-3ccc-a45d-75b45a560308",
+    "Crypto|390220ef-52f6-3270-8d98-da5179bff578",
+    "Iran|https://www.iranintl.com/en/202612076009",
+    "AI|c80cb8f7-4cf3-3309-b2fb-05d0c26c01b9",
+    "Watchlist|c80cb8f7-4cf3-3309-b2fb-05d0c26c01b9",
+    "AI|c236b9c2-85e0-3b5e-b3c2-a824a7ed3437",
+    "Watchlist|c236b9c2-85e0-3b5e-b3c2-a824a7ed3437",
+    "AI|399c3502-7508-37d5-9409-930a81822b42",
+    "SG Banks|https://www.channelnewsasia.com/east-asia/china-trade-record-surplus-exports-strong-6621086"
   ],
   "topic_error": "",
   "last_digest": "2026-12-08",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796700814.9710968,
+  "last_check": 1796701737.272424,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-07"
