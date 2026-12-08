@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Crypto|f97348cd-2f5a-392b-a0d0-b9a65f21f4dc",
-    "AI|5cb73c9e-9671-38f1-bd2a-e9b60f93741a",
-    "Cybersecurity|fb8e4613-abcf-3413-8f3e-240a63dc384b",
-    "Watchlist|5cb73c9e-9671-38f1-bd2a-e9b60f93741a",
-    "AI|https://www.investing.com/news/insider-trading-news/sharkninja-officer-sells-47m-in-company-stock-93CH-5069218",
-    "AI|https://www.investing.com/news/insider-trading-news/sprout-social-cto-aaron-rankin-sells-7641-in-company-stock-93CH-5069220",
     "AI|https://www.investing.com/news/economy-news/barclays-lists-10-us-policy-wildcards-for-2027-5069221",
     "AI|https://www.investing.com/news/economy-news/italys-meloni-plans-25-bln-energy-aid-package-before-2027-election-5069224",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/sharkninja-officer-sells-47m-in-company-stock-93CH-5069218",
@@ -5000,7 +4994,13 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/nvidia-unlikely-to-ship-rtx-pro-5500-to-china-as-chip-smuggling-shifts-to-europe--report-93CH-5072614",
     "Watchlist|https://www.investing.com/news/stock-market-news/swiss-prime-site-expects-disposal-gains-of-over-chf-60-mln-in-2026-93CH-5072630",
     "SG Banks|/companies-markets/transport-logistics/malaysias-airasia-add-carbon-surcharge-international-routes",
-    "Watchlist|/companies-markets/transport-logistics/malaysias-airasia-add-carbon-surcharge-international-routes"
+    "Watchlist|/companies-markets/transport-logistics/malaysias-airasia-add-carbon-surcharge-international-routes",
+    "Crypto|3abc86f6-68a1-3153-aa64-47b95108ba21",
+    "War|https://www.investing.com/news/world-news/trump-says-he-would-respond-unhappily-if-fed-raises-interest-rates-5072398",
+    "SG Banks|/companies-markets/energy-commodities/glencore-ceo-says-review-past-activities-radiant-world-ongoing",
+    "Watchlist|/companies-markets/energy-commodities/glencore-ceo-says-review-past-activities-radiant-world-ongoing",
+    "SG Banks|https://www.channelnewsasia.com/business/japan-may-intervene-alone-if-yen-sinks-well-beyond-160-ex-bojs-shirai-says-6631246",
+    "SG Banks|https://www.straitstimes.com/business/dbs-bank-launches-tokenised-physical-gold-in-singapore-starting-from-1g"
   ],
   "topic_error": "",
   "last_digest": "2026-12-08",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796711886.3944478,
+  "last_check": 1796712797.9910808,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-07"
