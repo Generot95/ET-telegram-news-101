@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/insider-trading-news/teladoc-health-officer-sells-2118-in-stock-to-cover-taxes-93CH-5069283",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/airo-group-holdings-coo-sells-25784-in-stock-to-cover-taxes-93CH-5069294",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/teladoc-health-executive-sells-57023-in-common-stock-93CH-5069282",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/teladoc-health-officer-sells-2118-in-stock-to-cover-taxes-93CH-5069283",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/airo-group-holdings-coo-sells-25784-in-stock-to-cover-taxes-93CH-5069294",
-    "AI|https://www.investing.com/news/insider-trading-news/vaxcyte-officer-jim-wassil-sells-112835-in-company-stock-93CH-5069305",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/vaxcyte-officer-jim-wassil-sells-112835-in-company-stock-93CH-5069305",
     "SG Banks|https://www.investing.com/news/insider-trading-news/vaxcyte-officer-jim-wassil-sells-112835-in-company-stock-93CH-5069305",
     "Watchlist|https://www.investing.com/news/insider-trading-news/vaxcyte-officer-jim-wassil-sells-112835-in-company-stock-93CH-5069305",
@@ -5000,7 +4994,13 @@
     "Watchlist|https://www.investing.com/news/analyst-ratings/barclays-cuts-smithfield-foods-stock-rating-on-pork-market-weakness-93CH-5072689",
     "Watchlist|https://www.investing.com/news/analyst-ratings/barclays-cuts-adm-stock-price-target-to-80-on-flat-2027-outlook-93CH-5072708",
     "AI|eb3791cd-e711-32fa-a7c3-3826dd9bda27",
-    "Watchlist|eb3791cd-e711-32fa-a7c3-3826dd9bda27"
+    "Watchlist|eb3791cd-e711-32fa-a7c3-3826dd9bda27",
+    "War|cee39b5f-3af0-34d2-bb94-458efc5da130",
+    "AI|1c920a8e-9524-391c-874c-28e10718d8a5",
+    "Watchlist|1c920a8e-9524-391c-874c-28e10718d8a5",
+    "AI|c8dd690c-7514-397c-8c5a-55ad03077382",
+    "Watchlist|c8dd690c-7514-397c-8c5a-55ad03077382",
+    "SG Banks|https://www.straitstimes.com/business/changi-airports-new-baggage-delivery-service-lets-arriving-passengers-skip-waiting-at-the-belt"
   ],
   "topic_error": "",
   "last_digest": "2026-12-08",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796715555.5722036,
+  "last_check": 1796716470.5161784,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-07"
