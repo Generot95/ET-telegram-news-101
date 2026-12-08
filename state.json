@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/vaxcyte-officer-jim-wassil-sells-112835-in-company-stock-93CH-5069305",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/vaxcyte-officer-jim-wassil-sells-112835-in-company-stock-93CH-5069305",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/vaxcyte-officer-jim-wassil-sells-112835-in-company-stock-93CH-5069305",
-    "AI|864fa767-d3d7-3e49-9c11-d163fd9bdab9",
-    "Watchlist|864fa767-d3d7-3e49-9c11-d163fd9bdab9",
-    "Cybersecurity|2c0d816c-2f0c-31ae-af49-e5d734ed2168",
-    "Watchlist|2c0d816c-2f0c-31ae-af49-e5d734ed2168",
-    "AI|https://www.investing.com/news/insider-trading-news/cerus-chief-legal-officer-sells-63315-in-common-stock-93CH-5069313",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/cerus-chief-legal-officer-sells-63315-in-common-stock-93CH-5069313",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/cerus-chief-legal-officer-sells-63315-in-common-stock-93CH-5069313",
     "Watchlist|https://www.investing.com/news/insider-trading-news/cerus-chief-legal-officer-sells-63315-in-common-stock-93CH-5069313",
     "AI|26a8be92-336e-38ba-a920-c8952b3d9cab",
     "Crypto|53e2bc98-b29b-3039-bbe2-85d02d1e6268",
@@ -5000,7 +4990,17 @@
     "Watchlist|1c920a8e-9524-391c-874c-28e10718d8a5",
     "AI|c8dd690c-7514-397c-8c5a-55ad03077382",
     "Watchlist|c8dd690c-7514-397c-8c5a-55ad03077382",
-    "SG Banks|https://www.straitstimes.com/business/changi-airports-new-baggage-delivery-service-lets-arriving-passengers-skip-waiting-at-the-belt"
+    "SG Banks|https://www.straitstimes.com/business/changi-airports-new-baggage-delivery-service-lets-arriving-passengers-skip-waiting-at-the-belt",
+    "AI|https://www.investing.com/news/stock-market-news/bat-sees-2027-growth-in-line-with-2026-raises-buyback-to-15-bln-5072714",
+    "AI|https://www.investing.com/news/earnings/thyssenkrupp-shares-slump-premarket-on-earnings-cash-flow-outlook-5072722",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/bat-sees-2027-growth-in-line-with-2026-raises-buyback-to-15-bln-5072714",
+    "Cybersecurity|https://www.investing.com/news/earnings/thyssenkrupp-shares-slump-premarket-on-earnings-cash-flow-outlook-5072722",
+    "SG Banks|https://www.investing.com/news/stock-market-news/bat-sees-2027-growth-in-line-with-2026-raises-buyback-to-15-bln-5072714",
+    "SG Banks|https://www.investing.com/news/earnings/thyssenkrupp-shares-slump-premarket-on-earnings-cash-flow-outlook-5072722",
+    "Watchlist|https://www.investing.com/news/stock-market-news/bat-sees-2027-growth-in-line-with-2026-raises-buyback-to-15-bln-5072714",
+    "Watchlist|https://www.investing.com/news/earnings/thyssenkrupp-shares-slump-premarket-on-earnings-cash-flow-outlook-5072722",
+    "AI|16e37916-a568-3bbc-9fc7-251835b229d3",
+    "Crypto|622b2432-d10e-3210-afba-7ef8d1b9e285"
   ],
   "topic_error": "",
   "last_digest": "2026-12-08",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796716470.5161784,
+  "last_check": 1796717393.864157,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-07"
