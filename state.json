@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|WP-MKTW-0005384926",
-    "AI|WP-MKTW-0005380885",
-    "Cybersecurity|WP-MKTW-0005384926",
-    "Cybersecurity|WP-MKTW-0005380885",
-    "AI|https://www.investing.com/news/insider-trading-news/nb-bancorp-ceo-joseph-campanelli-buys-103600-in-stock-93CH-5068937",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/nb-bancorp-ceo-joseph-campanelli-buys-103600-in-stock-93CH-5068937",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/nb-bancorp-ceo-joseph-campanelli-buys-103600-in-stock-93CH-5068937",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/nb-bancorp-ceo-joseph-campanelli-buys-103600-in-stock-93CH-5068937",
-    "AI|1f5b3c44-78be-3d8a-842d-fe6c14125fa9",
     "Cybersecurity|1f5b3c44-78be-3d8a-842d-fe6c14125fa9",
     "War|WP-MKTW-0005372838",
     "AI|e8526941-0565-3090-bc00-0bce2c77c124",
@@ -5000,7 +4991,16 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/venu-holding-ceo-jay-w-roth-buys-10000-in-company-stock-93CH-5072287",
     "Watchlist|https://www.investing.com/news/insider-trading-news/liquidity-services-executive-john-daunt-sells-39988-in-stock-93CH-5072288",
     "Watchlist|https://www.investing.com/news/stock-market-news/northern-star-rejects-gold-fields-sweetened-259-bln-takeover-bid-5072291",
-    "Watchlist|https://www.investing.com/news/stock-market-news/citi-favours-china-machine-vision-robotics-stocks-as-physical-ai-gains-traction-5072292"
+    "Watchlist|https://www.investing.com/news/stock-market-news/citi-favours-china-machine-vision-robotics-stocks-as-physical-ai-gains-traction-5072292",
+    "Iran|https://www.iranintl.com/en/202612044335",
+    "Watchlist|84706033-6e9f-389b-8689-0e7d53720117",
+    "SG Banks|/companies-markets/comfortdelgro-names-new-public-transport-chief-sbs-transit-coo",
+    "Watchlist|/companies-markets/comfortdelgro-names-new-public-transport-chief-sbs-transit-coo",
+    "SG Banks|https://www.channelnewsasia.com/business/asian-shares-extend-slump-ai-jitters-weigh-oil-aussie-dollar-fall-6618991",
+    "SG Banks|/companies-markets/energy-commodities/gold-holds-steady-investors-await-fed-decision",
+    "Watchlist|/companies-markets/energy-commodities/gold-holds-steady-investors-await-fed-decision",
+    "SG Banks|/companies-markets/ho-bee-land-secures-law-firm-macfarlanes-tenant-london-office",
+    "Watchlist|/companies-markets/ho-bee-land-secures-law-firm-macfarlanes-tenant-london-office"
   ],
   "topic_error": "",
   "last_digest": "2026-12-08",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796694375.5272408,
+  "last_check": 1796695264.956271,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-07"
