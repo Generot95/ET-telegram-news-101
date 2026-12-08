@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/doximity-director-kira-wampler-sells-57800-in-stock-93CH-5069045",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/independent-bank-evp-buys-33928-in-company-stock-93CH-5069046",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/major-ibotta-shareholder-sells-nearly-20m-in-class-a-stock-93CH-5069047",
     "SG Banks|https://www.investing.com/news/insider-trading-news/united-therapeutics-officer-sells-457m-in-common-stock-93CH-5069035",
     "SG Banks|https://www.investing.com/news/insider-trading-news/astera-labs-director-manuel-alba-sells-415-million-in-stock-93CH-5069036",
@@ -5000,7 +4998,9 @@
     "AI|0bdf0e70-db1e-30fe-8741-b4e27c894c39",
     "SG Banks|https://www.straitstimes.com/business/stock-on-the-move-first-resources-falls-7-8-after-nestle-and-bunge-halt-purchases",
     "Watchlist|0bdf0e70-db1e-30fe-8741-b4e27c894c39",
-    "SG Banks|https://www.channelnewsasia.com/business/asian-shares-edge-higher-ai-concerns-weigh-oil-aussie-dollar-fall-6618991"
+    "SG Banks|https://www.channelnewsasia.com/business/asian-shares-edge-higher-ai-concerns-weigh-oil-aussie-dollar-fall-6618991",
+    "AI|79de9371-c6b5-39f8-bb3b-ddce5694c36b",
+    "Watchlist|79de9371-c6b5-39f8-bb3b-ddce5694c36b"
   ],
   "topic_error": "",
   "last_digest": "2026-12-08",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796703600.794564,
+  "last_check": 1796704517.9795308,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-07"
