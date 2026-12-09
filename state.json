@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay-semafor-reports-5072356",
-    "AI|https://www.investing.com/news/economy-news/trump-says-kennedy-center-with-neoclassical-columns-just-one-concept-under-consideration-5072357",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/gsi-technology-cfo-buys-29570-in-company-stock-93CH-5072348",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/justin-mateen-buys-21m-in-american-bitcoin-shares-93CH-5072349",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/tyra-biosciences-vp-of-finance-sells-224257-in-company-stock-93CH-5072351",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay-semafor-reports-5072356",
-    "Cybersecurity|https://www.investing.com/news/economy-news/trump-says-kennedy-center-with-neoclassical-columns-just-one-concept-under-consideration-5072357",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/gsi-technology-cfo-buys-29570-in-company-stock-93CH-5072348",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/justin-mateen-buys-21m-in-american-bitcoin-shares-93CH-5072349",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/tyra-biosciences-vp-of-finance-sells-224257-in-company-stock-93CH-5072351",
-    "SG Banks|https://www.investing.com/news/stock-market-news/nvidia-races-to-meet-earnings-report-deadline-as-directors-mull-further-delay-semafor-reports-5072356",
-    "SG Banks|https://www.investing.com/news/economy-news/trump-says-kennedy-center-with-neoclassical-columns-just-one-concept-under-consideration-5072357",
     "Watchlist|https://www.investing.com/news/insider-trading-news/gsi-technology-cfo-buys-29570-in-company-stock-93CH-5072348",
     "Watchlist|https://www.investing.com/news/insider-trading-news/justin-mateen-buys-21m-in-american-bitcoin-shares-93CH-5072349",
     "Watchlist|https://www.investing.com/news/insider-trading-news/tyra-biosciences-vp-of-finance-sells-224257-in-company-stock-93CH-5072351",
@@ -5000,7 +4988,19 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-china-resources-land-stock-tumbling-today-93CH-5075389",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-kolon-tissuegene-stock-surging-today-93CH-5075390",
     "Iran|https://www.iranintl.com/en/202612034787",
-    "Iran|https://www.iranintl.com/en/202612080344"
+    "Iran|https://www.iranintl.com/en/202612080344",
+    "AI|ef9d0ceb-2f4b-3efb-9efb-32f0d5bfcaf8",
+    "SG Banks|/companies-markets/transport-logistics/iran-war-airspace-curbs-forced-airlines-fly-extra-73-3-million-kilometres-iata-says",
+    "Watchlist|/companies-markets/transport-logistics/iran-war-airspace-curbs-forced-airlines-fly-extra-73-3-million-kilometres-iata-says",
+    "SG Banks|/companies-markets/olam-group-sell-remaining-stake-arise-pl-us185-million",
+    "Watchlist|/companies-markets/olam-group-sell-remaining-stake-arise-pl-us185-million",
+    "SG Banks|https://www.channelnewsasia.com/business/japan-protests-us-demands-fund-nuclear-reactors-mineral-projects-ft-reports-6645256",
+    "AI|63608390-cc20-3e93-abb3-56af4fef743e",
+    "Watchlist|63608390-cc20-3e93-abb3-56af4fef743e",
+    "Cybersecurity|293c6d2e-0384-38f2-9b15-70cdde48e596",
+    "Cybersecurity|18a33892-1266-3397-93d5-eeec937796b5",
+    "Watchlist|18a33892-1266-3397-93d5-eeec937796b5",
+    "Watchlist|293c6d2e-0384-38f2-9b15-70cdde48e596"
   ],
   "topic_error": "",
   "last_digest": "2026-12-09",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796793718.695131,
+  "last_check": 1796794631.1486802,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-08"
