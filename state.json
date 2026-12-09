@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-xiaomi-stock-rallying-today-93CH-5072509",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-tencent-stock-rallying-today-93CH-5072510",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/australia-stocks-lower-at-close-of-trade-spasx-200-down-007-5072511",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/gitlab-cto-sells-39536-in-common-stock-93CH-5072517",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/ring-energy-ceo-buys-49250-in-company-stock-93CH-5072518",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/gen-digital-coo-sells-104-million-in-company-stock-93CH-5072519",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/main-street-capital-officer-sells-119m-in-company-stock-93CH-5072520",
-    "SG Banks|/companies-markets/first-resources-hits-six-month-low-after-being-put-nestle-bunge-no-buy-list",
     "SG Banks|https://www.investing.com/news/economic-indicators/chinas-car-sales-fall-in-november-as-home-market-heads-for-worst-year-in-over-a-decade-5072508",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-xiaomi-stock-rallying-today-93CH-5072509",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-tencent-stock-rallying-today-93CH-5072510",
@@ -5000,7 +4992,15 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/gevo-officer-sells-5412-in-common-stock-93CH-5075522",
     "SG Banks|/companies-markets/dbs-launches-tokenised-physical-gold-singapore-starting-1-gram",
     "Watchlist|/companies-markets/dbs-launches-tokenised-physical-gold-singapore-starting-1-gram",
-    "SG Banks|https://www.channelnewsasia.com/business/australias-megaport-says-5-20-servers-compromised-in-cybersecurity-incident-6642131"
+    "SG Banks|https://www.channelnewsasia.com/business/australias-megaport-says-5-20-servers-compromised-in-cybersecurity-incident-6642131",
+    "AI|ecebdb64-09e3-3a08-a5c1-d2ae5f15341d",
+    "Watchlist|ecebdb64-09e3-3a08-a5c1-d2ae5f15341d",
+    "AI|e8058cd1-681b-35c7-8099-a1d8762211c1",
+    "Watchlist|e8058cd1-681b-35c7-8099-a1d8762211c1",
+    "SG Banks|https://www.straitstimes.com/business/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh",
+    "War|af0c7313-65ce-32ff-a6ea-994500ac7b1a",
+    "SG Banks|/companies-markets/prepare-now-singapore-firms-urged-accelerate-encryption-updates-amid-ai-code-breaking-fears",
+    "Watchlist|/companies-markets/prepare-now-singapore-firms-urged-accelerate-encryption-updates-amid-ai-code-breaking-fears"
   ],
   "topic_error": "",
   "last_digest": "2026-12-09",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796801976.7281907,
+  "last_check": 1796802908.8146725,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-08"
