@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/rubrik-director-ravi-mhatre-reports-261362-stock-sale-93CH-5072435",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/trinity-capital-director-ronald-e-estes-buys-8268-in-stock-93CH-5072436",
-    "Cybersecurity|https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-firms-rba-holds-won-rally-reverses-5072440",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-shenzhen-camsense-technologies-stock-surging-today-93CH-5072441",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/c1-fund-director-scott-a-reed-buys-77300-in-stock-93CH-5072434",
     "SG Banks|https://www.investing.com/news/insider-trading-news/rubrik-director-ravi-mhatre-reports-261362-stock-sale-93CH-5072435",
     "SG Banks|https://www.investing.com/news/insider-trading-news/trinity-capital-director-ronald-e-estes-buys-8268-in-stock-93CH-5072436",
     "SG Banks|https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-firms-rba-holds-won-rally-reverses-5072440",
@@ -5000,7 +4995,12 @@
     "AI|bd22f116-fa68-3fe8-99cf-36994241aed3",
     "SG Banks|/companies-markets/capital-markets-currencies/asian-stocks-drop-ai-trade-woes-bitcoin-slide",
     "SG Banks|https://www.straitstimes.com/business/chinas-trade-surplus-hits-record-us1-16-trillion-as-exports-stay-strong",
-    "Watchlist|/companies-markets/capital-markets-currencies/asian-stocks-drop-ai-trade-woes-bitcoin-slide"
+    "Watchlist|/companies-markets/capital-markets-currencies/asian-stocks-drop-ai-trade-woes-bitcoin-slide",
+    "SG Banks|/companies-markets/ex-cathay-cinema-operator-mm2s-unit-given-four-more-weeks-make-s70000-cpf-payment",
+    "Watchlist|/companies-markets/ex-cathay-cinema-operator-mm2s-unit-given-four-more-weeks-make-s70000-cpf-payment",
+    "War|9f8e043d-9d1e-3d9e-bbf5-5a325f291d2b",
+    "Cybersecurity|433479ec-73ae-3283-965b-78dab76e2425",
+    "SG Banks|https://www.channelnewsasia.com/business/bojs-ueda-vows-keep-raising-rates-hit-2-inflation-target-6646856"
   ],
   "topic_error": "",
   "last_digest": "2026-12-09",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796798316.2103596,
+  "last_check": 1796799218.6712942,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-08"
