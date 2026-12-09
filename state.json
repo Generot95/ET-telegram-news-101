@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/company-news/affiliated-managers-group-stock-hits-52week-low-at-1739-usd-93CH-5071533",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/factboxtesla-spacex-end-merger-talks-mapping-musks-vast-business-empire-5071283",
-    "Cybersecurity|https://www.investing.com/news/company-news/nasb-financial-declares-150-per-share-in-cash-dividends-93CH-5071535",
-    "Cybersecurity|https://www.investing.com/news/economy-news/ecbs-next-chief-economist-calls-for-worryfree-inflation-5071536",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/moodys-revises-stellantis-outlook-to-negative-on-cash-burn-and-margin-risks-5071537",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/power-solutions-international-announces-planned-board-resignation-of-fuzhang-yu-93CH-5071545",
-    "Cybersecurity|https://www.investing.com/news/transcripts/coinbase-at-goldman-sachs-conference-push-to-become-an-everything-exchange-93CH-5071546",
     "Cybersecurity|https://www.investing.com/news/company-news/cme-group-executes-first-trade-of-new-tungsten-futures-93CH-5071548",
     "SG Banks|https://www.investing.com/news/company-news/affiliated-managers-group-stock-hits-52week-low-at-1739-usd-93CH-5071533",
     "SG Banks|https://www.investing.com/news/stock-market-news/factboxtesla-spacex-end-merger-talks-mapping-musks-vast-business-empire-5071283",
@@ -5000,7 +4993,14 @@
     "Watchlist|https://www.investing.com/news/economy-news/south-korean-won-remains-undervalued-despite-rally-to-a-twoyear-high-sp-economist-says-5075056",
     "Iran|https://www.iranintl.com/en/202612077418",
     "SG Banks|/companies-markets/transport-logistics/japan-airlines-ceo-seeks-build-deeper-ties-ana-domestic-routes",
-    "Watchlist|/companies-markets/transport-logistics/japan-airlines-ceo-seeks-build-deeper-ties-ana-domestic-routes"
+    "Watchlist|/companies-markets/transport-logistics/japan-airlines-ceo-seeks-build-deeper-ties-ana-domestic-routes",
+    "SG Banks|https://www.channelnewsasia.com/business/south-korean-won-remains-undervalued-despite-rally-two-year-high-sp-economist-says-6642071",
+    "Crypto|3b24dbcc-199b-32ac-8422-92dc9666054b",
+    "AI|1fff556f-e7ae-3679-b99c-83b10e94e975",
+    "Watchlist|1fff556f-e7ae-3679-b99c-83b10e94e975",
+    "Crypto|6584b447-9c9b-3a30-8c60-c93547e7363b",
+    "SG Banks|https://www.channelnewsasia.com/business/analysisaustralias-social-media-ban-turns-one-most-teens-are-still-online-6642111",
+    "SG Banks|https://www.channelnewsasia.com/business/trump-ai-task-force-host-cybersecurity-roundtable-critical-infrastructure-executives-official-says-6642106"
   ],
   "topic_error": "",
   "last_digest": "2026-12-09",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796774422.4072235,
+  "last_check": 1796775341.888787,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-08"
