@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/uscb-financial-director-ramon-rodriguez-buys-45360-in-stock-93CH-5071606",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-palo-alto-networks-stock-sliding-today-93CH-5071596",
-    "SG Banks|https://www.investing.com/news/transcripts/tmobile-at-ubs-conference-widening-its-lead-through-differentiation-93CH-5071597",
-    "SG Banks|https://www.investing.com/news/stock-market-news/unicredits-russian-unit-files-567m-claim-against-german-arm-93CH-5071598",
-    "SG Banks|https://www.investing.com/news/stock-market-news/data-center-firms-return-to-junkbond-market-with-67b-in-deals-5071599",
-    "SG Banks|https://www.investing.com/news/economy-news/nigerias-jet-fuel-export-earnings-double-on-dangote-refinery-output-93CH-5071600",
-    "SG Banks|https://www.investing.com/news/stock-market-news/us-soldier-faces-trial-on-charges-of-gambling-on-maduro-ouster-5070427",
-    "SG Banks|https://www.investing.com/news/commodities-news/nw-european-gasoline-margins-rise-above-8-as-crude-falls-93CH-5071602",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-cogeco-communications-stock-rallying-today-93CH-5071603",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/uscb-financial-director-ramon-rodriguez-buys-45360-in-stock-93CH-5071606",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-palo-alto-networks-stock-sliding-today-93CH-5071596",
     "Watchlist|https://www.investing.com/news/transcripts/tmobile-at-ubs-conference-widening-its-lead-through-differentiation-93CH-5071597",
     "Watchlist|https://www.investing.com/news/stock-market-news/unicredits-russian-unit-files-567m-claim-against-german-arm-93CH-5071598",
@@ -5000,7 +4990,17 @@
     "AI|433479ec-73ae-3283-965b-78dab76e2425",
     "Crypto|7f5b8fd8-36c0-387c-87ed-adefd763c479",
     "Crypto|93e65710-ea4d-326b-baa5-ba349a78ac6c",
-    "Watchlist|433479ec-73ae-3283-965b-78dab76e2425"
+    "Watchlist|433479ec-73ae-3283-965b-78dab76e2425",
+    "AI|89e088ff-49df-3d34-bf98-d76275a2dafc",
+    "Watchlist|89e088ff-49df-3d34-bf98-d76275a2dafc",
+    "AI|75a373b0-b090-3f97-9672-9f1515dddae6",
+    "SG Banks|/companies-markets/telcos-media-tech/samsung-buy-modexus-solutions-us14-5-billion-ai-data-centre-bets",
+    "Watchlist|75a373b0-b090-3f97-9672-9f1515dddae6",
+    "Watchlist|/companies-markets/telcos-media-tech/samsung-buy-modexus-solutions-us14-5-billion-ai-data-centre-bets",
+    "AI|4f7e6cff-0eb7-363a-a4b0-90e87bfba925",
+    "Watchlist|4f7e6cff-0eb7-363a-a4b0-90e87bfba925",
+    "Cybersecurity|974313a9-6302-3d7f-a0c1-6ffcc0e5cd6d",
+    "SG Banks|https://www.channelnewsasia.com/business/mercadolibre-says-brazil-digital-tax-bill-could-force-review-2027-investment-hiring-plans-6641661"
   ],
   "topic_error": "",
   "last_digest": "2026-12-09",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796779034.7204578,
+  "last_check": 1796779944.1841981,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-08"
