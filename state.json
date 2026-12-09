@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/nvidia-lawyer-says-megaspeed-raised-no-red-flags-during-customer-review-5071965",
-    "AI|https://www.investing.com/news/economy-news/japan-revises-q3-gdp-down-to-annualised-08-contraction-5072194",
-    "AI|https://www.investing.com/news/insider-trading-news/trupanion-cfo-fawwad-qureshi-sells-151682-in-company-stock-93CH-5072269",
-    "AI|https://www.investing.com/news/insider-trading-news/atlanta-braves-holdings-officer-sells-81734-in-stock-93CH-5072268",
-    "AI|https://www.investing.com/news/insider-trading-news/atlanta-braves-holdings-ceo-terence-mcguirk-sells-416m-in-stock-93CH-5072270",
-    "AI|https://www.investing.com/news/insider-trading-news/atlanta-braves-holdings-executive-sells-158m-in-stock-93CH-5072271",
-    "AI|https://www.investing.com/news/stock-market-news/amazon-favored-to-build-uks-biggest-data-center-in-teesside-itv-5072152",
-    "AI|https://www.investing.com/news/stock-market-news/australias-northern-star-rejects-revised-259-billion-gold-fields-takeover-bid-5071945",
-    "AI|https://www.investing.com/news/stock-market-news/ford-hit-with-us-lawsuits-over-bronco-escape-suv-recalls-5072087",
     "AI|https://www.investing.com/news/stock-market-news/wisetech-shares-hit-oneweek-low-as-founder-richard-white-strikes-financing-deal-5072213",
     "AI|https://www.investing.com/news/stock-market-news/us-stock-futures-edge-lower-as-ai-uncertainty-fed-jitters-persist-5072229",
     "AI|https://www.investing.com/news/company-news/barksdale-resources-names-new-vp-of-environmental-and-permitting-93CH-5072071",
@@ -5000,7 +4991,16 @@
     "Iran|https://www.iranintl.com/en/202612091119",
     "War|WP-MKTW-0005383599",
     "AI|WP-MKTW-0005383599",
-    "Cybersecurity|WP-MKTW-0005383599"
+    "Cybersecurity|WP-MKTW-0005383599",
+    "Watchlist|d9ae1f88-b9ba-37a2-9ea5-0c7593c14d2c",
+    "AI|d9ae1f88-b9ba-37a2-9ea5-0c7593c14d2c",
+    "Cybersecurity|7ff63a95-796f-3a46-a3e2-18c843c15bb5",
+    "Watchlist|7ff63a95-796f-3a46-a3e2-18c843c15bb5",
+    "SG Banks|/international/asean/singapores-dayone-joins-portugals-data-centre-boom-us5-4-billion-project",
+    "Watchlist|/international/asean/singapores-dayone-joins-portugals-data-centre-boom-us5-4-billion-project",
+    "War|WP-MKTW-0005381527",
+    "AI|WP-MKTW-0005381527",
+    "Cybersecurity|WP-MKTW-0005381527"
   ],
   "topic_error": "",
   "last_digest": "2026-12-09",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796782704.8688176,
+  "last_check": 1796783610.543656,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-08"
