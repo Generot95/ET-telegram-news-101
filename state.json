@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|19f32892-cfd1-3d2b-973e-4e2ea28e1378",
-    "Crypto|19f32892-cfd1-3d2b-973e-4e2ea28e1378",
-    "Watchlist|19f32892-cfd1-3d2b-973e-4e2ea28e1378",
-    "AI|84706033-6e9f-389b-8689-0e7d53720117",
-    "AI|https://www.investing.com/news/economy-news/as-shutdown-approaches-us-house-and-senate-split-over-how-to-keep-federal-agencies-afloat-5071996",
     "AI|https://www.investing.com/news/insider-trading-news/venu-holding-ceo-jay-w-roth-buys-10000-in-company-stock-93CH-5072287",
     "AI|https://www.investing.com/news/insider-trading-news/liquidity-services-executive-john-daunt-sells-39988-in-stock-93CH-5072288",
     "AI|https://www.investing.com/news/stock-market-news/northern-star-rejects-gold-fields-sweetened-259-bln-takeover-bid-5072291",
@@ -5000,7 +4995,12 @@
     "SG Banks|https://www.channelnewsasia.com/business/claude-helped-find-dwarf-planet-candidate-anthropic-says-6643701",
     "Watchlist|c54d365f-5955-31f3-ab78-b391edcf9928",
     "Watchlist|005b9848-61de-3848-a5a2-bac92b7e2792",
-    "Watchlist|43602a01-1c8b-3a26-9f22-8024ee5fe715"
+    "Watchlist|43602a01-1c8b-3a26-9f22-8024ee5fe715",
+    "AI|61209bd2-43ee-38f6-92a5-a2d4647febda",
+    "SG Banks|/companies-markets/energy-commodities/gold-trades-narrow-range-ahead-fed-interest-rate-decision",
+    "Watchlist|/companies-markets/energy-commodities/gold-trades-narrow-range-ahead-fed-interest-rate-decision",
+    "AI|24b95bea-a367-328a-aab0-36ebaf20b7a3",
+    "Watchlist|24b95bea-a367-328a-aab0-36ebaf20b7a3"
   ],
   "topic_error": "",
   "last_digest": "2026-12-09",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796790035.605845,
+  "last_check": 1796790941.971333,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-08"
