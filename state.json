@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/wisetech-shares-hit-oneweek-low-as-founder-richard-white-strikes-financing-deal-5072213",
-    "AI|https://www.investing.com/news/stock-market-news/us-stock-futures-edge-lower-as-ai-uncertainty-fed-jitters-persist-5072229",
-    "AI|https://www.investing.com/news/company-news/barksdale-resources-names-new-vp-of-environmental-and-permitting-93CH-5072071",
-    "AI|https://www.investing.com/news/company-news/biosenta-names-former-alberta-minister-as-director-of-government-affairs-93CH-5072093",
-    "AI|https://www.investing.com/news/company-news/lloyd-doggett-reports-procter--gamble-stock-purchase-93CH-5072111",
-    "AI|https://www.investing.com/news/company-news/mike-kelly-reports-mcdonalds-sale-massachusetts-bond-purchase-93CH-5072114",
-    "AI|https://www.investing.com/news/company-news/greg-steube-sells-pinnacle-financial-partners-stock-93CH-5072115",
-    "AI|https://www.investing.com/news/company-news/epam-founder-dobkin-exits-board-mcmahon-to-become-chair-93CH-5072116",
     "AI|https://www.investing.com/news/company-news/collins-foods-hy27-slides-record-revenue-margins-dip-germany-drags-93CH-5072161",
     "AI|https://www.investing.com/news/company-news/alliance-laundrys-top-shareholder-sells-14m-shares-in-public-offering-93CH-5072224",
     "AI|https://www.investing.com/news/company-news/life-time-prices-stock-offering-at-4785-raising-407m-93CH-5072232",
@@ -5000,7 +4992,15 @@
     "Watchlist|/international/asean/singapores-dayone-joins-portugals-data-centre-boom-us5-4-billion-project",
     "War|WP-MKTW-0005381527",
     "AI|WP-MKTW-0005381527",
-    "Cybersecurity|WP-MKTW-0005381527"
+    "Cybersecurity|WP-MKTW-0005381527",
+    "War|ea72522e-2589-3d0c-953a-204d49f7ef2b",
+    "Cybersecurity|f8eeff64-0d03-37c8-8793-2261bad55e49",
+    "AI|https://www.investing.com/news/economy-news/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh-5075249",
+    "Cybersecurity|https://www.investing.com/news/economy-news/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh-5075249",
+    "SG Banks|https://www.investing.com/news/economy-news/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh-5075249",
+    "Watchlist|https://www.investing.com/news/economy-news/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh-5075249",
+    "Cybersecurity|95898a13-7ffb-3c81-af29-34a061518f1c",
+    "Crypto|66eda25a-d8d1-3d4c-bab5-38bf761b3b78"
   ],
   "topic_error": "",
   "last_digest": "2026-12-09",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796783610.543656,
+  "last_check": 1796784546.0700366,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-08"
