@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|7bda9d91-ba02-37c2-a45c-a29127aa4f1c",
-    "AI|0351ffa1-6726-3374-8e31-5a6e24e9c0d4",
-    "Watchlist|0351ffa1-6726-3374-8e31-5a6e24e9c0d4",
-    "AI|5b000a25-b80d-3cf9-85f3-1678bb73694d",
-    "AI|97ae671f-6489-33ae-b854-2e302a869b21",
-    "Crypto|19197232-b941-3540-94fb-b1a0c9c0dfcc",
-    "Watchlist|97ae671f-6489-33ae-b854-2e302a869b21",
-    "Watchlist|5b000a25-b80d-3cf9-85f3-1678bb73694d",
-    "AI|0afc1e27-7fcd-486c-9227-683eef449c1d",
-    "AI|1f959a2e-d35e-39f0-b508-4f7c5c102558",
-    "Watchlist|1f959a2e-d35e-39f0-b508-4f7c5c102558",
-    "War|WP-MKTW-0005388860",
     "AI|ab4da8f4-603d-3135-8a13-d0361d84ff90",
     "AI|WP-MKTW-0005388860",
     "Cybersecurity|WP-MKTW-0005388860",
@@ -5000,7 +4988,19 @@
     "Watchlist|3418b27a-56f7-3c5e-b01e-150a58d918b6",
     "Crypto|2d6e23a8-30ea-3203-8d2f-52c0c45b1be5",
     "Crypto|a37f92cb-41cb-38bc-81fb-3a5faa429f5a",
-    "Cybersecurity|a37f92cb-41cb-38bc-81fb-3a5faa429f5a"
+    "Cybersecurity|a37f92cb-41cb-38bc-81fb-3a5faa429f5a",
+    "Crypto|5aa8f18e-d7aa-34d2-9d50-b2b1813f47ce",
+    "Crypto|1cd324f0-a3bf-3323-9a77-0445d6063b8a",
+    "SG Banks|https://www.straitstimes.com/business/look-past-us-blue-wave-to-corporate-earnings-ai-demand-dbs",
+    "SG Banks|https://www.straitstimes.com/business/singapores-growth-to-moderate-to-3-5-in-2027-as-ai-boom-continues-at-slower-pace-dbs",
+    "SG Banks|https://www.straitstimes.com/business/smes-urged-to-identify-business-challenges-before-chasing-ai-adoption-dbs-panel",
+    "AI|71bb777f-8979-314c-a72f-6e05593e9b50",
+    "Crypto|038785a5-0a0f-4c78-9302-a658f61a36ff",
+    "Watchlist|71bb777f-8979-314c-a72f-6e05593e9b50",
+    "Watchlist|e230ffd6-acbd-315b-ac2d-b59d56fc7024",
+    "War|c20c4e45-393b-4170-8e87-1d13535cfd9d",
+    "Crypto|b12e0e8e-0b54-3e7d-b6a9-f70604426112",
+    "Watchlist|e5370c15-22af-38e5-9805-032ecf27b8fb"
   ],
   "topic_error": "",
   "last_digest": "2026-12-09",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796846117.2323895,
+  "last_check": 1796847030.0761092,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-09"
