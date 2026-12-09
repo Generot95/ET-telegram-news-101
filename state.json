@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/company-news/epam-founder-dobkin-exits-board-mcmahon-to-become-chair-93CH-5072116",
-    "Cybersecurity|https://www.investing.com/news/company-news/collins-foods-hy27-slides-record-revenue-margins-dip-germany-drags-93CH-5072161",
-    "Cybersecurity|https://www.investing.com/news/company-news/alliance-laundrys-top-shareholder-sells-14m-shares-in-public-offering-93CH-5072224",
-    "Cybersecurity|https://www.investing.com/news/company-news/life-time-prices-stock-offering-at-4785-raising-407m-93CH-5072232",
-    "Cybersecurity|https://www.investing.com/news/company-news/phunware-signs-brandwide-hotel-deal-doubling-hospitality-base-93CH-5072259",
-    "Cybersecurity|WP-MKTW-0005387456",
-    "Cybersecurity|WP-MKTW-0005387017",
-    "Cybersecurity|WP-MKTW-0005387073",
     "Cybersecurity|WP-MKTW-0005387883",
     "SG Banks|4d53cc14-2a29-37b8-b122-78fb1333603d",
     "SG Banks|/companies-markets/capital-markets-currencies/us-stocks-wall-street-drops-ai-growth-worries-mount-tesla-tumbles",
@@ -5000,7 +4992,15 @@
     "SG Banks|https://www.investing.com/news/economy-news/lawmakers-propose-125-billion-in-new-funding-for-faa-air-traffic-control-5075283",
     "Watchlist|/companies-markets/keppel-infrastructure-trust-says-new-plant-deal-insulated-fuel-power-risks",
     "Watchlist|https://www.investing.com/news/stock-market-news/asia-stocks-slip-on-tech-losses-ahead-of-fed-decision-rbnz-raises-rates-5075272",
-    "Watchlist|https://www.investing.com/news/economy-news/lawmakers-propose-125-billion-in-new-funding-for-faa-air-traffic-control-5075283"
+    "Watchlist|https://www.investing.com/news/economy-news/lawmakers-propose-125-billion-in-new-funding-for-faa-air-traffic-control-5075283",
+    "SG Banks|https://www.straitstimes.com/business/gic-lic-set-to-lead-anchor-investment-in-softbank-backed-oyo-parents-ipo-sources-say",
+    "Cybersecurity|758c0134-67d5-3248-bad2-48d1cddb8bbd",
+    "AI|632d8dab-55b6-3694-b382-8db5a27b5ae4",
+    "AI|c6712a33-e9da-3d5f-905a-0356890626a1",
+    "Cybersecurity|d30972e9-94c2-3e52-901d-30a7db36a178",
+    "Watchlist|632d8dab-55b6-3694-b382-8db5a27b5ae4",
+    "Watchlist|c6712a33-e9da-3d5f-905a-0356890626a1",
+    "Cybersecurity|1d96fc67-f53d-36f5-8d74-4cf2e6c5e754"
   ],
   "topic_error": "",
   "last_digest": "2026-12-09",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796786377.919473,
+  "last_check": 1796787298.5887012,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-08"
