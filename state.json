@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/fairmount-funds-buys-10m-in-crescent-biopharma-stock-93CH-5074935",
-    "Cybersecurity|https://www.investing.com/news/transcripts/equinox-gold-at-john-tumazos-conference-growth-story-meets-execution-test-93CH-5074936",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/amd-appoints-mark-papermaster-as-president-and-cto-forrest-norrod-to-retire-93CH-5074937",
-    "Cybersecurity|https://www.investing.com/news/company-news/nasa-awards-rocket-lab-368m-contract-for-space-weather-mission-93CH-5074905",
-    "Cybersecurity|https://www.investing.com/news/company-news/midland-exploration-closes-21m-private-placement-93CH-5074912",
     "SG Banks|https://www.investing.com/news/sec-filings/tomi-environmental-solutions-appoints-bpm-llp-as-new-auditor-after-dismissal-of-rrbb-93CH-5074913",
     "SG Banks|https://www.investing.com/news/sec-filings/crh-completes-exchange-offer-for-arcosa-notes-and-issues-new-guaranteed-notes-93CH-5074915",
     "SG Banks|https://www.investing.com/news/stock-market-news/brookdale-senior-living-stock-falls-after-november-occupancy-disappoints-5074928",
@@ -5000,7 +4995,12 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-nextdc-stock-surging-today-93CH-5078060",
     "Watchlist|https://www.investing.com/news/company-news/thrive-holdings-unit-prices-345b-in-notes-to-fund-adt-buyout-93CH-5078062",
     "SG Banks|/companies-markets/transport-logistics/volkswagen-flags-us3-8-billion-job-cut-costs-overhaul-accelerates",
-    "Watchlist|/companies-markets/transport-logistics/volkswagen-flags-us3-8-billion-job-cut-costs-overhaul-accelerates"
+    "Watchlist|/companies-markets/transport-logistics/volkswagen-flags-us3-8-billion-job-cut-costs-overhaul-accelerates",
+    "AI|ff605b5e-8326-3662-9a81-31b1e442fab8",
+    "Watchlist|ff605b5e-8326-3662-9a81-31b1e442fab8",
+    "Cybersecurity|df1f01bd-9eb1-3ebb-b33c-bb353b61af17",
+    "Watchlist|df1f01bd-9eb1-3ebb-b33c-bb353b61af17",
+    "Iran|https://www.iranintl.com/en/202612105918"
   ],
   "topic_error": "",
   "last_digest": "2026-12-10",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796872740.1439803,
+  "last_check": 1796873648.8774467,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-09"
