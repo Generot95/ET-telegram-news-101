@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/transcripts/rollins-at-bernstein-forum-growth-streak-meets-ai-search-shift-93CH-5076970",
-    "AI|https://www.investing.com/news/transcripts/pnc-at-goldman-sachs-conference-growth-ai-and-capital-discipline-93CH-5076971",
-    "AI|https://www.investing.com/news/transcripts/bny-mellon-at-goldman-sachs-conference-growth-plan-broadens-93CH-5076972",
-    "AI|https://www.investing.com/news/stock-market-news/denmark-stocks-higher-at-close-of-trade-omx-copenhagen-20-up-082-5076974",
-    "AI|https://www.investing.com/news/insider-trading-news/orthopediatrics-coo-fred-hite-sells-331800-in-common-stock-93CH-5076977",
-    "AI|https://www.investing.com/news/economy-news/jpmorgan-sees-growing-sense-of-urgency-in-ma-activity-cfo-says-5076976",
-    "AI|https://www.investing.com/news/company-news/sciencesoft-ais-investment-valuation-weight-to-range-from-3-in-manufacturing-to-40-in-saas-by-2027-5076981",
-    "AI|https://www.investing.com/news/company-news/evolution-metals--technologies-sues-capybara-research-and-three-alleged-coconspirators-over-shortanddistort-attack-that-erased-152-million-in-market-value-5076980",
-    "AI|https://www.investing.com/news/stock-market-news/meta-draws-uk-antitrust-scrutiny-after-curbing-rival-ai-tools-on-whatsapp-5076968",
-    "AI|https://www.investing.com/news/company-news/tecnoglass-holdings-stock-hits-52week-high-at-5977-usd-93CH-5076966",
-    "Crypto|ce8a0738-8ad6-4200-af3d-4b00da2cb1d3",
     "Cybersecurity|https://www.investing.com/news/transcripts/rollins-at-bernstein-forum-growth-streak-meets-ai-search-shift-93CH-5076970",
     "Cybersecurity|https://www.investing.com/news/transcripts/pnc-at-goldman-sachs-conference-growth-ai-and-capital-discipline-93CH-5076971",
     "Cybersecurity|https://www.investing.com/news/transcripts/bny-mellon-at-goldman-sachs-conference-growth-plan-broadens-93CH-5076972",
@@ -5000,7 +4989,18 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/mamdani-council-strike-deal-to-reshape-amazons-new-york-deliveries-5080197",
     "Iran|https://www.iranintl.com/en/202612091774",
     "SG Banks|/companies-markets/banking-finance/fintech-wise-looks-crowded-middle-east-payments-market-growth",
-    "SG Banks|/international/global/us-federal-reserve-bank-canada-kick-year-end-round-rate-hikes"
+    "SG Banks|/international/global/us-federal-reserve-bank-canada-kick-year-end-round-rate-hikes",
+    "War|WP-MKTW-0005387837",
+    "AI|WP-MKTW-0005387837",
+    "Cybersecurity|WP-MKTW-0005387837",
+    "AI|4f1e179c-423f-36f8-9c34-51cd01e647df",
+    "Watchlist|4f1e179c-423f-36f8-9c34-51cd01e647df",
+    "Crypto|4f1e179c-423f-36f8-9c34-51cd01e647df",
+    "AI|5073b867-b4db-3de4-a920-68859403ae42",
+    "Watchlist|5073b867-b4db-3de4-a920-68859403ae42",
+    "Watchlist|f68878d6-4c57-327c-8017-fb5247115d19",
+    "AI|f68878d6-4c57-327c-8017-fb5247115d19",
+    "Crypto|9dcf9b5e-55eb-3562-bbde-d4b7ecd1e914"
   ],
   "topic_error": "",
   "last_digest": "2026-12-10",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796931607.14328,
+  "last_check": 1796932525.713763,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-10"
