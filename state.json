@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|WP-MKTW-0005389280",
-    "Cybersecurity|4a80fb07-3746-348e-a104-0082e7aa2c66",
-    "Watchlist|4a80fb07-3746-348e-a104-0082e7aa2c66",
-    "Watchlist|b690f373-59fb-38d8-a93d-7c190d167320",
-    "AI|b690f373-59fb-38d8-a93d-7c190d167320",
-    "AI|07fba4a0-6912-3eae-ac22-c1448333b503",
-    "Cybersecurity|07fba4a0-6912-3eae-ac22-c1448333b503",
-    "SG Banks|/international/global/how-did-nvidia-omit-and-deflect-megaspeed-year-full-timeline",
-    "Watchlist|07fba4a0-6912-3eae-ac22-c1448333b503",
-    "Iran|https://www.iranintl.com/en/202612084679",
-    "Watchlist|/international/global/how-did-nvidia-omit-and-deflect-megaspeed-year-full-timeline",
-    "AI|https://www.investing.com/news/stock-market-news/blackrock-cfo-says-private-credit-outperforming-despite-industrywide-pressures-5074748",
     "AI|https://www.investing.com/news/insider-trading-news/atlasclear-holdings-cfo-buys-500000-in-common-stock-93CH-5074749",
     "AI|https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-063-5074750",
     "AI|https://www.investing.com/news/insider-trading-news/dyne-therapeutics-officer-sells-2687-in-stock-93CH-5074751",
@@ -5000,7 +4988,19 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/takeaways-from-nvidias-delayed-quarterly-filing-and-ceo-pay-cut-5077920",
     "Watchlist|https://www.investing.com/news/economy-news/japans-wholesale-inflation-accelerates-cements-case-for-boj-rate-hike-5077870",
     "Iran|https://www.iranintl.com/en/202612093328",
-    "AI|95fec740-5104-33c1-8cb7-bc3f37a00406"
+    "AI|95fec740-5104-33c1-8cb7-bc3f37a00406",
+    "Crypto|085c6a84-66af-3cdb-9e32-3e59026c9694",
+    "Crypto|cbf5bec7-56be-32d7-bab3-4b828b463d8d",
+    "AI|5843059a-3454-3d46-a61e-e7e2b7b04afd",
+    "AI|b1f81085-2207-3327-be53-b35b3d13e8a2",
+    "AI|75ae9127-96fc-3751-bef9-620ee7a5c58b",
+    "SG Banks|/companies-markets/openai-testing-ability-ai-tool-dots-make-outbound-calls",
+    "Watchlist|/companies-markets/openai-testing-ability-ai-tool-dots-make-outbound-calls",
+    "Cybersecurity|5843059a-3454-3d46-a61e-e7e2b7b04afd",
+    "Watchlist|5843059a-3454-3d46-a61e-e7e2b7b04afd",
+    "Watchlist|b1f81085-2207-3327-be53-b35b3d13e8a2",
+    "Watchlist|75ae9127-96fc-3751-bef9-620ee7a5c58b",
+    "Iran|https://www.iranintl.com/en/202612084679"
   ],
   "topic_error": "",
   "last_digest": "2026-12-10",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796864500.0118418,
+  "last_check": 1796865419.4276798,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-09"
