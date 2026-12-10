@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/accel-entertainment-chairman-sells-122-million-in-common-stock-93CH-5075259",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/major-holder-buys-324657-in-ark-restaurants-stock-93CH-5075260",
-    "Cybersecurity|https://www.investing.com/news/economy-news/senate-releases-text-of-temporary-spending-bill-to-avert-december-12-us-government-shutdown-5075261",
-    "Cybersecurity|https://www.investing.com/news/company-news/gcac-signs-mou-to-acquire-cybersecurity-firm-altavane-93CH-5075271",
-    "SG Banks|https://www.investing.com/news/stock-market-news/sgx-plans-asiafirst-regulated-prediction-market-bloomberg-reports-5075253",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/accel-entertainment-officer-sells-136426-in-common-stock-93CH-5075257",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/accel-entertainment-chairman-sells-600574-in-company-shares-93CH-5075258",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/accel-entertainment-chairman-sells-122-million-in-common-stock-93CH-5075259",
     "SG Banks|https://www.investing.com/news/insider-trading-news/major-holder-buys-324657-in-ark-restaurants-stock-93CH-5075260",
     "SG Banks|https://www.investing.com/news/economy-news/senate-releases-text-of-temporary-spending-bill-to-avert-december-12-us-government-shutdown-5075261",
     "SG Banks|https://www.investing.com/news/company-news/gcac-signs-mou-to-acquire-cybersecurity-firm-altavane-93CH-5075271",
@@ -5000,7 +4992,15 @@
     "Iran|https://www.iranintl.com/en/202612079957",
     "Iran|https://www.iranintl.com/en/202612091119",
     "SG Banks|/international/asean/singapores-dayone-joins-portugals-data-centre-boom-us5-4-billion-project",
-    "Watchlist|/international/asean/singapores-dayone-joins-portugals-data-centre-boom-us5-4-billion-project"
+    "Watchlist|/international/asean/singapores-dayone-joins-portugals-data-centre-boom-us5-4-billion-project",
+    "AI|2d9dd27e-a8e9-3d01-8192-1754bcd70350",
+    "Watchlist|2d9dd27e-a8e9-3d01-8192-1754bcd70350",
+    "Watchlist|cfcf1889-0cee-3d84-b785-0000d66f4f11",
+    "SG Banks|https://www.channelnewsasia.com/business/ubisoft-jumps-tencent-commits-refinance-videogame-makers-debt-6686816",
+    "SG Banks|https://www.channelnewsasia.com/business/meta-loses-court-fight-in-data-spat-eu-antitrust-regulators-6686811",
+    "SG Banks|/companies-markets/spacex-clears-key-hurdle-towards-us50-billion-arizona-data-centre",
+    "Watchlist|/companies-markets/spacex-clears-key-hurdle-towards-us50-billion-arizona-data-centre",
+    "AI|648aec05-570d-315b-9567-3afe88049661"
   ],
   "topic_error": "",
   "last_digest": "2026-12-10",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796891985.122025,
+  "last_check": 1796892908.2200232,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-09"
