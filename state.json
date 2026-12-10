@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/sec-filings/openworld-shareholders-approve-increase-in-authorized-common-stock-93CH-5074968",
-    "Watchlist|https://www.investing.com/news/stock-market-news/hertz-convertible-holders-tap-piper-sandler-akin-gump--bloomberg-93CH-5074969",
-    "Watchlist|b309ed38-c407-38d7-9f88-4a68a33a4592",
-    "Watchlist|/international/global/nvidia-ceo-jensen-huang-asserted-lack-knowledge-about-megaspeed-chips",
-    "SG Banks|https://www.channelnewsasia.com/business/saudi-arabia-nears-deal-merge-ea-savvy-games-ft-reports-6641986",
-    "AI|764ad060-c0b5-3afb-b626-2cfb011b69d3",
-    "Watchlist|764ad060-c0b5-3afb-b626-2cfb011b69d3",
-    "AI|f87f43c7-c691-3cd5-befb-dbc6664bf3fc",
-    "AI|5660abde-9f8e-3a87-b4d7-954150249b62",
-    "AI|e590d21f-1db7-300e-8a43-fa6d0baf40ab",
-    "Cybersecurity|27d78f53-4eb6-3aa0-8073-41e16255d885",
     "SG Banks|/companies-markets/smes-urged-identify-business-challenges-chasing-ai-adoption-dbs-panel",
     "SG Banks|/companies-markets/singapores-growth-moderate-3-5-2027-ai-boom-continues-slower-pace-dbs",
     "SG Banks|/companies-markets/banks-gear-scale-tokenisation-2027-security-risks-mount",
@@ -5000,7 +4989,18 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/amneal-pharmaceuticals-coceo-sells-359-million-in-stock-93CH-5078105",
     "Watchlist|https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-samsung-electronics-stock-rising-today-93CH-5078108",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-sk-hynix-stock-rallying-today-93CH-5078109"
+    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-sk-hynix-stock-rallying-today-93CH-5078109",
+    "AI|92f05a46-4fe8-3919-b922-b9e642cdb3a6",
+    "Watchlist|92f05a46-4fe8-3919-b922-b9e642cdb3a6",
+    "AI|84ba2b04-2d0f-34c2-b70c-4acf510fd420",
+    "Watchlist|84ba2b04-2d0f-34c2-b70c-4acf510fd420",
+    "Watchlist|b309ed38-c407-38d7-9f88-4a68a33a4592",
+    "AI|3a5bf59b-9be8-3702-9a47-0740a981c958",
+    "AI|a60561f1-232a-353b-8aff-5dd2ec560fa9",
+    "AI|aa1e8c42-2ffe-382e-9e94-c2ac3fa3f0d5",
+    "Watchlist|3a5bf59b-9be8-3702-9a47-0740a981c958",
+    "Watchlist|a60561f1-232a-353b-8aff-5dd2ec560fa9",
+    "Watchlist|aa1e8c42-2ffe-382e-9e94-c2ac3fa3f0d5"
   ],
   "topic_error": "",
   "last_digest": "2026-12-10",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796876429.244261,
+  "last_check": 1796877323.6058612,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-09"
