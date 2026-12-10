@@ -1,90 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|3b7a88d3-b450-3f9e-9266-b5f76e53f5d3",
-    "AI|3b7a88d3-b450-3f9e-9266-b5f76e53f5d3",
-    "War|89e9e133-f1b8-37bc-b7fb-41dc30a927e6",
-    "AI|c0ec7e27-fcb5-30f9-b2e1-6e2e42b8fa48",
-    "AI|7be35f3c-69b0-3ec5-be64-1c7605aa4dbb",
-    "Watchlist|c0ec7e27-fcb5-30f9-b2e1-6e2e42b8fa48",
-    "Watchlist|e936d6a3-3b47-3527-a16f-78cd3b87069e",
-    "AI|c283d670-3289-3c0b-b946-2bbd89fca242",
-    "Crypto|97922442-5837-30aa-be0f-f0cdbac6c876",
-    "Crypto|277de203-9b02-36b4-9279-6a01c2f60ac1",
-    "Crypto|158198dc-3bb1-382b-9296-50fbfc567e7c",
-    "Cybersecurity|277de203-9b02-36b4-9279-6a01c2f60ac1",
-    "Watchlist|7c8ee43b-8cc6-334c-a716-6dcb34b4df3d",
-    "Watchlist|c283d670-3289-3c0b-b946-2bbd89fca242",
-    "Crypto|7d0e511c-5ef8-30b9-a470-b4e1b8fdc4de",
-    "Watchlist|60402902-d4aa-3f82-8a9a-94d794c46224",
-    "AI|60402902-d4aa-3f82-8a9a-94d794c46224",
-    "AI|2b47c372-177e-3051-aa01-406a8d82b220",
-    "Watchlist|2b47c372-177e-3051-aa01-406a8d82b220",
-    "AI|https://www.investing.com/news/economy-news/three-portfolio-plays-for-investors-looking-beyond-the-ai-whiplash-5076141",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-photronics-stock-plunging-today-93CH-5076465",
-    "AI|https://www.investing.com/news/stock-market-news/lulu-vs-nke-earnings-risks-and-valuation-compared-93CH-5076466",
-    "AI|https://www.investing.com/news/insider-trading-news/opal-fuels-coceo-adam-comora-buys-26100-in-stock-93CH-5076467",
-    "AI|https://www.investing.com/news/insider-trading-news/freedom-holding-executive-acquires-16m-in-common-stock-93CH-5076468",
-    "AI|https://www.investing.com/news/insider-trading-news/lumen-ceo-kathleen-johnson-buys-201210-in-company-stock-93CH-5076469",
-    "AI|https://www.investing.com/news/insider-trading-news/celsci-chief-executive-buys-500000-in-common-stock-93CH-5076471",
-    "AI|https://www.investing.com/news/sec-filings/interdigital-board-approves-performancebased-stock-grants-for-executive-team-93CH-5076472",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-a10-networks-stock-sliding-today-93CH-5076474",
-    "AI|https://www.investing.com/news/stock-market-news/barclays-backs-3-european-construction-names-as-it-starts-sector-coverage-5076327",
-    "AI|https://www.investing.com/news/stock-market-news/buyback-surge-offers-a-bridge-for-ai-infrastructure-stocks-ubs-5076371",
-    "AI|https://www.investing.com/news/stock-market-news/israels-eisenkot-seals-coalition-deal-with-ultraorthodox-party-in-major-step-toward-ousting-netanyahu-5076431",
-    "AI|https://www.investing.com/news/company-news/zhongchao-announces-1for83-reverse-stock-split-on-nasdaq-93CH-5076451",
-    "AI|https://www.investing.com/news/company-news/booz-allen-report-finds-ai-defense-lags-behind-ai-attack-tools-93CH-5076450",
-    "AI|https://www.investing.com/news/company-news/sharkninja-adds-hsa-and-fsa-payment-options-via-truemed-deal-93CH-5076452",
-    "AI|https://www.investing.com/news/company-news/franklin-templeton-unifies-fixed-income-units-into-525b-platform-93CH-5076453",
-    "AI|https://www.investing.com/news/company-news/enphase-launches-wireless-metering-solution-in-netherlands-93CH-5076456",
-    "AI|https://www.investing.com/news/company-news/slb-and-petrobras-deploy-electric-completion-in-buzios-field-93CH-5076455",
-    "AI|https://www.investing.com/news/company-news/humacyte-study-shows-islet-survival-in-primate-diabetes-research-93CH-5076457",
-    "AI|https://www.investing.com/news/company-news/aeon-biopharma-reports-new-abp450-comparability-data-vs-botox-93CH-5076458",
-    "AI|https://www.investing.com/news/company-news/olenox-mines-1499-btc-in-november-maintains-hashrate-93CH-5076459",
-    "AI|https://www.investing.com/news/company-news/fort-robotics-names-new-cfo-ahead-of-planned-nasdaq-listing-93CH-5076461",
-    "Cybersecurity|https://www.investing.com/news/economy-news/three-portfolio-plays-for-investors-looking-beyond-the-ai-whiplash-5076141",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-photronics-stock-plunging-today-93CH-5076465",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/lulu-vs-nke-earnings-risks-and-valuation-compared-93CH-5076466",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/opal-fuels-coceo-adam-comora-buys-26100-in-stock-93CH-5076467",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/freedom-holding-executive-acquires-16m-in-common-stock-93CH-5076468",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/lumen-ceo-kathleen-johnson-buys-201210-in-company-stock-93CH-5076469",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/celsci-chief-executive-buys-500000-in-common-stock-93CH-5076471",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/interdigital-board-approves-performancebased-stock-grants-for-executive-team-93CH-5076472",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-a10-networks-stock-sliding-today-93CH-5076474",
-    "Cybersecurity|https://www.investing.com/news/company-news/zhongchao-announces-1for83-reverse-stock-split-on-nasdaq-93CH-5076451",
-    "Cybersecurity|https://www.investing.com/news/company-news/booz-allen-report-finds-ai-defense-lags-behind-ai-attack-tools-93CH-5076450",
-    "Cybersecurity|https://www.investing.com/news/company-news/sharkninja-adds-hsa-and-fsa-payment-options-via-truemed-deal-93CH-5076452",
-    "Cybersecurity|https://www.investing.com/news/company-news/franklin-templeton-unifies-fixed-income-units-into-525b-platform-93CH-5076453",
-    "Cybersecurity|https://www.investing.com/news/company-news/enphase-launches-wireless-metering-solution-in-netherlands-93CH-5076456",
-    "Cybersecurity|https://www.investing.com/news/company-news/slb-and-petrobras-deploy-electric-completion-in-buzios-field-93CH-5076455",
-    "Cybersecurity|https://www.investing.com/news/company-news/humacyte-study-shows-islet-survival-in-primate-diabetes-research-93CH-5076457",
-    "Cybersecurity|https://www.investing.com/news/company-news/aeon-biopharma-reports-new-abp450-comparability-data-vs-botox-93CH-5076458",
-    "Cybersecurity|https://www.investing.com/news/company-news/olenox-mines-1499-btc-in-november-maintains-hashrate-93CH-5076459",
-    "Cybersecurity|https://www.investing.com/news/company-news/fort-robotics-names-new-cfo-ahead-of-planned-nasdaq-listing-93CH-5076461",
-    "SG Banks|https://www.investing.com/news/economy-news/three-portfolio-plays-for-investors-looking-beyond-the-ai-whiplash-5076141",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-photronics-stock-plunging-today-93CH-5076465",
-    "SG Banks|https://www.investing.com/news/stock-market-news/lulu-vs-nke-earnings-risks-and-valuation-compared-93CH-5076466",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/opal-fuels-coceo-adam-comora-buys-26100-in-stock-93CH-5076467",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/freedom-holding-executive-acquires-16m-in-common-stock-93CH-5076468",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/lumen-ceo-kathleen-johnson-buys-201210-in-company-stock-93CH-5076469",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/celsci-chief-executive-buys-500000-in-common-stock-93CH-5076471",
-    "SG Banks|https://www.investing.com/news/sec-filings/interdigital-board-approves-performancebased-stock-grants-for-executive-team-93CH-5076472",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-a10-networks-stock-sliding-today-93CH-5076474",
-    "Watchlist|https://www.investing.com/news/economy-news/three-portfolio-plays-for-investors-looking-beyond-the-ai-whiplash-5076141",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-photronics-stock-plunging-today-93CH-5076465",
-    "Watchlist|https://www.investing.com/news/stock-market-news/lulu-vs-nke-earnings-risks-and-valuation-compared-93CH-5076466",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/opal-fuels-coceo-adam-comora-buys-26100-in-stock-93CH-5076467",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/freedom-holding-executive-acquires-16m-in-common-stock-93CH-5076468",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/lumen-ceo-kathleen-johnson-buys-201210-in-company-stock-93CH-5076469",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/celsci-chief-executive-buys-500000-in-common-stock-93CH-5076471",
-    "Watchlist|https://www.investing.com/news/sec-filings/interdigital-board-approves-performancebased-stock-grants-for-executive-team-93CH-5076472",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-a10-networks-stock-sliding-today-93CH-5076474",
-    "Iran|https://www.iranintl.com/en/202612044234",
-    "Iran|https://www.iranintl.com/en/202612053903",
-    "Cybersecurity|e20c0b99-b47b-324d-bf9b-66431be47f21",
-    "Cybersecurity|b9950848-d3ef-36dd-9204-ddfa1636ec23",
-    "Cybersecurity|e6ef16e5-7001-33b0-a751-530a89c6c9dd",
-    "Watchlist|375ef839-fa1d-3307-ab95-7946c0e5f3ee",
     "Watchlist|b9950848-d3ef-36dd-9204-ddfa1636ec23",
     "Watchlist|e6ef16e5-7001-33b0-a751-530a89c6c9dd",
     "AI|98d010d0-fa10-3cb5-b4f1-ae65264892d8",
@@ -5000,78 +4916,162 @@
     "SG Banks|/companies-markets/capital-markets-currencies/greenback-holds-firm-ahead-expected-fed-hike-rate-outlook-takes-centre-stage",
     "Watchlist|/companies-markets/capital-markets-currencies/greenback-holds-firm-ahead-expected-fed-hike-rate-outlook-takes-centre-stage",
     "War|766d0cd5-2dbb-4987-a4f4-39a1e26518f1",
-    "AI|4fe728e1-0a35-3509-9524-6c2ea8ace275"
+    "AI|4fe728e1-0a35-3509-9524-6c2ea8ace275",
+    "AI|7d6d90be-67e1-3374-a3c9-b4876029db14",
+    "AI|c6eec57e-92be-322e-b259-1b4fc5929977",
+    "Watchlist|7d6d90be-67e1-3374-a3c9-b4876029db14",
+    "Watchlist|c6eec57e-92be-322e-b259-1b4fc5929977",
+    "Watchlist|4fe728e1-0a35-3509-9524-6c2ea8ace275",
+    "War|fbca224c-5e5a-3105-8fc1-fe10e3b3e579",
+    "AI|https://www.investing.com/news/transcripts/clearsign-technologies-at-water-tower-forum-growth-hinges-on-validation-93CH-5079872",
+    "AI|https://www.investing.com/news/stock-market-news/turkey-stocks-higher-at-close-of-trade-bist-100-up-025-5079873",
+    "AI|https://www.investing.com/news/stock-market-news/carmax-options-signal-11-move-around-dec-17-earnings-93CH-5079876",
+    "AI|https://www.investing.com/news/analyst-ratings/nvidia-stock-rating-reiterated-by-william-blair-amid-export-scrutiny-93CH-5079877",
+    "AI|https://www.investing.com/news/insider-trading-news/openlane-executive-sells-123451-in-company-stock-93CH-5079878",
+    "AI|https://www.investing.com/news/stock-market-news/accenture-options-signal-81-move-ahead-of-dec-17-earnings-93CH-5079880",
+    "AI|https://www.investing.com/news/economic-indicators/natural-gas-storage-report-shows-smallerthanexpected-decline-93CH-5079882",
+    "AI|https://www.investing.com/news/company-news/lear-stock-hits-52week-low-at-9896-usd-93CH-5079884",
+    "AI|https://www.investing.com/news/stock-market-news/cintas-options-signal-48-move-ahead-of-dec-17-earnings-93CH-5079852",
+    "AI|https://www.investing.com/news/stock-market-news/coty-downgraded-to-sell-at-goldman-as-riskreward-skews-negative-5079854",
+    "AI|https://www.investing.com/news/stock-market-news/maseratis-new-turnaround-bet-a-ferrari-veteran-and-chinese-technology-5079863",
+    "AI|https://www.investing.com/news/stock-market-news/general-mills-options-signal-4-move-ahead-of-dec-17-earnings-93CH-5079866",
+    "AI|https://www.investing.com/news/stock-market-news/nike-options-signal-81-stock-move-around-dec-17-earnings-93CH-5079870",
+    "AI|https://www.investing.com/news/company-news/lemaitre-vascular-stock-hits-52week-low-at-7135-usd-93CH-5079857",
+    "AI|https://www.investing.com/news/company-news/ally-financial-stock-hits-52week-low-at-3592-93CH-5079859",
+    "AI|https://www.investing.com/news/company-news/assured-guaranty-ltd-stock-hits-52week-low-at-6722-usd-93CH-5079858",
+    "AI|https://www.investing.com/news/company-news/huntington-bancshares-stock-hits-52week-low-at-1377-usd-93CH-5079861",
+    "AI|https://www.investing.com/news/company-news/duluth-trading-q3-2026-slides-margins-rise-but-shares-slip-on-soft-sales-93CH-5079860",
+    "AI|https://www.investing.com/news/company-news/lazboy-stock-hits-52week-low-at-2669-usd-93CH-5079864",
+    "AI|https://www.investing.com/news/company-news/nfg-stock-hits-52week-low-at-7256-93CH-5079865",
+    "AI|https://www.investing.com/news/company-news/cimpress-nv-stock-hits-52week-low-at-5271-usd-93CH-5079869",
+    "AI|https://www.investing.com/news/company-news/ameris-bancorp-stock-hits-52week-low-at-7319-usd-93CH-5079871",
+    "Crypto|0b4eeab3-3cfc-3c23-a85c-06d0d8664753",
+    "Cybersecurity|https://www.investing.com/news/transcripts/clearsign-technologies-at-water-tower-forum-growth-hinges-on-validation-93CH-5079872",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/turkey-stocks-higher-at-close-of-trade-bist-100-up-025-5079873",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/maserati-unveils-new-strategy-with-chinese-partners-two-additional-large-models-5079275",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/carmax-options-signal-11-move-around-dec-17-earnings-93CH-5079876",
+    "Cybersecurity|https://www.investing.com/news/analyst-ratings/nvidia-stock-rating-reiterated-by-william-blair-amid-export-scrutiny-93CH-5079877",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/openlane-executive-sells-123451-in-company-stock-93CH-5079878",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/accenture-options-signal-81-move-ahead-of-dec-17-earnings-93CH-5079880",
+    "Cybersecurity|https://www.investing.com/news/economic-indicators/natural-gas-storage-report-shows-smallerthanexpected-decline-93CH-5079882",
+    "Cybersecurity|https://www.investing.com/news/company-news/lear-stock-hits-52week-low-at-9896-usd-93CH-5079884",
+    "Cybersecurity|https://www.investing.com/news/company-news/lemaitre-vascular-stock-hits-52week-low-at-7135-usd-93CH-5079857",
+    "Cybersecurity|https://www.investing.com/news/company-news/ally-financial-stock-hits-52week-low-at-3592-93CH-5079859",
+    "Cybersecurity|https://www.investing.com/news/company-news/assured-guaranty-ltd-stock-hits-52week-low-at-6722-usd-93CH-5079858",
+    "Cybersecurity|https://www.investing.com/news/company-news/huntington-bancshares-stock-hits-52week-low-at-1377-usd-93CH-5079861",
+    "Cybersecurity|https://www.investing.com/news/company-news/duluth-trading-q3-2026-slides-margins-rise-but-shares-slip-on-soft-sales-93CH-5079860",
+    "Cybersecurity|https://www.investing.com/news/company-news/lazboy-stock-hits-52week-low-at-2669-usd-93CH-5079864",
+    "Cybersecurity|https://www.investing.com/news/company-news/nfg-stock-hits-52week-low-at-7256-93CH-5079865",
+    "Cybersecurity|https://www.investing.com/news/company-news/cimpress-nv-stock-hits-52week-low-at-5271-usd-93CH-5079869",
+    "Cybersecurity|https://www.investing.com/news/company-news/ameris-bancorp-stock-hits-52week-low-at-7319-usd-93CH-5079871",
+    "SG Banks|https://www.investing.com/news/transcripts/clearsign-technologies-at-water-tower-forum-growth-hinges-on-validation-93CH-5079872",
+    "SG Banks|https://www.investing.com/news/stock-market-news/turkey-stocks-higher-at-close-of-trade-bist-100-up-025-5079873",
+    "SG Banks|https://www.investing.com/news/stock-market-news/maserati-unveils-new-strategy-with-chinese-partners-two-additional-large-models-5079275",
+    "SG Banks|https://www.investing.com/news/stock-market-news/carmax-options-signal-11-move-around-dec-17-earnings-93CH-5079876",
+    "SG Banks|https://www.investing.com/news/analyst-ratings/nvidia-stock-rating-reiterated-by-william-blair-amid-export-scrutiny-93CH-5079877",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/openlane-executive-sells-123451-in-company-stock-93CH-5079878",
+    "SG Banks|https://www.investing.com/news/stock-market-news/accenture-options-signal-81-move-ahead-of-dec-17-earnings-93CH-5079880",
+    "SG Banks|https://www.investing.com/news/economic-indicators/natural-gas-storage-report-shows-smallerthanexpected-decline-93CH-5079882",
+    "SG Banks|https://www.investing.com/news/company-news/lear-stock-hits-52week-low-at-9896-usd-93CH-5079884",
+    "Watchlist|https://www.investing.com/news/transcripts/clearsign-technologies-at-water-tower-forum-growth-hinges-on-validation-93CH-5079872",
+    "Watchlist|https://www.investing.com/news/stock-market-news/turkey-stocks-higher-at-close-of-trade-bist-100-up-025-5079873",
+    "Watchlist|https://www.investing.com/news/stock-market-news/maserati-unveils-new-strategy-with-chinese-partners-two-additional-large-models-5079275",
+    "Watchlist|https://www.investing.com/news/stock-market-news/carmax-options-signal-11-move-around-dec-17-earnings-93CH-5079876",
+    "Watchlist|https://www.investing.com/news/analyst-ratings/nvidia-stock-rating-reiterated-by-william-blair-amid-export-scrutiny-93CH-5079877",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/openlane-executive-sells-123451-in-company-stock-93CH-5079878",
+    "Watchlist|https://www.investing.com/news/stock-market-news/accenture-options-signal-81-move-ahead-of-dec-17-earnings-93CH-5079880",
+    "Watchlist|https://www.investing.com/news/economic-indicators/natural-gas-storage-report-shows-smallerthanexpected-decline-93CH-5079882",
+    "Watchlist|https://www.investing.com/news/company-news/lear-stock-hits-52week-low-at-9896-usd-93CH-5079884",
+    "AI|a94dad72-7d70-3f1e-931c-db45b631f807",
+    "Crypto|170b03d6-b924-30fd-b069-59970664c395",
+    "AI|c948b164-113c-3d3e-b5bd-816a3b3a7bbf",
+    "Watchlist|c948b164-113c-3d3e-b5bd-816a3b3a7bbf",
+    "AI|c52aa6a6-5de7-3c23-80fd-cf8ac8ae05f6",
+    "Crypto|a9adf89b-d44c-36d6-ac8d-dfd346cc6d29",
+    "Watchlist|c52aa6a6-5de7-3c23-80fd-cf8ac8ae05f6",
+    "AI|6341009e-0317-3e3e-a180-a26d11085f07",
+    "AI|0e214831-e38f-4748-a0f5-b4f24f11c14c",
+    "Watchlist|6341009e-0317-3e3e-a180-a26d11085f07",
+    "Crypto|1bc75a75-dc0d-4c83-9b0b-35d9337b4ee5",
+    "AI|eb7a26a8-c3f0-3d8b-8f43-47bb52d3f5f8",
+    "Watchlist|eb7a26a8-c3f0-3d8b-8f43-47bb52d3f5f8",
+    "AI|9e563769-01c7-325a-876f-9079fe3541f2",
+    "Watchlist|9e563769-01c7-325a-876f-9079fe3541f2",
+    "Iran|https://www.iranintl.com/en/202612053903",
+    "AI|ded8ab0a-1a8f-33de-b0e1-3875ab5e99b9",
+    "Crypto|1920b78c-445a-38a5-9aa4-95d7c4c3e980",
+    "Watchlist|ded8ab0a-1a8f-33de-b0e1-3875ab5e99b9"
   ],
   "topic_error": "",
   "last_digest": "2026-12-10",
   "earnings": {
     "AMD": {
       "ts": 1801602000,
-      "fetched": 1796830609.020142
+      "fetched": 1796917059.2024229
     },
     "NVDA": {
       "ts": 1803502800,
-      "fetched": 1796830609.020142
+      "fetched": 1796917059.2024229
     },
     "CRWD": {
       "ts": 1803994200,
-      "fetched": 1796830609.020142
+      "fetched": 1796917059.2024229
     },
     "MSFT": {
       "ts": 1801083600,
-      "fetched": 1796830609.020142
+      "fetched": 1796917059.2024229
     },
     "INTU": {
       "ts": 1803589200,
-      "fetched": 1796830609.020142
+      "fetched": 1796917059.2024229
     },
     "BRK-B": {
       "ts": 1803895200,
-      "fetched": 1796830609.020142
+      "fetched": 1796917059.2024229
     },
     "AMZN": {
       "ts": 1801774800,
-      "fetched": 1796830609.020142
+      "fetched": 1796917059.2024229
     },
     "GOOG": {
       "ts": 1801688400,
-      "fetched": 1796830609.020142
+      "fetched": 1796917059.2024229
     },
     "ZTS": {
       "ts": 1802352600,
-      "fetched": 1796830609.020142
+      "fetched": 1796917059.2024229
     },
     "LIN": {
       "ts": 1801747800,
-      "fetched": 1796830609.020142
+      "fetched": 1796917059.2024229
     },
     "VLO": {
       "ts": 1801143000,
-      "fetched": 1796830609.020142
+      "fetched": 1796917059.2024229
     },
     "D05.SI": {
       "ts": 1802685600,
-      "fetched": 1796830609.020142
+      "fetched": 1796917059.2024229
     },
     "O39.SI": {
       "ts": 1803636000,
-      "fetched": 1796830609.020142
+      "fetched": 1796917059.2024229
     },
     "U11.SI": {
       "ts": 1803463200,
-      "fetched": 1796830609.020142
+      "fetched": 1796917059.2024229
     },
     "A17U.SI": {
       "ts": 1801562400,
-      "fetched": 1796830609.020142
+      "fetched": 1796917059.2024229
     },
     "HMN.SI": {
       "ts": 1801130400,
-      "fetched": 1796830609.020142
+      "fetched": 1796917059.2024229
     },
     "JYEU.SI": {
       "ts": null,
-      "fetched": 1796830609.020142
+      "fetched": 1796917059.2024229
     }
   },
   "earnings_notified": [
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796916854.983479,
+  "last_check": 1796917805.1930983,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-10"
