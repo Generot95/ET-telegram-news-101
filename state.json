@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Iran|https://www.iranintl.com/en/202612077418",
-    "SG Banks|/companies-markets/transport-logistics/japan-airlines-ceo-seeks-build-deeper-ties-ana-domestic-routes",
-    "Watchlist|/companies-markets/transport-logistics/japan-airlines-ceo-seeks-build-deeper-ties-ana-domestic-routes",
-    "SG Banks|https://www.channelnewsasia.com/business/south-korean-won-remains-undervalued-despite-rally-two-year-high-sp-economist-says-6642071",
     "Crypto|3b24dbcc-199b-32ac-8422-92dc9666054b",
     "AI|1fff556f-e7ae-3679-b99c-83b10e94e975",
     "Watchlist|1fff556f-e7ae-3679-b99c-83b10e94e975",
@@ -5000,7 +4996,11 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/biostem-technologies-coo-sells-46914-in-common-stock-93CH-5078179",
     "Watchlist|https://www.investing.com/news/insider-trading-news/matador-resources-president-buys-23720-in-company-stock-93CH-5078178",
     "Watchlist|https://www.investing.com/news/stock-market-news/china-faces-record-oil-demand-drop-as-iran-war-accelerates-energy-shift-bloomberg-93CH-5078180",
-    "Watchlist|https://www.investing.com/news/stock-market-news/samurai-bond-sales-hit-7year-high-in-2026-bloomberg-data-shows-93CH-5078181"
+    "Watchlist|https://www.investing.com/news/stock-market-news/samurai-bond-sales-hit-7year-high-in-2026-bloomberg-data-shows-93CH-5078181",
+    "SG Banks|https://www.channelnewsasia.com/business/hong-kong-monetary-authority-raises-interest-rate-major-banks-follow-6666611",
+    "Iran|https://www.iranintl.com/en/202612077418",
+    "SG Banks|/companies-markets/transport-logistics/japan-airlines-ceo-seeks-build-deeper-ties-ana-domestic-routes",
+    "Watchlist|/companies-markets/transport-logistics/japan-airlines-ceo-seeks-build-deeper-ties-ana-domestic-routes"
   ],
   "topic_error": "",
   "last_digest": "2026-12-10",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796880994.726554,
+  "last_check": 1796881920.6901932,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-09"
