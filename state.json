@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/transcripts/l3harris-at-bernstein-forum-betting-on-long-defense-demand-93CH-5074570",
-    "SG Banks|https://www.investing.com/news/stock-market-news/clickhouse-in-talks-for-25b-valuation-in-goldmanled-round--bloomberg-93CH-5074571",
-    "Watchlist|58eca04b-dbdb-37c0-aede-437ef56b6d0b",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/williams-companies-officer-sells-215-million-in-common-stock-93CH-5074558",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/williams-coo-larry-larsen-sells-948220-in-company-stock-93CH-5074559",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/williams-companies-svp-sells-290240-in-common-stock-93CH-5074560",
-    "Watchlist|https://www.investing.com/news/transcripts/crowdstrike-at-wells-fargo-tmt-summit-ai-security-push-deepens-93CH-5074561",
-    "Watchlist|https://www.investing.com/news/company-news/diamondrock-hospitality-stock-hits-52week-high-at-1516-usd-93CH-5074568",
-    "Watchlist|https://www.investing.com/news/transcripts/invesco-at-goldman-sachs-conference-growth-broadens-beyond-qqq-93CH-5074569",
-    "Watchlist|https://www.investing.com/news/transcripts/l3harris-at-bernstein-forum-betting-on-long-defense-demand-93CH-5074570",
-    "Watchlist|https://www.investing.com/news/stock-market-news/clickhouse-in-talks-for-25b-valuation-in-goldmanled-round--bloomberg-93CH-5074571",
-    "Crypto|4b78e931-ca4e-4272-8f2b-7aae24cdfceb",
     "Crypto|4bff844d-4a54-302c-805f-fe7b36097c0f",
     "War|09f6064a-1eb5-3d83-af12-de2b51fc66be",
     "AI|95160997-d4a6-37c7-ae24-c3df0168271c",
@@ -5000,7 +4988,19 @@
     "Watchlist|https://www.investing.com/news/transcripts/impinj-at-barclays-global-tech-conference-margins-brighten-growth-broadens-93CH-5077851",
     "Watchlist|https://www.investing.com/news/transcripts/tenable-at-barclays-tech-conference-growth-gains-as-threats-widen-93CH-5077852",
     "Watchlist|https://www.investing.com/news/economy-news/us-democrats-vowed-to-end-the-iran-war-is-now-their-time-5077854",
-    "Watchlist|https://www.investing.com/news/stock-market-news/broadcom-forecasts-firstquarter-revenue-above-estimates-on-ai-demand-5077479"
+    "Watchlist|https://www.investing.com/news/stock-market-news/broadcom-forecasts-firstquarter-revenue-above-estimates-on-ai-demand-5077479",
+    "SG Banks|https://www.channelnewsasia.com/business/australia-calls-global-response-wave-ai-fuelled-hacks-6660341",
+    "Crypto|eb69ab76-4a13-3686-a253-8c0bfe56219a",
+    "AI|908819f2-4af5-362a-9c37-741909011b79",
+    "Watchlist|908819f2-4af5-362a-9c37-741909011b79",
+    "War|09b2ae54-74fa-324b-b839-3d2c024f77b7",
+    "SG Banks|https://www.channelnewsasia.com/business/japans-wholesale-inflation-accelerates-cements-case-boj-rate-hike-6660356",
+    "SG Banks|/companies-markets/broadcom-sales-forecast-tops-estimates-sign-ai-inroads",
+    "Watchlist|/companies-markets/broadcom-sales-forecast-tops-estimates-sign-ai-inroads",
+    "AI|27259648-716f-3392-a881-26f6ad4f566f",
+    "AI|651198ec-1bbf-367d-ac66-a478782bb0f5",
+    "SG Banks|99ef4153-f379-3100-a1cd-c5c5a28e7992",
+    "Watchlist|27259648-716f-3392-a881-26f6ad4f566f"
   ],
   "topic_error": "",
   "last_digest": "2026-12-10",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796860823.4146054,
+  "last_check": 1796861733.2453742,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-09"
