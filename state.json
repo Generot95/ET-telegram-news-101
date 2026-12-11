@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|7a841ebe-0526-3311-941b-1275d709a5fe",
-    "War|https://www.investing.com/news/world-news/liberal-bastion-no-more-rights-groups-fret-over-swedish-crackdown-on-gang-crime-3720016",
-    "War|https://www.investing.com/news/world-news/italian-president-tells-musk-to-quit-meddling-in-italys-domestic-politics-3720069",
-    "War|https://www.investing.com/news/stock-market-news/us-opens-missile-base-in-poland-as-trump-presidency-looms-over-nato-3718740",
-    "War|https://www.investing.com/news/world-news/quinoa-ceviche-and-chinese-fusion-on-menu-as-peru-hosts-biden-xi-3720035",
-    "War|https://www.investing.com/news/world-news/lebanon-awaits-truce-proposals-after-us-envoy-expresses-hope-3719089",
-    "War|https://www.investing.com/news/world-news/israel-questions-icc-judges-impartiality-in-netanyahu-arrest-case-3720345",
-    "War|https://www.investing.com/news/world-news/us-senate-republicans-to-pick-new-leader-amid-pressure-from-trump-allies-3719272",
-    "War|https://www.investing.com/news/world-news/uk-southport-murder-suspect-due-to-go-on-trial-in-january-3720359",
     "War|https://www.investing.com/news/world-news/argentina-appeals-court-confirms-guilty-verdict-for-former-president-cristina-kirchner-3720259",
     "War|https://www.investing.com/news/world-news/israel-rejects-aid-groups-gaza-report-says-it-relies-on-partial-information-3720445",
     "War|4aa4592c-78ad-4504-9f46-8146ec3ba098",
@@ -5000,7 +4991,16 @@
     "Watchlist|https://www.investing.com/news/company-news/mbx-biosciences-prices-400m-public-stock-offering-at-76-93CH-5080881",
     "Watchlist|https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
     "Watchlist|https://www.investing.com/news/economy-news/rbnzs-williams-says-weak-kiwi-likely-to-lift-inflation-but-persistence-drivers-key-5080883",
-    "Watchlist|https://www.investing.com/news/cryptocurrency-news/bitcoin-dips-below-47k-but-set-for-first-positive-week-in-10-5080884"
+    "Watchlist|https://www.investing.com/news/cryptocurrency-news/bitcoin-dips-below-47k-but-set-for-first-positive-week-in-10-5080884",
+    "SG Banks|https://www.channelnewsasia.com/business/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster-6709321",
+    "Crypto|69344513-6d27-3be3-835c-093961c65354",
+    "Cybersecurity|69344513-6d27-3be3-835c-093961c65354",
+    "AI|b8a5adcf-f12b-3d40-91cd-b7eeca9ae05c",
+    "AI|e632d63f-465c-30f2-8104-a5d67a3a18c4",
+    "Crypto|ed9a8c1c-09ad-383e-b0db-26012b57e16a",
+    "Cybersecurity|3b50c683-6b4b-3d3c-88e3-29402a668173",
+    "Watchlist|e632d63f-465c-30f2-8104-a5d67a3a18c4",
+    "SG Banks|https://www.straitstimes.com/business/companies-markets/bitcoin-battered-does-it-still-have-value-in-the-age-of-ai-and-quantum-computing"
   ],
   "topic_error": "",
   "last_digest": "2026-12-11",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796955490.1517193,
+  "last_check": 1796956412.658623,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-10"
