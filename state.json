@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/insider-trading-news/pacs-group-president-sells-253-million-in-stock-93CH-5077806",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/xti-aerospace-director-buys-3400-in-common-stock-93CH-5077807",
-    "Iran|https://www.iranintl.com/en/202612073323",
-    "AI|ac184177-939c-381c-82eb-972fc538d354",
-    "Watchlist|ac184177-939c-381c-82eb-972fc538d354",
-    "Watchlist|b88477a4-c1fd-3d31-a7a7-d72285470f94",
-    "War|WP-MKTW-0005390324",
-    "AI|WP-MKTW-0005390324",
-    "Cybersecurity|WP-MKTW-0005390324",
-    "SG Banks|https://www.channelnewsasia.com/business/nvidia-ceo-huangs-salary-cut-1-year-6660286",
-    "SG Banks|https://www.straitstimes.com/business/bitcoin-reclaims-us50000-as-forced-selling-and-tech-fears-ease",
-    "AI|8828dc0b-1f24-3bef-8ed3-895da0083011",
     "Watchlist|8828dc0b-1f24-3bef-8ed3-895da0083011",
     "AI|9bf26304-0d08-347d-a01d-0a98e246d13d",
     "Watchlist|9bf26304-0d08-347d-a01d-0a98e246d13d",
@@ -5000,7 +4988,19 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-haier-smart-home-stock-rising-today-93CH-5081011",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-global-lithium-resources-stock-surging-today-93CH-5081013",
     "SG Banks|/companies-markets/bloodbath-across-regional-markets-sti-opens-1-6-lower-friday",
-    "Watchlist|/companies-markets/bloodbath-across-regional-markets-sti-opens-1-6-lower-friday"
+    "Watchlist|/companies-markets/bloodbath-across-regional-markets-sti-opens-1-6-lower-friday",
+    "AI|b2fdd9cb-9f03-3419-a6d1-987b64e36ff1",
+    "AI|a74f3caa-2a94-3ae9-b834-7ef163aae8eb",
+    "Watchlist|b2fdd9cb-9f03-3419-a6d1-987b64e36ff1",
+    "Iran|https://www.iranintl.com/en/202612073323",
+    "Iran|https://www.iranintl.com/en/202612106279",
+    "SG Banks|https://www.straitstimes.com/business/nvidia-chip-prices-jump-in-china-black-market-after-us-curbs",
+    "War|3de365dc-e7fd-3691-a70e-1d1ea4142c82",
+    "AI|97e28a4a-94f2-3dba-924e-0dcdc5a3b46b",
+    "Watchlist|97e28a4a-94f2-3dba-924e-0dcdc5a3b46b",
+    "Crypto|e66d8097-81f5-38be-8946-cf5f2a2205cb",
+    "SG Banks|/companies-markets/nvidia-chip-prices-jump-china-black-market-after-us-curbs",
+    "Watchlist|/companies-markets/nvidia-chip-prices-jump-china-black-market-after-us-curbs"
   ],
   "topic_error": "",
   "last_digest": "2026-12-11",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796963784.1227512,
+  "last_check": 1796964698.0921252,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-10"
