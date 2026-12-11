@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|8828dc0b-1f24-3bef-8ed3-895da0083011",
-    "AI|9bf26304-0d08-347d-a01d-0a98e246d13d",
-    "Watchlist|9bf26304-0d08-347d-a01d-0a98e246d13d",
-    "War|72014214-a2a0-466f-96db-ce3f909091e3",
-    "AI|733fdad2-f4c1-3ea1-a6d3-344fbda098b3",
-    "Watchlist|733fdad2-f4c1-3ea1-a6d3-344fbda098b3",
-    "AI|https://www.investing.com/news/insider-trading-news/quinstreet-cfo-gregory-wong-sells-138766-in-company-stock-93CH-5077815",
-    "AI|https://www.investing.com/news/insider-trading-news/hershey-major-owner-sells-54m-in-company-stock-93CH-5077818",
-    "AI|https://www.investing.com/news/insider-trading-news/meta-platforms-coo-javier-olivan-sells-936011-in-stock-93CH-5077817",
-    "AI|https://www.investing.com/news/company-news/adobe-q4-fy2026-slides-beats-estimates-but-stock-slides-on-arr-miss-93CH-5077820",
-    "AI|https://www.investing.com/news/insider-trading-news/dollar-general-officer-sells-288633-in-company-stock-93CH-5077830",
     "AI|https://www.investing.com/news/insider-trading-news/copart-director-david-joel-berger-buys-40000-in-company-stock-93CH-5077831",
     "AI|https://www.investing.com/news/insider-trading-news/docler-holding-buys-17-million-in-playboy-stock-93CH-5077832",
     "AI|https://www.investing.com/news/insider-trading-news/gen-digital-coo-bryan-ko-sells-318153-in-company-stock-93CH-5077833",
@@ -5000,7 +4989,18 @@
     "Watchlist|97e28a4a-94f2-3dba-924e-0dcdc5a3b46b",
     "Crypto|e66d8097-81f5-38be-8946-cf5f2a2205cb",
     "SG Banks|/companies-markets/nvidia-chip-prices-jump-china-black-market-after-us-curbs",
-    "Watchlist|/companies-markets/nvidia-chip-prices-jump-china-black-market-after-us-curbs"
+    "Watchlist|/companies-markets/nvidia-chip-prices-jump-china-black-market-after-us-curbs",
+    "SG Banks|https://www.straitstimes.com/business/bitcoin-reclaims-us50000-as-forced-selling-and-tech-fears-ease",
+    "AI|https://www.investing.com/news/stock-market-news/50-48-46-ais-healthcare-picks-hold-up-as-stocks-slide-after-cpi-5081012",
+    "AI|https://www.investing.com/news/economic-indicators/brazil-raises-674-million-in-debut-yuan-bond-issuance-in-china-5081021",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/50-48-46-ais-healthcare-picks-hold-up-as-stocks-slide-after-cpi-5081012",
+    "Cybersecurity|https://www.investing.com/news/economic-indicators/brazil-raises-674-million-in-debut-yuan-bond-issuance-in-china-5081021",
+    "SG Banks|https://www.investing.com/news/stock-market-news/50-48-46-ais-healthcare-picks-hold-up-as-stocks-slide-after-cpi-5081012",
+    "SG Banks|https://www.investing.com/news/economic-indicators/brazil-raises-674-million-in-debut-yuan-bond-issuance-in-china-5081021",
+    "Watchlist|https://www.investing.com/news/stock-market-news/50-48-46-ais-healthcare-picks-hold-up-as-stocks-slide-after-cpi-5081012",
+    "Watchlist|https://www.investing.com/news/economic-indicators/brazil-raises-674-million-in-debut-yuan-bond-issuance-in-china-5081021",
+    "SG Banks|/wealth/wealth-investing/private-money-pop-mall-courts-are-powering-pickleball-craze-singapore",
+    "Watchlist|/wealth/wealth-investing/private-money-pop-mall-courts-are-powering-pickleball-craze-singapore"
   ],
   "topic_error": "",
   "last_digest": "2026-12-11",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796964698.0921252,
+  "last_check": 1796965609.2630782,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-10"
