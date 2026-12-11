@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/china-evergrande-unit-hengda-receives-180-billion-creditor-claims-document-shows-5078221",
-    "Watchlist|https://www.investing.com/news/stock-market-news/eu-reaches-deal-on-digital-euro-with-3000-holding-cap-93CH-5078223",
-    "War|7a4ebd13-1f7f-31fc-b88e-c793ff58e039",
-    "AI|d83d1604-fadf-3078-ad00-709c5726be5a",
-    "Watchlist|d83d1604-fadf-3078-ad00-709c5726be5a",
-    "Watchlist|2ef3c4ce-d179-355d-904e-7b988b977871",
-    "War|2ef3c4ce-d179-355d-904e-7b988b977871",
-    "AI|2ef3c4ce-d179-355d-904e-7b988b977871",
-    "AI|https://www.investing.com/news/stock-market-news/evergrandes-china-unit-faces-1798-billion-in-creditor-claims-reuters-93CH-5078235",
-    "AI|https://www.investing.com/news/insider-trading-news/ethan-allen-interiors-director-buys-50154-in-common-stock-93CH-5078237",
-    "AI|https://www.investing.com/news/insider-trading-news/american-integrity-insurance-ceo-sells-823735-in-common-stock-93CH-5078238",
-    "AI|https://www.investing.com/news/insider-trading-news/procept-biorobotics-cfo-sells-9814-in-stock-93CH-5078239",
     "AI|https://www.investing.com/news/insider-trading-news/salesforce-cofounder-parker-harris-sells-254m-in-stock-93CH-5078240",
     "AI|https://www.investing.com/news/stock-market-news/bofa-names-top-european-tech-stock-picks-for-2027-5078245",
     "AI|https://www.investing.com/news/insider-trading-news/hormel-foods-director-stephen-lacy-sells-173m-in-stock-93CH-5078246",
@@ -5000,7 +4988,19 @@
     "Watchlist|https://www.investing.com/news/analyst-ratings/mizuho-reiterates-brinker-intl-stock-outperform-rating-285-price-target-93CH-5081536",
     "AI|519126c2-487c-3558-8669-ad2348e461a7",
     "Watchlist|519126c2-487c-3558-8669-ad2348e461a7",
-    "AI|a83b53aa-1c5e-3c4c-a03f-18eb5e56ada4"
+    "AI|a83b53aa-1c5e-3c4c-a03f-18eb5e56ada4",
+    "Watchlist|a83b53aa-1c5e-3c4c-a03f-18eb5e56ada4",
+    "AI|01ef28d0-8ad1-4825-9d4f-66ef452fc506",
+    "Watchlist|01ef28d0-8ad1-4825-9d4f-66ef452fc506",
+    "AI|f5d24f86-3472-31f2-8f42-dc3ed67ec3d3",
+    "Cybersecurity|3b0efbfc-2613-3214-8b5f-917108c77ab6",
+    "Watchlist|f5d24f86-3472-31f2-8f42-dc3ed67ec3d3",
+    "SG Banks|https://www.channelnewsasia.com/business/europeans-split-teslas-self-driving-tech-eu-vote-nears-6709951",
+    "AI|a323654d-ab54-3680-acad-15d7514612e1",
+    "SG Banks|https://www.straitstimes.com/business/economy/thailands-tourism-recovery-at-risk-in-2027-as-safety-fears-deter-chinese-visitors",
+    "Watchlist|a323654d-ab54-3680-acad-15d7514612e1",
+    "SG Banks|https://www.straitstimes.com/business/companies-markets/hkex-plans-to-scrap-scandal-ridden-gem-market-after-27-years",
+    "AI|56420e3b-9610-3c7f-9d72-0dbe963084ba"
   ],
   "topic_error": "",
   "last_digest": "2026-12-11",
@@ -5091,8 +5091,8 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796986755.5497758,
+  "last_check": 1796987675.4444404,
   "last_board": "2026-10-27",
   "commands_version": 9,
-  "last_report": "2026-12-10"
+  "last_report": "2026-12-11"
 }
