@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/company-news/odyssey-marine-completes-merger-rebrands-as-american-ocean-minerals-93CH-5077458",
-    "SG Banks|https://www.investing.com/news/company-news/johnson-controls-approves-9b-share-buyback-program-93CH-5077461",
-    "SG Banks|https://www.investing.com/news/earnings/jack-in-the-box-earnings-missed-by-006-revenue-fell-short-of-estimates-5077466",
-    "Watchlist|https://www.investing.com/news/company-news/keurig-dr-pepper-declares-023-quarterly-dividend-93CH-5077446",
-    "Watchlist|https://www.investing.com/news/company-news/brt-apartments-declares-025-dividend-suspends-drip-program-93CH-5077445",
-    "Watchlist|https://www.investing.com/news/company-news/independent-bank-corp-declares-064-per-share-dividend-93CH-5077450",
-    "Watchlist|https://www.investing.com/news/company-news/exozymes-names-larry-dillaha-as-executive-advisor-of-medical-affairs-93CH-5077451",
-    "Watchlist|https://www.investing.com/news/company-news/alumis-files-nda-for-psoriasis-drug-cuts-workforce-by-a-third-93CH-5077452",
-    "Watchlist|https://www.investing.com/news/company-news/broadcom-q4-revenue-doubles-to-354b-raises-dividend-93CH-5077457",
     "Watchlist|https://www.investing.com/news/company-news/vail-resorts-plans-244249m-capital-spend-for-2027-93CH-5077454",
     "Watchlist|https://www.investing.com/news/company-news/odyssey-marine-completes-merger-rebrands-as-american-ocean-minerals-93CH-5077458",
     "Watchlist|https://www.investing.com/news/company-news/johnson-controls-approves-9b-share-buyback-program-93CH-5077461",
@@ -5000,7 +4991,16 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/saba-capital-buys-14m-in-bny-mellon-strategic-municipals-93CH-5080730",
     "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-rh-q3-2026-miss-sends-shares-lower-after-weak-outlook-93CH-5080731",
     "War|8ea2bf8d-a0c1-3a59-819f-6515f5eb4430",
-    "Watchlist|8ea2bf8d-a0c1-3a59-819f-6515f5eb4430"
+    "Watchlist|8ea2bf8d-a0c1-3a59-819f-6515f5eb4430",
+    "War|45c00ce9-d8b6-317f-9bdd-51187523f63d",
+    "War|WP-MKTW-0005391273",
+    "AI|WP-MKTW-0005391273",
+    "Cybersecurity|WP-MKTW-0005391273",
+    "War|d12bf4d4-5f92-4919-98e8-9a53cdaab8f1",
+    "SG Banks|/international/update-6-closed-door-nvidia-ceo-hearing-exposes-counterintelligence-catastrophe-lawmaker-says",
+    "Watchlist|/international/update-6-closed-door-nvidia-ceo-hearing-exposes-counterintelligence-catastrophe-lawmaker-says",
+    "SG Banks|/international/closed-door-nvidia-ceo-hearing-exposes-counterintelligence-catastrophe-lawmaker-says",
+    "Watchlist|/international/closed-door-nvidia-ceo-hearing-exposes-counterintelligence-catastrophe-lawmaker-says"
   ],
   "topic_error": "",
   "last_digest": "2026-12-11",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796947225.3948207,
+  "last_check": 1796948130.1689222,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-10"
