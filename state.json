@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|/companies-markets/sti-asian-markets-rise-traders-digest-fed-rate-outlook",
-    "SG Banks|https://www.channelnewsasia.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-6661581",
-    "Watchlist|/companies-markets/sti-asian-markets-rise-traders-digest-fed-rate-outlook",
-    "AI|8a356b8f-d089-31da-8e44-58bcd82da488",
     "Crypto|8a356b8f-d089-31da-8e44-58bcd82da488",
     "Watchlist|8a356b8f-d089-31da-8e44-58bcd82da488",
     "AI|e6006e2c-257e-36da-ae73-244bbb340a86",
@@ -5000,7 +4996,11 @@
     "Watchlist|https://www.investing.com/news/economic-indicators/sweden-inflation-hits-19-in-november-near-central-bank-target-93CH-5081206",
     "War|c0d978a9-1467-31ed-83ac-eacaea70eb90",
     "AI|f8ac49eb-98a8-3e22-8348-163554048377",
-    "AI|8d14129e-db48-300a-9366-4c684b2cf5b0"
+    "AI|8d14129e-db48-300a-9366-4c684b2cf5b0",
+    "AI|c687d3da-cebd-3892-9255-72a814c5bc05",
+    "Watchlist|c687d3da-cebd-3892-9255-72a814c5bc05",
+    "AI|3c06a3f9-496d-379c-b2b9-b2af0cfa55c7",
+    "SG Banks|https://www.channelnewsasia.com/business/malaysia-megaspeed-linked-blacklisted-msfusiom-data-centre-approval-6709731"
   ],
   "topic_error": "",
   "last_digest": "2026-12-11",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796974800.6445644,
+  "last_check": 1796975725.8596127,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-10"
