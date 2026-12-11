@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/insider-trading-news/amplitude-cto-curtis-liu-sells-203-million-in-company-stock-93CH-5077904",
-    "SG Banks|https://www.investing.com/news/stock-market-news/suzhou-ribo-strikes-up-to-44-billion-sirna-deal-with-swedens-sobi-5077907",
-    "Watchlist|https://www.investing.com/news/earnings/daktronics-earnings-missed-by-014-revenue-fell-short-of-estimates-5077892",
-    "Watchlist|https://www.investing.com/news/transcripts/fabrinet-at-barclays-tech-conference-growth-surge-meets-capacity-push-93CH-5077893",
-    "Watchlist|https://www.investing.com/news/transcripts/chime-at-barclays-tech-conference-growth-margins-and-prime-push-93CH-5077894",
-    "Watchlist|https://www.investing.com/news/stock-market-news/us-house-passes-ban-on-government-officials-buying-stocks-5077890",
     "Watchlist|https://www.investing.com/news/insider-trading-news/neonc-technologies-cmo-thomas-chen-buys-14820-in-stock-93CH-5077902",
     "Watchlist|https://www.investing.com/news/insider-trading-news/quest-diagnostics-executive-sells-118m-in-company-stock-93CH-5077901",
     "Watchlist|https://www.investing.com/news/insider-trading-news/quest-diagnostics-ceo-sells-295m-in-stock-under-trading-plan-93CH-5077903",
@@ -5000,7 +4994,13 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/magnolia-oil--gas-director-buys-205380-in-stock-93CH-5081122",
     "Watchlist|https://www.investing.com/news/analyst-ratings/alignment-healthcare-stock-initiated-at-equalweight-by-morgan-stanley-with-8-target-93CH-5081123",
     "Watchlist|https://www.investing.com/news/insider-trading-news/blue-bird-cfo-sells-169160-in-company-stock-93CH-5081124",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/ardent-health-stock-rating-cut-to-underweight-by-morgan-stanley-on-valuation-93CH-5081125"
+    "Watchlist|https://www.investing.com/news/analyst-ratings/ardent-health-stock-rating-cut-to-underweight-by-morgan-stanley-on-valuation-93CH-5081125",
+    "AI|818d4350-e56a-375c-8eab-a93cf3c71d78",
+    "AI|64ad0a16-9df0-371c-8602-4f63c8f1e38b",
+    "Watchlist|64ad0a16-9df0-371c-8602-4f63c8f1e38b",
+    "Watchlist|818d4350-e56a-375c-8eab-a93cf3c71d78",
+    "SG Banks|https://www.channelnewsasia.com/business/finlands-iceye-accelerates-push-european-alternative-musks-spacex-6709891",
+    "SG Banks|https://www.channelnewsasia.com/business/sk-group-chairman-sees-robust-memory-chip-demand-backed-ai-agents-humanoid-robots-6709901"
   ],
   "topic_error": "",
   "last_digest": "2026-12-11",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796971124.7847023,
+  "last_check": 1796972048.8242142,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-10"
