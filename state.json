@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|aaa15134-a4b5-3740-814e-ebf538d5861b",
-    "AI|fc484825-216e-39a0-a914-ceafe7e23f85",
-    "War|c6c4ecf7-d69d-343e-b67b-59339e6aa693",
-    "AI|2c685a0e-f367-3734-a6a5-f15d884332ed",
-    "AI|f9050262-89c1-3a86-bd50-f42e50dc6cb3",
-    "AI|f3915ec3-51ac-3b9c-a679-d469bc8134f0",
-    "Watchlist|aaa15134-a4b5-3740-814e-ebf538d5861b",
-    "Watchlist|2c685a0e-f367-3734-a6a5-f15d884332ed",
-    "Watchlist|f9050262-89c1-3a86-bd50-f42e50dc6cb3",
     "Watchlist|fc484825-216e-39a0-a914-ceafe7e23f85",
     "Watchlist|f3915ec3-51ac-3b9c-a679-d469bc8134f0",
     "SG Banks|https://www.straitstimes.com/business/mas-can-fine-errant-financial-players-and-revoke-licences-but-what-can-clients-who-lost-money-do",
@@ -5000,7 +4991,16 @@
     "Watchlist|5c46e67f-5c68-3269-94f9-ee3ef5e73f36",
     "Watchlist|WP-MKTW-0003853112",
     "Watchlist|WP-MKTW-0004179843",
-    "Watchlist|WP-MKTW-0004255367"
+    "Watchlist|WP-MKTW-0004255367",
+    "AI|469ac96d-7940-3fc7-b89f-71a43d0e6dc7",
+    "AI|656c9e95-3942-3386-a1f8-1a1db07ba2b4",
+    "Watchlist|469ac96d-7940-3fc7-b89f-71a43d0e6dc7",
+    "Watchlist|656c9e95-3942-3386-a1f8-1a1db07ba2b4",
+    "AI|60ff83b8-47d4-3275-b96d-e0448a04c490",
+    "AI|603e8088-7e8c-32aa-9b44-ae179fd293bc",
+    "Watchlist|60ff83b8-47d4-3275-b96d-e0448a04c490",
+    "Watchlist|603e8088-7e8c-32aa-9b44-ae179fd293bc",
+    "Watchlist|a26165e1-cc34-38e9-b6f2-cf2bfe478853"
   ],
   "topic_error": "",
   "last_digest": "2026-12-11",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797017957.477118,
+  "last_check": 1797018873.3896444,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-11"
