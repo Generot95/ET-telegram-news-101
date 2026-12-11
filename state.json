@@ -1,66 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|141043e6-6ea6-366e-b85d-97c0d48bfe65",
-    "Watchlist|776e7730-6ce1-3c7e-aa3f-9806f79ad674",
-    "AI|06feaf33-3103-38f6-88f1-01bf7529b720",
-    "Cybersecurity|63839f5b-b52c-3073-809e-30a3f3af9c21",
-    "Watchlist|06feaf33-3103-38f6-88f1-01bf7529b720",
-    "War|c95ba703-6f6f-4975-8267-0f4923130106",
-    "AI|70b6ac7b-b0a2-3e03-bd63-1decc54d99c2",
-    "Watchlist|70b6ac7b-b0a2-3e03-bd63-1decc54d99c2",
-    "War|e0899c8e-77b2-3bcc-9596-788cc5e462dd",
-    "AI|69568199-9420-35eb-be10-0b650dc1709e",
-    "Crypto|a88cd201-fb88-39c0-9687-b0d1cc69dd2c",
-    "Watchlist|69568199-9420-35eb-be10-0b650dc1709e",
-    "Watchlist|489777bc-6868-367a-8ca3-5137f008969f",
-    "Iran|https://www.iranintl.com/en/202612102525",
-    "SG Banks|/companies-markets/sgx-regco-clears-path-shareholders-seeking-meetings-requires-firms-assist-requests",
-    "Watchlist|/companies-markets/sgx-regco-clears-path-shareholders-seeking-meetings-requires-firms-assist-requests",
-    "Cybersecurity|798ec41c-4c2f-37cc-9461-71e86d60569d",
-    "SG Banks|https://www.channelnewsasia.com/business/maserati-unveils-new-strategy-chinese-partners-two-additional-large-models-6704226",
-    "SG Banks|https://www.channelnewsasia.com/business/us-futures-fall-after-hawkish-fed-inflation-test-looms-6661716",
-    "SG Banks|/companies-markets/capital-markets-currencies/polymarkets-us1-billion-fundraise-faces-roadblock-ft-reports",
-    "Watchlist|/companies-markets/capital-markets-currencies/polymarkets-us1-billion-fundraise-faces-roadblock-ft-reports",
-    "War|WP-MKTW-0005390071",
-    "AI|https://www.investing.com/news/company-news/teledyne-sensors-power-nasa-roman-telescope-first-images-93CH-5079315",
-    "AI|https://www.investing.com/news/company-news/monopar-submits-nda-to-fda-for-wilson-disease-drug-alxn1840-93CH-5079316",
-    "AI|https://www.investing.com/news/company-news/quantum-biopharma-to-challenge-jury-verdict-in-gbb-lawsuit-93CH-5079317",
-    "AI|https://www.investing.com/news/company-news/aos-launches-4channel-power-monitoring-ic-for-ai-servers-93CH-5079319",
-    "AI|https://www.investing.com/news/company-news/hadron-energy-wins-sc-incentives-for-north-charleston-hq-93CH-5079318",
-    "AI|https://www.investing.com/news/company-news/actiniums-atnm400-shows-activity-in-resistant-breast-cancer-models-93CH-5079320",
-    "AI|https://www.investing.com/news/company-news/newcleo-consolidates-french-nuclear-projects-at-single-nogent-site-93CH-5079321",
-    "AI|https://www.investing.com/news/company-news/maserati-unveils-strategic-plan-with-new-models-and-partnerships-93CH-5079323",
-    "AI|https://www.investing.com/news/sec-filings/matthews-international-and-tesla-reach-settlement-on-dry-battery-electrode-dispute-93CH-5079322",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-sealsq-stock-surging-today-93CH-5079207",
-    "AI|https://www.investing.com/news/stock-market-news/maserati-unveils-new-strategy-with-chinese-partners-two-additional-large-models-5079275",
-    "AI|https://www.investing.com/news/company-news/bwxt-ceo-geveden-to-become-board-chair-after-2027-annual-meeting-93CH-5079312",
-    "AI|https://www.investing.com/news/company-news/abbvie-and-latent-labs-partner-on-aidriven-biologics-discovery-93CH-5079314",
-    "AI|WP-MKTW-0005390071",
-    "Cybersecurity|https://www.investing.com/news/company-news/teledyne-sensors-power-nasa-roman-telescope-first-images-93CH-5079315",
-    "Cybersecurity|https://www.investing.com/news/company-news/monopar-submits-nda-to-fda-for-wilson-disease-drug-alxn1840-93CH-5079316",
-    "Cybersecurity|https://www.investing.com/news/company-news/quantum-biopharma-to-challenge-jury-verdict-in-gbb-lawsuit-93CH-5079317",
-    "Cybersecurity|https://www.investing.com/news/company-news/aos-launches-4channel-power-monitoring-ic-for-ai-servers-93CH-5079319",
-    "Cybersecurity|https://www.investing.com/news/company-news/hadron-energy-wins-sc-incentives-for-north-charleston-hq-93CH-5079318",
-    "Cybersecurity|https://www.investing.com/news/company-news/actiniums-atnm400-shows-activity-in-resistant-breast-cancer-models-93CH-5079320",
-    "Cybersecurity|https://www.investing.com/news/company-news/newcleo-consolidates-french-nuclear-projects-at-single-nogent-site-93CH-5079321",
-    "Cybersecurity|https://www.investing.com/news/company-news/maserati-unveils-strategic-plan-with-new-models-and-partnerships-93CH-5079323",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/matthews-international-and-tesla-reach-settlement-on-dry-battery-electrode-dispute-93CH-5079322",
-    "Cybersecurity|https://www.investing.com/news/company-news/bwxt-ceo-geveden-to-become-board-chair-after-2027-annual-meeting-93CH-5079312",
-    "Cybersecurity|https://www.investing.com/news/company-news/abbvie-and-latent-labs-partner-on-aidriven-biologics-discovery-93CH-5079314",
-    "Cybersecurity|WP-MKTW-0005390071",
-    "SG Banks|https://www.straitstimes.com/business/economy/chinese-ceo-charged-by-us-for-illegal-nvidia-shipments-held-director-role-at-spore-firm-for-5-years",
-    "SG Banks|https://www.investing.com/news/company-news/teledyne-sensors-power-nasa-roman-telescope-first-images-93CH-5079315",
-    "SG Banks|https://www.investing.com/news/company-news/monopar-submits-nda-to-fda-for-wilson-disease-drug-alxn1840-93CH-5079316",
-    "SG Banks|https://www.investing.com/news/company-news/quantum-biopharma-to-challenge-jury-verdict-in-gbb-lawsuit-93CH-5079317",
-    "SG Banks|https://www.investing.com/news/company-news/aos-launches-4channel-power-monitoring-ic-for-ai-servers-93CH-5079319",
-    "SG Banks|https://www.investing.com/news/company-news/hadron-energy-wins-sc-incentives-for-north-charleston-hq-93CH-5079318",
-    "SG Banks|https://www.investing.com/news/company-news/actiniums-atnm400-shows-activity-in-resistant-breast-cancer-models-93CH-5079320",
-    "SG Banks|https://www.investing.com/news/company-news/newcleo-consolidates-french-nuclear-projects-at-single-nogent-site-93CH-5079321",
-    "SG Banks|https://www.investing.com/news/company-news/maserati-unveils-strategic-plan-with-new-models-and-partnerships-93CH-5079323",
-    "SG Banks|https://www.investing.com/news/sec-filings/matthews-international-and-tesla-reach-settlement-on-dry-battery-electrode-dispute-93CH-5079322",
-    "Watchlist|https://www.investing.com/news/company-news/teledyne-sensors-power-nasa-roman-telescope-first-images-93CH-5079315",
-    "Watchlist|https://www.investing.com/news/company-news/monopar-submits-nda-to-fda-for-wilson-disease-drug-alxn1840-93CH-5079316",
     "Watchlist|https://www.investing.com/news/company-news/quantum-biopharma-to-challenge-jury-verdict-in-gbb-lawsuit-93CH-5079317",
     "Watchlist|https://www.investing.com/news/company-news/aos-launches-4channel-power-monitoring-ic-for-ai-servers-93CH-5079319",
     "Watchlist|https://www.investing.com/news/company-news/hadron-energy-wins-sc-incentives-for-north-charleston-hq-93CH-5079318",
@@ -5000,78 +4940,138 @@
     "SG Banks|/international/global/new-us-export-controls-put-fast-track-after-nvidia-ceo-jensen-huangs-hearing",
     "SG Banks|/companies-markets/sea-build-s1-2-billion-ai-data-centre-jurong-island",
     "Watchlist|6ba64557-22b8-3759-a3ce-67a3ad69fbaf",
-    "Watchlist|/international/global/new-us-export-controls-put-fast-track-after-nvidia-ceo-jensen-huangs-hearing"
+    "Watchlist|/international/global/new-us-export-controls-put-fast-track-after-nvidia-ceo-jensen-huangs-hearing",
+    "War|505ffe23-2e4e-3f86-98d7-4fd610fa546b",
+    "War|25f5444a-e4a2-39fb-b357-a4c0a2a1ea4c",
+    "AI|61a58547-58ba-390b-89b0-6c0ca3531d6a",
+    "AI|97b344dd-73cc-350c-838f-4c8de4c7c4b5",
+    "Watchlist|61a58547-58ba-390b-89b0-6c0ca3531d6a",
+    "Watchlist|97b344dd-73cc-350c-838f-4c8de4c7c4b5",
+    "Watchlist|/companies-markets/sea-build-s1-2-billion-ai-data-centre-jurong-island",
+    "Watchlist|f8a8a041-f9ae-375c-b89f-208bcde0c78a",
+    "War|d5432a64-78c1-43cf-bcee-d62a76271e6f",
+    "AI|https://www.investing.com/news/company-news/hubspot-stock-hits-52week-low-at-16947-usd-93CH-5082340",
+    "AI|https://www.investing.com/news/sec-filings/bjs-wholesale-club-secures-1-billion-unsecured-revolving-credit-facility-93CH-5082345",
+    "AI|https://www.investing.com/news/stock-market-news/exclusive-jj-snack-foods-ceo-sees-return-to-growth-after-transition-year-5082346",
+    "AI|https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-059-5082347",
+    "AI|https://www.investing.com/news/stock-market-news/anthropic-ceo-dario-amodei-named-times-person-of-the-year-5082355",
+    "AI|https://www.investing.com/news/transcripts/sonos-at-keybanc-capital-markets-consumer-conference-growth-returns-93CH-5082357",
+    "AI|https://www.investing.com/news/stock-market-news/dell-chevron-among-market-cap-stock-movers-on-friday-93CH-5082358",
+    "AI|https://www.investing.com/news/company-news/dubais-rta-signs-mou-with-roboai-unit-on-visual-data-systems-93CH-5082339",
+    "Crypto|708b9a33-61d9-3c66-8208-320ea018a035",
+    "Cybersecurity|https://www.investing.com/news/company-news/hubspot-stock-hits-52week-low-at-16947-usd-93CH-5082340",
+    "Cybersecurity|https://www.investing.com/news/sec-filings/bjs-wholesale-club-secures-1-billion-unsecured-revolving-credit-facility-93CH-5082345",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/exclusive-jj-snack-foods-ceo-sees-return-to-growth-after-transition-year-5082346",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-059-5082347",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/anthropic-ceo-dario-amodei-named-times-person-of-the-year-5082355",
+    "Cybersecurity|https://www.investing.com/news/transcripts/sonos-at-keybanc-capital-markets-consumer-conference-growth-returns-93CH-5082357",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/dell-chevron-among-market-cap-stock-movers-on-friday-93CH-5082358",
+    "Cybersecurity|https://www.investing.com/news/company-news/dubais-rta-signs-mou-with-roboai-unit-on-visual-data-systems-93CH-5082339",
+    "SG Banks|https://www.investing.com/news/company-news/hubspot-stock-hits-52week-low-at-16947-usd-93CH-5082340",
+    "SG Banks|https://www.investing.com/news/sec-filings/bjs-wholesale-club-secures-1-billion-unsecured-revolving-credit-facility-93CH-5082345",
+    "SG Banks|https://www.investing.com/news/stock-market-news/exclusive-jj-snack-foods-ceo-sees-return-to-growth-after-transition-year-5082346",
+    "SG Banks|https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-059-5082347",
+    "SG Banks|https://www.investing.com/news/stock-market-news/anthropic-ceo-dario-amodei-named-times-person-of-the-year-5082355",
+    "SG Banks|https://www.investing.com/news/transcripts/sonos-at-keybanc-capital-markets-consumer-conference-growth-returns-93CH-5082357",
+    "SG Banks|https://www.investing.com/news/stock-market-news/dell-chevron-among-market-cap-stock-movers-on-friday-93CH-5082358",
+    "Watchlist|https://www.investing.com/news/company-news/hubspot-stock-hits-52week-low-at-16947-usd-93CH-5082340",
+    "Watchlist|https://www.investing.com/news/sec-filings/bjs-wholesale-club-secures-1-billion-unsecured-revolving-credit-facility-93CH-5082345",
+    "Watchlist|https://www.investing.com/news/stock-market-news/exclusive-jj-snack-foods-ceo-sees-return-to-growth-after-transition-year-5082346",
+    "Watchlist|https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-059-5082347",
+    "Watchlist|https://www.investing.com/news/stock-market-news/anthropic-ceo-dario-amodei-named-times-person-of-the-year-5082355",
+    "Watchlist|https://www.investing.com/news/transcripts/sonos-at-keybanc-capital-markets-consumer-conference-growth-returns-93CH-5082357",
+    "Watchlist|https://www.investing.com/news/stock-market-news/dell-chevron-among-market-cap-stock-movers-on-friday-93CH-5082358",
+    "Iran|https://www.iranintl.com/en/202612102525",
+    "AI|ade02036-05ea-3f56-a3cc-3af3af9c4e60",
+    "SG Banks|/companies-markets/capital-markets-currencies/polymarkets-us1-billion-fundraise-faces-roadblock-ft-reports",
+    "SG Banks|/companies-markets/sgx-regco-clears-path-shareholders-seeking-meetings-requires-firms-assist-requests",
+    "Watchlist|ade02036-05ea-3f56-a3cc-3af3af9c4e60",
+    "Watchlist|/companies-markets/capital-markets-currencies/polymarkets-us1-billion-fundraise-faces-roadblock-ft-reports",
+    "Watchlist|/companies-markets/sgx-regco-clears-path-shareholders-seeking-meetings-requires-firms-assist-requests",
+    "AI|db855f91-f891-3ffc-9b43-4bc98bc6f7ed",
+    "Watchlist|db855f91-f891-3ffc-9b43-4bc98bc6f7ed",
+    "AI|92d92e07-25bf-304c-9922-61b8c4b3c7ac",
+    "Watchlist|92d92e07-25bf-304c-9922-61b8c4b3c7ac",
+    "War|58f1e777-7e37-3117-81cc-6570eb52a12f",
+    "War|9f118592-31e3-3b06-9ec7-46eaa7540c72",
+    "Watchlist|eb92a393-ec11-3ec7-837e-3a935d9c9712",
+    "War|915a284a-6ae1-31b2-ac39-a59f0e578abf",
+    "AI|915a284a-6ae1-31b2-ac39-a59f0e578abf",
+    "SG Banks|https://www.channelnewsasia.com/business/intellexa-founder-says-greek-intelligence-service-purchased-his-companys-spyware-6711011",
+    "Watchlist|915a284a-6ae1-31b2-ac39-a59f0e578abf",
+    "Watchlist|3e0963fe-2fb0-3408-a60e-49108cb15681",
+    "AI|2c1f5529-5466-4627-84a6-db0022195ce9"
   ],
   "topic_error": "",
   "last_digest": "2026-12-11",
   "earnings": {
     "AMD": {
       "ts": 1801602000,
-      "fetched": 1796917059.2024229
+      "fetched": 1797003522.2530286
     },
     "NVDA": {
       "ts": 1803502800,
-      "fetched": 1796917059.2024229
+      "fetched": 1797003522.2530286
     },
     "CRWD": {
       "ts": 1803994200,
-      "fetched": 1796917059.2024229
+      "fetched": 1797003522.2530286
     },
     "MSFT": {
       "ts": 1801083600,
-      "fetched": 1796917059.2024229
+      "fetched": 1797003522.2530286
     },
     "INTU": {
       "ts": 1803589200,
-      "fetched": 1796917059.2024229
+      "fetched": 1797003522.2530286
     },
     "BRK-B": {
       "ts": 1803895200,
-      "fetched": 1796917059.2024229
+      "fetched": 1797003522.2530286
     },
     "AMZN": {
       "ts": 1801774800,
-      "fetched": 1796917059.2024229
+      "fetched": 1797003522.2530286
     },
     "GOOG": {
       "ts": 1801688400,
-      "fetched": 1796917059.2024229
+      "fetched": 1797003522.2530286
     },
     "ZTS": {
       "ts": 1802352600,
-      "fetched": 1796917059.2024229
+      "fetched": 1797003522.2530286
     },
     "LIN": {
       "ts": 1801747800,
-      "fetched": 1796917059.2024229
+      "fetched": 1797003522.2530286
     },
     "VLO": {
       "ts": 1801143000,
-      "fetched": 1796917059.2024229
+      "fetched": 1797003522.2530286
     },
     "D05.SI": {
       "ts": 1802685600,
-      "fetched": 1796917059.2024229
+      "fetched": 1797003522.2530286
     },
     "O39.SI": {
       "ts": 1803636000,
-      "fetched": 1796917059.2024229
+      "fetched": 1797003522.2530286
     },
     "U11.SI": {
       "ts": 1803463200,
-      "fetched": 1796917059.2024229
+      "fetched": 1797003522.2530286
     },
     "A17U.SI": {
       "ts": 1801562400,
-      "fetched": 1796917059.2024229
+      "fetched": 1797003522.2530286
     },
     "HMN.SI": {
       "ts": 1801130400,
-      "fetched": 1796917059.2024229
+      "fetched": 1797003522.2530286
     },
     "JYEU.SI": {
       "ts": null,
-      "fetched": 1796917059.2024229
+      "fetched": 1797003522.2530286
     }
   },
   "earnings_notified": [
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797003288.6474876,
+  "last_check": 1797004191.5478623,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-11"
