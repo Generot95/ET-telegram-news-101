@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/insider-trading-news/us-physical-therapy-executive-sells-239773-in-stock-93CH-5078036",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/edwards-lifesciences-officer-sells-66233-in-company-stock-93CH-5078037",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/rockwell-automation-officer-sells-163876-in-company-stock-93CH-5078038",
-    "SG Banks|https://www.channelnewsasia.com/singapore/megaspeed-says-never-authorised-chinese-businessman-shao-shuwei-act-behalf-6656796",
-    "SG Banks|https://www.channelnewsasia.com/business/hong-kong-monetary-authority-raises-interest-rate-tracking-fed-move-6666611",
-    "War|cb1e785f-4573-30b4-a9ee-1cd8d93d7a07",
     "SG Banks|/companies-markets/capital-markets-currencies/asian-stocks-rise-after-fed-treasuries-hold-gains-markets-wrap",
     "Watchlist|/companies-markets/capital-markets-currencies/asian-stocks-rise-after-fed-treasuries-hold-gains-markets-wrap",
     "SG Banks|https://www.channelnewsasia.com/business/dollar-firms-after-feds-hawkish-hike-weak-yen-spurs-trader-caution-6667511",
@@ -5000,7 +4994,13 @@
     "SG Banks|/companies-markets/temasek-forms-us800-million-joint-venture-universal-music-invest-music-catalogues",
     "Watchlist|/companies-markets/energy-commodities/oil-prices-rise-middle-east-supply-concerns-offset-demand-fears",
     "Watchlist|/companies-markets/reits-property/manulife-us-reit-aims-resume-payouts-fy2027-hopes-lift-distributions-selective-acquisitions",
-    "Watchlist|/companies-markets/temasek-forms-us800-million-joint-venture-universal-music-invest-music-catalogues"
+    "Watchlist|/companies-markets/temasek-forms-us800-million-joint-venture-universal-music-invest-music-catalogues",
+    "Cybersecurity|f3f3292e-0936-3b37-bfe5-1650dc66c8a3",
+    "Watchlist|f3f3292e-0936-3b37-bfe5-1650dc66c8a3",
+    "SG Banks|https://www.channelnewsasia.com/business/oil-falls-5-after-us-house-vote-curb-iran-war-netanyahu-ouster-6709321",
+    "Iran|https://www.iranintl.com/en/202612116150",
+    "AI|36217b3f-00d4-32c5-8e9b-4a0c25e14efa",
+    "Watchlist|36217b3f-00d4-32c5-8e9b-4a0c25e14efa"
   ],
   "topic_error": "",
   "last_digest": "2026-12-11",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796978471.2683501,
+  "last_check": 1796979383.3889515,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-10"
