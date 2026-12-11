@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/transcripts/coherent-at-barclays-tech-conference-demand-stays-strong-as-margins-rise-93CH-5077639",
-    "AI|https://www.investing.com/news/stock-market-news/nvidia-files-delayed-quarterly-report-as-governance-china-chip-scrutiny-mounts-5077582",
-    "AI|https://www.investing.com/news/stock-market-news/ethos-stock-rises-on-russell-3000-index-inclusion-news-5077641",
-    "AI|https://www.investing.com/news/economy-news/trading-day-fed-fires-up-the-engines-5077642",
-    "AI|https://www.investing.com/news/company-news/constellation-software-adds-audit-veteran-to-board-93CH-5077644",
-    "AI|https://www.investing.com/news/company-news/proqr-reports-phase-1-data-for-ax0810-advances-ax0811-program-93CH-5077645",
-    "AI|https://www.investing.com/news/sec-filings/rank-one-computing-enters-separation-agreement-with-former-cfo-cody-barnes-93CH-5077646",
-    "AI|https://www.investing.com/news/stock-market-news/nvidia-files-delayed-10q-ceo-jensen-huangs-base-salary-reduced-to-1-5077580",
-    "AI|https://www.investing.com/news/stock-market-news/prokidney-stock-falls-after-dual-share-offering-announcement-5077623",
     "AI|https://www.investing.com/news/stock-market-news/brilliant-earth-stock-jumps-after-20m-share-buyback-approval-5077626",
     "AI|https://www.investing.com/news/company-news/uhaul-declares-005-quarterly-dividend-on-series-n-stock-93CH-5077581",
     "AI|https://www.investing.com/news/company-news/pulse-seismic-names-elmien-wingert-as-new-cfo-93CH-5077632",
@@ -5000,7 +4991,16 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/director-gerald-j-cardinale-buys-98m-in-skydance-stock-93CH-5080818",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-ingenia-communities-stock-plummeting-today-93CH-5080822",
     "Watchlist|https://www.investing.com/news/stock-market-news/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-5080823",
-    "Watchlist|https://www.investing.com/news/stock-market-news/vercel-explores-potential-ipo-as-early-as-next-year-the-information-93CH-5080824"
+    "Watchlist|https://www.investing.com/news/stock-market-news/vercel-explores-potential-ipo-as-early-as-next-year-the-information-93CH-5080824",
+    "SG Banks|/companies-markets/capital-markets-currencies/sp-500-finishes-near-flat-after-fed-raises-rates-flags-more-hikes",
+    "Watchlist|/companies-markets/capital-markets-currencies/sp-500-finishes-near-flat-after-fed-raises-rates-flags-more-hikes",
+    "SG Banks|https://www.channelnewsasia.com/business/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-6709191",
+    "SG Banks|https://www.channelnewsasia.com/business/japan-steps-up-currency-warnings-officials-flag-excessive-fx-moves-6709201",
+    "SG Banks|/companies-markets/sti-opens-1-6-lower-friday-banks-lead-losses",
+    "Watchlist|/companies-markets/sti-opens-1-6-lower-friday-banks-lead-losses",
+    "AI|a7d4e400-a296-33d1-b2bf-f15b71104a51",
+    "Watchlist|a7d4e400-a296-33d1-b2bf-f15b71104a51",
+    "SG Banks|https://www.channelnewsasia.com/business/texas-grid-operator-disqualifies-18-data-center-projects-after-review-6709136"
   ],
   "topic_error": "",
   "last_digest": "2026-12-11",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796951846.2562587,
+  "last_check": 1796952753.0883415,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-10"
