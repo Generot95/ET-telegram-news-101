@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|2619084a-0d40-3512-9252-42cc28657fe4",
-    "Watchlist|db68a38e-0665-3ffd-bbb8-0ac241bd5c7a",
     "SG Banks|ce8b5c57-06af-3705-9c61-09d11c14e6c3",
     "SG Banks|/international/nasdaq-falls-1-open-ai-jitters-linger-tesla-drops-after-merger-talks-fail",
     "Watchlist|/international/nasdaq-falls-1-open-ai-jitters-linger-tesla-drops-after-merger-talks-fail",
@@ -5000,7 +4998,9 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/australia-stocks-lower-at-close-of-trade-spasx-200-down-244-5081053",
     "Iran|https://www.iranintl.com/en/202612094498",
     "AI|25684e87-fc0c-39ee-ac2d-6c4a7e17cc1e",
-    "Watchlist|25684e87-fc0c-39ee-ac2d-6c4a7e17cc1e"
+    "Watchlist|25684e87-fc0c-39ee-ac2d-6c4a7e17cc1e",
+    "SG Banks|/companies-markets/energy-commodities/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster",
+    "Watchlist|/companies-markets/energy-commodities/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster"
   ],
   "topic_error": "",
   "last_digest": "2026-12-11",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1796967447.7766953,
+  "last_check": 1796968365.318478,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-10"
