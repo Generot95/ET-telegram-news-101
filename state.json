@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/company-news/goodyear-names-new-cto-as-helsel-retires-after-30-years-93CH-5080313",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/mizuho-raises-humana-stock-price-target-to-570-on-stronger-eps-outlook-93CH-5080346",
-    "SG Banks|https://www.investing.com/news/sec-filings/corecivic-board-approves-updates-to-deferred-compensation-plans-93CH-5080352",
-    "SG Banks|https://www.investing.com/news/company-news/argan-raises-buyback-to-300m-keeps-dividend-at-070-93CH-5080353",
-    "SG Banks|https://www.investing.com/news/company-news/rocket-lab-to-launch-lockheed-martin-missile-defense-demo-in-feb-93CH-5080355",
-    "SG Banks|https://www.investing.com/news/company-news/starling-oncology-shares-new-data-on-its-nexus-platform-93CH-5080354",
-    "SG Banks|https://www.investing.com/news/company-news/the-andersons-raises-q1-2027-dividend-to-0205-per-share-93CH-5080357",
     "SG Banks|https://www.investing.com/news/company-news/california-bancorp-declares-012-quarterly-cash-dividend-93CH-5080356",
     "SG Banks|https://www.investing.com/news/company-news/tfi-international-raises-quarterly-dividend-65-to-050-93CH-5080360",
     "SG Banks|https://www.investing.com/news/company-news/bigcommerce-enables-direct-checkout-in-google-ai-search-and-gemini-93CH-5080359",
@@ -5000,7 +4993,14 @@
     "Watchlist|https://www.investing.com/news/economy-news/ukrainian-drones-strike-russian-factory-as-crossborder-attacks-intensify-5069581",
     "Watchlist|https://www.investing.com/news/commodities-news/houthirun-news-agency-reports-55-killed-in-saudi-strikes-on-yemen-5083620",
     "AI|f3cb196d-6484-3645-9a6f-a0c7bd315947",
-    "Watchlist|f3cb196d-6484-3645-9a6f-a0c7bd315947"
+    "Watchlist|f3cb196d-6484-3645-9a6f-a0c7bd315947",
+    "Crypto|da56a6b8-033c-3ba0-af73-7f5956e66744",
+    "AI|https://www.investing.com/news/economy-news/uscalls-mexicos-manufacturing-practices-unreasonable-and-actionable-under-trade-practices-act-5083281",
+    "Cybersecurity|https://www.investing.com/news/economy-news/uscalls-mexicos-manufacturing-practices-unreasonable-and-actionable-under-trade-practices-act-5083281",
+    "SG Banks|https://www.investing.com/news/economy-news/uscalls-mexicos-manufacturing-practices-unreasonable-and-actionable-under-trade-practices-act-5083281",
+    "Watchlist|https://www.investing.com/news/economy-news/uscalls-mexicos-manufacturing-practices-unreasonable-and-actionable-under-trade-practices-act-5083281",
+    "War|31d0bf88-9cb7-372c-9dd7-52de4d5ed325",
+    "Watchlist|2fd9a8b7-6fd8-300a-9c87-fc0b5f32aa50"
   ],
   "topic_error": "",
   "last_digest": "2026-12-12",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797098575.8687267,
+  "last_check": 1797099498.9841835,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
