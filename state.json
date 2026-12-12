@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/company-news/healthstream-names-new-cto-and-creates-first-cio-and-ciso-roles-93CH-5080482",
     "SG Banks|https://www.channelnewsasia.com/business/australia-says-cyberattacks-threaten-deepen-economic-woes-6708931",
     "SG Banks|https://www.investing.com/news/economy-news/australia-says-cyberattacks-threaten-to-deepen-economic-woes-5080506",
     "SG Banks|https://www.investing.com/news/company-news/sp-affirms-international-credit-ratings-of-freedom-holding-corp-and-its-key-subsidiaries-5080508",
@@ -5000,7 +4999,8 @@
     "SG Banks|https://www.investing.com/news/insider-trading-news/t-rowe-price-vp-arif-husain-sells-471040-in-company-stock-93CH-5083683",
     "SG Banks|https://www.investing.com/news/insider-trading-news/first-financial-bancorp-executive-sells-198k-in-stock-93CH-5083684",
     "Watchlist|https://www.investing.com/news/insider-trading-news/t-rowe-price-vp-arif-husain-sells-471040-in-company-stock-93CH-5083683",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/first-financial-bancorp-executive-sells-198k-in-stock-93CH-5083684"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/first-financial-bancorp-executive-sells-198k-in-stock-93CH-5083684",
+    "Crypto|8cef2ec0-c10c-3b55-a194-f5f91c9d7aee"
   ],
   "topic_error": "",
   "last_digest": "2026-12-12",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797109570.822628,
+  "last_check": 1797110480.5627499,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
