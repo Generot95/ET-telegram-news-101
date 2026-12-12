@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/canada-says-it-wants-airbus-to-make-stretched-version-of-a220-jet-5080240",
-    "AI|https://www.investing.com/news/transcripts/biostem-technologies-at-sidoti-yearend-conference-growth-meets-margin-push-93CH-5080241",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/permapipe-stock-price-target-raised-to-42-by-freedom-broker-on-revenue-growth-93CH-5080229",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/urban-one-director-sells-3694-in-company-stock-93CH-5080230",
-    "Cybersecurity|https://www.investing.com/news/company-news/rh-stock-hits-52week-low-at-8304-93CH-5080232",
-    "Cybersecurity|https://www.investing.com/news/company-news/barings-corporate-investors-declares-040-quarterly-dividend-93CH-5080234",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-clevelandcliffs-stock-sliding-today-93CH-5080236",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/freedom-broker-cuts-mamas-creations-stock-price-target-to-15-on-margin-miss-93CH-5080238",
-    "Cybersecurity|https://www.investing.com/news/economy-news/trumps-efforts-to-influence-the-fed-were-almost-all-in-vain-5080239",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/canada-says-it-wants-airbus-to-make-stretched-version-of-a220-jet-5080240",
     "Cybersecurity|https://www.investing.com/news/transcripts/biostem-technologies-at-sidoti-yearend-conference-growth-meets-margin-push-93CH-5080241",
     "SG Banks|https://www.investing.com/news/analyst-ratings/permapipe-stock-price-target-raised-to-42-by-freedom-broker-on-revenue-growth-93CH-5080229",
@@ -5000,7 +4991,16 @@
     "Watchlist|a1b666aa-a1cf-3dce-83b9-5aca4736af1c",
     "AI|7d2dc27f-9735-3dcb-97ec-9e30dcb92336",
     "Watchlist|7d2dc27f-9735-3dcb-97ec-9e30dcb92336",
-    "AI|b02e548c-5130-3f4b-b5a0-efb2bbef73ba"
+    "AI|b02e548c-5130-3f4b-b5a0-efb2bbef73ba",
+    "Watchlist|b02e548c-5130-3f4b-b5a0-efb2bbef73ba",
+    "AI|2d8c46df-8ac5-340c-a3a5-88e60ee44ed3",
+    "AI|ec9cec43-766c-31ea-bfab-f44de4f2029b",
+    "SG Banks|https://www.channelnewsasia.com/business/lot-polish-airlines-external-service-provider-hit-cyberattack-pgl-says-6712041",
+    "Watchlist|ec9cec43-766c-31ea-bfab-f44de4f2029b",
+    "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-butler-national-posts-strong-q2-2027-growth-as-shares-fall-93CH-5083572",
+    "Cybersecurity|https://www.investing.com/news/transcripts/earnings-call-transcript-butler-national-posts-strong-q2-2027-growth-as-shares-fall-93CH-5083572",
+    "SG Banks|https://www.investing.com/news/transcripts/earnings-call-transcript-butler-national-posts-strong-q2-2027-growth-as-shares-fall-93CH-5083572",
+    "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-butler-national-posts-strong-q2-2027-growth-as-shares-fall-93CH-5083572"
   ],
   "topic_error": "",
   "last_digest": "2026-12-12",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797082973.3524134,
+  "last_check": 1797083897.0327566,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
