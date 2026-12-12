@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/glj-research-reiterates-buy-on-clevelandcliffs-stock-with-1718-target-93CH-5080293",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/stifel-cuts-birkenstock-stock-price-target-to-33-from-51-on-poor-visibility-93CH-5080294",
-    "SG Banks|https://www.investing.com/news/stock-market-news/microsoft-issues-emergency-fix-for-critical-flaw-under-active-attack-5080278",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/birkenstock-stock-rating-cut-by-william-blair-on-americas-market-concerns-93CH-5080281",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/mitcham-industries-stock-price-target-cut-to-8-by-kansas-city-capital-93CH-5080284",
-    "SG Banks|https://www.investing.com/news/stock-market-news/exclusivemegaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings-5080275",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/glj-research-reiterates-buy-on-clevelandcliffs-stock-with-1718-target-93CH-5080293",
     "SG Banks|https://www.investing.com/news/analyst-ratings/stifel-cuts-birkenstock-stock-price-target-to-33-from-51-on-poor-visibility-93CH-5080294",
     "Watchlist|https://www.investing.com/news/stock-market-news/microsoft-issues-emergency-fix-for-critical-flaw-under-active-attack-5080278",
     "Watchlist|https://www.investing.com/news/analyst-ratings/birkenstock-stock-rating-cut-by-william-blair-on-americas-market-concerns-93CH-5080281",
@@ -5000,7 +4993,14 @@
     "Watchlist|https://www.investing.com/news/world-news/powerful-explosion-rips-through-industrial-area-in-serbia-5083373",
     "Watchlist|https://www.investing.com/news/world-news/gazan-infant-delivered-by-csection-after-israeli-strike-kills-mother-medics-say-5083575",
     "Watchlist|https://www.investing.com/news/world-news/like-a-horror-film-ukrainian-teacher-recounts-russian-strike-on-bus-as-toll-hits-27-5083593",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/amtech-systems-ceo-buys-49455-in-company-stock-93CH-5083600"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/amtech-systems-ceo-buys-49455-in-company-stock-93CH-5083600",
+    "War|https://www.investing.com/news/world-news/reduced-to-zero-belgrade-suburb-in-ruins-after-deadly-explosives-factory-blast-5083604",
+    "Iran|https://www.iranintl.com/en/202612125211",
+    "Watchlist|3bf4b28c-ebf9-346e-9348-a6c60c07345e",
+    "AI|https://www.investing.com/news/economy-news/trump-to-host-xi-for-dinner-at-end-of-miami-g20-summit--reuters-5083603",
+    "Cybersecurity|https://www.investing.com/news/economy-news/trump-to-host-xi-for-dinner-at-end-of-miami-g20-summit--reuters-5083603",
+    "SG Banks|https://www.investing.com/news/economy-news/trump-to-host-xi-for-dinner-at-end-of-miami-g20-summit--reuters-5083603",
+    "Watchlist|https://www.investing.com/news/economy-news/trump-to-host-xi-for-dinner-at-end-of-miami-g20-summit--reuters-5083603"
   ],
   "topic_error": "",
   "last_digest": "2026-12-12",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797092154.6880002,
+  "last_check": 1797093070.6464698,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
