@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/company-news/iss-and-glass-lewis-back-organigramaurora-deal-ahead-of-vote-93CH-5080567",
-    "AI|https://www.investing.com/news/sec-filings/mccormick-imposes-temporary-blackout-period-for-401k-plan-participants-93CH-5080571",
-    "AI|https://www.investing.com/news/economy-news/trading-day-stocks-sink-dollar-in-the-pink-5080572",
-    "AI|https://www.investing.com/news/stock-market-news/starling-oncology-stock-rises-on-nexus-platform-adherence-data-5080573",
-    "AI|https://www.investing.com/news/sec-filings/kingstone-companies-announces-retirement-of-chief-accounting-officer-93CH-5080575",
-    "AI|https://www.investing.com/news/stock-market-news/carnival-to-pay-101m-penalty-over-ship-discharge-violations-93CH-5080560",
-    "AI|https://www.investing.com/news/company-news/palantir-and-quicknode-partner-to-bring-blockchain-data-into-foundry-93CH-5080526",
-    "AI|https://www.investing.com/news/company-news/pfizer-declares-q1-2027-dividend-of-043-per-share-93CH-5080537",
     "AI|https://www.investing.com/news/company-news/rocket-money-to-pay-275m-to-settle-ftc-subscription-trap-case-93CH-5080549",
     "AI|https://www.investing.com/news/company-news/peabody-names-bryan-quinn-as-evp-and-coo-effective-feb-2027-93CH-5080562",
     "AI|https://www.investing.com/news/company-news/jacobs-wins-bhp-engineering-framework-for-australia-operations-93CH-5080561",
@@ -5000,7 +4992,15 @@
     "Watchlist|55732946-d395-349c-87ff-0ec7d988d6d2",
     "SG Banks|/companies-markets/capital-markets-currencies/us-stocks-wall-st-tumbles-around-3-ai-fears-jolt-tech-more-rate-hikes-seen",
     "Watchlist|/companies-markets/capital-markets-currencies/us-stocks-wall-st-tumbles-around-3-ai-fears-jolt-tech-more-rate-hikes-seen",
-    "Cybersecurity|791594ff-5066-39bf-8a2c-e89988869dc0"
+    "Cybersecurity|791594ff-5066-39bf-8a2c-e89988869dc0",
+    "AI|a0d89e0c-f56d-32c4-9255-388a527ff5b5",
+    "Watchlist|a0d89e0c-f56d-32c4-9255-388a527ff5b5",
+    "AI|59666d39-9044-37d9-a622-2618d6af7f59",
+    "Watchlist|59666d39-9044-37d9-a622-2618d6af7f59",
+    "AI|https://www.investing.com/news/insider-trading-news/oil-states-international-director-sells-125136-in-stock-93CH-5083733",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/oil-states-international-director-sells-125136-in-stock-93CH-5083733",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/oil-states-international-director-sells-125136-in-stock-93CH-5083733",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/oil-states-international-director-sells-125136-in-stock-93CH-5083733"
   ],
   "topic_error": "",
   "last_digest": "2026-12-12",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797117826.9928257,
+  "last_check": 1797118741.3612895,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
