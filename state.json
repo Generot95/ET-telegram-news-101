@@ -1,26 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/long-v2x-vs-short-vix-ubss-2027-french-election-volatility-trade-93CH-5080263",
-    "Cybersecurity|https://www.investing.com/news/company-news/hancock-whitney-corp-stock-hits-52week-low-at-540-usd-93CH-5080264",
-    "Cybersecurity|https://www.investing.com/news/company-news/blue-bird-stock-hits-52week-low-at-4025-93CH-5080265",
-    "Cybersecurity|https://www.investing.com/news/company-news/live-oak-bancshares-stock-hits-52week-low-at-2896-93CH-5080266",
-    "Cybersecurity|https://www.investing.com/news/company-news/bankunited-stock-hits-52week-low-at-3918-usd-93CH-5080267",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/brazil-stocks-lower-at-close-of-trade-bovespa-down-172-5080268",
-    "Cybersecurity|https://www.investing.com/news/transcripts/broadcom-at-barclays-tech-conference-focus-on-ai-giants-93CH-5080271",
-    "Cybersecurity|https://www.investing.com/news/company-news/yeti-stock-hits-52week-low-at-349-usd-93CH-5080274",
-    "Cybersecurity|https://www.investing.com/news/company-news/flagstar-bank-stock-hits-52week-low-at-939-usd-93CH-5080254",
-    "SG Banks|https://www.investing.com/news/stock-market-news/long-v2x-vs-short-vix-ubss-2027-french-election-volatility-trade-93CH-5080263",
-    "SG Banks|https://www.investing.com/news/company-news/hancock-whitney-corp-stock-hits-52week-low-at-540-usd-93CH-5080264",
-    "SG Banks|https://www.investing.com/news/company-news/blue-bird-stock-hits-52week-low-at-4025-93CH-5080265",
-    "SG Banks|https://www.investing.com/news/company-news/live-oak-bancshares-stock-hits-52week-low-at-2896-93CH-5080266",
-    "SG Banks|https://www.investing.com/news/company-news/bankunited-stock-hits-52week-low-at-3918-usd-93CH-5080267",
-    "SG Banks|https://www.investing.com/news/stock-market-news/brazil-stocks-lower-at-close-of-trade-bovespa-down-172-5080268",
-    "SG Banks|https://www.investing.com/news/transcripts/broadcom-at-barclays-tech-conference-focus-on-ai-giants-93CH-5080271",
-    "SG Banks|https://www.investing.com/news/company-news/yeti-stock-hits-52week-low-at-349-usd-93CH-5080274",
-    "Watchlist|https://www.investing.com/news/stock-market-news/long-v2x-vs-short-vix-ubss-2027-french-election-volatility-trade-93CH-5080263",
-    "Watchlist|https://www.investing.com/news/company-news/hancock-whitney-corp-stock-hits-52week-low-at-540-usd-93CH-5080264",
-    "Watchlist|https://www.investing.com/news/company-news/blue-bird-stock-hits-52week-low-at-4025-93CH-5080265",
     "Watchlist|https://www.investing.com/news/company-news/live-oak-bancshares-stock-hits-52week-low-at-2896-93CH-5080266",
     "Watchlist|https://www.investing.com/news/company-news/bankunited-stock-hits-52week-low-at-3918-usd-93CH-5080267",
     "Watchlist|https://www.investing.com/news/stock-market-news/brazil-stocks-lower-at-close-of-trade-bovespa-down-172-5080268",
@@ -5000,78 +4980,98 @@
     "AI|ec58f16b-8296-38e4-891c-1c25d2b8128d",
     "Watchlist|a2806a82-47e2-3c2b-ac44-896b4b77d136",
     "Watchlist|ec58f16b-8296-38e4-891c-1c25d2b8128d",
-    "SG Banks|https://www.channelnewsasia.com/business/india-tightens-sim-binding-rules-messaging-apps-whatsapp-in-new-setback-6712096"
+    "SG Banks|https://www.channelnewsasia.com/business/india-tightens-sim-binding-rules-messaging-apps-whatsapp-in-new-setback-6712096",
+    "AI|9c1d2c1e-5703-3f0f-a527-5263f9057198",
+    "AI|d78e5bf9-ff97-3a96-9a52-2382c7c2deb5",
+    "Watchlist|9c1d2c1e-5703-3f0f-a527-5263f9057198",
+    "Watchlist|d78e5bf9-ff97-3a96-9a52-2382c7c2deb5",
+    "AI|42bf8ae6-6ad9-3e6b-87b0-5384c61958e7",
+    "AI|d1f9cc8b-d28b-3535-9650-aabcf8e29ef3",
+    "AI|3352b237-5773-3c1f-b3c0-01175086b7f9",
+    "Watchlist|42bf8ae6-6ad9-3e6b-87b0-5384c61958e7",
+    "Watchlist|d1f9cc8b-d28b-3535-9650-aabcf8e29ef3",
+    "Watchlist|3352b237-5773-3c1f-b3c0-01175086b7f9",
+    "Watchlist|32d9847d-82c0-3e51-a441-e19639e4a3cd",
+    "AI|3f6e8aea-3ca8-3fb8-b8bc-464a6a331fad",
+    "Watchlist|3f6e8aea-3ca8-3fb8-b8bc-464a6a331fad",
+    "War|1e735aee-2c15-3838-9e2a-b7871ff924e6",
+    "AI|https://www.investing.com/news/insider-trading-news/qcr-holdings-director-buys-181k-in-company-stock-93CH-5083594",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/qcr-holdings-director-buys-181k-in-company-stock-93CH-5083594",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/qcr-holdings-director-buys-181k-in-company-stock-93CH-5083594",
+    "Watchlist|6bc0f5e8-3e6f-35e1-a44e-a91d009b7931",
+    "Watchlist|1e735aee-2c15-3838-9e2a-b7871ff924e6",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/qcr-holdings-director-buys-181k-in-company-stock-93CH-5083594"
   ],
   "topic_error": "",
   "last_digest": "2026-12-12",
   "earnings": {
     "AMD": {
       "ts": 1801602000,
-      "fetched": 1797003522.2530286
+      "fetched": 1797089957.8230047
     },
     "NVDA": {
       "ts": 1803502800,
-      "fetched": 1797003522.2530286
+      "fetched": 1797089957.8230047
     },
     "CRWD": {
       "ts": 1803994200,
-      "fetched": 1797003522.2530286
+      "fetched": 1797089957.8230047
     },
     "MSFT": {
       "ts": 1801083600,
-      "fetched": 1797003522.2530286
+      "fetched": 1797089957.8230047
     },
     "INTU": {
       "ts": 1803589200,
-      "fetched": 1797003522.2530286
+      "fetched": 1797089957.8230047
     },
     "BRK-B": {
       "ts": 1803895200,
-      "fetched": 1797003522.2530286
+      "fetched": 1797089957.8230047
     },
     "AMZN": {
       "ts": 1801774800,
-      "fetched": 1797003522.2530286
+      "fetched": 1797089957.8230047
     },
     "GOOG": {
       "ts": 1801688400,
-      "fetched": 1797003522.2530286
+      "fetched": 1797089957.8230047
     },
     "ZTS": {
       "ts": 1802352600,
-      "fetched": 1797003522.2530286
+      "fetched": 1797089957.8230047
     },
     "LIN": {
       "ts": 1801747800,
-      "fetched": 1797003522.2530286
+      "fetched": 1797089957.8230047
     },
     "VLO": {
       "ts": 1801143000,
-      "fetched": 1797003522.2530286
+      "fetched": 1797089957.8230047
     },
     "D05.SI": {
       "ts": 1802685600,
-      "fetched": 1797003522.2530286
+      "fetched": 1797089957.8230047
     },
     "O39.SI": {
       "ts": 1803636000,
-      "fetched": 1797003522.2530286
+      "fetched": 1797089957.8230047
     },
     "U11.SI": {
       "ts": 1803463200,
-      "fetched": 1797003522.2530286
+      "fetched": 1797089957.8230047
     },
     "A17U.SI": {
       "ts": 1801562400,
-      "fetched": 1797003522.2530286
+      "fetched": 1797089957.8230047
     },
     "HMN.SI": {
       "ts": 1801130400,
-      "fetched": 1797003522.2530286
+      "fetched": 1797089957.8230047
     },
     "JYEU.SI": {
       "ts": null,
-      "fetched": 1797003522.2530286
+      "fetched": 1797089957.8230047
     }
   },
   "earnings_notified": [
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797089410.5708995,
+  "last_check": 1797090318.5224626,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
