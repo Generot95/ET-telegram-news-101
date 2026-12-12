@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/company-news/rocket-money-to-pay-275m-to-settle-ftc-subscription-trap-case-93CH-5080549",
-    "AI|https://www.investing.com/news/company-news/peabody-names-bryan-quinn-as-evp-and-coo-effective-feb-2027-93CH-5080562",
-    "AI|https://www.investing.com/news/company-news/jacobs-wins-bhp-engineering-framework-for-australia-operations-93CH-5080561",
     "Cybersecurity|https://www.investing.com/news/company-news/clear-blue-technologies-plans-750k-private-placement-93CH-5080564",
     "Cybersecurity|https://www.investing.com/news/company-news/copa-holdings-posts-higher-load-factor-in-november-2026-93CH-5080563",
     "Cybersecurity|https://www.investing.com/news/company-news/simpple-ltd-names-new-chairman-and-cfo-amid-leadership-changes-93CH-5080565",
@@ -5000,7 +4997,10 @@
     "AI|https://www.investing.com/news/insider-trading-news/oil-states-international-director-sells-125136-in-stock-93CH-5083733",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/oil-states-international-director-sells-125136-in-stock-93CH-5083733",
     "SG Banks|https://www.investing.com/news/insider-trading-news/oil-states-international-director-sells-125136-in-stock-93CH-5083733",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/oil-states-international-director-sells-125136-in-stock-93CH-5083733"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/oil-states-international-director-sells-125136-in-stock-93CH-5083733",
+    "Watchlist|a3830965-f5b4-32fb-a8af-bf3f5f7976ea",
+    "AI|a3830965-f5b4-32fb-a8af-bf3f5f7976ea",
+    "Iran|https://www.iranintl.com/en/202612125940"
   ],
   "topic_error": "",
   "last_digest": "2026-12-12",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797118741.3612895,
+  "last_check": 1797119646.895799,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
