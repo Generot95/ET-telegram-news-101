@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/world-news/salman-rushdie-stabber-to-get-federal-sentence-in-us-court-5078819",
-    "AI|https://www.investing.com/news/sec-filings/avis-budget-group-announces-executive-change-as-jagdeep-pahwa-steps-down-93CH-5080390",
-    "AI|https://www.investing.com/news/economy-news/un-water-conference-draws-billions-in-financing-plans-but-focus-turns-to-delivery-5080014",
-    "AI|https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-020-5080393",
     "Cybersecurity|https://www.investing.com/news/world-news/israeli-parliament-to-vote-on-new-government-pushing-netanyahu-from-office-5078155",
     "Cybersecurity|https://www.investing.com/news/earnings/mitek-earnings-matched-revenue-topped-estimates-5080361",
     "Cybersecurity|https://www.investing.com/news/earnings/planet-labs-stock-plummets-despite-q3-beat-as-guidance-disappoints-5080380",
@@ -5000,7 +4996,11 @@
     "AI|72e72879-5c20-352f-95c3-5fcaf30c160e",
     "Crypto|3fb7f692-3a05-3cf5-9fd6-2bdf71a377c5",
     "Watchlist|72e72879-5c20-352f-95c3-5fcaf30c160e",
-    "Iran|https://www.iranintl.com/en/202612100793"
+    "Iran|https://www.iranintl.com/en/202612100793",
+    "AI|e899dfbf-ae66-37e1-b0e1-094b7dd44ce9",
+    "AI|b0c36957-73ff-3395-b1d4-0d1bd070f761",
+    "Watchlist|e899dfbf-ae66-37e1-b0e1-094b7dd44ce9",
+    "Watchlist|b0c36957-73ff-3395-b1d4-0d1bd070f761"
   ],
   "topic_error": "",
   "last_digest": "2026-12-12",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797102250.5252063,
+  "last_check": 1797103159.971734,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
