@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/company-news/california-bancorp-declares-012-quarterly-cash-dividend-93CH-5080356",
-    "SG Banks|https://www.investing.com/news/company-news/tfi-international-raises-quarterly-dividend-65-to-050-93CH-5080360",
-    "SG Banks|https://www.investing.com/news/company-news/bigcommerce-enables-direct-checkout-in-google-ai-search-and-gemini-93CH-5080359",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/mizuho-raises-humana-stock-price-target-to-570-on-stronger-eps-outlook-93CH-5080346",
-    "Watchlist|https://www.investing.com/news/sec-filings/corecivic-board-approves-updates-to-deferred-compensation-plans-93CH-5080352",
-    "Watchlist|https://www.investing.com/news/company-news/argan-raises-buyback-to-300m-keeps-dividend-at-070-93CH-5080353",
-    "Watchlist|https://www.investing.com/news/company-news/rocket-lab-to-launch-lockheed-martin-missile-defense-demo-in-feb-93CH-5080355",
-    "Watchlist|https://www.investing.com/news/company-news/starling-oncology-shares-new-data-on-its-nexus-platform-93CH-5080354",
-    "Watchlist|https://www.investing.com/news/company-news/the-andersons-raises-q1-2027-dividend-to-0205-per-share-93CH-5080357",
-    "Watchlist|https://www.investing.com/news/company-news/california-bancorp-declares-012-quarterly-cash-dividend-93CH-5080356",
-    "Watchlist|https://www.investing.com/news/company-news/tfi-international-raises-quarterly-dividend-65-to-050-93CH-5080360",
-    "Watchlist|https://www.investing.com/news/company-news/bigcommerce-enables-direct-checkout-in-google-ai-search-and-gemini-93CH-5080359",
     "War|WP-MKTW-0005387330",
     "AI|WP-MKTW-0005387330",
     "Cybersecurity|WP-MKTW-0005387330",
@@ -5000,7 +4988,19 @@
     "SG Banks|https://www.investing.com/news/economy-news/uscalls-mexicos-manufacturing-practices-unreasonable-and-actionable-under-trade-practices-act-5083281",
     "Watchlist|https://www.investing.com/news/economy-news/uscalls-mexicos-manufacturing-practices-unreasonable-and-actionable-under-trade-practices-act-5083281",
     "War|31d0bf88-9cb7-372c-9dd7-52de4d5ed325",
-    "Watchlist|2fd9a8b7-6fd8-300a-9c87-fc0b5f32aa50"
+    "Watchlist|2fd9a8b7-6fd8-300a-9c87-fc0b5f32aa50",
+    "War|https://www.investing.com/news/world-news/rage-against-the-machines-tom-morello-to-perform-at-lulas-inauguration-in-brazil-5083606",
+    "War|https://www.investing.com/news/world-news/no-final-saudi-nuclear-power-deal-until-riyadh-recognizes-israel-us-says-5083608",
+    "War|https://www.investing.com/news/world-news/irans-khamenei-rejects-calls-to-act-as-top-shiite-muslim-authority-5083609",
+    "Cybersecurity|e7c77b18-e47b-346c-b310-2218c9704c98",
+    "Watchlist|e7c77b18-e47b-346c-b310-2218c9704c98",
+    "AI|https://www.investing.com/news/forex-news/bitcoin-in-the-ai-age-how-real-is-the-attack-vector-5083629",
+    "AI|https://www.investing.com/news/stock-market-news/cyber-monday-extended-sale-find-the-markets-best-deals-with-55-off-investingpro-5083630",
+    "Cybersecurity|https://www.investing.com/news/forex-news/bitcoin-in-the-ai-age-how-real-is-the-attack-vector-5083629",
+    "SG Banks|https://www.investing.com/news/forex-news/bitcoin-in-the-ai-age-how-real-is-the-attack-vector-5083629",
+    "Watchlist|https://www.investing.com/news/forex-news/bitcoin-in-the-ai-age-how-real-is-the-attack-vector-5083629",
+    "AI|cce59981-b724-37c9-b5e3-afb8a7fbf78d",
+    "Watchlist|cce59981-b724-37c9-b5e3-afb8a7fbf78d"
   ],
   "topic_error": "",
   "last_digest": "2026-12-12",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797099498.9841835,
+  "last_check": 1797100408.5144901,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
