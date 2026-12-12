@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/company-news/phaos-ceo-takes-chairman-role-at-singapores-simpple-93CH-5080566",
     "AI|https://www.investing.com/news/company-news/iss-and-glass-lewis-back-organigramaurora-deal-ahead-of-vote-93CH-5080567",
     "AI|https://www.investing.com/news/sec-filings/mccormick-imposes-temporary-blackout-period-for-401k-plan-participants-93CH-5080571",
     "AI|https://www.investing.com/news/economy-news/trading-day-stocks-sink-dollar-in-the-pink-5080572",
@@ -5000,7 +4999,8 @@
     "Watchlist|5b76732a-82ff-3a00-bad4-a908ece876fa",
     "Watchlist|55732946-d395-349c-87ff-0ec7d988d6d2",
     "SG Banks|/companies-markets/capital-markets-currencies/us-stocks-wall-st-tumbles-around-3-ai-fears-jolt-tech-more-rate-hikes-seen",
-    "Watchlist|/companies-markets/capital-markets-currencies/us-stocks-wall-st-tumbles-around-3-ai-fears-jolt-tech-more-rate-hikes-seen"
+    "Watchlist|/companies-markets/capital-markets-currencies/us-stocks-wall-st-tumbles-around-3-ai-fears-jolt-tech-more-rate-hikes-seen",
+    "Cybersecurity|791594ff-5066-39bf-8a2c-e89988869dc0"
   ],
   "topic_error": "",
   "last_digest": "2026-12-12",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797116898.1499474,
+  "last_check": 1797117826.9928257,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
