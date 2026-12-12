@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/canada-says-it-wants-airbus-to-make-stretched-version-of-a220-jet-5080240",
-    "Cybersecurity|https://www.investing.com/news/transcripts/biostem-technologies-at-sidoti-yearend-conference-growth-meets-margin-push-93CH-5080241",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/permapipe-stock-price-target-raised-to-42-by-freedom-broker-on-revenue-growth-93CH-5080229",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/urban-one-director-sells-3694-in-company-stock-93CH-5080230",
-    "SG Banks|https://www.investing.com/news/company-news/rh-stock-hits-52week-low-at-8304-93CH-5080232",
     "SG Banks|https://www.investing.com/news/company-news/barings-corporate-investors-declares-040-quarterly-dividend-93CH-5080234",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-clevelandcliffs-stock-sliding-today-93CH-5080236",
     "SG Banks|https://www.investing.com/news/analyst-ratings/freedom-broker-cuts-mamas-creations-stock-price-target-to-15-on-margin-miss-93CH-5080238",
@@ -5000,7 +4995,12 @@
     "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-butler-national-posts-strong-q2-2027-growth-as-shares-fall-93CH-5083572",
     "Cybersecurity|https://www.investing.com/news/transcripts/earnings-call-transcript-butler-national-posts-strong-q2-2027-growth-as-shares-fall-93CH-5083572",
     "SG Banks|https://www.investing.com/news/transcripts/earnings-call-transcript-butler-national-posts-strong-q2-2027-growth-as-shares-fall-93CH-5083572",
-    "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-butler-national-posts-strong-q2-2027-growth-as-shares-fall-93CH-5083572"
+    "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-butler-national-posts-strong-q2-2027-growth-as-shares-fall-93CH-5083572",
+    "SG Banks|https://www.channelnewsasia.com/business/uk-atomic-energy-authority-hit-cyber-incident-6712016",
+    "Watchlist|bfeffc90-1015-3b02-b16a-b965e2eea5e2",
+    "War|d6d7b2e2-6b39-413f-8dc4-b04a93cecb78",
+    "AI|56fe6d90-59bd-35b1-9072-62176ad94547",
+    "Watchlist|56fe6d90-59bd-35b1-9072-62176ad94547"
   ],
   "topic_error": "",
   "last_digest": "2026-12-12",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797083897.0327566,
+  "last_check": 1797084814.3900852,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
