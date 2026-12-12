@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Crypto|fca380cc-6a4a-48bf-92c8-4ae79c834a46",
-    "Watchlist|05e747be-1e49-3d93-b21f-2ff89cb44ea0",
-    "War|84e3d439-057d-3ea2-b1a7-84e990716b0d",
-    "AI|8a8171b2-15d0-3de2-9969-4eb6aaa92db5",
-    "Watchlist|8a8171b2-15d0-3de2-9969-4eb6aaa92db5",
-    "AI|ecb8fd6f-20a0-367d-b9c6-884cf9175581",
-    "Watchlist|ecb8fd6f-20a0-367d-b9c6-884cf9175581",
-    "SG Banks|/companies-markets/capital-markets-currencies/wall-street-gains-ground-following-two-day-sell",
     "Watchlist|/companies-markets/capital-markets-currencies/wall-street-gains-ground-following-two-day-sell",
     "AI|https://www.investing.com/news/analyst-ratings/mizuho-raises-humana-stock-price-target-to-570-on-stronger-eps-outlook-93CH-5080346",
     "AI|https://www.investing.com/news/sec-filings/corecivic-board-approves-updates-to-deferred-compensation-plans-93CH-5080352",
@@ -5000,7 +4992,15 @@
     "Watchlist|706657e0-420c-3a55-97ff-27f74af7a6b1",
     "War|WP-MKTW-0005390171",
     "AI|WP-MKTW-0005390171",
-    "Cybersecurity|WP-MKTW-0005390171"
+    "Cybersecurity|WP-MKTW-0005390171",
+    "AI|312a9e3f-b188-3f7a-bc8b-117249f216a6",
+    "Watchlist|312a9e3f-b188-3f7a-bc8b-117249f216a6",
+    "AI|70741637-8d20-38d9-b0be-b4aa1bf7a00d",
+    "AI|4c1c49ca-abba-3874-a015-9cbde6f20a24",
+    "AI|ca04aa73-9c49-3092-b03f-dbf96557db73",
+    "Watchlist|70741637-8d20-38d9-b0be-b4aa1bf7a00d",
+    "Watchlist|4c1c49ca-abba-3874-a015-9cbde6f20a24",
+    "Watchlist|ca04aa73-9c49-3092-b03f-dbf96557db73"
   ],
   "topic_error": "",
   "last_digest": "2026-12-12",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797094894.451593,
+  "last_check": 1797095813.95118,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
