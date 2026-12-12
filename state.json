@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|94db4c8e-6ac7-3071-94b4-840d8b6aa3d7",
-    "AI|33befa66-ace0-36cc-a053-a422b0ad412e",
-    "Watchlist|94db4c8e-6ac7-3071-94b4-840d8b6aa3d7",
     "Watchlist|33befa66-ace0-36cc-a053-a422b0ad412e",
     "AI|cbe6baf8-a79c-4c79-92ac-e92d5478ab7c",
     "AI|e25e964e-12d3-3962-9020-7f3c7ba21e2c",
@@ -5000,7 +4997,10 @@
     "War|https://www.investing.com/news/world-news/north-korea-warns-japans-missile-deployments-will-become-targets-for-its-strategic-weapons-5083701",
     "SG Banks|https://www.straitstimes.com/business/singapore-bank-stocks-are-they-cheap-now-or-still-expensive",
     "AI|962ec470-9295-3aef-873c-030ad23c8082",
-    "Watchlist|962ec470-9295-3aef-873c-030ad23c8082"
+    "Watchlist|962ec470-9295-3aef-873c-030ad23c8082",
+    "Watchlist|ee06b26d-58ac-3731-a3ec-3d85633b6ed9",
+    "Cybersecurity|0ded8f1a-2db3-3ad4-9031-8afe66a8e42b",
+    "Crypto|4a2cdbff-9a4f-3352-ad79-6cc860a1f6b9"
   ],
   "topic_error": "",
   "last_digest": "2026-12-12",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797113244.9843395,
+  "last_check": 1797114149.7901714,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
