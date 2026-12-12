@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|e076bce4-362c-36bb-9416-a64022cb0f6a",
-    "AI|380ef607-fa41-3bf5-ac2b-341882b80541",
-    "Watchlist|e38cc72f-03b4-35a9-80fc-bb00a0aa7446",
-    "Watchlist|e076bce4-362c-36bb-9416-a64022cb0f6a",
-    "Watchlist|380ef607-fa41-3bf5-ac2b-341882b80541",
-    "AI|8ce33632-c5c1-30ca-9a80-9f64ca320d9c",
-    "AI|480ad0bf-1b8c-35e8-8dbd-ecdc1aa915eb",
-    "AI|9ec57cdb-6879-3a54-9c35-cc64600c886a",
-    "AI|06e0af95-be38-314d-a1f5-4270c9fe49fe",
     "Cybersecurity|eb0458ca-9965-3bf7-ba07-12a0945c5802",
     "Watchlist|8ce33632-c5c1-30ca-9a80-9f64ca320d9c",
     "Watchlist|480ad0bf-1b8c-35e8-8dbd-ecdc1aa915eb",
@@ -5000,7 +4991,16 @@
     "Watchlist|https://www.investing.com/news/commodities-news/peruvian-senate-votes-to-end-informal-mining-scheme-despite-protests-5083690",
     "Watchlist|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5083691",
     "AI|789890d5-1311-37ff-a587-fecd71addc58",
-    "Watchlist|789890d5-1311-37ff-a587-fecd71addc58"
+    "Watchlist|789890d5-1311-37ff-a587-fecd71addc58",
+    "War|5740aa7e-2060-38b3-a974-daa1878d6c7c",
+    "AI|https://www.investing.com/news/economy-news/europes-2027-elections-political-uncertainty-but-limited-market-risks-ubs-says-5083702",
+    "Cybersecurity|https://www.investing.com/news/economy-news/europes-2027-elections-political-uncertainty-but-limited-market-risks-ubs-says-5083702",
+    "SG Banks|https://www.investing.com/news/economy-news/europes-2027-elections-political-uncertainty-but-limited-market-risks-ubs-says-5083702",
+    "Watchlist|6bba26c5-00a7-3822-82a6-a949b21cdeb6",
+    "Watchlist|https://www.investing.com/news/economy-news/europes-2027-elections-political-uncertainty-but-limited-market-risks-ubs-says-5083702",
+    "AI|6bba26c5-00a7-3822-82a6-a949b21cdeb6",
+    "AI|432d06c5-86f0-3947-b5b8-ce2151e4aa81",
+    "Watchlist|432d06c5-86f0-3947-b5b8-ce2151e4aa81"
   ],
   "topic_error": "",
   "last_digest": "2026-12-12",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797111406.2402735,
+  "last_check": 1797112332.7585359,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
