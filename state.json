@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|https://www.investing.com/news/world-news/russian-ballistic-missiles-attack-kyiv-hit-infrastructure-target-mayor-says-5080169",
-    "War|https://www.investing.com/news/world-news/salman-rushdie-stabber-to-get-federal-sentence-in-us-court-5078819",
     "War|https://www.investing.com/news/world-news/israeli-parliament-begins-vote-on-eisenkot-government-netanyahus-fate-5080235",
     "AI|7b9be876-ad04-3a46-a2c2-dc9ac9a125c3",
     "AI|a98ed7a4-127a-3dcc-b67a-261e834be578",
@@ -5000,7 +4998,9 @@
     "AI|0336db83-1ad9-3338-afa9-581d298fe782",
     "Watchlist|0336db83-1ad9-3338-afa9-581d298fe782",
     "AI|582b8932-0904-38bc-a99b-07016e56cc11",
-    "Watchlist|582b8932-0904-38bc-a99b-07016e56cc11"
+    "Watchlist|582b8932-0904-38bc-a99b-07016e56cc11",
+    "War|2a82a758-47ed-3372-b081-116b3bb86606",
+    "Watchlist|2a82a758-47ed-3372-b081-116b3bb86606"
   ],
   "topic_error": "",
   "last_digest": "2026-12-12",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797086657.784295,
+  "last_check": 1797087580.911508,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
