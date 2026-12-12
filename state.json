@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/senator-blumenthal-questions-hertzs-use-of-ai-scanners-to-inspect-rental-cars-5080168",
-    "Watchlist|https://www.investing.com/news/stock-market-news/amd-yandex-among-market-cap-stock-movers-on-thursday-93CH-5080170",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-ishares-russell-2000-etf-sliding-today-93CH-5080171",
-    "Watchlist|https://www.investing.com/news/transcripts/klaviyo-at-barclays-tech-conference-growth-push-meets-margin-pressure-93CH-5080173",
     "Watchlist|https://www.investing.com/news/transcripts/arista-networks-at-barclays-conference-growth-stays-strong-but-eases-93CH-5080174",
     "SG Banks|/companies-markets/banking-finance/japan-us-will-coordinate-closely-recent-yen-falls-pm-takaichi-says",
     "Watchlist|3f5ee08c-729d-3364-873d-c8996459957f",
@@ -5000,7 +4996,11 @@
     "SG Banks|https://www.investing.com/news/insider-trading-news/vivmark-residential-director-sells-655-million-in-stock-93CH-5083473",
     "SG Banks|https://www.investing.com/news/insider-trading-news/wisdomtree-officer-sells-40950-in-common-stock-93CH-5083482",
     "Watchlist|https://www.investing.com/news/insider-trading-news/vivmark-residential-director-sells-655-million-in-stock-93CH-5083473",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/wisdomtree-officer-sells-40950-in-common-stock-93CH-5083482"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/wisdomtree-officer-sells-40950-in-common-stock-93CH-5083482",
+    "AI|1850ec52-efb3-36c0-a653-7189ba21078d",
+    "Watchlist|1850ec52-efb3-36c0-a653-7189ba21078d",
+    "AI|b1af8bd4-70df-3620-8f24-539271ee7b24",
+    "Watchlist|b1af8bd4-70df-3620-8f24-539271ee7b24"
   ],
   "topic_error": "",
   "last_digest": "2026-12-12",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797075655.0891998,
+  "last_check": 1797076541.9655983,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
