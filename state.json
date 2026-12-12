@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/nscale-weighs-sale-of-flagship-data-center-following-ipo-delay-ft-reports-5080208",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/burke--herbert-director-buys-67500-in-company-stock-93CH-5080209",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/vanda-rejects-bausch-health-takeover-bid-adopts-poison-pill-5080212",
-    "Cybersecurity|https://www.investing.com/news/company-news/canadian-gold-closes-350k-private-placement-plans-flowthrough-raise-93CH-5080213",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/dan-loebs-response-to-mamdanis-tax-the-rich-plan-audi-5000-5080215",
-    "Cybersecurity|https://www.investing.com/news/company-news/alphatec-holdings-stock-hits-52week-low-at-663-usd-93CH-5080216",
-    "Cybersecurity|https://www.investing.com/news/company-news/gamg-adds-real-estate-veteran-greenstein-to-board-of-advisors-93CH-5080200",
-    "SG Banks|https://www.investing.com/news/transcripts/mongodb-at-barclays-tech-conference-atlas-growth-stays-strong-93CH-5080203",
-    "SG Banks|https://www.investing.com/news/transcripts/everpure-at-barclays-tech-conference-share-gains-margin-lift-93CH-5080204",
-    "SG Banks|https://www.investing.com/news/transcripts/envoy-medical-at-life-sciences-forum-fully-implanted-bet-nears-fda-test-93CH-5080205",
-    "SG Banks|https://www.investing.com/news/stock-market-news/nscale-weighs-sale-of-flagship-data-center-following-ipo-delay-ft-reports-5080208",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/burke--herbert-director-buys-67500-in-company-stock-93CH-5080209",
     "SG Banks|https://www.investing.com/news/stock-market-news/vanda-rejects-bausch-health-takeover-bid-adopts-poison-pill-5080212",
     "SG Banks|https://www.investing.com/news/company-news/canadian-gold-closes-350k-private-placement-plans-flowthrough-raise-93CH-5080213",
     "SG Banks|https://www.investing.com/news/stock-market-news/dan-loebs-response-to-mamdanis-tax-the-rich-plan-audi-5000-5080215",
@@ -5000,7 +4988,19 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/oildri-vp-aaron-christiansen-sells-775957-in-company-stock-93CH-5083536",
     "Watchlist|https://www.investing.com/news/insider-trading-news/ascent-solar-ceo-paul-warley-buys-6144-in-company-stock-93CH-5083537",
     "Watchlist|https://www.investing.com/news/insider-trading-news/bdt-capital-partners-sells-3465m-of-alliance-laundry-stock-93CH-5083538",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/genedx-cfo-sells-79352-in-common-stock-93CH-5083539"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/genedx-cfo-sells-79352-in-common-stock-93CH-5083539",
+    "AI|df4e7e0c-bcba-307b-a728-6954be3a6e74",
+    "SG Banks|https://www.channelnewsasia.com/business/uk-atomic-energy-authority-hit-cyber-incident-ft-reports-6712016",
+    "Watchlist|df4e7e0c-bcba-307b-a728-6954be3a6e74",
+    "AI|c5ed8758-2009-4250-9939-48f983ac15f0",
+    "Watchlist|c5ed8758-2009-4250-9939-48f983ac15f0",
+    "AI|7f765854-e5e6-3193-bdc8-e99149004b1d",
+    "AI|1b0c1bb5-7436-3323-b379-dff3b612d5cc",
+    "Crypto|7f765854-e5e6-3193-bdc8-e99149004b1d",
+    "Watchlist|7f765854-e5e6-3193-bdc8-e99149004b1d",
+    "Watchlist|1b0c1bb5-7436-3323-b379-dff3b612d5cc",
+    "Cybersecurity|ee750414-d004-31a7-b060-dfabf0f399af",
+    "Watchlist|ee750414-d004-31a7-b060-dfabf0f399af"
   ],
   "topic_error": "",
   "last_digest": "2026-12-12",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797080223.340375,
+  "last_check": 1797081142.0507958,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
