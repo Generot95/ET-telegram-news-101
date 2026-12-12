@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/company-news/hilltop-holdings-stock-hits-52week-low-at-3341-usd-93CH-5080299",
-    "Cybersecurity|https://www.investing.com/news/company-news/disney-names-jennifer-prince-as-first-head-of-commercial-partnerships-93CH-5080312",
     "Cybersecurity|https://www.investing.com/news/company-news/goodyear-names-new-cto-as-helsel-retires-after-30-years-93CH-5080313",
     "SG Banks|https://www.investing.com/news/analyst-ratings/mizuho-raises-humana-stock-price-target-to-570-on-stronger-eps-outlook-93CH-5080346",
     "SG Banks|https://www.investing.com/news/sec-filings/corecivic-board-approves-updates-to-deferred-compensation-plans-93CH-5080352",
@@ -5000,7 +4998,9 @@
     "SG Banks|https://www.investing.com/news/economy-news/ukrainian-drones-strike-russian-factory-as-crossborder-attacks-intensify-5069581",
     "SG Banks|https://www.investing.com/news/commodities-news/houthirun-news-agency-reports-55-killed-in-saudi-strikes-on-yemen-5083620",
     "Watchlist|https://www.investing.com/news/economy-news/ukrainian-drones-strike-russian-factory-as-crossborder-attacks-intensify-5069581",
-    "Watchlist|https://www.investing.com/news/commodities-news/houthirun-news-agency-reports-55-killed-in-saudi-strikes-on-yemen-5083620"
+    "Watchlist|https://www.investing.com/news/commodities-news/houthirun-news-agency-reports-55-killed-in-saudi-strikes-on-yemen-5083620",
+    "AI|f3cb196d-6484-3645-9a6f-a0c7bd315947",
+    "Watchlist|f3cb196d-6484-3645-9a6f-a0c7bd315947"
   ],
   "topic_error": "",
   "last_digest": "2026-12-12",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797097647.6551034,
+  "last_check": 1797098575.8687267,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
