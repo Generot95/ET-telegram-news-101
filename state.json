@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|e7470eb3-3f63-376c-9623-4e27647706c0",
-    "AI|77ef1277-c2b8-3c8d-a054-6fbbe0ab4b8b",
-    "Crypto|e7470eb3-3f63-376c-9623-4e27647706c0",
-    "Crypto|66c263aa-c37f-3581-937a-47981422313d",
-    "Watchlist|77ef1277-c2b8-3c8d-a054-6fbbe0ab4b8b",
-    "Watchlist|e7470eb3-3f63-376c-9623-4e27647706c0",
-    "Watchlist|66c263aa-c37f-3581-937a-47981422313d",
-    "AI|05e747be-1e49-3d93-b21f-2ff89cb44ea0",
-    "War|092dada7-2c43-343d-a2ae-7a455751b396",
-    "War|f1955bab-f0c3-4439-a705-92b29c3d9995",
-    "Crypto|6f1cf87e-bce9-36f0-a83f-5c26e924f934",
     "Crypto|fca380cc-6a4a-48bf-92c8-4ae79c834a46",
     "Watchlist|05e747be-1e49-3d93-b21f-2ff89cb44ea0",
     "War|84e3d439-057d-3ea2-b1a7-84e990716b0d",
@@ -5000,7 +4989,18 @@
     "SG Banks|https://www.straitstimes.com/business/invest/more-property-launches-and-choices-for-home-buyers-in-2027",
     "Watchlist|e7347a92-79ae-3cd1-a02f-a49ac32868a8",
     "SG Banks|https://www.straitstimes.com/business/invest/how-to-breeze-through-a-stock-market-that-is-on-yo-yo",
-    "SG Banks|https://www.straitstimes.com/business/chatgpt-creator-openai-loses-second-trademark-opposition-in-singapore"
+    "SG Banks|https://www.straitstimes.com/business/chatgpt-creator-openai-loses-second-trademark-opposition-in-singapore",
+    "AI|e3731a00-4a8d-31cf-8d1b-0feeae2d4c98",
+    "Watchlist|e3731a00-4a8d-31cf-8d1b-0feeae2d4c98",
+    "AI|5405b978-2ec3-38fd-a5cb-7330584c55b0",
+    "Watchlist|5405b978-2ec3-38fd-a5cb-7330584c55b0",
+    "AI|706657e0-420c-3a55-97ff-27f74af7a6b1",
+    "Crypto|706657e0-420c-3a55-97ff-27f74af7a6b1",
+    "Crypto|3746b12f-45f7-3a43-aa4b-6c7a1e19d537",
+    "Watchlist|706657e0-420c-3a55-97ff-27f74af7a6b1",
+    "War|WP-MKTW-0005390171",
+    "AI|WP-MKTW-0005390171",
+    "Cybersecurity|WP-MKTW-0005390171"
   ],
   "topic_error": "",
   "last_digest": "2026-12-12",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797093984.907315,
+  "last_check": 1797094894.451593,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
