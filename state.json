@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/ftse-100-slips-as-financials-energy-stocks-drag-5078832",
     "Cybersecurity|https://www.investing.com/news/sec-filings/flux-power-receives-waiver-for-loan-default-from-gibraltar-business-capital-93CH-5080637",
     "Cybersecurity|https://www.investing.com/news/company-news/lakeland-fire--safety-q3-fy27-slides-margins-surge-revenue-misses-93CH-5080639",
     "Cybersecurity|https://www.investing.com/news/sec-filings/sei-investments-grants-retention-equity-awards-to-key-executives-93CH-5080643",
@@ -5000,7 +4999,8 @@
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/ctt-pharmaceutical-director-buys-180-in-company-stock-93CH-5083846",
     "SG Banks|https://www.investing.com/news/insider-trading-news/ctt-pharmaceutical-director-buys-180-in-company-stock-93CH-5083846",
     "Watchlist|https://www.investing.com/news/insider-trading-news/ctt-pharmaceutical-director-buys-180-in-company-stock-93CH-5083846",
-    "Crypto|52dc1a86-a869-3dc2-9ecc-f95659f72d19"
+    "Crypto|52dc1a86-a869-3dc2-9ecc-f95659f72d19",
+    "War|3696acea-3569-312b-b29b-498443692d44"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797146268.171111,
+  "last_check": 1797147201.6319745,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
