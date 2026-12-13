@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|WP-MKTW-0005390878",
-    "Iran|https://www.iranintl.com/en/202612102950",
-    "AI|3d4e8ed9-ab52-3d55-bd2e-dc0121d21956",
-    "AI|WP-MKTW-0005390878",
-    "Cybersecurity|WP-MKTW-0005390878",
-    "Watchlist|3d4e8ed9-ab52-3d55-bd2e-dc0121d21956",
-    "War|WP-MKTW-0005371270",
-    "AI|WP-MKTW-0005371270",
-    "Cybersecurity|WP-MKTW-0005371270",
-    "Watchlist|cbe6baf8-a79c-4c79-92ac-e92d5478ab7c",
-    "Crypto|a05b84a6-5ad3-386f-b2ab-ba80cabd4879",
-    "Watchlist|f84c8d5f-b0db-3490-a77e-8ea054099de4",
     "AI|4297e11c-d2e2-3fc9-b4d6-8810c9fa3d4c",
     "AI|e725790b-c90a-3502-9f66-77208baace22",
     "Watchlist|4297e11c-d2e2-3fc9-b4d6-8810c9fa3d4c",
@@ -5000,7 +4988,19 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/comfort-systems-usa-ceo-sells-566m-in-common-stock-93CH-5083825",
     "Watchlist|https://www.investing.com/news/insider-trading-news/artivion-executive-lance-a-berry-sells-373995-in-stock-93CH-5083826",
     "SG Banks|/companies-markets/transport-logistics/3-european-budget-airlines-say-data-over-half-million-customers-has-been-compromised",
-    "Watchlist|/companies-markets/transport-logistics/3-european-budget-airlines-say-data-over-half-million-customers-has-been-compromised"
+    "Watchlist|/companies-markets/transport-logistics/3-european-budget-airlines-say-data-over-half-million-customers-has-been-compromised",
+    "SG Banks|/companies-markets/transport-logistics/data-over-half-million-customers-has-been-compromised-say-3-european-budget-airlines",
+    "Watchlist|/companies-markets/transport-logistics/data-over-half-million-customers-has-been-compromised-say-3-european-budget-airlines",
+    "Iran|https://www.iranintl.com/en/202612102950",
+    "AI|https://www.investing.com/news/cryptocurrency-news/bitcoin-trades-above-48k-as-30bn-wallet-migration-reshapes-crypto-holdings-5083830",
+    "AI|https://www.investing.com/news/insider-trading-news/community-west-bancshares-director-buys-46070-in-stock-93CH-5083834",
+    "Crypto|https://www.investing.com/news/cryptocurrency-news/bitcoin-trades-above-48k-as-30bn-wallet-migration-reshapes-crypto-holdings-5083830",
+    "Cybersecurity|https://www.investing.com/news/cryptocurrency-news/bitcoin-trades-above-48k-as-30bn-wallet-migration-reshapes-crypto-holdings-5083830",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/community-west-bancshares-director-buys-46070-in-stock-93CH-5083834",
+    "SG Banks|https://www.investing.com/news/cryptocurrency-news/bitcoin-trades-above-48k-as-30bn-wallet-migration-reshapes-crypto-holdings-5083830",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/community-west-bancshares-director-buys-46070-in-stock-93CH-5083834",
+    "Watchlist|https://www.investing.com/news/cryptocurrency-news/bitcoin-trades-above-48k-as-30bn-wallet-migration-reshapes-crypto-holdings-5083830",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/community-west-bancshares-director-buys-46070-in-stock-93CH-5083834"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797141694.141696,
+  "last_check": 1797142596.633718,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
