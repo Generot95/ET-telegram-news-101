@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|f7dddb8c-867e-3288-b269-0f5d2fd442ec",
-    "Watchlist|f7dddb8c-867e-3288-b269-0f5d2fd442ec",
-    "Watchlist|be57d932-a2f0-30ff-a461-398c0f3fc1dd",
-    "Crypto|b712eb66-3cc2-33d9-b4cb-b1128c72f2f7",
-    "Crypto|4e4f102a-3f9b-36d3-82d1-fe75a2d01e46",
-    "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-costco-beats-q1-2026-estimates-as-sales-stay-strong-93CH-5080682",
-    "AI|https://www.investing.com/news/sec-filings/flexsteel-industries-shareholders-elect-directors-and-approve-executive-pay-93CH-5080684",
-    "AI|https://www.investing.com/news/sec-filings/ryman-hospitality-properties-declares-125-dividend-per-share-and-op-unit-93CH-5080686",
     "AI|https://www.investing.com/news/stock-market-news/fate-of-us-chinese-car-ban-remains-in-doubt-despite-house-vote-5080683",
     "AI|https://www.investing.com/news/stock-market-news/live-nation-rival-aeg-explores-ipo-at-potential-20-bln-valuation-wsj-93CH-5080687",
     "AI|https://www.investing.com/news/sec-filings/ashford-hospitality-trust-receives-nyse-delisting-notice-securities-move-to-otc-93CH-5080688",
@@ -5000,7 +4992,15 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/5-big-analyst-ai-moves-micron-and-tesla-downgraded-2027-top-picks-unveiled-5083619",
     "Watchlist|https://www.investing.com/news/insider-trading-news/japan-post-sells-129-million-of-aflac-stock-93CH-5083875",
     "SG Banks|/companies-markets/ai-cyber-cancer-catch-it-it-spreads",
-    "Watchlist|/companies-markets/ai-cyber-cancer-catch-it-it-spreads"
+    "Watchlist|/companies-markets/ai-cyber-cancer-catch-it-it-spreads",
+    "AI|https://www.investing.com/news/economy-news/european-power-market-turmoil-raises-fears-of-deeper-winter-energy-crisis-5083889",
+    "AI|https://www.investing.com/news/insider-trading-news/esco-technologies-director-jeremy-abson-buys-394k-in-stock-93CH-5083897",
+    "Cybersecurity|https://www.investing.com/news/economy-news/european-power-market-turmoil-raises-fears-of-deeper-winter-energy-crisis-5083889",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/esco-technologies-director-jeremy-abson-buys-394k-in-stock-93CH-5083897",
+    "SG Banks|https://www.investing.com/news/economy-news/european-power-market-turmoil-raises-fears-of-deeper-winter-energy-crisis-5083889",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/esco-technologies-director-jeremy-abson-buys-394k-in-stock-93CH-5083897",
+    "Watchlist|https://www.investing.com/news/economy-news/european-power-market-turmoil-raises-fears-of-deeper-winter-energy-crisis-5083889",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/esco-technologies-director-jeremy-abson-buys-394k-in-stock-93CH-5083897"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797154534.3702734,
+  "last_check": 1797155447.325176,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
