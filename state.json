@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/company-news/voyager-drops-vy7523-after-alzheimers-trial-misses-tau-pet-goal-93CH-5079367",
-    "AI|https://www.investing.com/news/company-news/enphase-demos-solidstate-transformer-at-345-kv-for-ai-data-centers-93CH-5079366",
-    "AI|https://www.investing.com/news/company-news/roboai-unit-signs-uae-deal-targeting-90m-opportunity-93CH-5079408",
-    "AI|https://www.investing.com/news/company-news/artelos-art2713-plus-semaglutide-shows-40-weight-loss-in-mice-93CH-5079409",
-    "AI|https://www.investing.com/news/company-news/ericsson-extends-swisscom-deal-adds-fastweb-in-italy-93CH-5079455",
-    "Cybersecurity|https://www.investing.com/news/company-news/terrestrial-energy-wins-79m-texas-grant-for-molten-salt-reactor-93CH-5079363",
-    "Cybersecurity|https://www.investing.com/news/company-news/evolv-technology-surpasses-10000-global-system-deployments-93CH-5079365",
     "Cybersecurity|https://www.investing.com/news/company-news/cyabra-launches-election-integrity-protocol-for-governments-93CH-5079364",
     "Cybersecurity|https://www.investing.com/news/company-news/voyager-drops-vy7523-after-alzheimers-trial-misses-tau-pet-goal-93CH-5079367",
     "Cybersecurity|https://www.investing.com/news/company-news/enphase-demos-solidstate-transformer-at-345-kv-for-ai-data-centers-93CH-5079366",
@@ -5000,7 +4993,14 @@
     "SG Banks|https://www.investing.com/news/insider-trading-news/citi-trends-director-buys-36200-in-company-stock-93CH-5083773",
     "Watchlist|https://www.investing.com/news/insider-trading-news/citi-trends-director-buys-36200-in-company-stock-93CH-5083773",
     "SG Banks|/companies-markets/telcos-media-tech/netflixs-reported-fifa-world-cup-deal-us-latest-test-sports-love-affair-streaming",
-    "Watchlist|/companies-markets/telcos-media-tech/netflixs-reported-fifa-world-cup-deal-us-latest-test-sports-love-affair-streaming"
+    "Watchlist|/companies-markets/telcos-media-tech/netflixs-reported-fifa-world-cup-deal-us-latest-test-sports-love-affair-streaming",
+    "AI|201be0b8-c1e8-3fa1-827d-dadf3616158b",
+    "Watchlist|201be0b8-c1e8-3fa1-827d-dadf3616158b",
+    "AI|https://www.investing.com/news/economy-news/britains-burnham-to-push-for-global-ai-safety-agreement-at-g20-summit-5083778",
+    "Cybersecurity|https://www.investing.com/news/economy-news/britains-burnham-to-push-for-global-ai-safety-agreement-at-g20-summit-5083778",
+    "SG Banks|https://www.investing.com/news/economy-news/britains-burnham-to-push-for-global-ai-safety-agreement-at-g20-summit-5083778",
+    "Watchlist|https://www.investing.com/news/economy-news/britains-burnham-to-push-for-global-ai-safety-agreement-at-g20-summit-5083778",
+    "Cybersecurity|0bf21aa2-bbaa-3259-9587-4c4d797b573b"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797127937.5039546,
+  "last_check": 1797128871.7076108,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
