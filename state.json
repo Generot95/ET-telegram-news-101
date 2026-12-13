@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/asia-stocks-tumble-as-ai-funding-fears-hammer-chipmakers-5080955",
-    "Cybersecurity|https://www.investing.com/news/general-news/factboxus-measles-death-count-climbs-as-cases-surge-5080956",
-    "SG Banks|https://www.investing.com/news/general-news/us-cdc-reports-13-measlesrelated-deaths-in-2026-as-nationwide-outbreak-surges-5080933",
-    "SG Banks|https://www.investing.com/news/stock-market-news/asia-stocks-tumble-as-ai-funding-fears-hammer-chipmakers-5080955",
-    "SG Banks|https://www.investing.com/news/general-news/factboxus-measles-death-count-climbs-as-cases-surge-5080956",
-    "Watchlist|https://www.investing.com/news/general-news/us-cdc-reports-13-measlesrelated-deaths-in-2026-as-nationwide-outbreak-surges-5080933",
-    "Watchlist|https://www.investing.com/news/stock-market-news/asia-stocks-tumble-as-ai-funding-fears-hammer-chipmakers-5080955",
-    "Watchlist|https://www.investing.com/news/general-news/factboxus-measles-death-count-climbs-as-cases-surge-5080956",
-    "AI|https://www.investing.com/news/insider-trading-news/saba-capital-buys-137772-of-ellsworth-growth--income-fund-93CH-5080967",
-    "AI|https://www.investing.com/news/insider-trading-news/rimini-street-evp-kevin-maddock-sells-54000-in-common-stock-93CH-5080968",
     "AI|https://www.investing.com/news/stock-market-news/huntington-shares-fall-overnight-after-report-of-alleged-tier1-cyber-breach-5080969",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/saba-capital-buys-137772-of-ellsworth-growth--income-fund-93CH-5080967",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/rimini-street-evp-kevin-maddock-sells-54000-in-common-stock-93CH-5080968",
@@ -5000,7 +4990,17 @@
     "SG Banks|/companies-markets/reits-property/interest-rates-cast-long-shadow-s-reits-domestic-assets-data-centres-favoured-2027",
     "SG Banks|https://www.straitstimes.com/business/askst-jobs-my-former-colleague-keeps-criticising-my-work-online-should-i-respond",
     "SG Banks|https://www.straitstimes.com/business/companies-markets/no-need-to-juggle-multiple-apps-while-shopping-at-the-mall-shopback-ceo",
-    "Watchlist|/companies-markets/reits-property/interest-rates-cast-long-shadow-s-reits-domestic-assets-data-centres-favoured-2027"
+    "Watchlist|/companies-markets/reits-property/interest-rates-cast-long-shadow-s-reits-domestic-assets-data-centres-favoured-2027",
+    "War|https://www.investing.com/news/world-news/analysisukraine-hits-back-on-battlefield-while-suffering-under-russian-strikes-5083888",
+    "War|https://www.investing.com/news/world-news/ukraines-zelenskiy-urges-allies-not-to-ignore-intensifying-russian-attacks-5083942",
+    "War|https://www.investing.com/news/world-news/israeli-pm-eisenkot-reportedly-expected-to-meet-trump-in-florida-next-week-5084045",
+    "War|https://www.investing.com/news/world-news/six-million-dollar-man-star-lee-majors-dies-at-87-reports-say-5084023",
+    "War|https://www.investing.com/news/world-news/serbia-seeks-cause-of-blasts-at-explosives-plant-residents-sift-rubble-5083877",
+    "War|https://www.investing.com/news/world-news/liang-killing-spurs-talk-on-antiasian-violence-nyc-mayor-tells-nbc-5084060",
+    "War|https://www.investing.com/news/world-news/israels-eisenkot-expected-to-meet-trump-in-florida-this-month-official-says-5084059",
+    "War|https://www.investing.com/news/world-news/uks-burnham-vows-to-call-out-putin-over-ukraine-at-g20-5084085",
+    "War|https://www.investing.com/news/world-news/syrian-security-force-member-killed-in-operation-against-islamic-state-in-aleppo-5083993",
+    "Crypto|eb89ec20-25bb-33fc-ae4d-c48927f5caa1"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797195839.275981,
+  "last_check": 1797196767.191127,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-13"
