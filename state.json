@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|7e15603b-904d-3050-bfbd-fcac826787c4",
-    "SG Banks|/companies-markets/stocks-watch-sgx-bumitama-agri-del-monte-pacific",
-    "Watchlist|/companies-markets/stocks-watch-sgx-bumitama-agri-del-monte-pacific",
-    "Cybersecurity|97a77f7e-30af-3548-83e7-25bb25517d5e",
-    "AI|e56b5ebb-c3ac-3873-94e4-191723ef0849",
-    "Watchlist|e56b5ebb-c3ac-3873-94e4-191723ef0849",
-    "AI|8bb9e467-78b8-3d4e-aaba-59e808c0e1e5",
-    "War|f19d181b-5fd8-397e-8c34-b177de86e051",
-    "Crypto|dc4e1205-1c73-3e49-a434-b94d74408b38",
     "Watchlist|8bb9e467-78b8-3d4e-aaba-59e808c0e1e5",
     "Watchlist|6f55bdb4-14bf-3ccf-9548-f70caa26e35a",
     "AI|https://www.investing.com/news/company-news/franklin-electric-closes-170m-acquisition-of-challenge-pumps-93CH-5080777",
@@ -5000,7 +4991,16 @@
     "Watchlist|456069aa-6ed5-3049-b501-b827ebb2cb4b",
     "Watchlist|652c84bf-d67b-3771-aa7d-56738e0e3f71",
     "Watchlist|94d39ba5-623e-3a33-b7ce-bda323d56620",
-    "SG Banks|/companies-markets/banking-finance/us-dollar-gives-back-some-gains-traders-turn-fed"
+    "SG Banks|/companies-markets/banking-finance/us-dollar-gives-back-some-gains-traders-turn-fed",
+    "Watchlist|78ebdbb7-d535-3831-9aa8-a9051b5ce8fd",
+    "AI|78ebdbb7-d535-3831-9aa8-a9051b5ce8fd",
+    "Crypto|7bfab28f-c1ea-3bba-bd8c-56a20546632e",
+    "SG Banks|/companies-markets/stocks-watch-sgx-bumitama-agri-del-monte-pacific",
+    "AI|a8b69407-1fe6-30eb-8a27-8c048fa24140",
+    "AI|dc78518c-ef9e-3473-83ad-68bebede08ca",
+    "Watchlist|a8b69407-1fe6-30eb-8a27-8c048fa24140",
+    "Watchlist|dc78518c-ef9e-3473-83ad-68bebede08ca",
+    "Watchlist|/companies-markets/stocks-watch-sgx-bumitama-agri-del-monte-pacific"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797169235.7925334,
+  "last_check": 1797170145.0344403,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-13"
