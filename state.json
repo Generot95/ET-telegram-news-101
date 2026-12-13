@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-lakeland-fire--safety-q3-2026-revenue-trails-forecast-93CH-5080616",
-    "AI|https://www.investing.com/news/transcripts/arrive-ai-at-emerging-growth-conference-98-betting-on-the-last-inch-93CH-5080617",
-    "AI|https://www.investing.com/news/insider-trading-news/azitra-ceo-francisco-salva-purchases-212-in-company-stock-93CH-5080626",
-    "AI|https://www.investing.com/news/sec-filings/bnb-standard-shareholders-approve-2026-equity-plan-ceo-receives-new-hire-grant-93CH-5080627",
     "AI|https://www.investing.com/news/insider-trading-news/lifestance-health-director-kenneth-burdick-sells-313212-in-stock-93CH-5080629",
     "AI|https://www.investing.com/news/insider-trading-news/circle-internet-officer-sells-11-million-in-stock-93CH-5080630",
     "AI|https://www.investing.com/news/stock-market-news/why-is-gamestop-stock-plunging-today-93CH-5080610",
@@ -5000,7 +4996,11 @@
     "Watchlist|d99fe25b-287a-3169-aeab-28a79783db41",
     "SG Banks|/companies-markets/consumer-healthcare/pepsico-board-weigh-successors-ceo-laguarta-frustration-over-financial-results-grows-wsj",
     "Watchlist|/companies-markets/consumer-healthcare/pepsico-board-weigh-successors-ceo-laguarta-frustration-over-financial-results-grows-wsj",
-    "AI|8fd2ee23-ee43-3789-a9b5-4d26580cf887"
+    "AI|8fd2ee23-ee43-3789-a9b5-4d26580cf887",
+    "AI|https://www.investing.com/news/economy-news/trump-says-putin-will-join-g20-summit-virtually-excludes-zelenskyy-5083795",
+    "Cybersecurity|https://www.investing.com/news/economy-news/trump-says-putin-will-join-g20-summit-virtually-excludes-zelenskyy-5083795",
+    "SG Banks|https://www.investing.com/news/economy-news/trump-says-putin-will-join-g20-summit-virtually-excludes-zelenskyy-5083795",
+    "Watchlist|https://www.investing.com/news/economy-news/trump-says-putin-will-join-g20-summit-virtually-excludes-zelenskyy-5083795"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797133433.0715165,
+  "last_check": 1797134362.0991027,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
