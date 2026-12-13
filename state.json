@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|41de9b70-dc1e-3bbc-b47e-a0b6386d1b5f",
-    "Watchlist|https://www.investing.com/news/stock-market-news/ftse-100-slips-as-financials-energy-stocks-drag-5078832",
-    "Watchlist|https://www.investing.com/news/sec-filings/flux-power-receives-waiver-for-loan-default-from-gibraltar-business-capital-93CH-5080637",
-    "Watchlist|https://www.investing.com/news/company-news/lakeland-fire--safety-q3-fy27-slides-margins-surge-revenue-misses-93CH-5080639",
-    "Watchlist|https://www.investing.com/news/sec-filings/sei-investments-grants-retention-equity-awards-to-key-executives-93CH-5080643",
-    "Watchlist|https://www.investing.com/news/sec-filings/ionis-pharmaceuticals-updates-bylaws-to-revise-director-nomination-and-meeting-rules-93CH-5080653",
     "Watchlist|https://www.investing.com/news/commodities-news/exclusivechile-regulator-charges-codelco-over-mine-accident-document-shows-5080089",
     "Watchlist|https://www.investing.com/news/stock-market-news/morgan-stanleys-private-credit-fund-sees-drop-in-redemption-requests-5080657",
     "Watchlist|https://www.investing.com/news/sec-filings/soar-ai-stockholders-approve-share-increase-and-board-elections-at-annual-meeting-93CH-5080658",
@@ -5000,7 +4994,13 @@
     "AI|https://www.investing.com/news/company-news/astrazeneca-eyes-10-billion-rhythm-deal-to-boost-rare-disease-business--ft-5083865",
     "Cybersecurity|https://www.investing.com/news/company-news/astrazeneca-eyes-10-billion-rhythm-deal-to-boost-rare-disease-business--ft-5083865",
     "SG Banks|https://www.investing.com/news/company-news/astrazeneca-eyes-10-billion-rhythm-deal-to-boost-rare-disease-business--ft-5083865",
-    "Watchlist|https://www.investing.com/news/company-news/astrazeneca-eyes-10-billion-rhythm-deal-to-boost-rare-disease-business--ft-5083865"
+    "Watchlist|https://www.investing.com/news/company-news/astrazeneca-eyes-10-billion-rhythm-deal-to-boost-rare-disease-business--ft-5083865",
+    "AI|https://www.investing.com/news/company-news/kingdom-holding-seeks-38-billion-riyad-bank-stake-from-saudi-wealth-fund-5083868",
+    "Cybersecurity|https://www.investing.com/news/company-news/kingdom-holding-seeks-38-billion-riyad-bank-stake-from-saudi-wealth-fund-5083868",
+    "Watchlist|41de9b70-dc1e-3bbc-b47e-a0b6386d1b5f",
+    "Iran|https://www.iranintl.com/en/202612110878",
+    "AI|9a0cb16a-9162-3398-bab5-750684aa19ca",
+    "Watchlist|9a0cb16a-9162-3398-bab5-750684aa19ca"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797150877.996036,
+  "last_check": 1797151796.7676108,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
