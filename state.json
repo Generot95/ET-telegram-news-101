@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|8949010e-8976-31b3-92a1-422447652d73",
-    "Iran|https://www.iranintl.com/en/202612088685",
     "War|WP-MKTW-0005390878",
     "Iran|https://www.iranintl.com/en/202612102950",
     "AI|3d4e8ed9-ab52-3d55-bd2e-dc0121d21956",
@@ -5000,7 +4998,9 @@
     "SG Banks|https://www.investing.com/news/insider-trading-news/artivion-executive-lance-a-berry-sells-373995-in-stock-93CH-5083826",
     "Watchlist|https://www.investing.com/news/insider-trading-news/essential-utilities-executive-sells-11774-in-common-stock-93CH-5083820",
     "Watchlist|https://www.investing.com/news/insider-trading-news/comfort-systems-usa-ceo-sells-566m-in-common-stock-93CH-5083825",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/artivion-executive-lance-a-berry-sells-373995-in-stock-93CH-5083826"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/artivion-executive-lance-a-berry-sells-373995-in-stock-93CH-5083826",
+    "SG Banks|/companies-markets/transport-logistics/3-european-budget-airlines-say-data-over-half-million-customers-has-been-compromised",
+    "Watchlist|/companies-markets/transport-logistics/3-european-budget-airlines-say-data-over-half-million-customers-has-been-compromised"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797140772.1107035,
+  "last_check": 1797141694.141696,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
