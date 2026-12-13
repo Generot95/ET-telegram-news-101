@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/company-news/mbx-biosciences-prices-400m-public-stock-offering-at-76-93CH-5080881",
-    "AI|https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
-    "AI|https://www.investing.com/news/economy-news/rbnzs-williams-says-weak-kiwi-likely-to-lift-inflation-but-persistence-drivers-key-5080883",
-    "AI|https://www.investing.com/news/cryptocurrency-news/bitcoin-dips-below-47k-but-set-for-first-positive-week-in-10-5080884",
-    "Crypto|https://www.investing.com/news/cryptocurrency-news/bitcoin-dips-below-47k-but-set-for-first-positive-week-in-10-5080884",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/edwards-lifesciences-executive-sells-303m-in-company-stock-93CH-5080875",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/remitly-global-director-joshua-hug-sells-270875-in-stock-93CH-5080876",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/sk-innovation-weighs-15-bln-refinery-stake-sale-to-vitol-5080877",
-    "Cybersecurity|https://www.investing.com/news/company-news/mbx-biosciences-prices-400m-public-stock-offering-at-76-93CH-5080881",
-    "Cybersecurity|https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
     "Cybersecurity|https://www.investing.com/news/economy-news/rbnzs-williams-says-weak-kiwi-likely-to-lift-inflation-but-persistence-drivers-key-5080883",
     "Cybersecurity|https://www.investing.com/news/cryptocurrency-news/bitcoin-dips-below-47k-but-set-for-first-positive-week-in-10-5080884",
     "SG Banks|https://www.investing.com/news/insider-trading-news/edwards-lifesciences-executive-sells-303m-in-company-stock-93CH-5080875",
@@ -5000,7 +4990,17 @@
     "Cybersecurity|8b0ec3e5-b6d9-3a3c-a14d-201602a0fbbc",
     "Watchlist|8b0ec3e5-b6d9-3a3c-a14d-201602a0fbbc",
     "Watchlist|d8ab548f-1242-359b-8fa5-3a2d78ecd5f7",
-    "War|https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882"
+    "War|https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
+    "AI|bed88e1e-1739-393d-ac0f-f55f61fc3399",
+    "Watchlist|bed88e1e-1739-393d-ac0f-f55f61fc3399",
+    "Watchlist|38e7d556-07d8-3a3b-9012-d0ba714bc591",
+    "Watchlist|06a62a17-0a87-40a2-a002-5644caee239a",
+    "AI|02f55fcc-7140-39e0-8510-10e4fa4825ef",
+    "AI|38e7d556-07d8-3a3b-9012-d0ba714bc591",
+    "AI|06a62a17-0a87-40a2-a002-5644caee239a",
+    "Watchlist|02f55fcc-7140-39e0-8510-10e4fa4825ef",
+    "Crypto|https://www.investing.com/news/cryptocurrency-news/bitcoin-dips-below-47k-but-set-for-first-positive-week-in-10-5080884",
+    "War|0e4f6a3c-4fd3-3ff0-a3f4-4b590f14daad"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797181138.6687336,
+  "last_check": 1797182064.0143404,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-13"
