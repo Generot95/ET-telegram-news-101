@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/fintech-plaid-eyes-ipo-in-early-2027-at-15-bln-valuation-wsj-reports-5080944",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/sentinelone-accounting-chief-sells-262848-in-company-stock-93CH-5080935",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/cingulate-director-peter-j-werth-sells-255328-in-common-stock-93CH-5080934",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/thoma-bravo-sells-6364-million-in-sailpoint-shares-93CH-5080936",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/thoma-bravo-funds-sell-636-million-in-sailpoint-stock-93CH-5080937",
-    "Watchlist|https://www.investing.com/news/stock-market-news/fintech-plaid-eyes-ipo-in-early-2027-at-15-bln-valuation-wsj-reports-5080944",
-    "AI|495802fc-6fdb-3f17-8048-e5ed8b08ff9e",
-    "SG Banks|efc49ad0-c831-3e20-afa4-6fd592ae9a0f",
-    "SG Banks|https://www.channelnewsasia.com/business/australia-pm-meet-ai-ceos-cyberattack-surge-threatens-economy-6708931",
-    "Crypto|8883727a-2a9a-3e5c-985a-658a053795b2",
-    "SG Banks|/companies-markets/capital-markets-currencies/asian-stocks-tumble-ai-concerns-bonds-climb-markets-wrap",
     "Watchlist|/companies-markets/capital-markets-currencies/asian-stocks-tumble-ai-concerns-bonds-climb-markets-wrap",
     "AI|1c05d18b-cdb9-35b3-a80a-1869457b7306",
     "AI|533c7834-4832-3151-867c-f66d03a1583e",
@@ -5000,7 +4989,18 @@
     "AI|856bb234-7056-338c-8ebb-c90999db0f29",
     "Watchlist|856bb234-7056-338c-8ebb-c90999db0f29",
     "War|fabb05a0-c1bc-3389-b6c3-df38f5d6742d",
-    "Watchlist|7028a4bc-a913-3a05-b507-a19555ffa521"
+    "Watchlist|7028a4bc-a913-3a05-b507-a19555ffa521",
+    "AI|36a9f5b3-f414-3af6-8b7a-d7642c737861",
+    "AI|d89ae83e-fa48-3f65-98f2-6d7f8a7e2fce",
+    "Watchlist|36a9f5b3-f414-3af6-8b7a-d7642c737861",
+    "Watchlist|d89ae83e-fa48-3f65-98f2-6d7f8a7e2fce",
+    "AI|https://www.investing.com/news/stock-market-news/bps-us-shale-unit-reaches-agreement-with-socar-for-natural-gas-assets-5084090",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/bps-us-shale-unit-reaches-agreement-with-socar-for-natural-gas-assets-5084090",
+    "SG Banks|https://www.investing.com/news/stock-market-news/bps-us-shale-unit-reaches-agreement-with-socar-for-natural-gas-assets-5084090",
+    "Watchlist|https://www.investing.com/news/stock-market-news/bps-us-shale-unit-reaches-agreement-with-socar-for-natural-gas-assets-5084090",
+    "SG Banks|efc49ad0-c831-3e20-afa4-6fd592ae9a0f",
+    "AI|fc314656-8cf1-373a-87c7-f2b2f8655e3d",
+    "Watchlist|fc314656-8cf1-373a-87c7-f2b2f8655e3d"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797193998.3249319,
+  "last_check": 1797194908.043423,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-13"
