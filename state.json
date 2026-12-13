@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/insider-trading-news/lifestance-health-director-kenneth-burdick-sells-313212-in-stock-93CH-5080629",
-    "AI|https://www.investing.com/news/insider-trading-news/circle-internet-officer-sells-11-million-in-stock-93CH-5080630",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-gamestop-stock-plunging-today-93CH-5080610",
-    "AI|https://www.investing.com/news/company-news/metalero-mining-plans-2m-private-placement-to-fund-exploration-93CH-5080602",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-mitek-systems-stock-surging-today-93CH-5080612",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-planet-labs-stock-sliding-today-93CH-5080613",
     "Cybersecurity|https://www.investing.com/news/transcripts/cytodyn-at-life-sciences-virtual-investor-forum-leronlimab-push-93CH-5080614",
@@ -5000,7 +4996,11 @@
     "AI|https://www.investing.com/news/economy-news/trump-says-putin-will-join-g20-summit-virtually-excludes-zelenskyy-5083795",
     "Cybersecurity|https://www.investing.com/news/economy-news/trump-says-putin-will-join-g20-summit-virtually-excludes-zelenskyy-5083795",
     "SG Banks|https://www.investing.com/news/economy-news/trump-says-putin-will-join-g20-summit-virtually-excludes-zelenskyy-5083795",
-    "Watchlist|https://www.investing.com/news/economy-news/trump-says-putin-will-join-g20-summit-virtually-excludes-zelenskyy-5083795"
+    "Watchlist|https://www.investing.com/news/economy-news/trump-says-putin-will-join-g20-summit-virtually-excludes-zelenskyy-5083795",
+    "SG Banks|/companies-markets/directors-buy-abundante-stamford-land-tai-sin-electric-attika-metaoptics-zixin-propose-placements",
+    "Watchlist|/companies-markets/directors-buy-abundante-stamford-land-tai-sin-electric-attika-metaoptics-zixin-propose-placements",
+    "War|https://www.investing.com/news/world-news/rightwing-firebrand-lang-detained-after-fleeing-a-riot-at-site-of-deadly-shooting-5083785",
+    "Iran|https://www.iranintl.com/en/202612123997"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797134362.0991027,
+  "last_check": 1797135272.8085163,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
