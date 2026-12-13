@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-planet-labs-stock-sliding-today-93CH-5080613",
-    "Watchlist|https://www.investing.com/news/transcripts/cytodyn-at-life-sciences-virtual-investor-forum-leronlimab-push-93CH-5080614",
-    "Watchlist|https://www.investing.com/news/sec-filings/treeline-biosciences-completes-merger-asset-sale-and-leadership-transition-93CH-5080615",
     "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-lakeland-fire--safety-q3-2026-revenue-trails-forecast-93CH-5080616",
     "Watchlist|https://www.investing.com/news/transcripts/arrive-ai-at-emerging-growth-conference-98-betting-on-the-last-inch-93CH-5080617",
     "Watchlist|https://www.investing.com/news/insider-trading-news/azitra-ceo-francisco-salva-purchases-212-in-company-stock-93CH-5080626",
@@ -5000,7 +4997,10 @@
     "SG Banks|https://www.investing.com/news/insider-trading-news/crexendo-officer-jon-brinton-buys-23450-in-common-stock-93CH-5083811",
     "SG Banks|https://www.investing.com/news/company-news/wisetech-founder-richard-white-rules-out-nearterm-retirement-5083814",
     "Watchlist|https://www.investing.com/news/insider-trading-news/crexendo-officer-jon-brinton-buys-23450-in-common-stock-93CH-5083811",
-    "Watchlist|https://www.investing.com/news/company-news/wisetech-founder-richard-white-rules-out-nearterm-retirement-5083814"
+    "Watchlist|https://www.investing.com/news/company-news/wisetech-founder-richard-white-rules-out-nearterm-retirement-5083814",
+    "AI|1eee6cda-2ecf-35bc-90ea-9060661a9eff",
+    "Crypto|1eee6cda-2ecf-35bc-90ea-9060661a9eff",
+    "Watchlist|1eee6cda-2ecf-35bc-90ea-9060661a9eff"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797138933.042472,
+  "last_check": 1797139858.368168,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
