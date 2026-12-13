@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|85aba919-7fcf-3418-88fb-03ca6c865ebf",
-    "AI|9d5b6b36-293d-3ee5-8325-176f26a0005f",
-    "Watchlist|9d5b6b36-293d-3ee5-8325-176f26a0005f",
-    "AI|https://www.investing.com/news/insider-trading-news/fastly-cfo-sells-125820-in-common-stock-93CH-5080923",
-    "AI|https://www.investing.com/news/insider-trading-news/fastly-cto-artur-bergman-sells-114-million-in-stock-93CH-5080922",
-    "AI|https://www.investing.com/news/insider-trading-news/snowflake-evp-sells-over-815000-in-common-stock-93CH-5080924",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/fastly-cfo-sells-125820-in-common-stock-93CH-5080923",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/fastly-cto-artur-bergman-sells-114-million-in-stock-93CH-5080922",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/snowflake-evp-sells-over-815000-in-common-stock-93CH-5080924",
     "SG Banks|https://www.investing.com/news/insider-trading-news/fastly-cfo-sells-125820-in-common-stock-93CH-5080923",
     "SG Banks|https://www.investing.com/news/insider-trading-news/fastly-cto-artur-bergman-sells-114-million-in-stock-93CH-5080922",
     "SG Banks|https://www.investing.com/news/insider-trading-news/snowflake-evp-sells-over-815000-in-common-stock-93CH-5080924",
@@ -5000,7 +4991,16 @@
     "Crypto|19978f55-c8f6-3aaa-b5c4-70b949733b62",
     "Crypto|ce545fa1-ba93-33d1-944b-c58c563a3d9b",
     "Watchlist|ce545fa1-ba93-33d1-944b-c58c563a3d9b",
-    "Iran|https://www.iranintl.com/en/202612113231"
+    "Iran|https://www.iranintl.com/en/202612113231",
+    "AI|6d75953f-e633-3c12-8baa-9fa12cbf97be",
+    "Watchlist|6d75953f-e633-3c12-8baa-9fa12cbf97be",
+    "AI|https://www.investing.com/news/insider-trading-news/willamette-valley-vineyards-president-buys-1195-in-stock-93CH-5084062",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/willamette-valley-vineyards-president-buys-1195-in-stock-93CH-5084062",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/willamette-valley-vineyards-president-buys-1195-in-stock-93CH-5084062",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/willamette-valley-vineyards-president-buys-1195-in-stock-93CH-5084062",
+    "AI|99684a2e-163f-34aa-91dd-ed6a6c7f052e",
+    "SG Banks|https://www.channelnewsasia.com/business/boeing-signs-deals-vietnamese-carriers-bloomberg-news-reports-6713571",
+    "Watchlist|99684a2e-163f-34aa-91dd-ed6a6c7f052e"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797187566.0510042,
+  "last_check": 1797188487.0308626,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-13"
