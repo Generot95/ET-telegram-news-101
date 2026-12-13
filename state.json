@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/earnings/national-beverage-earnings-missed-by-012-revenue-topped-estimates-5080758",
-    "AI|https://www.investing.com/news/stock-market-news/us-senate-approves-landmark-aviation-safety-legislation-5080753",
     "AI|https://www.investing.com/news/earnings/lakeland-industries-earnings-missed-by-004-revenue-fell-short-of-estimates-5080759",
     "AI|https://www.investing.com/news/earnings/comtech-earnings-missed-by-010-revenue-fell-short-of-estimates-5080760",
     "AI|https://www.investing.com/news/stock-market-news/brazils-raizen-begins-process-to-sell-fuel-distribution-and-lubricants-business-sources-say-5080742",
@@ -5000,7 +4998,9 @@
     "SG Banks|/international/closed-door-nvidia-ceo-hearing-exposes-counterintelligence-catastrophe-lawmaker-says",
     "Watchlist|3dd6c867-cb2e-30a5-ad6a-ed2d593d645d",
     "Watchlist|a5a6bef6-18f4-37b0-8fd7-18d4255d3470",
-    "Watchlist|/international/closed-door-nvidia-ceo-hearing-exposes-counterintelligence-catastrophe-lawmaker-says"
+    "Watchlist|/international/closed-door-nvidia-ceo-hearing-exposes-counterintelligence-catastrophe-lawmaker-says",
+    "AI|d0bc9271-1ca1-3df0-a77e-f946191c0c7a",
+    "Watchlist|d0bc9271-1ca1-3df0-a77e-f946191c0c7a"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797165560.3766658,
+  "last_check": 1797166477.910406,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-13"
