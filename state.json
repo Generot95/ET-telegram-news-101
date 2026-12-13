@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.channelnewsasia.com/world/nvidia-jensen-huang-us-hearing-counterintelligence-catastrophe-6708986",
-    "SG Banks|/companies-markets/ai-cyber-cancer-catch-it-it-spreads",
-    "Watchlist|/companies-markets/ai-cyber-cancer-catch-it-it-spreads",
-    "AI|877e4681-6d26-3c99-8f6a-5f2a8e87c601",
-    "Watchlist|877e4681-6d26-3c99-8f6a-5f2a8e87c601",
-    "AI|21de2d3f-2042-3569-8c4e-3a0f6e1c63d4",
-    "AI|f96e2b0c-256e-3e81-9c7a-af0ab192affd",
-    "AI|590ccb00-512d-4510-9b64-21d10e7f15ea",
-    "Watchlist|21de2d3f-2042-3569-8c4e-3a0f6e1c63d4",
-    "Watchlist|f96e2b0c-256e-3e81-9c7a-af0ab192affd",
-    "AI|be57d932-a2f0-30ff-a461-398c0f3fc1dd",
     "AI|f7dddb8c-867e-3288-b269-0f5d2fd442ec",
     "Watchlist|f7dddb8c-867e-3288-b269-0f5d2fd442ec",
     "Watchlist|be57d932-a2f0-30ff-a461-398c0f3fc1dd",
@@ -5000,7 +4989,18 @@
     "SG Banks|https://www.investing.com/news/company-news/kingdom-holding-seeks-38-billion-riyad-bank-stake-from-saudi-wealth-fund-5083868",
     "Watchlist|https://www.investing.com/news/company-news/kingdom-holding-seeks-38-billion-riyad-bank-stake-from-saudi-wealth-fund-5083868",
     "War|https://www.investing.com/news/world-news/judge-deals-blow-to-trumps-washington-golf-course-project-5083813",
-    "Iran|https://www.iranintl.com/en/202612093376"
+    "Iran|https://www.iranintl.com/en/202612093376",
+    "War|5bdc5ba6-b860-3e60-9334-78a0a101a574",
+    "AI|https://www.investing.com/news/stock-market-news/5-big-analyst-ai-moves-micron-and-tesla-downgraded-2027-top-picks-unveiled-5083619",
+    "AI|https://www.investing.com/news/insider-trading-news/japan-post-sells-129-million-of-aflac-stock-93CH-5083875",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/5-big-analyst-ai-moves-micron-and-tesla-downgraded-2027-top-picks-unveiled-5083619",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/japan-post-sells-129-million-of-aflac-stock-93CH-5083875",
+    "SG Banks|https://www.investing.com/news/stock-market-news/5-big-analyst-ai-moves-micron-and-tesla-downgraded-2027-top-picks-unveiled-5083619",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/japan-post-sells-129-million-of-aflac-stock-93CH-5083875",
+    "Watchlist|https://www.investing.com/news/stock-market-news/5-big-analyst-ai-moves-micron-and-tesla-downgraded-2027-top-picks-unveiled-5083619",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/japan-post-sells-129-million-of-aflac-stock-93CH-5083875",
+    "SG Banks|/companies-markets/ai-cyber-cancer-catch-it-it-spreads",
+    "Watchlist|/companies-markets/ai-cyber-cancer-catch-it-it-spreads"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797152720.3918064,
+  "last_check": 1797153634.8167083,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
