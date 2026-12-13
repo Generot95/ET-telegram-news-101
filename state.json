@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/sec-filings/treeline-biosciences-completes-merger-asset-sale-and-leadership-transition-93CH-5080615",
-    "SG Banks|https://www.investing.com/news/transcripts/earnings-call-transcript-lakeland-fire--safety-q3-2026-revenue-trails-forecast-93CH-5080616",
-    "SG Banks|https://www.investing.com/news/transcripts/arrive-ai-at-emerging-growth-conference-98-betting-on-the-last-inch-93CH-5080617",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/azitra-ceo-francisco-salva-purchases-212-in-company-stock-93CH-5080626",
-    "SG Banks|https://www.investing.com/news/sec-filings/bnb-standard-shareholders-approve-2026-equity-plan-ceo-receives-new-hire-grant-93CH-5080627",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/lifestance-health-director-kenneth-burdick-sells-313212-in-stock-93CH-5080629",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/circle-internet-officer-sells-11-million-in-stock-93CH-5080630",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-mitek-systems-stock-surging-today-93CH-5080612",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-planet-labs-stock-sliding-today-93CH-5080613",
     "Watchlist|https://www.investing.com/news/transcripts/cytodyn-at-life-sciences-virtual-investor-forum-leronlimab-push-93CH-5080614",
     "Watchlist|https://www.investing.com/news/sec-filings/treeline-biosciences-completes-merger-asset-sale-and-leadership-transition-93CH-5080615",
@@ -5000,7 +4992,15 @@
     "SG Banks|https://www.investing.com/news/insider-trading-news/hasbro-cfo-gina-goetter-sells-325535-in-company-stock-93CH-5083800",
     "Watchlist|https://www.investing.com/news/stock-market-news/indias-814-billion-stock-market-rebound-faces-major-tests-in-2027-5083797",
     "Watchlist|https://www.investing.com/news/insider-trading-news/donegal-mutual-buys-355817-in-donegal-group-stock-93CH-5083799",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/hasbro-cfo-gina-goetter-sells-325535-in-company-stock-93CH-5083800"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/hasbro-cfo-gina-goetter-sells-325535-in-company-stock-93CH-5083800",
+    "AI|https://www.investing.com/news/insider-trading-news/crexendo-officer-jon-brinton-buys-23450-in-common-stock-93CH-5083811",
+    "AI|https://www.investing.com/news/company-news/wisetech-founder-richard-white-rules-out-nearterm-retirement-5083814",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/crexendo-officer-jon-brinton-buys-23450-in-common-stock-93CH-5083811",
+    "Cybersecurity|https://www.investing.com/news/company-news/wisetech-founder-richard-white-rules-out-nearterm-retirement-5083814",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/crexendo-officer-jon-brinton-buys-23450-in-common-stock-93CH-5083811",
+    "SG Banks|https://www.investing.com/news/company-news/wisetech-founder-richard-white-rules-out-nearterm-retirement-5083814",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/crexendo-officer-jon-brinton-buys-23450-in-common-stock-93CH-5083811",
+    "Watchlist|https://www.investing.com/news/company-news/wisetech-founder-richard-white-rules-out-nearterm-retirement-5083814"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797138025.4821594,
+  "last_check": 1797138933.042472,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
