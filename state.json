@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-rh-q3-2026-miss-sends-shares-lower-after-weak-outlook-93CH-5080731",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/alico-announces-005-per-share-cash-dividend-for-first-quarter-2027-93CH-5080720",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/apple-general-counsel-sells-840187-in-company-stock-93CH-5080729",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/saba-capital-buys-14m-in-bny-mellon-strategic-municipals-93CH-5080730",
-    "Cybersecurity|https://www.investing.com/news/transcripts/earnings-call-transcript-rh-q3-2026-miss-sends-shares-lower-after-weak-outlook-93CH-5080731",
-    "SG Banks|https://www.investing.com/news/sec-filings/alico-announces-005-per-share-cash-dividend-for-first-quarter-2027-93CH-5080720",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/apple-general-counsel-sells-840187-in-company-stock-93CH-5080729",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/saba-capital-buys-14m-in-bny-mellon-strategic-municipals-93CH-5080730",
-    "SG Banks|https://www.investing.com/news/transcripts/earnings-call-transcript-rh-q3-2026-miss-sends-shares-lower-after-weak-outlook-93CH-5080731",
     "Watchlist|https://www.investing.com/news/sec-filings/alico-announces-005-per-share-cash-dividend-for-first-quarter-2027-93CH-5080720",
     "Watchlist|https://www.investing.com/news/insider-trading-news/apple-general-counsel-sells-840187-in-company-stock-93CH-5080729",
     "Watchlist|https://www.investing.com/news/insider-trading-news/saba-capital-buys-14m-in-bny-mellon-strategic-municipals-93CH-5080730",
@@ -5000,7 +4991,16 @@
     "AI|f71b8e85-36a2-3fea-a5c6-9bb308ab1121",
     "Watchlist|f71b8e85-36a2-3fea-a5c6-9bb308ab1121",
     "AI|9a534173-b638-397d-95d0-646cdac69c8e",
-    "Watchlist|9a534173-b638-397d-95d0-646cdac69c8e"
+    "Watchlist|9a534173-b638-397d-95d0-646cdac69c8e",
+    "AI|https://www.investing.com/news/insider-trading-news/provident-financial-executive-sells-95384-in-common-stock-93CH-5083940",
+    "Crypto|237dd365-aaee-3573-a273-9f65eb1602af",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/provident-financial-executive-sells-95384-in-common-stock-93CH-5083940",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/provident-financial-executive-sells-95384-in-common-stock-93CH-5083940",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/provident-financial-executive-sells-95384-in-common-stock-93CH-5083940",
+    "Iran|https://www.iranintl.com/en/202612139278",
+    "Watchlist|88a0873b-a328-3019-b359-95656e6d7f94",
+    "AI|88a0873b-a328-3019-b359-95656e6d7f94",
+    "Crypto|e7dedc3f-f84f-380e-9aff-714e1d2b4fea"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797162804.8278306,
+  "last_check": 1797163715.0788078,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-13"
