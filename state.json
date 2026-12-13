@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/sec-filings/ionis-pharmaceuticals-updates-bylaws-to-revise-director-nomination-and-meeting-rules-93CH-5080653",
-    "AI|https://www.investing.com/news/commodities-news/exclusivechile-regulator-charges-codelco-over-mine-accident-document-shows-5080089",
-    "AI|https://www.investing.com/news/stock-market-news/morgan-stanleys-private-credit-fund-sees-drop-in-redemption-requests-5080657",
-    "AI|https://www.investing.com/news/sec-filings/soar-ai-stockholders-approve-share-increase-and-board-elections-at-annual-meeting-93CH-5080658",
     "AI|https://www.investing.com/news/stock-market-news/kroger-hit-with-us-visa-processing-freeze-amid-foreign-labor-investigation-5080644",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/ftse-100-slips-as-financials-energy-stocks-drag-5078832",
     "Cybersecurity|https://www.investing.com/news/sec-filings/flux-power-receives-waiver-for-loan-default-from-gibraltar-business-capital-93CH-5080637",
@@ -5000,7 +4996,11 @@
     "Cybersecurity|https://www.investing.com/news/economy-news/iran-war-deepens-energy-crisis-as-us-claims-china-oil-exports-cut-off-5083842",
     "SG Banks|https://www.investing.com/news/economy-news/iran-war-deepens-energy-crisis-as-us-claims-china-oil-exports-cut-off-5083842",
     "Watchlist|https://www.investing.com/news/economy-news/iran-war-deepens-energy-crisis-as-us-claims-china-oil-exports-cut-off-5083842",
-    "Crypto|b4ab94a3-d262-3424-8cdf-983a316a73b2"
+    "Crypto|b4ab94a3-d262-3424-8cdf-983a316a73b2",
+    "AI|https://www.investing.com/news/insider-trading-news/ctt-pharmaceutical-director-buys-180-in-company-stock-93CH-5083846",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/ctt-pharmaceutical-director-buys-180-in-company-stock-93CH-5083846",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/ctt-pharmaceutical-director-buys-180-in-company-stock-93CH-5083846",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/ctt-pharmaceutical-director-buys-180-in-company-stock-93CH-5083846"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797144433.885026,
+  "last_check": 1797145339.0359228,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
