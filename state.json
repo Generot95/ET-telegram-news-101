@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/insider-trading-news/saba-capital-buys-137772-of-ellsworth-growth--income-fund-93CH-5080967",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/rimini-street-evp-kevin-maddock-sells-54000-in-common-stock-93CH-5080968",
-    "SG Banks|https://www.investing.com/news/stock-market-news/huntington-shares-fall-overnight-after-report-of-alleged-tier1-cyber-breach-5080969",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/saba-capital-buys-137772-of-ellsworth-growth--income-fund-93CH-5080967",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/rimini-street-evp-kevin-maddock-sells-54000-in-common-stock-93CH-5080968",
-    "Watchlist|https://www.investing.com/news/stock-market-news/huntington-shares-fall-overnight-after-report-of-alleged-tier1-cyber-breach-5080969",
     "AI|46fd8a51-53fa-3a8b-82e0-11836a54c097",
     "Watchlist|46fd8a51-53fa-3a8b-82e0-11836a54c097",
     "SG Banks|https://www.channelnewsasia.com/business/japan-core-inflation-seen-above-boj-price-target-third-month-reuters-poll-6709501",
@@ -5000,7 +4994,13 @@
     "War|638f0799-d4bf-3f22-ab31-78bb463aa2aa",
     "War|59d7f916-c92c-3226-aa31-6f46bbf04e26",
     "AI|2b2c5e27-ea5e-362c-8522-70efb2f7f191",
-    "Crypto|08865cbf-92c8-34d2-a2bb-4638970abb3f"
+    "Crypto|08865cbf-92c8-34d2-a2bb-4638970abb3f",
+    "Watchlist|2b2c5e27-ea5e-362c-8522-70efb2f7f191",
+    "AI|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5084099",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5084099",
+    "SG Banks|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5084099",
+    "Watchlist|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5084099",
+    "Crypto|f052eca0-3fdb-33bd-9692-cb9327b3fd62"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797197666.8004274,
+  "last_check": 1797198584.912173,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-13"
