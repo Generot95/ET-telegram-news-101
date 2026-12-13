@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/insider-trading-news/caleres-ceo-john-w-schmidt-buys-175763-in-company-stock-93CH-5080855",
-    "SG Banks|https://www.investing.com/news/stock-market-news/activists-invoke-new-us-law-to-challenge-metas-louisiana-data-centre-5080859",
-    "SG Banks|https://www.investing.com/news/stock-market-news/under-2-a-week-get-ai-stock-picks-up-to-462-before-the-sale-ends-5080866",
-    "Watchlist|https://www.investing.com/news/economy-news/stocks-slide-on-ai-financing-worries-bonds-and-dollar-gain-5080850",
     "Watchlist|https://www.investing.com/news/insider-trading-news/kimbell-royalty-partners-controller-sells-49630-in-common-units-93CH-5080852",
     "Watchlist|https://www.investing.com/news/insider-trading-news/synaptics-officer-vikram-gupta-sells-870129-in-stock-93CH-5080853",
     "Watchlist|https://www.investing.com/news/insider-trading-news/synaptics-officer-sells-178m-in-company-stock-93CH-5080854",
@@ -5000,7 +4996,11 @@
     "SG Banks|https://www.investing.com/news/world-news/vietnam-to-cut-tariffs-on-us-industrial-goods-to-zero-us-trade-chief-says-5084018",
     "Watchlist|https://www.investing.com/news/world-news/syrian-security-force-member-killed-in-operation-against-islamic-state-in-aleppo-5083993",
     "Watchlist|https://www.investing.com/news/world-news/analysisukraine-hits-back-on-battlefield-while-suffering-under-russian-strikes-5083888",
-    "Watchlist|https://www.investing.com/news/world-news/vietnam-to-cut-tariffs-on-us-industrial-goods-to-zero-us-trade-chief-says-5084018"
+    "Watchlist|https://www.investing.com/news/world-news/vietnam-to-cut-tariffs-on-us-industrial-goods-to-zero-us-trade-chief-says-5084018",
+    "AI|https://www.investing.com/news/insider-trading-news/artivion-officer-amy-horton-sells-125401-in-company-stock-93CH-5084019",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/artivion-officer-amy-horton-sells-125401-in-company-stock-93CH-5084019",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/artivion-officer-amy-horton-sells-125401-in-company-stock-93CH-5084019",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/artivion-officer-amy-horton-sells-125401-in-company-stock-93CH-5084019"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797179302.273494,
+  "last_check": 1797180230.7039883,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-13"
