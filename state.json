@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|80cc3c5d-e524-39d9-8df7-13b0ec7d61a7",
-    "AI|https://www.investing.com/news/stock-market-news/ftse-100-slips-as-financials-energy-stocks-drag-5078832",
-    "AI|https://www.investing.com/news/sec-filings/flux-power-receives-waiver-for-loan-default-from-gibraltar-business-capital-93CH-5080637",
-    "AI|https://www.investing.com/news/company-news/lakeland-fire--safety-q3-fy27-slides-margins-surge-revenue-misses-93CH-5080639",
-    "AI|https://www.investing.com/news/sec-filings/sei-investments-grants-retention-equity-awards-to-key-executives-93CH-5080643",
     "AI|https://www.investing.com/news/sec-filings/ionis-pharmaceuticals-updates-bylaws-to-revise-director-nomination-and-meeting-rules-93CH-5080653",
     "AI|https://www.investing.com/news/commodities-news/exclusivechile-regulator-charges-codelco-over-mine-accident-document-shows-5080089",
     "AI|https://www.investing.com/news/stock-market-news/morgan-stanleys-private-credit-fund-sees-drop-in-redemption-requests-5080657",
@@ -5000,7 +4995,12 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/community-west-bancshares-director-buys-46070-in-stock-93CH-5083834",
     "Crypto|bd549230-ac51-39fc-876e-cb77557023e9",
     "SG Banks|/companies-markets/consumer-healthcare/astrazeneca-nears-deal-buy-rare-disease-biotech-rhythm-us10-billion-report",
-    "Watchlist|/companies-markets/consumer-healthcare/astrazeneca-nears-deal-buy-rare-disease-biotech-rhythm-us10-billion-report"
+    "Watchlist|/companies-markets/consumer-healthcare/astrazeneca-nears-deal-buy-rare-disease-biotech-rhythm-us10-billion-report",
+    "AI|https://www.investing.com/news/economy-news/iran-war-deepens-energy-crisis-as-us-claims-china-oil-exports-cut-off-5083842",
+    "Cybersecurity|https://www.investing.com/news/economy-news/iran-war-deepens-energy-crisis-as-us-claims-china-oil-exports-cut-off-5083842",
+    "SG Banks|https://www.investing.com/news/economy-news/iran-war-deepens-energy-crisis-as-us-claims-china-oil-exports-cut-off-5083842",
+    "Watchlist|https://www.investing.com/news/economy-news/iran-war-deepens-energy-crisis-as-us-claims-china-oil-exports-cut-off-5083842",
+    "Crypto|b4ab94a3-d262-3424-8cdf-983a316a73b2"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797143530.001135,
+  "last_check": 1797144433.885026,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
