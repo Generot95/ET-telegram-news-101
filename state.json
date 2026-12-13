@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|09475dee-e87f-3f9c-9286-af51d2d5dcbf",
-    "Watchlist|f484c408-91c5-3556-acaf-f7f40157b15d",
-    "AI|fc34d77f-adfe-32ea-a179-1d649cee1e98",
-    "Watchlist|fc34d77f-adfe-32ea-a179-1d649cee1e98",
-    "War|17ab3a3c-c9ba-33e6-b14d-766a75a18f7a",
-    "War|WP-MKTW-0005391059",
-    "AI|WP-MKTW-0005391059",
-    "Cybersecurity|WP-MKTW-0005391059",
-    "AI|https://www.investing.com/news/sec-filings/first-community-bankshares-announces-blackout-period-for-employee-stock-plan-93CH-5080701",
     "AI|https://www.investing.com/news/sec-filings/eagle-point-credit-company-estimates-november-30-nav-per-share-at-357-to-367-93CH-5080703",
     "AI|https://www.investing.com/news/company-news/planet-labs-q3-2027-slides-revenue-surges-32-stock-slides-after-hours-93CH-5080704",
     "AI|https://www.investing.com/news/insider-trading-news/trinity-capital-executive-chairman-buys-23689-in-stock-93CH-5080711",
@@ -5000,7 +4991,16 @@
     "Watchlist|9e043336-ae6b-30bf-9442-1a5fdbf5ff3e",
     "AI|00795e05-18c2-3b9a-95d5-9975abe1ce79",
     "Watchlist|00795e05-18c2-3b9a-95d5-9975abe1ce79",
-    "Iran|https://www.iranintl.com/en/202612101248"
+    "Iran|https://www.iranintl.com/en/202612101248",
+    "AI|3e25ba50-fd90-35b8-aa2e-6cf6af5599d2",
+    "Watchlist|3e25ba50-fd90-35b8-aa2e-6cf6af5599d2",
+    "AI|https://www.investing.com/news/insider-trading-news/galaxy-gaming-director-bryan-waters-buys-13574-in-stock-93CH-5083913",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/galaxy-gaming-director-bryan-waters-buys-13574-in-stock-93CH-5083913",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/galaxy-gaming-director-bryan-waters-buys-13574-in-stock-93CH-5083913",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/galaxy-gaming-director-bryan-waters-buys-13574-in-stock-93CH-5083913",
+    "Crypto|3a43506a-22b4-3e16-863e-2f3ae923a61b",
+    "AI|206bd896-8e1f-443e-af07-152902bef537",
+    "Watchlist|206bd896-8e1f-443e-af07-152902bef537"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,8 +5091,8 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797159122.4336638,
+  "last_check": 1797160059.1764996,
   "last_board": "2026-10-27",
   "commands_version": 9,
-  "last_report": "2026-12-12"
+  "last_report": "2026-12-13"
 }
