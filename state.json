@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/insider-trading-news/hewlett-packard-enterprise-cfo-sells-31m-in-common-stock-93CH-5080846",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/crowdstrike-ceo-sells-51-million-in-company-shares-93CH-5080847",
-    "SG Banks|/companies-markets/capital-markets-currencies/european-shares-end-higher-defence-boost-ahead-fed-rate-decision",
-    "AI|d9bdeef2-5756-3dd1-8e74-98a2c607dfcb",
-    "SG Banks|https://www.straitstimes.com/business/megaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings",
-    "Watchlist|d9bdeef2-5756-3dd1-8e74-98a2c607dfcb",
-    "AI|112e95f4-26a5-36cd-8e41-c2d81674fee9",
-    "Watchlist|f9b59a35-947f-34fb-8b56-a1ea0bc044a2",
-    "Watchlist|112e95f4-26a5-36cd-8e41-c2d81674fee9",
-    "Watchlist|e9f51a1c-a273-39b5-84e7-4cd700a614de",
-    "AI|531a23a9-4cdf-31e0-be07-43c176e5ba5d",
-    "AI|f9b59a35-947f-34fb-8b56-a1ea0bc044a2",
     "AI|e9f51a1c-a273-39b5-84e7-4cd700a614de",
     "AI|157f48ee-dcb8-3a81-b14d-319ccf4ae779",
     "Watchlist|157f48ee-dcb8-3a81-b14d-319ccf4ae779",
@@ -5000,7 +4988,19 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/church--dwight-director-sells-131-million-in-stock-93CH-5084010",
     "War|9cc08a64-54de-4f22-8887-482c2f057515",
     "Watchlist|fba0b355-d2ac-3b67-b77c-7b3be222391a",
-    "AI|fba0b355-d2ac-3b67-b77c-7b3be222391a"
+    "AI|fba0b355-d2ac-3b67-b77c-7b3be222391a",
+    "AI|de8c8e5b-a437-3cdd-a92b-6162fe47302d",
+    "Watchlist|de8c8e5b-a437-3cdd-a92b-6162fe47302d",
+    "War|https://www.investing.com/news/commodities-news/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz-5084013",
+    "AI|945e7b9f-d864-3928-b62c-8f4e88e247d7",
+    "AI|fbaed28a-b579-3c07-b102-67a55de2acd8",
+    "AI|https://www.investing.com/news/commodities-news/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz-5084013",
+    "Cybersecurity|https://www.investing.com/news/commodities-news/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz-5084013",
+    "SG Banks|https://www.investing.com/news/commodities-news/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz-5084013",
+    "Watchlist|https://www.investing.com/news/commodities-news/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz-5084013",
+    "SG Banks|/companies-markets/capital-markets-currencies/european-shares-end-higher-defence-boost-ahead-fed-rate-decision",
+    "Watchlist|945e7b9f-d864-3928-b62c-8f4e88e247d7",
+    "Watchlist|fbaed28a-b579-3c07-b102-67a55de2acd8"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797176566.2599611,
+  "last_check": 1797177475.2340367,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-13"
