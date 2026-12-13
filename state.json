@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/economy-news/many-smaller-japan-firms-expected-to-sustain-wage-hikes-next-year-boj-says-5080895",
-    "AI|https://www.investing.com/news/stock-market-news/bofa-names-two-european-paper-and-packaging-stocks-to-buy-for-2027-5080900",
-    "AI|https://www.investing.com/news/company-news/dianthus-therapeutics-prices-350m-stock-offering-at-90-per-share-93CH-5080901",
-    "AI|https://www.investing.com/news/stock-market-news/australian-shares-fall-on-weak-economic-outlook-cybersecurity-jitters-5080902",
-    "AI|https://www.investing.com/news/insider-trading-news/cloudflare-cochair-michelle-zatlyn-sells-57m-in-stock-93CH-5080912",
-    "AI|https://www.investing.com/news/economy-news/analysisjapan-wins-new-foreign-bond-buyers-but-loses-some-shelter-from-global-shocks-5080914",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/cloudflare-president-michelle-zatlyn-sells-299m-in-stock-93CH-5080894",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/snowflake-director-teresa-briggs-sells-880680-in-company-stock-93CH-5080893",
-    "Cybersecurity|https://www.investing.com/news/economy-news/many-smaller-japan-firms-expected-to-sustain-wage-hikes-next-year-boj-says-5080895",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/bofa-names-two-european-paper-and-packaging-stocks-to-buy-for-2027-5080900",
     "Cybersecurity|https://www.investing.com/news/company-news/dianthus-therapeutics-prices-350m-stock-offering-at-90-per-share-93CH-5080901",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/australian-shares-fall-on-weak-economic-outlook-cybersecurity-jitters-5080902",
@@ -5000,7 +4991,16 @@
     "AI|https://www.investing.com/news/insider-trading-news/carlsmed-chief-operating-officer-sells-16695-in-common-stock-93CH-5084044",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/carlsmed-chief-operating-officer-sells-16695-in-common-stock-93CH-5084044",
     "SG Banks|https://www.investing.com/news/insider-trading-news/carlsmed-chief-operating-officer-sells-16695-in-common-stock-93CH-5084044",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/carlsmed-chief-operating-officer-sells-16695-in-common-stock-93CH-5084044"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/carlsmed-chief-operating-officer-sells-16695-in-common-stock-93CH-5084044",
+    "AI|0914ee31-2edf-3504-8cc9-8ee7cf49632c",
+    "AI|aa861cd6-3b08-32af-acc2-3739d3c1df33",
+    "AI|18219930-805a-356b-9be1-974afe9d9b21",
+    "Watchlist|0914ee31-2edf-3504-8cc9-8ee7cf49632c",
+    "Watchlist|18219930-805a-356b-9be1-974afe9d9b21",
+    "Watchlist|aa861cd6-3b08-32af-acc2-3739d3c1df33",
+    "AI|ec78f728-8a8d-3e16-953f-52ea382eef9e",
+    "Watchlist|ec78f728-8a8d-3e16-953f-52ea382eef9e",
+    "Watchlist|8a1b73eb-6785-3481-8736-d137999e7c08"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797184819.3739922,
+  "last_check": 1797185730.605371,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-13"
