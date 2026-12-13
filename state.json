@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/world-news/boxingtrump-signs-boxing-overhaul-bill-backed-by-ufcs-white-5080821",
-    "SG Banks|https://www.investing.com/news/world-news/analysisisraels-new-leader-offers-trump-openings-on-gaza-iran-diplomacy-5080655",
-    "SG Banks|https://www.investing.com/news/stock-market-news/gold-prices-extend-losses-as-sticky-us-inflation-strengthens-fed-hike-bets-5080807",
-    "SG Banks|https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-ai-rate-jitters-persist-5080820",
-    "SG Banks|https://www.investing.com/news/world-news/boxingtrump-signs-boxing-overhaul-bill-backed-by-ufcs-white-5080821",
-    "Watchlist|https://www.investing.com/news/world-news/analysisisraels-new-leader-offers-trump-openings-on-gaza-iran-diplomacy-5080655",
-    "Watchlist|https://www.investing.com/news/stock-market-news/gold-prices-extend-losses-as-sticky-us-inflation-strengthens-fed-hike-bets-5080807",
-    "Watchlist|https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-ai-rate-jitters-persist-5080820",
-    "Watchlist|https://www.investing.com/news/world-news/boxingtrump-signs-boxing-overhaul-bill-backed-by-ufcs-white-5080821",
-    "AI|add33923-e6ef-3a43-8ec1-da6c9232e056",
-    "AI|https://www.investing.com/news/insider-trading-news/director-gerald-j-cardinale-buys-98m-in-skydance-stock-93CH-5080818",
     "AI|https://www.investing.com/news/stock-market-news/why-is-ingenia-communities-stock-plummeting-today-93CH-5080822",
     "AI|https://www.investing.com/news/stock-market-news/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-5080823",
     "AI|https://www.investing.com/news/stock-market-news/vercel-explores-potential-ipo-as-early-as-next-year-the-information-93CH-5080824",
@@ -5000,7 +4989,18 @@
     "AI|ce790daa-9601-3c79-a99a-f8d3d792159c",
     "AI|fa8879ba-a679-3164-93c3-b54609ef759e",
     "Watchlist|ce790daa-9601-3c79-a99a-f8d3d792159c",
-    "Watchlist|fa8879ba-a679-3164-93c3-b54609ef759e"
+    "Watchlist|fa8879ba-a679-3164-93c3-b54609ef759e",
+    "War|fd15fd6d-80d0-3521-8e1c-8c48db4a105f",
+    "War|a2d3a033-f8b7-3fef-be50-358b850d28c0",
+    "AI|88472580-6da6-31c6-bc4b-db252a85953a",
+    "AI|https://www.investing.com/news/insider-trading-news/citizens--northern-director-buys-212-in-company-shares-93CH-5083994",
+    "AI|https://www.investing.com/news/insider-trading-news/citizens--northern-director-buys-46k-in-common-stock-93CH-5083995",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/citizens--northern-director-buys-212-in-company-shares-93CH-5083994",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/citizens--northern-director-buys-46k-in-common-stock-93CH-5083995",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/citizens--northern-director-buys-212-in-company-shares-93CH-5083994",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/citizens--northern-director-buys-46k-in-common-stock-93CH-5083995",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/citizens--northern-director-buys-212-in-company-shares-93CH-5083994",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/citizens--northern-director-buys-46k-in-common-stock-93CH-5083995"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797172889.3764179,
+  "last_check": 1797173822.144538,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-13"
