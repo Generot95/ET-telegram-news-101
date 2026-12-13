@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/why-is-ingenia-communities-stock-plummeting-today-93CH-5080822",
-    "AI|https://www.investing.com/news/stock-market-news/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-5080823",
-    "AI|https://www.investing.com/news/stock-market-news/vercel-explores-potential-ipo-as-early-as-next-year-the-information-93CH-5080824",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/director-gerald-j-cardinale-buys-98m-in-skydance-stock-93CH-5080818",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-ingenia-communities-stock-plummeting-today-93CH-5080822",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-5080823",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/vercel-explores-potential-ipo-as-early-as-next-year-the-information-93CH-5080824",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/director-gerald-j-cardinale-buys-98m-in-skydance-stock-93CH-5080818",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-ingenia-communities-stock-plummeting-today-93CH-5080822",
     "SG Banks|https://www.investing.com/news/stock-market-news/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-5080823",
     "SG Banks|https://www.investing.com/news/stock-market-news/vercel-explores-potential-ipo-as-early-as-next-year-the-information-93CH-5080824",
     "Watchlist|add33923-e6ef-3a43-8ec1-da6c9232e056",
@@ -5000,7 +4991,16 @@
     "SG Banks|https://www.investing.com/news/insider-trading-news/citizens--northern-director-buys-212-in-company-shares-93CH-5083994",
     "SG Banks|https://www.investing.com/news/insider-trading-news/citizens--northern-director-buys-46k-in-common-stock-93CH-5083995",
     "Watchlist|https://www.investing.com/news/insider-trading-news/citizens--northern-director-buys-212-in-company-shares-93CH-5083994",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/citizens--northern-director-buys-46k-in-common-stock-93CH-5083995"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/citizens--northern-director-buys-46k-in-common-stock-93CH-5083995",
+    "AI|077361c6-56b3-3e77-86c9-9eee3a884b0e",
+    "AI|fae33823-65c2-3876-8768-7f47814c5c1e",
+    "AI|764f57e6-c296-3aec-8b49-17b71205ce68",
+    "Watchlist|077361c6-56b3-3e77-86c9-9eee3a884b0e",
+    "Watchlist|fae33823-65c2-3876-8768-7f47814c5c1e",
+    "Watchlist|764f57e6-c296-3aec-8b49-17b71205ce68",
+    "War|WP-MKTW-0005391572",
+    "AI|WP-MKTW-0005391572",
+    "Cybersecurity|WP-MKTW-0005391572"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797173822.144538,
+  "last_check": 1797174739.3367236,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-13"
