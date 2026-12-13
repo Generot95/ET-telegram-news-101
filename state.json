@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/fate-of-us-chinese-car-ban-remains-in-doubt-despite-house-vote-5080683",
-    "AI|https://www.investing.com/news/stock-market-news/live-nation-rival-aeg-explores-ipo-at-potential-20-bln-valuation-wsj-93CH-5080687",
-    "AI|https://www.investing.com/news/sec-filings/ashford-hospitality-trust-receives-nyse-delisting-notice-securities-move-to-otc-93CH-5080688",
-    "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-planet-labs-beats-q3-2027-estimates-shares-slide-after-hours-93CH-5080689",
     "AI|https://www.investing.com/news/insider-trading-news/investar-holding-director-buys-51240-in-company-stock-93CH-5080697",
     "AI|https://www.investing.com/news/stock-market-news/bmo-cuts-alberta-power-forecast-keeps-bullish-targets-on-transalta-capital-power-5080671",
     "AI|https://www.investing.com/news/stock-market-news/argan-stock-rises-after-buyback-boost-and-dividend-declaration-5080677",
@@ -5000,7 +4996,11 @@
     "SG Banks|https://www.investing.com/news/economy-news/european-power-market-turmoil-raises-fears-of-deeper-winter-energy-crisis-5083889",
     "SG Banks|https://www.investing.com/news/insider-trading-news/esco-technologies-director-jeremy-abson-buys-394k-in-stock-93CH-5083897",
     "Watchlist|https://www.investing.com/news/economy-news/european-power-market-turmoil-raises-fears-of-deeper-winter-energy-crisis-5083889",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/esco-technologies-director-jeremy-abson-buys-394k-in-stock-93CH-5083897"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/esco-technologies-director-jeremy-abson-buys-394k-in-stock-93CH-5083897",
+    "AI|https://www.investing.com/news/insider-trading-news/primis-financial-director-buys-38k-in-company-stock-93CH-5083902",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/primis-financial-director-buys-38k-in-company-stock-93CH-5083902",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/primis-financial-director-buys-38k-in-company-stock-93CH-5083902",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/primis-financial-director-buys-38k-in-company-stock-93CH-5083902"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797155447.325176,
+  "last_check": 1797156369.6864576,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
