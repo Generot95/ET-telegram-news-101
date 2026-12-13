@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/company-news/stitch-fix-q1-2027-slides-revenue-beats-estimates-shares-surge-13-93CH-5080757",
-    "Watchlist|https://www.investing.com/news/earnings/national-beverage-earnings-missed-by-012-revenue-topped-estimates-5080758",
-    "Watchlist|https://www.investing.com/news/stock-market-news/us-senate-approves-landmark-aviation-safety-legislation-5080753",
-    "Watchlist|https://www.investing.com/news/earnings/lakeland-industries-earnings-missed-by-004-revenue-fell-short-of-estimates-5080759",
-    "Watchlist|https://www.investing.com/news/earnings/comtech-earnings-missed-by-010-revenue-fell-short-of-estimates-5080760",
-    "SG Banks|/companies-markets/banking-finance/us-dollar-gives-back-some-gains-traders-turn-fed",
-    "War|b3cc158c-842d-3318-b886-1d46f99019ef",
-    "AI|b3cc158c-842d-3318-b886-1d46f99019ef",
     "Cybersecurity|7e15603b-904d-3050-bfbd-fcac826787c4",
     "SG Banks|/companies-markets/stocks-watch-sgx-bumitama-agri-del-monte-pacific",
     "Watchlist|/companies-markets/stocks-watch-sgx-bumitama-agri-del-monte-pacific",
@@ -5000,7 +4992,15 @@
     "AI|d8237fd4-a102-3260-a43f-97a1a26896e5",
     "AI|d91113d5-4622-37e6-9929-b115e8f26222",
     "Watchlist|d91113d5-4622-37e6-9929-b115e8f26222",
-    "Watchlist|d8237fd4-a102-3260-a43f-97a1a26896e5"
+    "Watchlist|d8237fd4-a102-3260-a43f-97a1a26896e5",
+    "Iran|https://www.iranintl.com/en/202612137887",
+    "AI|456069aa-6ed5-3049-b501-b827ebb2cb4b",
+    "AI|652c84bf-d67b-3771-aa7d-56738e0e3f71",
+    "AI|94d39ba5-623e-3a33-b7ce-bda323d56620",
+    "Watchlist|456069aa-6ed5-3049-b501-b827ebb2cb4b",
+    "Watchlist|652c84bf-d67b-3771-aa7d-56738e0e3f71",
+    "Watchlist|94d39ba5-623e-3a33-b7ce-bda323d56620",
+    "SG Banks|/companies-markets/banking-finance/us-dollar-gives-back-some-gains-traders-turn-fed"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797168324.3289566,
+  "last_check": 1797169235.7925334,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-13"
