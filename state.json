@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-mitek-systems-stock-surging-today-93CH-5080612",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-planet-labs-stock-sliding-today-93CH-5080613",
     "Cybersecurity|https://www.investing.com/news/transcripts/cytodyn-at-life-sciences-virtual-investor-forum-leronlimab-push-93CH-5080614",
     "Cybersecurity|https://www.investing.com/news/sec-filings/treeline-biosciences-completes-merger-asset-sale-and-leadership-transition-93CH-5080615",
@@ -5000,7 +4999,8 @@
     "SG Banks|/companies-markets/directors-buy-abundante-stamford-land-tai-sin-electric-attika-metaoptics-zixin-propose-placements",
     "Watchlist|/companies-markets/directors-buy-abundante-stamford-land-tai-sin-electric-attika-metaoptics-zixin-propose-placements",
     "War|https://www.investing.com/news/world-news/rightwing-firebrand-lang-detained-after-fleeing-a-riot-at-site-of-deadly-shooting-5083785",
-    "Iran|https://www.iranintl.com/en/202612123997"
+    "Iran|https://www.iranintl.com/en/202612123997",
+    "Crypto|f2d9f207-0110-3dcd-a1f2-7a428421b000"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797136171.003931,
+  "last_check": 1797137103.2006576,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
