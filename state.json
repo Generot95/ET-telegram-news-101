@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/commodities-news/exclusivechile-regulator-charges-codelco-over-mine-accident-document-shows-5080089",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/morgan-stanleys-private-credit-fund-sees-drop-in-redemption-requests-5080657",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/soar-ai-stockholders-approve-share-increase-and-board-elections-at-annual-meeting-93CH-5080658",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/kroger-hit-with-us-visa-processing-freeze-amid-foreign-labor-investigation-5080644",
     "SG Banks|https://www.investing.com/news/stock-market-news/ftse-100-slips-as-financials-energy-stocks-drag-5078832",
     "SG Banks|https://www.investing.com/news/sec-filings/flux-power-receives-waiver-for-loan-default-from-gibraltar-business-capital-93CH-5080637",
     "SG Banks|https://www.investing.com/news/company-news/lakeland-fire--safety-q3-fy27-slides-margins-surge-revenue-misses-93CH-5080639",
@@ -5000,7 +4996,11 @@
     "AI|https://www.investing.com/news/company-news/samsung-weighs-226-million-investment-in-ai-chipmaker-rebellions--yonhap-5083856",
     "Cybersecurity|https://www.investing.com/news/company-news/samsung-weighs-226-million-investment-in-ai-chipmaker-rebellions--yonhap-5083856",
     "SG Banks|https://www.investing.com/news/company-news/samsung-weighs-226-million-investment-in-ai-chipmaker-rebellions--yonhap-5083856",
-    "Watchlist|https://www.investing.com/news/company-news/samsung-weighs-226-million-investment-in-ai-chipmaker-rebellions--yonhap-5083856"
+    "Watchlist|https://www.investing.com/news/company-news/samsung-weighs-226-million-investment-in-ai-chipmaker-rebellions--yonhap-5083856",
+    "War|111e91d9-d86b-3151-a7be-3fddffea7b4d",
+    "Crypto|111e91d9-d86b-3151-a7be-3fddffea7b4d",
+    "AI|10a65d35-7d89-3205-9edc-4dabc5d11a18",
+    "Watchlist|10a65d35-7d89-3205-9edc-4dabc5d11a18"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797148110.6227682,
+  "last_check": 1797149037.3313985,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
