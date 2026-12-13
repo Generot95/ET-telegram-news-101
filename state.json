@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|WP-MKTW-0005389746",
     "SG Banks|https://www.straitstimes.com/business/singapores-growth-to-moderate-to-3-5-in-2027-as-ai-boom-continues-at-slower-pace-dbs",
     "SG Banks|https://www.straitstimes.com/business/look-past-us-blue-wave-to-corporate-earnings-ai-demand-dbs",
     "SG Banks|https://www.straitstimes.com/business/smes-urged-to-identify-business-challenges-before-chasing-ai-adoption-dbs-panel",
@@ -5000,7 +4999,8 @@
     "SG Banks|/companies-markets/capital-markets-currencies/european-shares-slides-lower-after-hawkish-fed-tech-chemicals-weigh",
     "Watchlist|/companies-markets/capital-markets-currencies/european-shares-slides-lower-after-hawkish-fed-tech-chemicals-weigh",
     "AI|6ab87e5e-3860-3f5e-bd42-119f0567441d",
-    "Watchlist|6ab87e5e-3860-3f5e-bd42-119f0567441d"
+    "Watchlist|6ab87e5e-3860-3f5e-bd42-119f0567441d",
+    "AI|4d71c301-92eb-327e-94dd-30d523c25099"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797125182.2405229,
+  "last_check": 1797126100.5261302,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
