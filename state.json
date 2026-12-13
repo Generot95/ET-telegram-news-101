@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/insider-trading-news/abbott-laboratories-executive-sells-41-million-in-common-stock-93CH-5080994",
-    "Watchlist|https://www.investing.com/news/stock-market-news/50-23-15-ais-energy-picks-stay-steady-while-tech-drags-stocks-lower-5080998",
     "Iran|https://www.iranintl.com/en/202612118334",
     "SG Banks|https://www.channelnewsasia.com/business/texas-power-demand-could-triple-over-next-8-years-data-center-boom-grid-operator-says-6709136",
     "Watchlist|838fc79a-7985-30cb-a7e5-948b85262930",
@@ -5000,7 +4998,9 @@
     "Crypto|3c52656f-7c7f-3824-b8cb-b7e26d45ee65",
     "War|a6604a59-312f-33ed-96be-a92ea15c8edd",
     "AI|9f94b669-b40e-3826-bc0c-c18e8d17dd05",
-    "Watchlist|9f94b669-b40e-3826-bc0c-c18e8d17dd05"
+    "Watchlist|9f94b669-b40e-3826-bc0c-c18e8d17dd05",
+    "AI|78ea369b-57d7-3fd9-9141-61ed92fcc609",
+    "Watchlist|78ea369b-57d7-3fd9-9141-61ed92fcc609"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797201337.1811328,
+  "last_check": 1797202269.5235443,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-13"
