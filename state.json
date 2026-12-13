@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.channelnewsasia.com/business/australian-government-says-wave-cyberattacks-weigh-sentiment-and-economy-6708931",
-    "AI|c348b1ad-9b13-37b4-97a5-83d696e15390",
-    "Watchlist|c348b1ad-9b13-37b4-97a5-83d696e15390",
-    "AI|https://www.investing.com/news/world-news/analysisisraels-new-leader-offers-trump-openings-on-gaza-iran-diplomacy-5080655",
-    "AI|https://www.investing.com/news/stock-market-news/gold-prices-extend-losses-as-sticky-us-inflation-strengthens-fed-hike-bets-5080807",
-    "AI|https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-ai-rate-jitters-persist-5080820",
-    "AI|https://www.investing.com/news/world-news/boxingtrump-signs-boxing-overhaul-bill-backed-by-ufcs-white-5080821",
-    "Cybersecurity|https://www.investing.com/news/world-news/analysisisraels-new-leader-offers-trump-openings-on-gaza-iran-diplomacy-5080655",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/gold-prices-extend-losses-as-sticky-us-inflation-strengthens-fed-hike-bets-5080807",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-ai-rate-jitters-persist-5080820",
     "Cybersecurity|https://www.investing.com/news/world-news/boxingtrump-signs-boxing-overhaul-bill-backed-by-ufcs-white-5080821",
     "SG Banks|https://www.investing.com/news/world-news/analysisisraels-new-leader-offers-trump-openings-on-gaza-iran-diplomacy-5080655",
     "SG Banks|https://www.investing.com/news/stock-market-news/gold-prices-extend-losses-as-sticky-us-inflation-strengthens-fed-hike-bets-5080807",
@@ -5000,7 +4990,17 @@
     "Watchlist|/companies-markets/energy-commodities/gold-holds-decline-stubborn-us-inflation-fuels-rate-hike-bets",
     "War|WP-MKTW-0005389185",
     "AI|WP-MKTW-0005389185",
-    "Cybersecurity|WP-MKTW-0005389185"
+    "Cybersecurity|WP-MKTW-0005389185",
+    "AI|6ea34dc5-3c0a-3f71-9df1-0db3cc2e9dc4",
+    "Watchlist|6ea34dc5-3c0a-3f71-9df1-0db3cc2e9dc4",
+    "AI|80c5c217-1e23-320a-bf8d-dc18275ccc3d",
+    "AI|b9f66464-02fb-3793-91a2-946e2acbaded",
+    "AI|86deb018-f0cc-3021-a88e-127b97513622",
+    "Watchlist|86deb018-f0cc-3021-a88e-127b97513622",
+    "AI|ce790daa-9601-3c79-a99a-f8d3d792159c",
+    "AI|fa8879ba-a679-3164-93c3-b54609ef759e",
+    "Watchlist|ce790daa-9601-3c79-a99a-f8d3d792159c",
+    "Watchlist|fa8879ba-a679-3164-93c3-b54609ef759e"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797171994.4642217,
+  "last_check": 1797172889.3764179,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-13"
