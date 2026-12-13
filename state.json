@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/sec-filings/kingstone-companies-announces-retirement-of-chief-accounting-officer-93CH-5080575",
-    "War|WP-MKTW-0005387727",
-    "AI|WP-MKTW-0005387727",
-    "Cybersecurity|WP-MKTW-0005387727",
     "SG Banks|/companies-markets/capital-markets-currencies/european-shares-slides-lower-after-hawkish-fed-tech-chemicals-weigh",
     "Watchlist|/companies-markets/capital-markets-currencies/european-shares-slides-lower-after-hawkish-fed-tech-chemicals-weigh",
     "AI|899861e8-7b4f-336e-8540-598461cd0931",
@@ -5000,7 +4996,11 @@
     "AI|4a1d758b-a897-3904-9981-5d02ffd8da1d",
     "Watchlist|99621c65-112e-3bea-bd88-2bf3a085fffa",
     "Watchlist|4a1d758b-a897-3904-9981-5d02ffd8da1d",
-    "AI|99621c65-112e-3bea-bd88-2bf3a085fffa"
+    "AI|99621c65-112e-3bea-bd88-2bf3a085fffa",
+    "AI|ee584bcf-6000-3601-af11-e18c83ee42a2",
+    "Watchlist|ee584bcf-6000-3601-af11-e18c83ee42a2",
+    "AI|70167ef6-7fb1-3817-943f-b0cf7e84e89a",
+    "Watchlist|70167ef6-7fb1-3817-943f-b0cf7e84e89a"
   ],
   "topic_error": "",
   "last_digest": "2026-12-13",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797123329.6591501,
+  "last_check": 1797124258.362,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-12"
