@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/economy-news/analysisthe-days-of-bojs-magic-guidance-for-markets-may-be-numbered-5081216",
-    "AI|https://www.investing.com/news/analyst-ratings/netflix-stock-price-target-cut-to-75-by-bernstein-socgen-on-growth-outlook-93CH-5081217",
-    "AI|https://www.investing.com/news/analyst-ratings/coreweave-stock-price-target-raised-to-55-by-bernstein-socgen-on-funding-news-93CH-5081218",
     "AI|https://www.investing.com/news/insider-trading-news/wayfair-cfo-kate-gulliver-sells-101m-in-stock-93CH-5081228",
     "AI|https://www.investing.com/news/insider-trading-news/matador-resources-director-buys-239500-in-company-stock-93CH-5081229",
     "AI|https://www.investing.com/news/insider-trading-news/nb-bancorp-evp-buys-10245-in-company-stock-93CH-5081230",
@@ -5000,7 +4997,10 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/anthropic-shares-fall-in-extended-trade-as-big-lockup-expiry-looms-5084250",
     "Watchlist|https://www.investing.com/news/insider-trading-news/playboy-director-tracey-edmonds-sells-30043-in-company-stock-93CH-5084254",
     "Watchlist|https://www.investing.com/news/insider-trading-news/chime-financial-accounting-chief-sells-642529-in-stock-93CH-5084255",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/hershey-trust-co-sells-345m-in-hershey-shares-93CH-5084256"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/hershey-trust-co-sells-345m-in-hershey-shares-93CH-5084256",
+    "Cybersecurity|00ee27a7-5f65-39a9-8707-aec7140da49f",
+    "AI|c3f4ac4a-a439-36d0-972c-35ccbd9f212d",
+    "Watchlist|c3f4ac4a-a439-36d0-972c-35ccbd9f212d"
   ],
   "topic_error": "",
   "last_digest": "2026-12-14",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797220660.525684,
+  "last_check": 1797221571.0423217,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-13"
