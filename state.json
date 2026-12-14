@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|2ece0349-1cc9-3102-b411-8cc56025be31",
-    "War|ec13c59f-cb11-3392-a6b8-3e83f7803355",
-    "War|fd07bf03-0de9-3b26-a301-6133693e9062",
-    "AI|2374604a-bada-313d-9cf7-0f65d00e039f",
-    "AI|ecf1f197-af89-3eda-a482-d272c9f91bcd",
-    "Watchlist|2374604a-bada-313d-9cf7-0f65d00e039f",
-    "Watchlist|ecf1f197-af89-3eda-a482-d272c9f91bcd",
-    "Watchlist|c0a79c18-a813-3cec-804a-52b784894f8a",
     "Watchlist|72a2e065-de12-3649-afdb-c96d70fe7646",
     "AI|9edb0743-23ee-32ff-8aad-86959a896b71",
     "Watchlist|9edb0743-23ee-32ff-8aad-86959a896b71",
@@ -5000,7 +4992,15 @@
     "SG Banks|/companies-markets/analysts-favour-short-term-bonds-high-growth-markets-after-feds-quarter-point-hike",
     "SG Banks|/international/nvidia-warns-material-fines-tied-taiwan-chip-flows",
     "Watchlist|/companies-markets/analysts-favour-short-term-bonds-high-growth-markets-after-feds-quarter-point-hike",
-    "Watchlist|/international/nvidia-warns-material-fines-tied-taiwan-chip-flows"
+    "Watchlist|/international/nvidia-warns-material-fines-tied-taiwan-chip-flows",
+    "Watchlist|1f5e7110-c266-39c6-8630-5078bf6288de",
+    "SG Banks|https://www.channelnewsasia.com/business/explainer-how-indias-sim-rule-could-log-users-out-whatsapp-other-messaging-apps-6714751",
+    "Crypto|aa274081-9cd4-3adb-b038-610796f7e2f4",
+    "AI|81beb9f3-fab0-3c96-bf45-3c0e0f05179d",
+    "AI|32ebb604-15fd-3709-969f-b7f4e0943f4f",
+    "Watchlist|81beb9f3-fab0-3c96-bf45-3c0e0f05179d",
+    "Watchlist|32ebb604-15fd-3709-969f-b7f4e0943f4f",
+    "SG Banks|https://www.channelnewsasia.com/business/microsoft-outage-hits-indias-indigo-disrupting-hundreds-flights-6714326"
   ],
   "topic_error": "",
   "last_digest": "2026-12-14",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797239944.1145437,
+  "last_check": 1797240867.6006,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-13"
