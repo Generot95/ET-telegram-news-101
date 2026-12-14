@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/analyst-ratings/whitehawk-minerals-stock-price-target-raised-to-35-by-raymond-james-on-acquisitions-93CH-5081534",
-    "AI|https://www.investing.com/news/analyst-ratings/truist-raises-humana-stock-price-target-to-490-on-upbeat-investor-update-93CH-5081535",
-    "AI|https://www.investing.com/news/analyst-ratings/mizuho-reiterates-brinker-intl-stock-outperform-rating-285-price-target-93CH-5081536",
-    "AI|https://www.investing.com/news/stock-market-news/cyber-monday-extended-sale-ends-soon-only-hours-to-go-to-get-55-off-investingpro-5081475",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-magnum-ice-cream-stock-surging-today-93CH-5081494",
-    "AI|https://www.investing.com/news/stock-market-news/can-the-us-stock-market-withstand-another-two-fed-rate-hikes-ubs-weighs-in-5081504",
-    "AI|https://www.investing.com/news/stock-market-news/final-hour-get-55-off-investingpro-before-our-cyber-monday-extended-sale-ends-5081505",
     "Cybersecurity|https://www.investing.com/news/analyst-ratings/applovin-stock-rating-upgraded-by-jpmorgan-on-axon-model-rollout-93CH-5081518",
     "Cybersecurity|https://www.investing.com/news/analyst-ratings/roblox-stock-rating-upgraded-by-jpmorgan-on-2027-growth-outlook-93CH-5081517",
     "Cybersecurity|https://www.investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520",
@@ -5000,7 +4993,14 @@
     "Watchlist|https://www.investing.com/news/analyst-ratings/slide-insurance-stock-rating-upgraded-by-morgan-stanley-on-growth-outlook-93CH-5084590",
     "Watchlist|https://www.investing.com/news/analyst-ratings/slide-insurance-stock-rating-upgraded-by-morgan-stanley-on-growth-outlook-93CH-5084591",
     "Watchlist|https://www.investing.com/news/stock-market-news/european-shares-edge-off-twoweek-lows-as-central-bank-super-week-looms-5084543",
-    "SG Banks|https://www.straitstimes.com/business/mas-introduces-simplified-advisory-framework-to-facilitate-purchase-of-basic-insurance-protection"
+    "SG Banks|https://www.straitstimes.com/business/mas-introduces-simplified-advisory-framework-to-facilitate-purchase-of-basic-insurance-protection",
+    "SG Banks|/companies-markets/telcos-media-tech/whatsapp-instagram-facebook-service-disruptions-resolved-after-meta-outage-affects-singapore-users",
+    "Watchlist|/companies-markets/telcos-media-tech/whatsapp-instagram-facebook-service-disruptions-resolved-after-meta-outage-affects-singapore-users",
+    "SG Banks|/companies-markets/banking-finance/dbs-grows-china-wealth-presence-launch-treasures-private-client-new-centres",
+    "Watchlist|/companies-markets/banking-finance/dbs-grows-china-wealth-presence-launch-treasures-private-client-new-centres",
+    "SG Banks|https://www.channelnewsasia.com/business/indigo-cancels-287-flights-microsoft-outage-strands-thousands-6714326",
+    "AI|9c20a6a1-65b7-327e-9e64-fdba652a1552",
+    "Watchlist|9c20a6a1-65b7-327e-9e64-fdba652a1552"
   ],
   "topic_error": "",
   "last_digest": "2026-12-14",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797236276.1944249,
+  "last_check": 1797237194.254068,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-13"
