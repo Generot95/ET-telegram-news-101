@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/economy-news/uk-public-inflation-expectations-rise-boesavanta-survey-shows-5081439",
-    "Watchlist|https://www.investing.com/news/economy-news/uk-employers-expect-a-bit-less-pressure-on-pay-boe-survey-shows-5081440",
-    "Watchlist|https://www.investing.com/news/transcripts/circio-at-prohearings-shared-capital-market-day-cashrich-and-early-stage-93CH-5081443",
-    "SG Banks|/companies-markets/telcos-media-tech/amazon-shoppers-bypass-alexa-ai-favour-chatgpt-gemini",
-    "Watchlist|/companies-markets/smes-urged-identify-business-challenges-chasing-ai-adoption-dbs-panel",
-    "Watchlist|/companies-markets/singapores-growth-moderate-3-5-2027-ai-boom-continues-slower-pace-dbs",
-    "Watchlist|/companies-markets/telcos-media-tech/amazon-shoppers-bypass-alexa-ai-favour-chatgpt-gemini",
     "AI|f10062d4-dc50-33c7-94b1-e0b1b3fd7c00",
     "Watchlist|f10062d4-dc50-33c7-94b1-e0b1b3fd7c00",
     "SG Banks|https://www.straitstimes.com/business/companies-markets/openai-sets-up-first-mainland-china-subsidiary-as-it-expands-into-consumer-hardware",
@@ -5000,7 +4993,14 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/top-5-european-capital-goods-stocks-for-2027-according-to-ubs-5084450",
     "Watchlist|https://www.investing.com/news/economy-news/only-one-more-to-go-five-questions-for-the-ecb-5084451",
     "Watchlist|https://www.investing.com/news/economy-news/berkshirebacked-itochu-mitsubishi-among-trading-houses-interested-in-tepco-deal-sources-say-5084449",
-    "Watchlist|https://www.investing.com/news/economic-indicators/romanias-annual-inflation-drops-to-674-in-november-93CH-5084452"
+    "Watchlist|https://www.investing.com/news/economic-indicators/romanias-annual-inflation-drops-to-674-in-november-93CH-5084452",
+    "War|c91c52b9-2119-3e36-bf77-4b5db5435185",
+    "AI|c9ead048-2eb7-32da-8a16-6557f4ec2385",
+    "War|2891bd50-621c-32d9-aef4-cd53767ac792",
+    "SG Banks|https://www.straitstimes.com/business/doubt-abounds-in-asias-once-hot-ai-trade-as-governments-step-in",
+    "SG Banks|https://www.straitstimes.com/business/sembcorp-to-acquire-minority-stake-in-thai-energy-company-b-grimm-power-for-441-million",
+    "AI|c8312126-8522-3869-a547-952bc6d540ca",
+    "Watchlist|c8312126-8522-3869-a547-952bc6d540ca"
   ],
   "topic_error": "",
   "last_digest": "2026-12-14",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797232593.914329,
+  "last_check": 1797233509.4862082,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-13"
