@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.channelnewsasia.com/business/analysisice-cream-sector-in-investors-sights-demand-sweet-treats-remains-strong-6709696",
-    "War|3b5c5a6f-4545-3bc4-ba1e-94f935d4bf41",
-    "War|65bcf1ce-2e2e-3267-be95-1ed249e3e6e3",
-    "AI|https://www.investing.com/news/insider-trading-news/workiva-executive-sells-575083-in-common-stock-93CH-5081049",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-softbank-group-stock-sliding-today-93CH-5081050",
-    "AI|https://www.investing.com/news/stock-market-news/asian-chip-stocks-tumble-as-fresh-ai-fears-deepen-technology-selloff-5081052",
-    "AI|https://www.investing.com/news/stock-market-news/australia-stocks-lower-at-close-of-trade-spasx-200-down-244-5081053",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/workiva-executive-sells-575083-in-common-stock-93CH-5081049",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-softbank-group-stock-sliding-today-93CH-5081050",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/asian-chip-stocks-tumble-as-fresh-ai-fears-deepen-technology-selloff-5081052",
@@ -5000,7 +4993,14 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/analysisdoubt-abounds-in-asias-oncehot-ai-trade-as-governments-step-in-5084140",
     "Watchlist|https://www.investing.com/news/stock-market-news/bp-to-sell-north-sea-business-to-serica-energy-for-up-to-36-bln-5084141",
     "SG Banks|/wealth/wealth-investing/private-money-pop-mall-courts-are-powering-pickleball-craze-singapore",
-    "Watchlist|/wealth/wealth-investing/private-money-pop-mall-courts-are-powering-pickleball-craze-singapore"
+    "Watchlist|/wealth/wealth-investing/private-money-pop-mall-courts-are-powering-pickleball-craze-singapore",
+    "AI|https://www.investing.com/news/company-news/climb-bio-reports-53-platelet-response-rate-in-itp-drug-trial-93CH-5084147",
+    "Cybersecurity|https://www.investing.com/news/company-news/climb-bio-reports-53-platelet-response-rate-in-itp-drug-trial-93CH-5084147",
+    "SG Banks|https://www.investing.com/news/company-news/climb-bio-reports-53-platelet-response-rate-in-itp-drug-trial-93CH-5084147",
+    "Watchlist|https://www.investing.com/news/company-news/climb-bio-reports-53-platelet-response-rate-in-itp-drug-trial-93CH-5084147",
+    "AI|eb493758-3820-376c-8019-5fa5f931c080",
+    "AI|d969b3be-3884-352e-9610-7aa4d2ed8505",
+    "Watchlist|d969b3be-3884-352e-9610-7aa4d2ed8505"
   ],
   "topic_error": "",
   "last_digest": "2026-12-14",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797206858.2053342,
+  "last_check": 1797207780.3073997,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-13"
