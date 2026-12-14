@@ -1,20 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|/wealth/wealth-investing/private-money-pop-mall-courts-are-powering-pickleball-craze-singapore",
-    "Watchlist|/wealth/wealth-investing/private-money-pop-mall-courts-are-powering-pickleball-craze-singapore",
-    "AI|https://www.investing.com/news/stock-market-news/goldman-sachs-outlines-3-buyrated-chinese-data-center-stocks-5081033",
-    "AI|https://www.investing.com/news/stock-market-news/analysisice-cream-sector-in-investors-sights-as-demand-for-sweet-treats-remains-strong-5081043",
-    "AI|https://www.investing.com/news/economy-news/only-one-more-to-go-five-questions-for-the-ecb-5081042",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/goldman-sachs-outlines-3-buyrated-chinese-data-center-stocks-5081033",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/analysisice-cream-sector-in-investors-sights-as-demand-for-sweet-treats-remains-strong-5081043",
-    "Cybersecurity|https://www.investing.com/news/economy-news/only-one-more-to-go-five-questions-for-the-ecb-5081042",
-    "SG Banks|https://www.investing.com/news/stock-market-news/goldman-sachs-outlines-3-buyrated-chinese-data-center-stocks-5081033",
-    "SG Banks|https://www.investing.com/news/stock-market-news/analysisice-cream-sector-in-investors-sights-as-demand-for-sweet-treats-remains-strong-5081043",
-    "SG Banks|https://www.investing.com/news/economy-news/only-one-more-to-go-five-questions-for-the-ecb-5081042",
-    "Watchlist|https://www.investing.com/news/stock-market-news/goldman-sachs-outlines-3-buyrated-chinese-data-center-stocks-5081033",
-    "Watchlist|https://www.investing.com/news/stock-market-news/analysisice-cream-sector-in-investors-sights-as-demand-for-sweet-treats-remains-strong-5081043",
-    "Watchlist|https://www.investing.com/news/economy-news/only-one-more-to-go-five-questions-for-the-ecb-5081042",
     "SG Banks|https://www.channelnewsasia.com/business/analysisice-cream-sector-in-investors-sights-demand-sweet-treats-remains-strong-6709696",
     "War|3b5c5a6f-4545-3bc4-ba1e-94f935d4bf41",
     "War|65bcf1ce-2e2e-3267-be95-1ed249e3e6e3",
@@ -5000,10 +4986,24 @@
     "Watchlist|/companies-markets/nvidia-chip-prices-jump-china-black-market-after-us-curbs",
     "AI|42b86c50-aa49-30d8-a524-7899ce06c760",
     "Watchlist|42b86c50-aa49-30d8-a524-7899ce06c760",
-    "Iran|https://www.iranintl.com/en/202612136149"
+    "Iran|https://www.iranintl.com/en/202612136149",
+    "AI|https://www.investing.com/news/stock-market-news/woolworths-says-online-shopping-remains-shut-after-cyberattack-resumption-unclear-5084139",
+    "AI|https://www.investing.com/news/stock-market-news/analysisdoubt-abounds-in-asias-oncehot-ai-trade-as-governments-step-in-5084140",
+    "AI|https://www.investing.com/news/stock-market-news/bp-to-sell-north-sea-business-to-serica-energy-for-up-to-36-bln-5084141",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/woolworths-says-online-shopping-remains-shut-after-cyberattack-resumption-unclear-5084139",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/analysisdoubt-abounds-in-asias-oncehot-ai-trade-as-governments-step-in-5084140",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/bp-to-sell-north-sea-business-to-serica-energy-for-up-to-36-bln-5084141",
+    "SG Banks|https://www.investing.com/news/stock-market-news/woolworths-says-online-shopping-remains-shut-after-cyberattack-resumption-unclear-5084139",
+    "SG Banks|https://www.investing.com/news/stock-market-news/analysisdoubt-abounds-in-asias-oncehot-ai-trade-as-governments-step-in-5084140",
+    "SG Banks|https://www.investing.com/news/stock-market-news/bp-to-sell-north-sea-business-to-serica-energy-for-up-to-36-bln-5084141",
+    "Watchlist|https://www.investing.com/news/stock-market-news/woolworths-says-online-shopping-remains-shut-after-cyberattack-resumption-unclear-5084139",
+    "Watchlist|https://www.investing.com/news/stock-market-news/analysisdoubt-abounds-in-asias-oncehot-ai-trade-as-governments-step-in-5084140",
+    "Watchlist|https://www.investing.com/news/stock-market-news/bp-to-sell-north-sea-business-to-serica-energy-for-up-to-36-bln-5084141",
+    "SG Banks|/wealth/wealth-investing/private-money-pop-mall-courts-are-powering-pickleball-craze-singapore",
+    "Watchlist|/wealth/wealth-investing/private-money-pop-mall-courts-are-powering-pickleball-craze-singapore"
   ],
   "topic_error": "",
-  "last_digest": "2026-12-13",
+  "last_digest": "2026-12-14",
   "earnings": {
     "AMD": {
       "ts": 1801602000,
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797205946.5576324,
+  "last_check": 1797206858.2053342,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-13"
