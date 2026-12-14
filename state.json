@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/insider-trading-news/lb-foster-ceo-john-kasel-sells-193724-in-company-stock-93CH-5082588",
-    "Watchlist|https://www.investing.com/news/stock-market-news/us-lashes-out-at-russia-on-sudan-despite-apparent-alignment-on-uae-un-bid-5082591",
-    "War|WP-MKTW-0005391461",
     "AI|dc7fd4d6-1cf6-3ac4-8c24-9fc5864cbb31",
     "AI|WP-MKTW-0005391461",
     "Cybersecurity|WP-MKTW-0005391461",
@@ -5000,7 +4997,10 @@
     "Watchlist|ed23e31c-4ac7-32ed-9598-b542f003c7e1",
     "AI|3c033526-c003-3917-bb8d-29b6294a7d2f",
     "AI|2b8c761c-b38b-3766-bced-7af6fc793272",
-    "AI|ed23e31c-4ac7-32ed-9598-b542f003c7e1"
+    "AI|ed23e31c-4ac7-32ed-9598-b542f003c7e1",
+    "War|WP-MKTW-0005392583",
+    "AI|WP-MKTW-0005392583",
+    "Cybersecurity|WP-MKTW-0005392583"
   ],
   "topic_error": "",
   "last_digest": "2026-12-14",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797279493.027954,
+  "last_check": 1797280416.0944738,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-14"
