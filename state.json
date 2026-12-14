@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|/companies-markets/energy-commodities/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster",
-    "Watchlist|/companies-markets/energy-commodities/oil-falls-after-us-house-vote-curb-iran-war-netanyahu-ouster",
-    "AI|1233fe09-c87e-37f6-abd2-f3f60ba8d074",
-    "AI|https://www.investing.com/news/insider-trading-news/solus-alternative-asset-management-sells-325297-in-bristow-group-93CH-5081067",
-    "AI|https://www.investing.com/news/insider-trading-news/riskified-director-erez-shachar-sells-538165-in-company-stock-93CH-5081068",
     "AI|https://www.investing.com/news/insider-trading-news/roblox-legal-chief-sells-263261-in-class-a-common-stock-93CH-5081069",
     "AI|https://www.investing.com/news/stock-market-news/why-is-taiwan-weighted-index-crashing-today-93CH-5081071",
     "AI|https://www.investing.com/news/stock-market-news/why-is-carborundum-universal-stock-surging-today-93CH-5081073",
@@ -5000,7 +4995,12 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/saba-capital-sells-156m-of-blackrock-esg-capital-allocation-93CH-5084151",
     "Watchlist|https://www.investing.com/news/stock-market-news/microsoft-flags-outage-in-azure-services-5084153",
     "Iran|https://www.iranintl.com/en/202612094498",
-    "Watchlist|/companies-markets/capital-markets-currencies/ai-sell-sends-asian-stocks-tumbling-bonds-jump"
+    "Watchlist|/companies-markets/capital-markets-currencies/ai-sell-sends-asian-stocks-tumbling-bonds-jump",
+    "SG Banks|https://www.channelnewsasia.com/business/japan-business-mood-improves-boj-tankan-shows-6713901",
+    "SG Banks|https://www.channelnewsasia.com/business/asia-stocks-bounce-eyes-central-banks-and-nvidia-6713896",
+    "SG Banks|/companies-markets/stocks-watch-wilmar-first-resources-kencana-agri-sembcorp-aem",
+    "Watchlist|/companies-markets/stocks-watch-wilmar-first-resources-kencana-agri-sembcorp-aem",
+    "SG Banks|https://www.channelnewsasia.com/business/boeing-says-vietnams-sun-phuquoc-airways-orders-up-20-777-9-jets-6713571"
   ],
   "topic_error": "",
   "last_digest": "2026-12-14",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797208711.02029,
+  "last_check": 1797209617.9484131,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-13"
