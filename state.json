@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/chord-energy-stock-rating-downgraded-by-ubs-on-balanced-riskreward-93CH-5081183",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/stifel-downgrades-inventiva-stock-rating-on-halted-trial-analysis-93CH-5081184",
-    "Cybersecurity|https://www.investing.com/news/economy-news/uk-economy-shows-no-growth-in-october-5081185",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/exclusiveeuropeans-split-on-teslas-selfdriving-tech-as-eu-vote-nears-5081177",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/mizuho-downgrades-safehold-stock-rating-cuts-price-target-to-8-93CH-5081159",
-    "SG Banks|https://www.investing.com/news/cryptocurrency-news/eos-falls-11-in-rout-5081160",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/jefferies-raises-sodexo-stock-price-target-to-eur74-on-growth-outlook-93CH-5081178",
-    "SG Banks|https://www.investing.com/news/economic-indicators/uk-gdp-stalls-in-october-missing-forecasts-as-manufacturing-output-falls-5081179",
-    "SG Banks|https://www.investing.com/news/economy-news/factboxjob-cuts-mount-at-australian-companies-in-2026-5081182",
     "SG Banks|https://www.investing.com/news/analyst-ratings/chord-energy-stock-rating-downgraded-by-ubs-on-balanced-riskreward-93CH-5081183",
     "SG Banks|https://www.investing.com/news/analyst-ratings/stifel-downgrades-inventiva-stock-rating-on-halted-trial-analysis-93CH-5081184",
     "SG Banks|https://www.investing.com/news/economy-news/uk-economy-shows-no-growth-in-october-5081185",
@@ -5000,7 +4991,16 @@
     "Crypto|https://www.investing.com/news/cryptocurrency-news/eos-falls-11-in-rout-5081160",
     "SG Banks|/companies-markets/stocks-watch-capitaland-investment-manulife-us-reit-coliwoo-capital-world",
     "Watchlist|f6194105-79c9-35aa-bdbd-3c6bd7069a9e",
-    "Watchlist|/companies-markets/stocks-watch-capitaland-investment-manulife-us-reit-coliwoo-capital-world"
+    "Watchlist|/companies-markets/stocks-watch-capitaland-investment-manulife-us-reit-coliwoo-capital-world",
+    "War|565fa160-4e41-36ef-9f62-395a78cd24a7",
+    "AI|e721246e-f966-3be4-93af-5139992c2176",
+    "Watchlist|e721246e-f966-3be4-93af-5139992c2176",
+    "AI|e84ed8fa-bdaa-4bbf-beb7-f1264fb8c928",
+    "AI|f6ba3bb0-bc80-3345-856d-560ef87fb762",
+    "Watchlist|e84ed8fa-bdaa-4bbf-beb7-f1264fb8c928",
+    "Watchlist|f6ba3bb0-bc80-3345-856d-560ef87fb762",
+    "AI|778bae4f-65d9-3079-ad47-0a143015b527",
+    "Watchlist|778bae4f-65d9-3079-ad47-0a143015b527"
   ],
   "topic_error": "",
   "last_digest": "2026-12-14",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797216970.2783923,
+  "last_check": 1797217885.1936178,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-13"
