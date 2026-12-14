@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-royal-caribbean-cruises-stock-rallying-today-93CH-5082373",
-    "SG Banks|https://www.investing.com/news/sec-filings/sec-declares-freecast-resale-amendment-effective-enabling-shareholder-sales-93CH-5082374",
-    "Watchlist|/companies-markets/capital-markets-currencies/hedging-hormuz-prediction-market-contracts-could-land-sgx-q1-2027-sources",
-    "Watchlist|https://www.investing.com/news/company-news/brighthouse-financial-stock-hits-52week-low-at-911-93CH-5082362",
-    "Watchlist|https://www.investing.com/news/stock-market-news/teslas-optimus-ambitions-are-already-priced-into-the-stock-wells-fargo-says-5082363",
-    "Watchlist|https://www.investing.com/news/company-news/moderna-flu-vaccine-gets-positive-eu-opinion-for-adults-50-93CH-5082364",
-    "Watchlist|https://www.investing.com/news/company-news/integrated-quantum-technologies-expands-intellectual-property-portfolio-with-sifer-patent-application-for-secure-enterprise-data-transmission-5082366",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-carnival-stock-rallying-today-93CH-5082368",
-    "Watchlist|https://www.investing.com/news/company-news/lennox-declares-136-quarterly-dividend-sets-2027-annual-meeting-93CH-5082370",
-    "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-enwave-posts-weak-q4-2026-results-as-royalties-rise-93CH-5082371",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-royal-caribbean-cruises-stock-rallying-today-93CH-5082373",
     "Watchlist|https://www.investing.com/news/sec-filings/sec-declares-freecast-resale-amendment-effective-enabling-shareholder-sales-93CH-5082374",
     "War|https://www.investing.com/news/world-news/bob-menendez-jury-was-mistakenly-shown-improper-evidence-prosecutors-say-3721212",
     "War|https://www.investing.com/news/world-news/taiwan-has-no-arms-shopping-list-for-trump-but-keen-to-discuss-taiwan-security-officials-say-3722013",
@@ -5000,7 +4989,18 @@
     "AI|010753d6-4817-3842-a8f7-5319a496992d",
     "AI|204175f8-ec2b-3f08-8317-b34bd7aa8147",
     "Cybersecurity|ce9299dc-d98e-36b3-837d-07822094e4c2",
-    "SG Banks|https://www.channelnewsasia.com/business/nvidia-invests-219-billion-rupees-in-indias-lt-unit-ltn-compute-6715476"
+    "SG Banks|https://www.channelnewsasia.com/business/nvidia-invests-219-billion-rupees-in-indias-lt-unit-ltn-compute-6715476",
+    "AI|36c69e40-5768-3412-a761-87b3505dd10b",
+    "Watchlist|36c69e40-5768-3412-a761-87b3505dd10b",
+    "War|8a572dae-40ff-3ecb-94a7-22b0f39d1195",
+    "AI|0544cde2-b014-4567-871c-8ee87963286a",
+    "Watchlist|0544cde2-b014-4567-871c-8ee87963286a",
+    "SG Banks|https://www.channelnewsasia.com/business/uks-aj-bell-hit-customer-data-breach-6715191",
+    "AI|3a8e21c0-3067-32e2-a7f9-81a0d1de963d",
+    "Crypto|dacb4a7a-27cd-35c6-99b8-a47ab083f2b3",
+    "Watchlist|3a8e21c0-3067-32e2-a7f9-81a0d1de963d",
+    "SG Banks|https://www.channelnewsasia.com/business/anthropic-rises-bullish-wall-st-calls-help-offset-lockup-expiry-concerns-6714831",
+    "Crypto|d532113f-27d1-3dc9-b89a-a4b911cea638"
   ],
   "topic_error": "",
   "last_digest": "2026-12-14",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797261072.567485,
+  "last_check": 1797261992.151592,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-14"
