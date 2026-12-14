@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|11d32b3d-60f6-3ce2-addf-9f814271eeaf",
-    "AI|f8823102-f6f7-34f4-b751-2b1ea54c939f",
-    "AI|5a8147e8-b754-3ce6-ad80-78c2813b0545",
-    "AI|e359c1a4-3b2a-36f0-9adc-3b53f8d2208a",
-    "AI|20414519-e58b-3e1c-be31-5a6e203820d8",
-    "AI|f28c4658-6931-3e55-8fc9-af3a8ef1a1d6",
-    "AI|6f69c1d9-6fcb-33b3-901d-a8b1a8b3630f",
-    "AI|33b23d7d-db2f-31c8-bf29-78f6f5b4e92c",
-    "AI|8fb89e70-763d-39c6-ba63-bb8dc0aeec52",
     "AI|bc74adaf-76ca-33aa-aa2c-767972311c86",
     "AI|https://www.investing.com/news/insider-trading-news/honest-company-svp-etienne-von-kunssberg-sells-21219-in-stock-93CH-5083430",
     "AI|https://www.investing.com/news/stock-market-news/alice-huang-remained-involved-in-megaspeed-after-stepping-down--reuters-5083432",
@@ -5000,7 +4991,16 @@
     "Watchlist|https://www.investing.com/news/sec-filings/star-equity-holdings-announces-51-million-sale-and-leaseback-of-maine-property-93CH-5086029",
     "Watchlist|https://www.investing.com/news/stock-market-news/congress-approves-legislation-to-lift-us-ban-on-supersonic-airplanes-5085842",
     "Watchlist|https://www.investing.com/news/stock-market-news/warren-buffett-leaves-money-for-family-longtime-berkshire-employees-at-hq-ap-reports-5086038",
-    "Watchlist|https://www.investing.com/news/sec-filings/fuel-tech-announces-retirement-of-senior-vice-president-of-sales-93CH-5086040"
+    "Watchlist|https://www.investing.com/news/sec-filings/fuel-tech-announces-retirement-of-senior-vice-president-of-sales-93CH-5086040",
+    "Iran|https://www.iranintl.com/en/202612112068",
+    "Iran|https://www.iranintl.com/en/202612126087",
+    "Iran|https://www.iranintl.com/en/202612121794",
+    "Iran|https://www.iranintl.com/en/202612126524",
+    "War|d16084af-a3ec-39c5-a9aa-9654192fc069",
+    "Cybersecurity|49d1872a-955f-364f-a4e4-576025e38362",
+    "War|ba00b515-ca77-3b1c-87ec-48b8daaf7727",
+    "SG Banks|/companies-markets/sk-hynix-build-semiconductor-facility-japan-nikkei-reports",
+    "Watchlist|/companies-markets/sk-hynix-build-semiconductor-facility-japan-nikkei-reports"
   ],
   "topic_error": "",
   "last_digest": "2026-12-14",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797287796.8584187,
+  "last_check": 1797288704.018037,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-14"
