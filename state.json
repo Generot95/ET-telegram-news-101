@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/analysisai-debt-binge-is-starting-to-rattle-credit-markets-5081099",
-    "AI|https://www.investing.com/news/insider-trading-news/ooma-ceo-eric-stang-sells-148-million-in-stock-93CH-5081107",
-    "AI|https://www.investing.com/news/insider-trading-news/riskified-ceo-sells-over-26-million-in-company-stock-93CH-5081108",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-centuria-capital-stock-sliding-today-93CH-5081077",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-sattrix-information-security-stock-rallying-today-93CH-5081078",
-    "AI|https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-506-5081079",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-atturra-stock-sliding-today-93CH-5081080",
-    "AI|https://www.investing.com/news/stock-market-news/albemarle-considers-sale-of-china-lithium-refineries-bloomberg-5081081",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-taiwan-semiconductor-manufacturing-stock-sliding-today-93CH-5081088",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/riskified-director-eyal-kishon-sells-35m-in-company-stock-93CH-5081092",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/ooma-cfo-sells-83000-in-common-stock-93CH-5081093",
     "Cybersecurity|https://www.investing.com/news/economy-news/morning-bid-ai-ai-ai-so-who-pays-for-it-5081083",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/citi-names-top-us-medtech-picks-as-sector-outlook-improves-5081098",
     "Cybersecurity|https://www.investing.com/news/forex-news/global-bonds-surge-as-ai-financing-rout-sends-investors-fleeing-tech-5081097",
@@ -5000,7 +4989,18 @@
     "SG Banks|/companies-markets/broadcom-sales-forecast-tops-estimates-sign-ai-inroads",
     "Watchlist|12358fce-bfd9-3dd3-84ca-c9d813554548",
     "Watchlist|/companies-markets/broadcom-sales-forecast-tops-estimates-sign-ai-inroads",
-    "Watchlist|0b8414ae-4707-3e87-ac2c-25c23d579910"
+    "Watchlist|0b8414ae-4707-3e87-ac2c-25c23d579910",
+    "AI|0b8414ae-4707-3e87-ac2c-25c23d579910",
+    "SG Banks|/companies-markets/capital-markets-currencies/global-markets-asia-stocks-bounce-eyes-central-banks-and-nvidia",
+    "Watchlist|/companies-markets/capital-markets-currencies/global-markets-asia-stocks-bounce-eyes-central-banks-and-nvidia",
+    "AI|https://www.investing.com/news/stock-market-news/security-fears-then-hostagetaking-barricks-dashed-dream-of-mining-riches-in-pakistan-5084173",
+    "AI|https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/security-fears-then-hostagetaking-barricks-dashed-dream-of-mining-riches-in-pakistan-5084173",
+    "Cybersecurity|https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174",
+    "SG Banks|https://www.investing.com/news/stock-market-news/security-fears-then-hostagetaking-barricks-dashed-dream-of-mining-riches-in-pakistan-5084173",
+    "SG Banks|https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174",
+    "Watchlist|https://www.investing.com/news/stock-market-news/security-fears-then-hostagetaking-barricks-dashed-dream-of-mining-riches-in-pakistan-5084173",
+    "Watchlist|https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174"
   ],
   "topic_error": "",
   "last_digest": "2026-12-14",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797211459.3904843,
+  "last_check": 1797212362.0776944,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-13"
