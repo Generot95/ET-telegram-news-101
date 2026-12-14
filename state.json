@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.straitstimes.com/business/temaseks-mapletree-is-said-to-have-filed-for-singapore-ipo",
-    "AI|4e14a734-e310-3618-889b-b7d79824b22e",
-    "Watchlist|4e14a734-e310-3618-889b-b7d79824b22e",
-    "AI|1508c91b-5190-371e-9201-3f5458d5fd82",
-    "Crypto|e8e68d6c-d981-366a-b79f-e36129e91f83",
-    "Cybersecurity|1508c91b-5190-371e-9201-3f5458d5fd82",
     "Watchlist|1508c91b-5190-371e-9201-3f5458d5fd82",
     "AI|f6cdd4b5-c906-304c-802d-d68f7aa636c3",
     "Watchlist|f6cdd4b5-c906-304c-802d-d68f7aa636c3",
@@ -5000,7 +4994,13 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/kennametal-vice-president-sells-293115-in-company-stock-93CH-5084742",
     "Iran|https://www.iranintl.com/en/202612107463",
     "Iran|https://www.iranintl.com/en/202612118436",
-    "SG Banks|/companies-markets/banking-finance/trump-scolds-us-federal-reserve-eve-expected-rate-hike"
+    "SG Banks|/companies-markets/banking-finance/trump-scolds-us-federal-reserve-eve-expected-rate-hike",
+    "Crypto|c6ab6c92-078d-36d9-9fe9-88f9f2a715ae",
+    "War|b0144053-436d-3c18-bdcd-1121ab2bdeed",
+    "Watchlist|4d2b20f7-970f-3c40-af6f-e264d627a8fc",
+    "SG Banks|/companies-markets/geo-energy-and-bumitama-agri-among-additions-iedge-next-50-index-december-review",
+    "Watchlist|/companies-markets/geo-energy-and-bumitama-agri-among-additions-iedge-next-50-index-december-review",
+    "Watchlist|1998617c-33b2-3ea5-a628-16adea77a026"
   ],
   "topic_error": "",
   "last_digest": "2026-12-14",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797243644.5283682,
+  "last_check": 1797244546.9207382,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-13"
