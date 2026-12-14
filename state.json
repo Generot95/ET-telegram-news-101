@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/no-santa-rally-yet-barclays-flags-more-equity-downside-defence-bright-spot-5081244",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/cogent-communications-officer-sells-14447-in-company-stock-93CH-5081254",
-    "Watchlist|https://www.investing.com/news/economy-news/take-five-2026s-last-act-5081251",
-    "War|https://www.investing.com/news/commodities-news/oil-drifts-down-on-supply-outlook-stronger-dollar-5078025",
     "SG Banks|4ee2455e-d90f-3c03-8608-099533d282b4",
     "SG Banks|8d2f333c-5153-312b-afa8-ece92f09c923",
     "SG Banks|/companies-markets/capital-markets-currencies/european-shares-end-lower-caution-sets-ahead-fed-decision-thyssenkrupp-falls",
@@ -5000,7 +4996,11 @@
     "Watchlist|https://www.investing.com/news/transcripts/legend-biotech-at-ash-conference-carvykti-momentum-and-new-pipeline-93CH-5084286",
     "Watchlist|https://www.investing.com/news/insider-trading-news/verisign-executive-sells-144580-in-company-stock-93CH-5084289",
     "Watchlist|https://www.investing.com/news/stock-market-news/indigo-cancels-flights-citing-global-microsoft-outage-shares-down-5084291",
-    "Watchlist|https://www.investing.com/news/economic-indicators/japan-business-sentiment-hits-35year-high-in-december-quarter-tankan-survey-5084292"
+    "Watchlist|https://www.investing.com/news/economic-indicators/japan-business-sentiment-hits-35year-high-in-december-quarter-tankan-survey-5084292",
+    "SG Banks|https://www.channelnewsasia.com/business/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-6714266",
+    "AI|461631ec-5048-3299-bbce-34c25a71906e",
+    "SG Banks|https://www.channelnewsasia.com/world/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-6714266",
+    "Watchlist|461631ec-5048-3299-bbce-34c25a71906e"
   ],
   "topic_error": "",
   "last_digest": "2026-12-14",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797224327.8704174,
+  "last_check": 1797225241.454408,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-13"
