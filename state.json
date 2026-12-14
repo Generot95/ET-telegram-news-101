@@ -1,60 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/sec-filings/sec-declares-freecast-resale-amendment-effective-enabling-shareholder-sales-93CH-5082374",
-    "War|https://www.investing.com/news/world-news/bob-menendez-jury-was-mistakenly-shown-improper-evidence-prosecutors-say-3721212",
-    "War|https://www.investing.com/news/world-news/taiwan-has-no-arms-shopping-list-for-trump-but-keen-to-discuss-taiwan-security-officials-say-3722013",
-    "SG Banks|9364a9c7-6e6d-3c1b-ab1c-2251e2a388f8",
-    "SG Banks|/companies-markets/banking-finance/ocbc-blocks-ai-agents-muse-transacting-users-behalf-other-banks-discourage-use",
-    "SG Banks|/companies-markets/singapore-shares-fall-banks-slip-further-sti-drops-0-7",
-    "SG Banks|https://www.straitstimes.com/business/sea-to-build-1-2-billion-ai-data-centre-on-jurong-island",
-    "Watchlist|317995e0-c0e6-36ed-b016-f07cfb5df950",
-    "Watchlist|5171659d-348a-3afd-b1a3-41afac1d2a2a",
-    "Watchlist|9364a9c7-6e6d-3c1b-ab1c-2251e2a388f8",
-    "Watchlist|/companies-markets/singapore-shares-fall-banks-slip-further-sti-drops-0-7",
-    "AI|1713d8ad-7031-3165-aec4-168207a1ccdf",
-    "AI|b343a53d-da77-350b-9f1d-2bf7f28c417b",
-    "SG Banks|https://www.channelnewsasia.com/business/us-senate-democrats-probe-trumps-use-300-million-tiktok-settlement-arch-6710921",
-    "Watchlist|b343a53d-da77-350b-9f1d-2bf7f28c417b",
-    "AI|c682d6f2-44c1-30b7-a464-e87729b80ecd",
-    "Crypto|62c4d791-a678-3c0b-b636-63cedc2f8db7",
-    "Watchlist|c682d6f2-44c1-30b7-a464-e87729b80ecd",
-    "AI|49a96549-6710-33a3-acc2-38e6cc2429fa",
-    "Watchlist|49a96549-6710-33a3-acc2-38e6cc2429fa",
-    "Watchlist|dd2afe25-ecdc-3282-b3a3-aabb0e4e47a6",
-    "AI|6ecde093-1816-3fe8-a276-d3d15fb73788",
-    "AI|f09530c6-574e-477d-8e4d-49434895ffa7",
-    "Watchlist|6ecde093-1816-3fe8-a276-d3d15fb73788",
-    "Watchlist|88f6f1c9-f6ed-31c5-96e9-f9b898dc8165",
-    "Crypto|dc74a981-1f7b-36d4-9a06-c9792ec06683",
-    "Cybersecurity|b607b122-43b3-39f0-91c8-2bac2d91dba7",
-    "AI|1b77b768-7167-31cf-9ffa-4e1587c6e9c6",
-    "AI|23d17418-6334-34aa-b155-172c01be470d",
-    "AI|5bca8fd8-d6ba-3198-b495-c7db8e4b1082",
-    "Crypto|0abf193f-861f-3ec5-b121-4571628134e2",
-    "Watchlist|1b77b768-7167-31cf-9ffa-4e1587c6e9c6",
-    "Watchlist|23d17418-6334-34aa-b155-172c01be470d",
-    "Watchlist|9e2390f1-4ec6-3eb1-aa1a-8cd78f998373",
-    "AI|9e2390f1-4ec6-3eb1-aa1a-8cd78f998373",
-    "AI|48c0cb50-f192-4c49-9792-7743fb2db189",
-    "Watchlist|48c0cb50-f192-4c49-9792-7743fb2db189",
-    "War|WP-MKTW-0005391403",
-    "AI|WP-MKTW-0005391403",
-    "Crypto|48dc2012-020e-45c9-b94e-667878039f50",
-    "Cybersecurity|WP-MKTW-0005391403",
-    "Crypto|ae2dbfb0-a2bc-3b73-8c86-df0ea91d90eb",
-    "Cybersecurity|ae2dbfb0-a2bc-3b73-8c86-df0ea91d90eb",
-    "AI|30944173-3886-47ee-b520-837713cc21b7",
-    "Watchlist|30944173-3886-47ee-b520-837713cc21b7",
-    "War|https://www.investing.com/news/commodities-news/us-house-passes-fiveyear-farm-bill-including-food-aid-provision-backed-by-democrats-5082400",
-    "AI|https://www.investing.com/news/company-news/brighthouse-financial-stock-hits-52week-low-at-1104-usd-93CH-5082384",
-    "AI|https://www.investing.com/news/company-news/cytokinetics-stock-hits-52week-low-at-5024-usd-93CH-5082385",
-    "AI|https://www.investing.com/news/company-news/toms-capital-pushes-voya-to-pursue-acquisition-talks-after-bylaw-change-93CH-5082390",
-    "AI|https://www.investing.com/news/company-news/brighthouse-financial-stock-hits-52week-low-at-1119-93CH-5082392",
-    "AI|https://www.investing.com/news/company-news/xtract-one-q1-fy2027-slides-revenue-surges-79-nears-ebitda-breakeven-93CH-5082393",
-    "AI|https://www.investing.com/news/company-news/ping-an-biomedical-shareholder-plans-up-to-1m-share-purchase-93CH-5082396",
-    "AI|https://www.investing.com/news/company-news/eu-panel-backs-nuvation-bios-taletrectinib-for-lung-cancer-93CH-5082399",
-    "AI|https://www.investing.com/news/commodities-news/us-house-passes-fiveyear-farm-bill-including-food-aid-provision-backed-by-democrats-5082400",
     "AI|https://www.investing.com/news/stock-market-news/why-is-norwegian-cruise-line-stock-climbing-today-93CH-5082376",
     "AI|https://www.investing.com/news/stock-market-news/greece-stocks-lower-at-close-of-trade-athens-general-composite-down-278-5082377",
     "AI|https://www.investing.com/news/stock-market-news/israel-stocks-higher-at-close-of-trade-ta-35-up-086-5082378",
@@ -5000,78 +4946,132 @@
     "Crypto|dacb4a7a-27cd-35c6-99b8-a47ab083f2b3",
     "Watchlist|3a8e21c0-3067-32e2-a7f9-81a0d1de963d",
     "SG Banks|https://www.channelnewsasia.com/business/anthropic-rises-bullish-wall-st-calls-help-offset-lockup-expiry-concerns-6714831",
-    "Crypto|d532113f-27d1-3dc9-b89a-a4b911cea638"
+    "Crypto|d532113f-27d1-3dc9-b89a-a4b911cea638",
+    "AI|9540084c-9d49-32c0-bce4-74e660c60872",
+    "AI|https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-144-5085587",
+    "AI|https://www.investing.com/news/stock-market-news/energy-stocks-2027-outlook-weighing-oil-surplus-risks-against-supply-shocks-93CH-5085590",
+    "AI|https://www.investing.com/news/stock-market-news/top-massachusetts-court-bars-kalshi-from-allowing-sports-bets-on-prediction-market-5085586",
+    "AI|https://www.investing.com/news/company-news/newgen-global-closes-15m-registered-direct-offering-93CH-5085591",
+    "AI|https://www.investing.com/news/company-news/under-armour-stock-hits-52week-low-at-407-usd-93CH-5085597",
+    "AI|https://www.investing.com/news/stock-market-news/why-is-tesla-stock-rallying-today-93CH-5085598",
+    "AI|https://www.investing.com/news/company-news/under-armour-stock-hits-52week-low-at-421-usd-93CH-5085599",
+    "AI|https://www.investing.com/news/stock-market-news/why-is-chipotle-mexican-grill-stock-sliding-today-93CH-5085600",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-144-5085587",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/energy-stocks-2027-outlook-weighing-oil-surplus-risks-against-supply-shocks-93CH-5085590",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/top-massachusetts-court-bars-kalshi-from-allowing-sports-bets-on-prediction-market-5085586",
+    "Cybersecurity|https://www.investing.com/news/company-news/newgen-global-closes-15m-registered-direct-offering-93CH-5085591",
+    "Cybersecurity|https://www.investing.com/news/company-news/under-armour-stock-hits-52week-low-at-407-usd-93CH-5085597",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-tesla-stock-rallying-today-93CH-5085598",
+    "Cybersecurity|https://www.investing.com/news/company-news/under-armour-stock-hits-52week-low-at-421-usd-93CH-5085599",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-chipotle-mexican-grill-stock-sliding-today-93CH-5085600",
+    "SG Banks|https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-144-5085587",
+    "SG Banks|https://www.investing.com/news/stock-market-news/energy-stocks-2027-outlook-weighing-oil-surplus-risks-against-supply-shocks-93CH-5085590",
+    "SG Banks|https://www.investing.com/news/stock-market-news/top-massachusetts-court-bars-kalshi-from-allowing-sports-bets-on-prediction-market-5085586",
+    "SG Banks|https://www.investing.com/news/company-news/newgen-global-closes-15m-registered-direct-offering-93CH-5085591",
+    "SG Banks|https://www.investing.com/news/company-news/under-armour-stock-hits-52week-low-at-407-usd-93CH-5085597",
+    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-tesla-stock-rallying-today-93CH-5085598",
+    "SG Banks|https://www.investing.com/news/company-news/under-armour-stock-hits-52week-low-at-421-usd-93CH-5085599",
+    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-chipotle-mexican-grill-stock-sliding-today-93CH-5085600",
+    "Watchlist|9540084c-9d49-32c0-bce4-74e660c60872",
+    "Watchlist|4f5c47b0-afca-326d-848a-b451b614c7d8",
+    "Watchlist|https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-144-5085587",
+    "Watchlist|https://www.investing.com/news/stock-market-news/energy-stocks-2027-outlook-weighing-oil-surplus-risks-against-supply-shocks-93CH-5085590",
+    "Watchlist|https://www.investing.com/news/stock-market-news/top-massachusetts-court-bars-kalshi-from-allowing-sports-bets-on-prediction-market-5085586",
+    "Watchlist|https://www.investing.com/news/company-news/newgen-global-closes-15m-registered-direct-offering-93CH-5085591",
+    "Watchlist|https://www.investing.com/news/company-news/under-armour-stock-hits-52week-low-at-407-usd-93CH-5085597",
+    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-tesla-stock-rallying-today-93CH-5085598",
+    "Watchlist|https://www.investing.com/news/company-news/under-armour-stock-hits-52week-low-at-421-usd-93CH-5085599",
+    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-chipotle-mexican-grill-stock-sliding-today-93CH-5085600",
+    "War|https://www.investing.com/news/world-news/bob-menendez-jury-was-mistakenly-shown-improper-evidence-prosecutors-say-3721212",
+    "War|https://www.investing.com/news/world-news/taiwan-has-no-arms-shopping-list-for-trump-but-keen-to-discuss-taiwan-security-officials-say-3722013",
+    "SG Banks|9364a9c7-6e6d-3c1b-ab1c-2251e2a388f8",
+    "Watchlist|9364a9c7-6e6d-3c1b-ab1c-2251e2a388f8",
+    "AI|30090c53-d59f-3023-89ab-99fe0f7a083f",
+    "Watchlist|f12666da-b7e2-3f61-9b9e-c775a133ff5a",
+    "War|7faab29d-e5c6-3518-90a1-7b58fb25b3a5",
+    "AI|faf090cf-8bf5-33c1-b293-88c4757043e4",
+    "Watchlist|faf090cf-8bf5-33c1-b293-88c4757043e4",
+    "AI|38f6523c-5dac-32f9-af52-41ee4eb1e533",
+    "AI|9205becf-e353-3465-9ba2-0019db15d7b7",
+    "SG Banks|https://www.channelnewsasia.com/business/chipotles-new-ai-powered-tool-predicts-how-much-food-cook-restaurants-6715561",
+    "Crypto|359cf918-da49-3bc3-8b74-cbec63774320",
+    "Crypto|9f42a4ad-a82a-3a26-a1f6-c64297a74716",
+    "Watchlist|38f6523c-5dac-32f9-af52-41ee4eb1e533",
+    "Watchlist|9205becf-e353-3465-9ba2-0019db15d7b7",
+    "War|WP-MKTW-0005392395",
+    "AI|WP-MKTW-0005392395",
+    "Cybersecurity|WP-MKTW-0005392395"
   ],
   "topic_error": "",
   "last_digest": "2026-12-14",
   "earnings": {
     "AMD": {
       "ts": 1801602000,
-      "fetched": 1797176380.1404307
+      "fetched": 1797262799.7534406
     },
     "NVDA": {
       "ts": 1803502800,
-      "fetched": 1797176380.1404307
+      "fetched": 1797262799.7534406
     },
     "CRWD": {
       "ts": 1803994200,
-      "fetched": 1797176380.1404307
+      "fetched": 1797262799.7534406
     },
     "MSFT": {
       "ts": 1801083600,
-      "fetched": 1797176380.1404307
+      "fetched": 1797262799.7534406
     },
     "INTU": {
       "ts": 1803589200,
-      "fetched": 1797176380.1404307
+      "fetched": 1797262799.7534406
     },
     "BRK-B": {
       "ts": 1803895200,
-      "fetched": 1797176380.1404307
+      "fetched": 1797262799.7534406
     },
     "AMZN": {
       "ts": 1801774800,
-      "fetched": 1797176380.1404307
+      "fetched": 1797262799.7534406
     },
     "GOOG": {
       "ts": 1801688400,
-      "fetched": 1797176380.1404307
+      "fetched": 1797262799.7534406
     },
     "ZTS": {
       "ts": 1802352600,
-      "fetched": 1797176380.1404307
+      "fetched": 1797262799.7534406
     },
     "LIN": {
       "ts": 1801747800,
-      "fetched": 1797176380.1404307
+      "fetched": 1797262799.7534406
     },
     "VLO": {
       "ts": 1801143000,
-      "fetched": 1797176380.1404307
+      "fetched": 1797262799.7534406
     },
     "D05.SI": {
       "ts": 1802685600,
-      "fetched": 1797176380.1404307
+      "fetched": 1797262799.7534406
     },
     "O39.SI": {
       "ts": 1803636000,
-      "fetched": 1797176380.1404307
+      "fetched": 1797262799.7534406
     },
     "U11.SI": {
       "ts": 1803463200,
-      "fetched": 1797176380.1404307
+      "fetched": 1797262799.7534406
     },
     "A17U.SI": {
       "ts": 1801562400,
-      "fetched": 1797176380.1404307
+      "fetched": 1797262799.7534406
     },
     "HMN.SI": {
       "ts": 1801130400,
-      "fetched": 1797176380.1404307
+      "fetched": 1797262799.7534406
     },
     "JYEU.SI": {
       "ts": null,
-      "fetched": 1797176380.1404307
+      "fetched": 1797262799.7534406
     }
   },
   "earnings_notified": [
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797261992.151592,
+  "last_check": 1797262918.9958973,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-14"
