@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|08963228-d245-30eb-94a7-3168359eb5d3",
-    "Watchlist|da522134-8473-382b-902e-b552928a017f",
-    "AI|08963228-d245-30eb-94a7-3168359eb5d3",
-    "AI|https://www.investing.com/news/insider-trading-news/ringcentral-chief-accounting-officer-sells-312633-in-stock-93CH-5083516",
-    "AI|https://www.investing.com/news/insider-trading-news/kmt-investment-sells-146m-of-compass-minerals-stock-93CH-5083517",
-    "AI|https://www.investing.com/news/stock-market-news/china-summons-gm-other-us-automakers-over-bill-to-ban-chinese-connected-vehicles-5083520",
-    "AI|https://www.investing.com/news/insider-trading-news/magnite-chief-legal-officer-sells-316846-in-company-stock-93CH-5083526",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/ringcentral-chief-accounting-officer-sells-312633-in-stock-93CH-5083516",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/kmt-investment-sells-146m-of-compass-minerals-stock-93CH-5083517",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/china-summons-gm-other-us-automakers-over-bill-to-ban-chinese-connected-vehicles-5083520",
@@ -5000,7 +4993,14 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/us-stock-futures-advance-after-tech-losses-dent-wall-st-oracle-rises-5086091",
     "Watchlist|https://www.investing.com/news/stock-market-news/us-stock-futures-advance-after-tech-losses-dent-wall-st-oracle-rises-5086091",
     "AI|297289a3-77db-3994-a856-2676cdb58ddb",
-    "Watchlist|297289a3-77db-3994-a856-2676cdb58ddb"
+    "Watchlist|297289a3-77db-3994-a856-2676cdb58ddb",
+    "War|4c031dac-3172-4642-8a51-ac8f57d73d7f",
+    "SG Banks|/companies-markets/capital-markets-currencies/update-2-us-states-sue-block-new-federal-rule-governing-prediction-markets",
+    "Watchlist|/companies-markets/capital-markets-currencies/update-2-us-states-sue-block-new-federal-rule-governing-prediction-markets",
+    "SG Banks|/companies-markets/capital-markets-currencies/betting-money-sports-gambling-us-states-sue-block-new-prediction-markets-rule",
+    "SG Banks|https://www.straitstimes.com/business/in-rare-move-australias-central-bank-sells-36-metric-tons-of-gold-reserves",
+    "Watchlist|/companies-markets/capital-markets-currencies/betting-money-sports-gambling-us-states-sue-block-new-prediction-markets-rule",
+    "Crypto|d9b4f777-9b0d-3c2d-a6d0-453b03b04531"
   ],
   "topic_error": "",
   "last_digest": "2026-12-15",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797295136.9581525,
+  "last_check": 1797296055.1253273,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-14"
