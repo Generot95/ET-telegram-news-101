@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-butler-national-posts-strong-q2-2027-growth-as-shares-fall-93CH-5083572",
-    "SG Banks|https://www.channelnewsasia.com/business/uk-atomic-energy-authority-hit-cyber-incident-6712016",
-    "Watchlist|bfeffc90-1015-3b02-b16a-b965e2eea5e2",
-    "War|d6d7b2e2-6b39-413f-8dc4-b04a93cecb78",
-    "AI|56fe6d90-59bd-35b1-9072-62176ad94547",
-    "Watchlist|56fe6d90-59bd-35b1-9072-62176ad94547",
     "War|WP-MKTW-0005388860",
     "AI|WP-MKTW-0005388860",
     "Cybersecurity|WP-MKTW-0005388860",
@@ -5000,7 +4994,13 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/less-than-3-days-left-find-your-2027-stock-winners-for-under-2-a-week-5086109",
     "SG Banks|https://www.investing.com/news/stock-market-news/japan-to-delay-aegis-destroyer-upgrades-amid-budget-pressure-reuters-93CH-5086110",
     "Watchlist|https://www.investing.com/news/stock-market-news/less-than-3-days-left-find-your-2027-stock-winners-for-under-2-a-week-5086109",
-    "Watchlist|https://www.investing.com/news/stock-market-news/japan-to-delay-aegis-destroyer-upgrades-amid-budget-pressure-reuters-93CH-5086110"
+    "Watchlist|https://www.investing.com/news/stock-market-news/japan-to-delay-aegis-destroyer-upgrades-amid-budget-pressure-reuters-93CH-5086110",
+    "SG Banks|https://www.channelnewsasia.com/business/australias-macquarie-technology-soars-710-million-anthropic-data-centre-lease-6716441",
+    "Iran|https://www.iranintl.com/en/202612155729",
+    "SG Banks|https://www.straitstimes.com/business/asia-stocks-near-3-week-low-as-oracle-offers-little-relief-to-ai-worries",
+    "AI|890e5e94-3852-39ca-a667-db58007f2834",
+    "SG Banks|https://www.straitstimes.com/business/uob-shares-fall-to-lowest-since-nov-2025-dbs-opens-at-60-amid-singapore-bank-sell-off",
+    "Watchlist|890e5e94-3852-39ca-a667-db58007f2834"
   ],
   "topic_error": "",
   "last_digest": "2026-12-15",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797303437.2204301,
+  "last_check": 1797304344.4740756,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-14"
