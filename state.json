@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/insider-trading-news/uranium-energy-cfo-buys-52000-in-company-stock-93CH-5083616",
-    "AI|9dcacf54-b2db-374c-a76d-f21d420c959a",
-    "Watchlist|9dcacf54-b2db-374c-a76d-f21d420c959a",
-    "AI|95493580-4d89-39b4-8b1d-f4fd25500173",
-    "AI|e18a7c00-c8e0-3433-8fef-c11efad52950",
-    "Watchlist|e18a7c00-c8e0-3433-8fef-c11efad52950",
-    "Watchlist|95493580-4d89-39b4-8b1d-f4fd25500173",
-    "AI|1729eac3-490e-370b-8472-849c79513ae0",
-    "Watchlist|1729eac3-490e-370b-8472-849c79513ae0",
-    "War|https://www.investing.com/news/commodities-news/houthirun-news-agency-reports-55-killed-in-saudi-strikes-on-yemen-5083620",
-    "AI|https://www.investing.com/news/economy-news/ukrainian-drones-strike-russian-factory-as-crossborder-attacks-intensify-5069581",
     "AI|https://www.investing.com/news/commodities-news/houthirun-news-agency-reports-55-killed-in-saudi-strikes-on-yemen-5083620",
     "Cybersecurity|https://www.investing.com/news/economy-news/ukrainian-drones-strike-russian-factory-as-crossborder-attacks-intensify-5069581",
     "Cybersecurity|https://www.investing.com/news/commodities-news/houthirun-news-agency-reports-55-killed-in-saudi-strikes-on-yemen-5083620",
@@ -5000,7 +4989,18 @@
     "AI|61c21d30-b0c2-370d-8670-2c6ecd6fd011",
     "Watchlist|61c21d30-b0c2-370d-8670-2c6ecd6fd011",
     "Crypto|20312a4d-e09c-3485-b792-0b1c84e3b504",
-    "Watchlist|50253551-a866-366d-96f6-3e0c56768bf4"
+    "Watchlist|50253551-a866-366d-96f6-3e0c56768bf4",
+    "AI|1444c442-96b9-3f3e-96aa-b762a8621347",
+    "Watchlist|1444c442-96b9-3f3e-96aa-b762a8621347",
+    "AI|https://www.investing.com/news/insider-trading-news/metropolitan-bank-director-buys-164k-in-stock-93CH-5086356",
+    "AI|https://www.investing.com/news/insider-trading-news/wsfs-financial-evp-lisa-m-brubaker-sells-230652-in-stock-93CH-5086369",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/metropolitan-bank-director-buys-164k-in-stock-93CH-5086356",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/wsfs-financial-evp-lisa-m-brubaker-sells-230652-in-stock-93CH-5086369",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/metropolitan-bank-director-buys-164k-in-stock-93CH-5086356",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/wsfs-financial-evp-lisa-m-brubaker-sells-230652-in-stock-93CH-5086369",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/metropolitan-bank-director-buys-164k-in-stock-93CH-5086356",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/wsfs-financial-evp-lisa-m-brubaker-sells-230652-in-stock-93CH-5086369",
+    "Watchlist|1fa3c675-15d8-341c-90b5-54edd84cda2c"
   ],
   "topic_error": "",
   "last_digest": "2026-12-15",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797308938.7759247,
+  "last_check": 1797309836.9624026,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-14"
