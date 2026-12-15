@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/economy-news/canada-clinches-india-trade-deal-with-farm-tariff-concessions-investment-pledges-5083762",
-    "Crypto|9c92e19d-d0e2-33c1-8dd9-c2d0140db0d7",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/sk-hynix-leveraged-etf-crash-triggers-regulatory-crackdown-across-asia-5083753",
     "Cybersecurity|https://www.investing.com/news/economy-news/canada-clinches-india-trade-deal-with-farm-tariff-concessions-investment-pledges-5083762",
     "SG Banks|https://www.investing.com/news/stock-market-news/sk-hynix-leveraged-etf-crash-triggers-regulatory-crackdown-across-asia-5083753",
@@ -5000,7 +4998,9 @@
     "Watchlist|https://www.investing.com/news/analyst-ratings/rbc-capital-initiates-phillips-66-stock-coverage-at-sector-perform-with-265-target-93CH-5086564",
     "Watchlist|https://www.investing.com/news/analyst-ratings/oracle-stock-price-target-reiterated-at-207-by-cantor-fitzgerald-on-strong-iaas-growth-93CH-5086566",
     "Iran|https://www.iranintl.com/en/202612125940",
-    "Iran|https://www.iranintl.com/en/202612137110"
+    "Iran|https://www.iranintl.com/en/202612137110",
+    "SG Banks|/companies-markets/telcos-media-tech/nvidia-offers-amazon-year-pay-ai-chips-ft-reports",
+    "Watchlist|/companies-markets/telcos-media-tech/nvidia-offers-amazon-year-pay-ai-chips-ft-reports"
   ],
   "topic_error": "",
   "last_digest": "2026-12-15",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797319011.431132,
+  "last_check": 1797319919.0501652,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-14"
