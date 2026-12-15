@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|6e810239-cd2a-35a9-be92-eaeee45b0acf",
-    "War|66536872-6f53-3c14-8608-6ed1249c2fcc",
-    "AI|6bf669f5-53ca-3978-be47-fe9309fbf259",
-    "War|139c95fd-7eaf-43fc-acaf-bf0f15277309",
-    "AI|54b48c0e-9f52-3006-8a46-ffa7e5f9afc1",
-    "AI|https://www.investing.com/news/analyst-ratings/sp-global-stock-price-target-held-at-513-by-bmo-on-weaker-debt-issuance-93CH-5085550",
-    "AI|https://www.investing.com/news/stock-market-news/goldman-sachs-lists-top-us-power-stocks-for-2027-5085553",
-    "AI|https://www.investing.com/news/company-news/masterbrand-stock-hits-52week-low-at-58-usd-93CH-5085554",
-    "AI|https://www.investing.com/news/company-news/oruka-therapeutics-stock-hits-52week-high-at-1159-usd-93CH-5085555",
-    "AI|https://www.investing.com/news/economy-news/feds-musalem-tells-cnbc-that-interest-rates-need-to-rise-5085556",
     "AI|https://www.investing.com/news/sec-filings/future-vision-ii-acquisition-corp-issues-65000-promissory-note-for-deadline-extension-93CH-5085557",
     "AI|https://www.investing.com/news/stock-market-news/wall-st-opens-muted-as-ai-sector-seesaws-after-losses-5085558",
     "AI|https://www.investing.com/news/stock-market-news/why-is-cabaletta-bio-stock-collapsing-today-93CH-5085542",
@@ -5000,7 +4990,17 @@
     "Watchlist|https://www.investing.com/news/company-news/core--main-acquires-texas-hdpe-pipe-distributor-gajeske-93CH-5088182",
     "Watchlist|https://www.investing.com/news/press-releases/precoro-announces-spend-management-and-aiassisted-financial-control-guidelines-for-midsized-companies-5088183",
     "Watchlist|https://www.investing.com/news/press-releases/phemex-marks-7th-anniversary-with-postquantum-security-preparations-5088184",
-    "Watchlist|https://www.investing.com/news/stock-market-news/microsoft-copilot-hits-80m-weekly-users-more-than-doubling-yoy-5088187"
+    "Watchlist|https://www.investing.com/news/stock-market-news/microsoft-copilot-hits-80m-weekly-users-more-than-doubling-yoy-5088187",
+    "AI|f4275064-c37b-3e20-9845-8c208f639fca",
+    "Watchlist|f4275064-c37b-3e20-9845-8c208f639fca",
+    "War|f0d4a099-52a1-3ef8-814a-78102210151b",
+    "AI|4b610467-4514-302f-acc4-5609530bbbfd",
+    "AI|https://www.investing.com/news/stock-market-news/fx-options-key-expiry-levels-for-eur-jpy-aud-and-more-93CH-5088191",
+    "AI|4ef48882-70f9-3152-a22c-43762a92e46c",
+    "AI|67f7bdf8-fedf-3de4-8b30-213a63ffa236",
+    "Watchlist|4ef48882-70f9-3152-a22c-43762a92e46c",
+    "AI|cc1f58f0-1d78-3f0c-b49f-6eebb600148a",
+    "Watchlist|cc1f58f0-1d78-3f0c-b49f-6eebb600148a"
   ],
   "topic_error": "",
   "last_digest": "2026-12-15",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797367632.584371,
+  "last_check": 1797368541.7921574,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-15"
