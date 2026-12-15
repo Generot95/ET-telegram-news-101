@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/insider-trading-news/ringcentral-chief-accounting-officer-sells-312633-in-stock-93CH-5083516",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/kmt-investment-sells-146m-of-compass-minerals-stock-93CH-5083517",
-    "Watchlist|https://www.investing.com/news/stock-market-news/china-summons-gm-other-us-automakers-over-bill-to-ban-chinese-connected-vehicles-5083520",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/magnite-chief-legal-officer-sells-316846-in-company-stock-93CH-5083526",
-    "AI|f68a9268-8b7d-3f8c-900a-38a5b99b4607",
-    "AI|dc7cdd2b-cf23-394c-a9eb-ab8760b817c5",
-    "Watchlist|f68a9268-8b7d-3f8c-900a-38a5b99b4607",
-    "Watchlist|dc7cdd2b-cf23-394c-a9eb-ab8760b817c5",
-    "AI|245d501a-034d-3eb5-b96a-78b722f45778",
-    "AI|c355f18e-0e03-39b6-8cda-c5564a61cf6b",
     "Watchlist|c355f18e-0e03-39b6-8cda-c5564a61cf6b",
     "Watchlist|459a34f9-7b06-33a8-984a-7e4443ad7863",
     "Watchlist|245d501a-034d-3eb5-b96a-78b722f45778",
@@ -5000,7 +4990,17 @@
     "AI|6cf6f725-8a51-32da-b588-aa1fe04df6ca",
     "Watchlist|6cf6f725-8a51-32da-b588-aa1fe04df6ca",
     "AI|5fd8fab0-fc12-3f05-9e1a-ad733f490548",
-    "Watchlist|5fd8fab0-fc12-3f05-9e1a-ad733f490548"
+    "Watchlist|5fd8fab0-fc12-3f05-9e1a-ad733f490548",
+    "Watchlist|05911efd-cae6-3319-a5ff-4aafad41d670",
+    "AI|https://www.investing.com/news/stock-market-news/why-is-inghams-stock-plunging-today-93CH-5086093",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-inghams-stock-plunging-today-93CH-5086093",
+    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-inghams-stock-plunging-today-93CH-5086093",
+    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-inghams-stock-plunging-today-93CH-5086093",
+    "AI|99933192-3bfc-35e4-8550-81ee8bb5a9c6",
+    "Watchlist|99933192-3bfc-35e4-8550-81ee8bb5a9c6",
+    "Cybersecurity|52076f82-f064-3a6a-b15b-0763cf8ccb29",
+    "AI|ac9e827b-2bb0-3744-a2c7-5743e27e9d96",
+    "Watchlist|ac9e827b-2bb0-3744-a2c7-5743e27e9d96"
   ],
   "topic_error": "",
   "last_digest": "2026-12-15",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797296979.2744038,
+  "last_check": 1797297950.799048,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-14"
