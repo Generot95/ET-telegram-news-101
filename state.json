@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/indias-814-billion-stock-market-rebound-faces-major-tests-in-2027-5083797",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/donegal-mutual-buys-355817-in-donegal-group-stock-93CH-5083799",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/hasbro-cfo-gina-goetter-sells-325535-in-company-stock-93CH-5083800",
     "AI|https://www.investing.com/news/insider-trading-news/crexendo-officer-jon-brinton-buys-23450-in-common-stock-93CH-5083811",
     "AI|https://www.investing.com/news/company-news/wisetech-founder-richard-white-rules-out-nearterm-retirement-5083814",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/crexendo-officer-jon-brinton-buys-23450-in-common-stock-93CH-5083811",
@@ -5000,7 +4997,10 @@
     "SG Banks|/companies-markets/directors-buy-abundante-stamford-land-tai-sin-electric-attika-metaoptics-zixin-propose-placements",
     "Watchlist|/companies-markets/directors-buy-abundante-stamford-land-tai-sin-electric-attika-metaoptics-zixin-propose-placements",
     "AI|383b2536-f53c-37dd-b7d2-10d7e581b80b",
-    "Watchlist|383b2536-f53c-37dd-b7d2-10d7e581b80b"
+    "Watchlist|383b2536-f53c-37dd-b7d2-10d7e581b80b",
+    "SG Banks|https://www.channelnewsasia.com/business/bank-korea-sees-lingering-inflation-risks-despite-split-rate-hike-pace-minutes-show-6717171",
+    "SG Banks|https://www.channelnewsasia.com/business/stellantis-compensate-french-drivers-in-takata-recall-case-6717211",
+    "SG Banks|https://www.channelnewsasia.com/business/italian-data-centre-prepares-hackers-europe-builds-digital-euro-6717221"
   ],
   "topic_error": "",
   "last_digest": "2026-12-15",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797321763.5939336,
+  "last_check": 1797322668.5894594,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-14"
