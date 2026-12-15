@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/ringcentral-chief-accounting-officer-sells-312633-in-stock-93CH-5083516",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/kmt-investment-sells-146m-of-compass-minerals-stock-93CH-5083517",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/china-summons-gm-other-us-automakers-over-bill-to-ban-chinese-connected-vehicles-5083520",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/magnite-chief-legal-officer-sells-316846-in-company-stock-93CH-5083526",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/ringcentral-chief-accounting-officer-sells-312633-in-stock-93CH-5083516",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/kmt-investment-sells-146m-of-compass-minerals-stock-93CH-5083517",
-    "SG Banks|https://www.investing.com/news/stock-market-news/china-summons-gm-other-us-automakers-over-bill-to-ban-chinese-connected-vehicles-5083520",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/magnite-chief-legal-officer-sells-316846-in-company-stock-93CH-5083526",
     "Watchlist|https://www.investing.com/news/insider-trading-news/ringcentral-chief-accounting-officer-sells-312633-in-stock-93CH-5083516",
     "Watchlist|https://www.investing.com/news/insider-trading-news/kmt-investment-sells-146m-of-compass-minerals-stock-93CH-5083517",
     "Watchlist|https://www.investing.com/news/stock-market-news/china-summons-gm-other-us-automakers-over-bill-to-ban-chinese-connected-vehicles-5083520",
@@ -5000,7 +4992,15 @@
     "SG Banks|/companies-markets/capital-markets-currencies/betting-money-sports-gambling-us-states-sue-block-new-prediction-markets-rule",
     "SG Banks|https://www.straitstimes.com/business/in-rare-move-australias-central-bank-sells-36-metric-tons-of-gold-reserves",
     "Watchlist|/companies-markets/capital-markets-currencies/betting-money-sports-gambling-us-states-sue-block-new-prediction-markets-rule",
-    "Crypto|d9b4f777-9b0d-3c2d-a6d0-453b03b04531"
+    "Crypto|d9b4f777-9b0d-3c2d-a6d0-453b03b04531",
+    "SG Banks|https://www.straitstimes.com/business/sk-hynix-to-build-semiconductor-facility-in-japan-report",
+    "AI|4d52272b-173c-3e88-8f53-2d573b0dfe05",
+    "Crypto|f68da967-2f1b-3d57-8b3e-e5aded19641f",
+    "Watchlist|4d52272b-173c-3e88-8f53-2d573b0dfe05",
+    "AI|6cf6f725-8a51-32da-b588-aa1fe04df6ca",
+    "Watchlist|6cf6f725-8a51-32da-b588-aa1fe04df6ca",
+    "AI|5fd8fab0-fc12-3f05-9e1a-ad733f490548",
+    "Watchlist|5fd8fab0-fc12-3f05-9e1a-ad733f490548"
   ],
   "topic_error": "",
   "last_digest": "2026-12-15",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797296055.1253273,
+  "last_check": 1797296979.2744038,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-14"
