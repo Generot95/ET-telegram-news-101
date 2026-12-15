@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/saudi-arabia-takes-final-step-toward-243-billion-lockheed-f35-deal--bloomberg-5085676",
-    "Cybersecurity|https://www.investing.com/news/transcripts/earnings-call-transcript-zedge-q1-2026-misses-eps-as-dataseeds-grows-93CH-5085677",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/finland-stocks-higher-at-close-of-trade-omx-helsinki-25-up-071-5085678",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/sweden-stocks-higher-at-close-of-trade-omx-stockholm-30-up-011-5085680",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/perplexity-ceo-unveils-35b-valuation-nvidia-backing-in-yearend-business-update-5085682",
-    "Cybersecurity|https://www.investing.com/news/company-news/trustmark-corporation-stock-hits-52week-low-at-3841-usd-93CH-5085683",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/belgium-stocks-lower-at-close-of-trade-bel-20-down-099-5085684",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/france-stocks-lower-at-close-of-trade-cac-40-down-017-5085685",
-    "Cybersecurity|https://www.investing.com/news/company-news/first-interstate-bancsystem-stock-hits-52week-low-at-3162-usd-93CH-5085671",
     "Cybersecurity|https://www.investing.com/news/company-news/western-alliance-bancorp-stock-hits-52week-low-at-6123-93CH-5085672",
     "SG Banks|https://www.investing.com/news/company-news/independent-bank-stock-hits-52week-low-at-719-usd-93CH-5085675",
     "SG Banks|https://www.investing.com/news/stock-market-news/saudi-arabia-takes-final-step-toward-243-billion-lockheed-f35-deal--bloomberg-5085676",
@@ -5000,7 +4991,16 @@
     "Watchlist|https://www.investing.com/news/sec-filings/defi-development-corp-declares-daily-cash-dividend-for-series-c-preferred-93CH-5088574",
     "Iran|https://www.iranintl.com/en/202612119106",
     "SG Banks|https://www.channelnewsasia.com/business/kalshi-asks-us-supreme-court-intervene-in-prediction-markets-disputes-6718906",
-    "Watchlist|63e8c2ac-9204-32f0-9214-79fe958c0963"
+    "Watchlist|63e8c2ac-9204-32f0-9214-79fe958c0963",
+    "AI|7c7adfb4-880c-389b-8f35-d4d76baa96dd",
+    "Watchlist|7c7adfb4-880c-389b-8f35-d4d76baa96dd",
+    "AI|dda01f3c-b1e1-31d6-a572-649925cf2f4e",
+    "Watchlist|dda01f3c-b1e1-31d6-a572-649925cf2f4e",
+    "Cybersecurity|8abecf0d-c200-3996-8097-256bfa6b32b2",
+    "SG Banks|/companies-markets/interactive-rise-singapore-global-hedge-fund-hub-and-what-comes-next",
+    "SG Banks|/companies-markets/competing-home-turf-uphill-battle-singapores-home-grown-asset-managers",
+    "Watchlist|/companies-markets/interactive-rise-singapore-global-hedge-fund-hub-and-what-comes-next",
+    "Watchlist|/companies-markets/competing-home-turf-uphill-battle-singapores-home-grown-asset-managers"
   ],
   "topic_error": "",
   "last_digest": "2026-12-15",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797377761.616248,
+  "last_check": 1797378691.2752116,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-15"
