@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/insider-trading-news/oildri-vp-aaron-christiansen-sells-775957-in-company-stock-93CH-5083536",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/ascent-solar-ceo-paul-warley-buys-6144-in-company-stock-93CH-5083537",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/bdt-capital-partners-sells-3465m-of-alliance-laundry-stock-93CH-5083538",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/genedx-cfo-sells-79352-in-common-stock-93CH-5083539",
-    "AI|df4e7e0c-bcba-307b-a728-6954be3a6e74",
-    "SG Banks|https://www.channelnewsasia.com/business/uk-atomic-energy-authority-hit-cyber-incident-ft-reports-6712016",
-    "Watchlist|df4e7e0c-bcba-307b-a728-6954be3a6e74",
     "AI|c5ed8758-2009-4250-9939-48f983ac15f0",
     "Watchlist|c5ed8758-2009-4250-9939-48f983ac15f0",
     "AI|7f765854-e5e6-3193-bdc8-e99149004b1d",
@@ -5000,7 +4993,14 @@
     "Watchlist|https://www.investing.com/news/company-news/cathie-woods-ark-buys-crispr-stock-sells-nvidia-93CH-5086094",
     "Watchlist|https://www.investing.com/news/stock-market-news/australias-macquarie-technology-signs-anthropic-lease-for-7095-million-data-centre-5086095",
     "Watchlist|https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096",
-    "Watchlist|https://www.investing.com/news/commodities-news/oil-holds-near-4mth-lows-as-supply-glut-fears-outweigh-middle-east-risks-5086097"
+    "Watchlist|https://www.investing.com/news/commodities-news/oil-holds-near-4mth-lows-as-supply-glut-fears-outweigh-middle-east-risks-5086097",
+    "AI|eba2cec8-5645-34b6-b85e-b741ccbb7214",
+    "Watchlist|eba2cec8-5645-34b6-b85e-b741ccbb7214",
+    "SG Banks|https://www.channelnewsasia.com/business/macquarie-technology-signs-anthropic-lease-7095-million-data-centre-shares-jump-6716441",
+    "AI|d8bda11e-fc6b-3732-8fad-b42ccdb32c07",
+    "Watchlist|d8bda11e-fc6b-3732-8fad-b42ccdb32c07",
+    "AI|8901ad99-b863-340e-bb24-d694b58d04d9",
+    "Watchlist|8901ad99-b863-340e-bb24-d694b58d04d9"
   ],
   "topic_error": "",
   "last_digest": "2026-12-15",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797298838.6594257,
+  "last_check": 1797299755.678728,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-14"
