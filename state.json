@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|343e21fe-666e-3400-b375-8ceb1bf1b1f8",
-    "Watchlist|38ce4209-4495-3427-8645-8e3a57912c01",
-    "Watchlist|343e21fe-666e-3400-b375-8ceb1bf1b1f8",
-    "Watchlist|01245493-1a7d-3c09-bd79-139df3df47a5",
-    "Watchlist|ee3a52c5-f000-36da-a515-eefbf946f3dd",
-    "Watchlist|7b6418dc-a4bc-30e0-be8b-b938cf30a597",
-    "Crypto|ac0190ed-7966-32ae-a1c4-44f2f593cfd7",
-    "Crypto|9cb67018-1ad6-3b45-8e64-cc63f6305894",
-    "Cybersecurity|43b506fe-1cf8-3656-9a67-4787e0029cf0",
-    "Watchlist|31c969d3-d127-3624-b2cf-5a66a542ab58",
-    "AI|f095b4fb-d192-3dec-860e-909b9636a38a",
     "AI|3beced62-0681-3fd3-8f06-931b0f6b9892",
     "AI|bb48dc9b-220f-33fa-8427-4617b4b0c1b8",
     "Cybersecurity|31c969d3-d127-3624-b2cf-5a66a542ab58",
@@ -5000,7 +4989,18 @@
     "SG Banks|/international/wall-street-set-flat-open-chip-stocks-rebound-rate-hike-worries-linger",
     "SG Banks|https://www.channelnewsasia.com/business/vulnerabilities-in-ai-financing-could-amplify-market-correction-says-bank-canada-6718571",
     "Watchlist|1c585cd3-8a5c-390e-840f-07a457c7ad67",
-    "Watchlist|/international/wall-street-set-flat-open-chip-stocks-rebound-rate-hike-worries-linger"
+    "Watchlist|/international/wall-street-set-flat-open-chip-stocks-rebound-rate-hike-worries-linger",
+    "AI|095bd4d9-f7b4-3a7e-9751-2368b7940c6b",
+    "AI|76215be4-7ee1-3947-b98b-a73cc3323ce1",
+    "Watchlist|095bd4d9-f7b4-3a7e-9751-2368b7940c6b",
+    "Watchlist|76215be4-7ee1-3947-b98b-a73cc3323ce1",
+    "AI|c76866b4-e817-38ba-9064-d2f1487bc009",
+    "AI|f3b7c11f-f4f9-3456-9ff1-05ab1f8dd49a",
+    "Watchlist|c76866b4-e817-38ba-9064-d2f1487bc009",
+    "Watchlist|f3b7c11f-f4f9-3456-9ff1-05ab1f8dd49a",
+    "Crypto|cee3374c-7bf8-3f68-a56d-c412ee31740e",
+    "Watchlist|e4268f57-cd77-378d-be05-956c43dfd5f9",
+    "Crypto|e9adf20c-5bcf-3945-8a25-3eab5d8c99f0"
   ],
   "topic_error": "",
   "last_digest": "2026-12-15",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797363043.4589918,
+  "last_check": 1797363970.4937904,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-15"
