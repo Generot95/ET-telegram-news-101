@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/company-news/disc-medicine-reports-phase-2-anemia-drug-data-at-ash-meeting-93CH-5083663",
-    "Watchlist|https://www.investing.com/news/stock-market-news/from-deposits-to-investments-is-europe-witnessing-a-lasting-shift-5083664",
     "AI|81623fa5-2d1f-33f1-a224-48c24095ccf6",
     "SG Banks|/international/global/stanchart-suffers-extended-online-bank-outage-after-cyberattacks",
     "Watchlist|81623fa5-2d1f-33f1-a224-48c24095ccf6",
@@ -5000,7 +4998,9 @@
     "SG Banks|https://www.investing.com/news/insider-trading-news/paul-j-isaac-buys-56450-of-stereotaxis-stock-93CH-5086431",
     "Watchlist|https://www.investing.com/news/stock-market-news/jefferies-names-top-european-catering-and-hotels-stocks-5086429",
     "Watchlist|https://www.investing.com/news/insider-trading-news/major-shareholder-buys-14747-of-cv-sciences-stock-93CH-5086430",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/paul-j-isaac-buys-56450-of-stereotaxis-stock-93CH-5086431"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/paul-j-isaac-buys-56450-of-stereotaxis-stock-93CH-5086431",
+    "AI|2736cab5-465b-3f3e-a3b8-b84d028ef2f5",
+    "Watchlist|2736cab5-465b-3f3e-a3b8-b84d028ef2f5"
   ],
   "topic_error": "",
   "last_digest": "2026-12-15",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797314430.3080688,
+  "last_check": 1797315346.6910677,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-14"
