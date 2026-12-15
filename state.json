@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|38a2cb74-8377-3995-8ee3-43e22bd6f600",
-    "Watchlist|35e72b07-e681-37de-9a42-8b737352dfcf",
-    "War|a969390b-1844-4ac9-a703-3bd818cfcfde",
-    "Watchlist|/companies-markets/capital-markets-currencies/european-shares-end-higher-defence-boost-ahead-fed-rate-decision",
-    "Cybersecurity|49300509-6b56-47f4-9b8e-f8dc874cbe16",
-    "AI|https://www.investing.com/news/world-news/syrian-security-force-member-killed-in-operation-against-islamic-state-in-aleppo-5083993",
-    "AI|https://www.investing.com/news/world-news/analysisukraine-hits-back-on-battlefield-while-suffering-under-russian-strikes-5083888",
-    "AI|https://www.investing.com/news/world-news/vietnam-to-cut-tariffs-on-us-industrial-goods-to-zero-us-trade-chief-says-5084018",
-    "Cybersecurity|https://www.investing.com/news/world-news/syrian-security-force-member-killed-in-operation-against-islamic-state-in-aleppo-5083993",
-    "Cybersecurity|https://www.investing.com/news/world-news/analysisukraine-hits-back-on-battlefield-while-suffering-under-russian-strikes-5083888",
-    "Cybersecurity|https://www.investing.com/news/world-news/vietnam-to-cut-tariffs-on-us-industrial-goods-to-zero-us-trade-chief-says-5084018",
     "SG Banks|https://www.investing.com/news/world-news/syrian-security-force-member-killed-in-operation-against-islamic-state-in-aleppo-5083993",
     "SG Banks|https://www.investing.com/news/world-news/analysisukraine-hits-back-on-battlefield-while-suffering-under-russian-strikes-5083888",
     "SG Banks|https://www.investing.com/news/world-news/vietnam-to-cut-tariffs-on-us-industrial-goods-to-zero-us-trade-chief-says-5084018",
@@ -5000,7 +4989,18 @@
     "War|41a7c149-e4c9-4fae-b551-0382a46d83db",
     "AI|6c503794-eba5-326a-b019-8bf897f99fa6",
     "Watchlist|6c503794-eba5-326a-b019-8bf897f99fa6",
-    "Watchlist|48758ba0-8bc3-3d96-9b2b-16ff259461d0"
+    "Watchlist|48758ba0-8bc3-3d96-9b2b-16ff259461d0",
+    "War|df472424-745b-3b80-914e-3cc1ef46d5c9",
+    "AI|df472424-745b-3b80-914e-3cc1ef46d5c9",
+    "SG Banks|https://www.straitstimes.com/business/companies-markets/sgxs-next-50-mid-cap-index-hits-12-month-low-six-stocks-reshuffled",
+    "SG Banks|https://www.channelnewsasia.com/business/eu-countries-approve-tesla-assisted-driving-across-europe-6717521",
+    "Crypto|d8e2a3ea-1602-31fb-b0de-95ae43d65f22",
+    "Watchlist|13fe3491-5e8b-39b5-9b5a-924f4a2c815c",
+    "AI|13fe3491-5e8b-39b5-9b5a-924f4a2c815c",
+    "AI|585dc7da-9b06-42a3-8d09-5b707e4ca40b",
+    "Crypto|d626b4e1-cb80-33c6-8763-d86314e50c67",
+    "Watchlist|585dc7da-9b06-42a3-8d09-5b707e4ca40b",
+    "SG Banks|https://www.channelnewsasia.com/business/teslas-assisted-driving-system-wins-eu-wide-approval-6717521"
   ],
   "topic_error": "",
   "last_digest": "2026-12-15",
@@ -5091,8 +5091,8 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797331837.036975,
+  "last_check": 1797332754.4305446,
   "last_board": "2026-10-27",
   "commands_version": 9,
-  "last_report": "2026-12-14"
+  "last_report": "2026-12-15"
 }
