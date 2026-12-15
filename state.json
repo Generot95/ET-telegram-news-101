@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|cce59981-b724-37c9-b5e3-afb8a7fbf78d",
-    "AI|9d6aee49-45dd-369e-88c5-8c54a11166c7",
-    "Watchlist|9d6aee49-45dd-369e-88c5-8c54a11166c7",
-    "War|c9c6dd33-bca0-37f9-91fe-99888469dfba",
-    "Iran|https://www.iranintl.com/en/202612123361",
-    "Crypto|5f5bcaa4-fd7c-3f67-a708-a2cf8c3ed380",
-    "War|WP-MKTW-0005390707",
-    "AI|WP-MKTW-0005390707",
     "Cybersecurity|WP-MKTW-0005390707",
     "AI|7abdce65-0b2b-3b2e-8c1a-3ee312e346a5",
     "Watchlist|7abdce65-0b2b-3b2e-8c1a-3ee312e346a5",
@@ -5000,7 +4992,15 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-apa-stock-sliding-today-93CH-5086372",
     "Watchlist|https://www.investing.com/news/commodities-news/gold-rises-as-lower-oil-prices-ease-inflation-concerns-dollar-caps-gains-5086373",
     "Watchlist|https://www.investing.com/news/insider-trading-news/onemednet-ceo-aaron-green-sells-288558-in-company-stock-93CH-5086380",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/symbotic-director-stephen-pagliuca-buys-32m-in-stock-93CH-5086381"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/symbotic-director-stephen-pagliuca-buys-32m-in-stock-93CH-5086381",
+    "SG Banks|/companies-markets/energy-commodities/oil-slips-surplus-concerns-even-saudi-arabia-cuts-output",
+    "Watchlist|/companies-markets/energy-commodities/oil-slips-surplus-concerns-even-saudi-arabia-cuts-output",
+    "SG Banks|/companies-markets/energy-commodities/gold-drifts-higher-us-inflation-data-radar",
+    "Watchlist|/companies-markets/energy-commodities/gold-drifts-higher-us-inflation-data-radar",
+    "Crypto|99d8902a-7772-3942-9478-a39dfbbf4344",
+    "Iran|https://www.iranintl.com/en/202612123361",
+    "War|0bd1f609-58ff-37e8-a1e4-f76197da3fed",
+    "SG Banks|https://www.channelnewsasia.com/business/bank-korea-sees-inflation-staying-above-target-easing-next-year-6716856"
   ],
   "topic_error": "",
   "last_digest": "2026-12-15",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797310744.1056519,
+  "last_check": 1797311663.786336,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-14"
