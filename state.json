@@ -1,71 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|de792a7e-bb46-4d9f-a5f4-66ed464e5148",
-    "Watchlist|/international/xiaomis-car-arm-gearing-its-debut-roads-singapore-malaysia-thailand",
-    "Watchlist|/companies-markets/dbs-partners-philippines-eastwest-metrobank-boost-wealth-management-offerings",
-    "SG Banks|https://www.straitstimes.com/business/thai-airways-set-to-appoint-its-first-female-ceo-local-media-report",
-    "War|1ca03d46-8513-37dd-a835-46bf4d354bd4",
-    "SG Banks|/companies-markets/ex-mas-chief-ravi-menon-banks-wealth-managers-must-curb-ai-agents-autonomy-over-clients-money-risks",
-    "SG Banks|/international/asean/data-centre-financing-may-hit-brakes-china-chip-clampdown-puts-billions-loans-risk",
-    "SG Banks|/international/ai-agents-bond-market-arrive-stealthy-microsoft-trade",
-    "SG Banks|/companies-markets/future-of-finance-2026/ai-and-human-advice-dbs-helps-singaporeans-invest-confidence",
-    "SG Banks|/wealth/wealth-investing/future-of-finance-2026/why-connectivity-asias-next-financial-advantage",
-    "SG Banks|/companies-markets/future-of-finance-2026/treasurys-next-test-keeping-pace-always-economy",
-    "SG Banks|/companies-markets/future-of-finance-2026/inside-ocbcs-tech-shift-building-culture-innovation",
-    "SG Banks|/companies-markets/singapore-unveils-national-ai-missions-finance-amid-us-chip-restrictions",
-    "SG Banks|/companies-markets/banking-finance/paynow-gen-2-road-map-plans-interoperability-higher-value-payments-clearer-rules-disputes",
-    "SG Banks|/companies-markets/banking-finance/federal-reserve-policymakers-concerned-about-financial-system-risks-minutes-show",
-    "SG Banks|/companies-markets/banking-finance/boj-chief-plays-down-soft-consumption-data-signals-near-term-rate-hike",
-    "SG Banks|/international/citi-underestimated-risky-assets-us35-billion-after-incorrectly-recording-trades-sources-say",
-    "SG Banks|/companies-markets/prioritise-resilience-over-innovation-building-digital-payment-rails-central-bankers",
-    "SG Banks|/companies-markets/banking-finance/bitcoin-falls-more-two-year-low-global-markets-sink",
-    "SG Banks|/companies-markets/banking-finance/softbanks-son-explored-us1-trillion-buyout-sk-hynix-report",
-    "SG Banks|/companies-markets/telcos-media-tech/anthropic-slides-9-1-shrink-ipo-gain-ai-trade-unravels",
-    "SG Banks|/companies-markets/banking-finance/walking-tightrope-ocbc-ceo-tan-teck-long-balancing-bold-moves-conservative-banking",
-    "SG Banks|/international/trump-hosts-gala-meme-coin-investors-his-token-plunges-record-lows",
-    "SG Banks|/companies-markets/banking-finance/national-australia-bank-speeds-layoff-talks-after-e-mail-blunder",
-    "SG Banks|/companies-markets/banking-finance/ocbc-names-ang-eng-siong-global-corporate-banking-head-rejig-wholesale-banking-business",
-    "SG Banks|/companies-markets/banking-finance/maybank-q3-profit-4-7-us665-million-robust-fee-income",
-    "SG Banks|/international/global/singapore-and-china-expand-renminbi-financing-explore-cross-border-payment-link",
-    "SG Banks|/companies-markets/banking-finance/federal-reserve-has-work-do-lower-inflation-williams-says",
-    "SG Banks|/companies-markets/banking-finance/stanchart-probed-top-banker-after-complaints-about-his-conduct",
-    "SG Banks|/companies-markets/banking-finance/muzinich-steers-clear-hot-data-centre-financing-highly-leveraged-pe-deals",
-    "SG Banks|/international/swiss-parliamentary-committee-backs-90-capital-plan-ubs",
-    "SG Banks|/companies-markets/banking-finance/bank-japan-likely-lift-rate-2-mid-2027-ex-board-member-says",
-    "SG Banks|/companies-markets/banking-finance/morgan-stanley-eyes-record-asia-year-ai-investment-boom-fuels-financing-dealmaking",
-    "SG Banks|/international/asean/indonesia-central-bank-expects-keep-benchmark-rate-6-2027-governor",
-    "SG Banks|/companies-markets/maybank-reviews-portfolio-chip-curbs-hit-data-centres",
-    "SG Banks|/companies-markets/banking-finance/south-koreas-central-bank-raises-rates-3-25-upgrades-2027-growth-outlook",
-    "SG Banks|/companies-markets/mas-green-lights-retail-investor-access-wider-range-complex-funds-excludes-private-market-funds-now",
-    "SG Banks|/companies-markets/banking-finance/dubai-seals-deal-form-us159-billion-islamic-banking-giant",
-    "SG Banks|/companies-markets/hsbc-eyes-asean-stocks-new-eqdp-fund-it-scales-its-singapore-asset-management-business",
-    "SG Banks|/companies-markets/banking-finance/investors-see-rising-risk-softbank-default-pressure-grows-ai-bets",
-    "SG Banks|/companies-markets/banking-finance/stancharts-crypto-unit-zodia-custody-hit-security-breach-some-client-data-exposed",
-    "SG Banks|/companies-markets/banking-finance/us-dollar-rally-takes-pause-thanksgiving",
-    "SG Banks|/companies-markets/banking-finance/bank-england-sees-growing-financial-risks-ai-borrowing-surges",
-    "SG Banks|/companies-markets/banking-finance/ecb-already-had-large-support-rate-hike-october-accounts-show",
-    "SG Banks|/companies-markets/banking-finance/binance-lifts-withdrawal-suspension-after-us6-3-billion-crypto-heist",
-    "SG Banks|https://www.channelnewsasia.com/business/oil-rebounds-4-month-lows-continued-attacks-in-middle-east-6713991",
-    "War|051adaa5-6436-3ee3-8eeb-308a733a48c8",
-    "AI|e4a81c32-44c7-340b-907d-afb62c8525bd",
-    "Watchlist|e4a81c32-44c7-340b-907d-afb62c8525bd",
-    "AI|https://www.investing.com/news/stock-market-news/abbvie-and-genmab-cancer-drug-cuts-risk-in-lymphoma-trial-93CH-5084658",
-    "AI|https://www.investing.com/news/insider-trading-news/grove-collaborative-director-buys-248-in-stock-93CH-5084671",
-    "AI|https://www.investing.com/news/stock-market-news/what-do-q3-earnings-calls-reveal-about-us-corporate-health-5084682",
-    "AI|https://www.investing.com/news/forex-news/global-bonds-catch-breath-ahead-of-central-bank-gauntlet-5084684",
-    "AI|https://www.investing.com/news/economy-news/oracle-to-report-g20-summit-to-begin--whats-moving-markets-5084685",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-latecoere-stock-sliding-today-93CH-5084692",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/abbvie-and-genmab-cancer-drug-cuts-risk-in-lymphoma-trial-93CH-5084658",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/grove-collaborative-director-buys-248-in-stock-93CH-5084671",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/what-do-q3-earnings-calls-reveal-about-us-corporate-health-5084682",
-    "Cybersecurity|https://www.investing.com/news/forex-news/global-bonds-catch-breath-ahead-of-central-bank-gauntlet-5084684",
-    "Cybersecurity|https://www.investing.com/news/economy-news/oracle-to-report-g20-summit-to-begin--whats-moving-markets-5084685",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-latecoere-stock-sliding-today-93CH-5084692",
-    "SG Banks|https://www.investing.com/news/stock-market-news/abbvie-and-genmab-cancer-drug-cuts-risk-in-lymphoma-trial-93CH-5084658",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/grove-collaborative-director-buys-248-in-stock-93CH-5084671",
-    "SG Banks|https://www.investing.com/news/stock-market-news/what-do-q3-earnings-calls-reveal-about-us-corporate-health-5084682",
-    "SG Banks|https://www.investing.com/news/forex-news/global-bonds-catch-breath-ahead-of-central-bank-gauntlet-5084684",
     "SG Banks|https://www.investing.com/news/economy-news/oracle-to-report-g20-summit-to-begin--whats-moving-markets-5084685",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-latecoere-stock-sliding-today-93CH-5084692",
     "Watchlist|https://www.investing.com/news/stock-market-news/abbvie-and-genmab-cancer-drug-cuts-risk-in-lymphoma-trial-93CH-5084658",
@@ -5000,78 +4935,143 @@
     "AI|1a388910-3890-39ed-bd2a-794b4aaf3255",
     "Watchlist|1a388910-3890-39ed-bd2a-794b4aaf3255",
     "SG Banks|788968a0-6057-3765-bc1e-af560d330fdf",
-    "SG Banks|f414d233-875a-32b0-a036-1713b71c7549"
+    "SG Banks|f414d233-875a-32b0-a036-1713b71c7549",
+    "SG Banks|/companies-markets/dbs-partners-philippines-eastwest-metrobank-boost-wealth-management-offerings",
+    "SG Banks|/companies-markets/google-launches-gemini-ai-agent-compete-meta-openai",
+    "Watchlist|/companies-markets/google-launches-gemini-ai-agent-compete-meta-openai",
+    "War|e3921298-d1c4-3001-8591-640acabf20a1",
+    "AI|https://www.investing.com/news/company-news/aptiv-stock-hits-52week-low-at-3510-93CH-5087833",
+    "AI|https://www.investing.com/news/company-news/vlypn-stock-hits-52week-low-at-2448-usd-93CH-5087834",
+    "AI|https://www.investing.com/news/analyst-ratings/wedbush-initiates-avere-therapeutics-stock-with-outperform-30-target-93CH-5087836",
+    "AI|https://www.investing.com/news/company-news/steven-madden-stock-hits-52week-low-at-3131-usd-93CH-5087837",
+    "AI|https://www.investing.com/news/company-news/thor-industries-stock-hits-52week-low-at-6276-usd-93CH-5087838",
+    "AI|https://www.investing.com/news/company-news/home-bancshares-stock-hits-52week-low-at-2549-usd-93CH-5087839",
+    "AI|https://www.investing.com/news/company-news/hope-bancorp-stock-hits-52week-low-at-1051-usd-93CH-5087840",
+    "AI|https://www.investing.com/news/company-news/ingevity-corp-stock-hits-52week-low-at-5344-usd-93CH-5087826",
+    "AI|https://www.investing.com/news/company-news/bank-ozk-stock-hits-52week-low-at-4297-usd-93CH-5087828",
+    "AI|https://www.investing.com/news/company-news/centrus-energy-stock-hits-52week-low-at-6895-usd-93CH-5087830",
+    "AI|https://www.investing.com/news/company-news/forestar-group-stock-hits-52week-low-at-1995-93CH-5087832",
+    "Cybersecurity|5e6823f7-2047-35f8-968d-c2e17675ecaf",
+    "Cybersecurity|5329708e-7b99-341f-8104-1c12f20ae005",
+    "Cybersecurity|https://www.investing.com/news/company-news/aptiv-stock-hits-52week-low-at-3510-93CH-5087833",
+    "Cybersecurity|https://www.investing.com/news/company-news/vlypn-stock-hits-52week-low-at-2448-usd-93CH-5087834",
+    "Cybersecurity|https://www.investing.com/news/analyst-ratings/wedbush-initiates-avere-therapeutics-stock-with-outperform-30-target-93CH-5087836",
+    "Cybersecurity|https://www.investing.com/news/company-news/steven-madden-stock-hits-52week-low-at-3131-usd-93CH-5087837",
+    "Cybersecurity|https://www.investing.com/news/company-news/thor-industries-stock-hits-52week-low-at-6276-usd-93CH-5087838",
+    "Cybersecurity|https://www.investing.com/news/company-news/home-bancshares-stock-hits-52week-low-at-2549-usd-93CH-5087839",
+    "Cybersecurity|https://www.investing.com/news/company-news/hope-bancorp-stock-hits-52week-low-at-1051-usd-93CH-5087840",
+    "Cybersecurity|https://www.investing.com/news/company-news/ingevity-corp-stock-hits-52week-low-at-5344-usd-93CH-5087826",
+    "Cybersecurity|https://www.investing.com/news/company-news/bank-ozk-stock-hits-52week-low-at-4297-usd-93CH-5087828",
+    "Cybersecurity|https://www.investing.com/news/company-news/centrus-energy-stock-hits-52week-low-at-6895-usd-93CH-5087830",
+    "Cybersecurity|https://www.investing.com/news/company-news/forestar-group-stock-hits-52week-low-at-1995-93CH-5087832",
+    "SG Banks|https://www.investing.com/news/company-news/aptiv-stock-hits-52week-low-at-3510-93CH-5087833",
+    "SG Banks|https://www.investing.com/news/company-news/vlypn-stock-hits-52week-low-at-2448-usd-93CH-5087834",
+    "SG Banks|https://www.investing.com/news/analyst-ratings/wedbush-initiates-avere-therapeutics-stock-with-outperform-30-target-93CH-5087836",
+    "SG Banks|https://www.investing.com/news/company-news/steven-madden-stock-hits-52week-low-at-3131-usd-93CH-5087837",
+    "SG Banks|https://www.investing.com/news/company-news/thor-industries-stock-hits-52week-low-at-6276-usd-93CH-5087838",
+    "SG Banks|https://www.investing.com/news/company-news/home-bancshares-stock-hits-52week-low-at-2549-usd-93CH-5087839",
+    "SG Banks|https://www.investing.com/news/company-news/hope-bancorp-stock-hits-52week-low-at-1051-usd-93CH-5087840",
+    "Watchlist|https://www.investing.com/news/company-news/aptiv-stock-hits-52week-low-at-3510-93CH-5087833",
+    "Watchlist|https://www.investing.com/news/company-news/vlypn-stock-hits-52week-low-at-2448-usd-93CH-5087834",
+    "Watchlist|https://www.investing.com/news/analyst-ratings/wedbush-initiates-avere-therapeutics-stock-with-outperform-30-target-93CH-5087836",
+    "Watchlist|https://www.investing.com/news/company-news/steven-madden-stock-hits-52week-low-at-3131-usd-93CH-5087837",
+    "Watchlist|https://www.investing.com/news/company-news/thor-industries-stock-hits-52week-low-at-6276-usd-93CH-5087838",
+    "Watchlist|https://www.investing.com/news/company-news/home-bancshares-stock-hits-52week-low-at-2549-usd-93CH-5087839",
+    "Watchlist|https://www.investing.com/news/company-news/hope-bancorp-stock-hits-52week-low-at-1051-usd-93CH-5087840",
+    "War|WP-MKTW-0005393246",
+    "AI|6f0b7c91-a521-3b37-84b7-a19d244adfde",
+    "AI|WP-MKTW-0005393246",
+    "Cybersecurity|WP-MKTW-0005393246",
+    "SG Banks|https://www.straitstimes.com/business/thai-airways-set-to-appoint-its-first-female-ceo-local-media-report",
+    "Watchlist|6f0b7c91-a521-3b37-84b7-a19d244adfde",
+    "AI|88394953-5d3a-3979-a653-caa9a4c0d221",
+    "Watchlist|88394953-5d3a-3979-a653-caa9a4c0d221",
+    "AI|e31a0abc-c300-3c23-adc2-ddef2c724c32",
+    "AI|aea41996-552e-3d3e-a197-336181211ef9",
+    "AI|50a897d0-a7a7-33fe-9669-70d67bf7c58d",
+    "Watchlist|e31a0abc-c300-3c23-adc2-ddef2c724c32",
+    "Watchlist|aea41996-552e-3d3e-a197-336181211ef9",
+    "Watchlist|50a897d0-a7a7-33fe-9669-70d67bf7c58d",
+    "Cybersecurity|d4ffb5cb-81d6-34e8-87cb-71d7fad9a674",
+    "Watchlist|d4ffb5cb-81d6-34e8-87cb-71d7fad9a674",
+    "War|3141cb02-fbea-3b73-b5b8-312ad0efe51a",
+    "AI|d4ffb5cb-81d6-34e8-87cb-71d7fad9a674",
+    "AI|95a5346b-8e60-373e-9aa2-c03fdc03e4b5",
+    "Watchlist|95a5346b-8e60-373e-9aa2-c03fdc03e4b5",
+    "Watchlist|e7f91702-2c27-32f2-b64d-b15a0f508aa2",
+    "AI|e6a71e2d-bc80-3d89-b655-cefba28d5248",
+    "Watchlist|e6a71e2d-bc80-3d89-b655-cefba28d5248"
   ],
   "topic_error": "",
   "last_digest": "2026-12-15",
   "earnings": {
     "AMD": {
       "ts": 1801602000,
-      "fetched": 1797262799.7534406
+      "fetched": 1797349211.374095
     },
     "NVDA": {
       "ts": 1803502800,
-      "fetched": 1797262799.7534406
+      "fetched": 1797349211.374095
     },
     "CRWD": {
       "ts": 1803994200,
-      "fetched": 1797262799.7534406
+      "fetched": 1797349211.374095
     },
     "MSFT": {
       "ts": 1801083600,
-      "fetched": 1797262799.7534406
+      "fetched": 1797349211.374095
     },
     "INTU": {
       "ts": 1803589200,
-      "fetched": 1797262799.7534406
+      "fetched": 1797349211.374095
     },
     "BRK-B": {
       "ts": 1803895200,
-      "fetched": 1797262799.7534406
+      "fetched": 1797349211.374095
     },
     "AMZN": {
       "ts": 1801774800,
-      "fetched": 1797262799.7534406
+      "fetched": 1797349211.374095
     },
     "GOOG": {
       "ts": 1801688400,
-      "fetched": 1797262799.7534406
+      "fetched": 1797349211.374095
     },
     "ZTS": {
       "ts": 1802352600,
-      "fetched": 1797262799.7534406
+      "fetched": 1797349211.374095
     },
     "LIN": {
       "ts": 1801747800,
-      "fetched": 1797262799.7534406
+      "fetched": 1797349211.374095
     },
     "VLO": {
       "ts": 1801143000,
-      "fetched": 1797262799.7534406
+      "fetched": 1797349211.374095
     },
     "D05.SI": {
       "ts": 1802685600,
-      "fetched": 1797262799.7534406
+      "fetched": 1797349211.374095
     },
     "O39.SI": {
       "ts": 1803636000,
-      "fetched": 1797262799.7534406
+      "fetched": 1797349211.374095
     },
     "U11.SI": {
       "ts": 1803463200,
-      "fetched": 1797262799.7534406
+      "fetched": 1797349211.374095
     },
     "A17U.SI": {
       "ts": 1801562400,
-      "fetched": 1797262799.7534406
+      "fetched": 1797349211.374095
     },
     "HMN.SI": {
       "ts": 1801130400,
-      "fetched": 1797262799.7534406
+      "fetched": 1797349211.374095
     },
     "JYEU.SI": {
       "ts": null,
-      "fetched": 1797262799.7534406
+      "fetched": 1797349211.374095
     }
   },
   "earnings_notified": [
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797348376.101015,
+  "last_check": 1797349277.6501143,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-15"
