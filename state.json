@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|a1b666aa-a1cf-3dce-83b9-5aca4736af1c",
-    "AI|7d2dc27f-9735-3dcb-97ec-9e30dcb92336",
-    "Watchlist|7d2dc27f-9735-3dcb-97ec-9e30dcb92336",
-    "AI|b02e548c-5130-3f4b-b5a0-efb2bbef73ba",
-    "Watchlist|b02e548c-5130-3f4b-b5a0-efb2bbef73ba",
-    "AI|2d8c46df-8ac5-340c-a3a5-88e60ee44ed3",
-    "AI|ec9cec43-766c-31ea-bfab-f44de4f2029b",
-    "SG Banks|https://www.channelnewsasia.com/business/lot-polish-airlines-external-service-provider-hit-cyberattack-pgl-says-6712041",
-    "Watchlist|ec9cec43-766c-31ea-bfab-f44de4f2029b",
-    "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-butler-national-posts-strong-q2-2027-growth-as-shares-fall-93CH-5083572",
-    "Cybersecurity|https://www.investing.com/news/transcripts/earnings-call-transcript-butler-national-posts-strong-q2-2027-growth-as-shares-fall-93CH-5083572",
-    "SG Banks|https://www.investing.com/news/transcripts/earnings-call-transcript-butler-national-posts-strong-q2-2027-growth-as-shares-fall-93CH-5083572",
     "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-butler-national-posts-strong-q2-2027-growth-as-shares-fall-93CH-5083572",
     "SG Banks|https://www.channelnewsasia.com/business/uk-atomic-energy-authority-hit-cyber-incident-6712016",
     "Watchlist|bfeffc90-1015-3b02-b16a-b965e2eea5e2",
@@ -5000,7 +4988,19 @@
     "AI|90d1275c-1191-3ee5-bf37-862a226f6d3f",
     "Watchlist|90d1275c-1191-3ee5-bf37-862a226f6d3f",
     "Crypto|78ae4b65-4831-32e9-80d0-322333075b8b",
-    "SG Banks|https://www.channelnewsasia.com/business/bank-japan-set-hike-rates-31-year-high-signal-more-come-6716546"
+    "SG Banks|https://www.channelnewsasia.com/business/bank-japan-set-hike-rates-31-year-high-signal-more-come-6716546",
+    "AI|3912420c-92a6-3c47-8dfc-00af361676b4",
+    "Watchlist|3912420c-92a6-3c47-8dfc-00af361676b4",
+    "AI|3ccaa9d9-bd32-3d92-b31a-dead9c371d63",
+    "Watchlist|3ccaa9d9-bd32-3d92-b31a-dead9c371d63",
+    "AI|https://www.investing.com/news/stock-market-news/less-than-3-days-left-find-your-2027-stock-winners-for-under-2-a-week-5086109",
+    "AI|https://www.investing.com/news/stock-market-news/japan-to-delay-aegis-destroyer-upgrades-amid-budget-pressure-reuters-93CH-5086110",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/less-than-3-days-left-find-your-2027-stock-winners-for-under-2-a-week-5086109",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/japan-to-delay-aegis-destroyer-upgrades-amid-budget-pressure-reuters-93CH-5086110",
+    "SG Banks|https://www.investing.com/news/stock-market-news/less-than-3-days-left-find-your-2027-stock-winners-for-under-2-a-week-5086109",
+    "SG Banks|https://www.investing.com/news/stock-market-news/japan-to-delay-aegis-destroyer-upgrades-amid-budget-pressure-reuters-93CH-5086110",
+    "Watchlist|https://www.investing.com/news/stock-market-news/less-than-3-days-left-find-your-2027-stock-winners-for-under-2-a-week-5086109",
+    "Watchlist|https://www.investing.com/news/stock-market-news/japan-to-delay-aegis-destroyer-upgrades-amid-budget-pressure-reuters-93CH-5086110"
   ],
   "topic_error": "",
   "last_digest": "2026-12-15",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797302507.67362,
+  "last_check": 1797303437.2204301,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-14"
