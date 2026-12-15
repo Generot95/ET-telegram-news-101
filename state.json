@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|e3731a00-4a8d-31cf-8d1b-0feeae2d4c98",
-    "Watchlist|e3731a00-4a8d-31cf-8d1b-0feeae2d4c98",
     "AI|5405b978-2ec3-38fd-a5cb-7330584c55b0",
     "Watchlist|5405b978-2ec3-38fd-a5cb-7330584c55b0",
     "AI|706657e0-420c-3a55-97ff-27f74af7a6b1",
@@ -5000,7 +4998,9 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/tfs-financial-risk-chief-sells-41395-in-company-stock-93CH-5086329",
     "Watchlist|https://www.investing.com/news/stock-market-news/australian-regulators-urge-financial-firms-to-bolster-cyber-defences-as-attacks-mount-5086330",
     "Watchlist|https://www.investing.com/news/economy-news/general-atomics-to-spend-about-600-million-to-resume-reaper-drone-production-5086282",
-    "Iran|https://www.iranintl.com/en/202612125211"
+    "Iran|https://www.iranintl.com/en/202612125211",
+    "SG Banks|https://www.straitstimes.com/business/economists-lift-singapores-2027-gdp-forecast-to-3-8-as-ai-driven-growth-holds-mas-survey",
+    "SG Banks|https://www.channelnewsasia.com/business/anthropic-signs-15-year-lease-another-australian-data-centre-6716441"
   ],
   "topic_error": "",
   "last_digest": "2026-12-15",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797307100.1310773,
+  "last_check": 1797308008.9630616,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-14"
