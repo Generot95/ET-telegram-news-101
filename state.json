@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|c9230e4a-4786-39ea-8598-71402ecbd24b",
-    "Cybersecurity|f2f19bcb-778d-3ee5-8914-6c911860ff75",
-    "Watchlist|c9230e4a-4786-39ea-8598-71402ecbd24b",
-    "War|69a52ef8-d844-38e7-864d-4bd68329cb4a",
-    "AI|afe9ef8c-4480-3c4c-880f-b786e320eaff",
     "Crypto|49a51434-a30b-3651-8bf2-06d6eee43384",
     "Watchlist|afe9ef8c-4480-3c4c-880f-b786e320eaff",
     "AI|https://www.investing.com/news/stock-market-news/ai-cloud-firm-nscale-weighed-ionic-digital-merger-before-talks-collapsed--reuters-5086014",
@@ -5000,7 +4995,12 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-sthree-stock-sliding-today-93CH-5089174",
     "Watchlist|https://www.investing.com/news/stock-market-news/vw-plans-to-bring-chinadeveloped-car-software-to-europe--report-93CH-5089175",
     "Watchlist|76bad217-84c3-3e06-80ff-80ce033c01c9",
-    "SG Banks|https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger"
+    "SG Banks|https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-with-chip-stocks-ai-concerns-linger",
+    "AI|89a09112-6146-312d-afed-5dd92351c10a",
+    "Watchlist|89a09112-6146-312d-afed-5dd92351c10a",
+    "Crypto|2902ccf0-b750-389c-9de9-419faa63a7b4",
+    "AI|8707ef1e-5cff-39ee-9cb7-c33266c92a70",
+    "Watchlist|8707ef1e-5cff-39ee-9cb7-c33266c92a70"
   ],
   "topic_error": "",
   "last_digest": "2026-12-16",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797409913.335106,
+  "last_check": 1797410844.8495998,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-15"
