@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|75c11599-28c1-3936-8a23-de7a3d2a5e3f",
-    "Watchlist|6bb9c681-8bfc-341b-8ac9-1303e6f563aa",
-    "Watchlist|eb794867-48e3-3c1e-9bdb-10d66efa86de",
-    "AI|5599c7b0-ac27-3f10-8612-cef519fe0084",
-    "AI|1c1c49e1-a9cc-3929-9f89-92fa533dc4cd",
-    "Watchlist|5599c7b0-ac27-3f10-8612-cef519fe0084",
     "Watchlist|1c1c49e1-a9cc-3929-9f89-92fa533dc4cd",
     "Crypto|68f0fe35-4081-3d5d-b95f-3cd9a2f2ef2a",
     "Watchlist|870c67a7-3b21-3067-b711-295fc125383e",
@@ -5000,7 +4994,13 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/tsmc-picks-texas-site-for-226-bln-chip-plant-in-brazos-county-93CH-5088790",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-falling-afterhours-today-93CH-5088780",
     "Watchlist|https://www.investing.com/news/insider-trading-news/axt-ceo-morris-young-reports-805m-stock-sales-by-family-members-93CH-5088789",
-    "Watchlist|https://www.investing.com/news/stock-market-news/tsmc-picks-texas-site-for-226-bln-chip-plant-in-brazos-county-93CH-5088790"
+    "Watchlist|https://www.investing.com/news/stock-market-news/tsmc-picks-texas-site-for-226-bln-chip-plant-in-brazos-county-93CH-5088790",
+    "AI|7c530ae5-9202-3c78-8b51-21930fd196b4",
+    "Watchlist|7c530ae5-9202-3c78-8b51-21930fd196b4",
+    "AI|33bdff86-b285-39fe-8d89-e035de690d47",
+    "Watchlist|33bdff86-b285-39fe-8d89-e035de690d47",
+    "SG Banks|/property/china-discount-why-onshore-funds-and-c-reits-are-no-quick-fix-asset-managers",
+    "Watchlist|/property/china-discount-why-onshore-funds-and-c-reits-are-no-quick-fix-asset-managers"
   ],
   "topic_error": "",
   "last_digest": "2026-12-16",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797390634.563977,
+  "last_check": 1797391555.7700522,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-15"
