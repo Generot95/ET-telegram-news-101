@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/company-news/fb-financial-corp-stock-hits-52week-low-at-4442-usd-93CH-5085802",
-    "SG Banks|https://www.investing.com/news/company-news/titan-america-stock-hits-52week-low-at-989-usd-93CH-5085803",
-    "SG Banks|https://www.investing.com/news/stock-market-news/brazil-stocks-lower-at-close-of-trade-bovespa-down-092-5085804",
-    "SG Banks|https://www.investing.com/news/economy-news/a-saturday-night-warning-fuels-burnhams-global-ai-push-5085805",
-    "SG Banks|https://www.investing.com/news/economy-news/us-mexico-will-not-sign-trade-pact-at-g20-sheinbaum-says-5085806",
     "Watchlist|https://www.investing.com/news/company-news/dutch-bros-stock-hits-52week-low-at-3261-usd-93CH-5085798",
     "Watchlist|https://www.investing.com/news/stock-market-news/eight-states-sues-trump-administration-over-deal-to-cancel-offshore-wind-lease-5085800",
     "Watchlist|https://www.investing.com/news/company-news/viridian-therapeutics-stock-hits-52week-high-at-4009-usd-93CH-5085801",
@@ -5000,7 +4995,12 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/analysisusstyle-activism-bears-fruit-at-uk-companies-as-investors-push-for-change-5088906",
     "Watchlist|https://www.investing.com/news/forex-news/asia-fx-weakens-as-dollar-holds-at-21mth-peak-on-rate-hike-bets-5088908",
     "Watchlist|https://www.investing.com/news/insider-trading-news/blackrock-esg-capital-director-sells-287479-in-stock-93CH-5088917",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/ranger-energy-services-cfo-buys-99k-in-stock-93CH-5088918"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/ranger-energy-services-cfo-buys-99k-in-stock-93CH-5088918",
+    "AI|c5533ac8-89e3-33a3-96b8-d35ebcc5a743",
+    "Watchlist|c5533ac8-89e3-33a3-96b8-d35ebcc5a743",
+    "SG Banks|/companies-markets/capital-markets-currencies/asian-stocks-bounce-8-month-low-us-futures",
+    "Watchlist|/companies-markets/capital-markets-currencies/asian-stocks-bounce-8-month-low-us-futures",
+    "War|16db465f-a599-3529-ac0d-81c148d061e5"
   ],
   "topic_error": "",
   "last_digest": "2026-12-16",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797398903.4119291,
+  "last_check": 1797399804.335866,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-15"
