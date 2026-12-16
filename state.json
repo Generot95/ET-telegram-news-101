@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/company-news/liberty-defense-names-gvic-founder-jeff-geygan-to-its-board-93CH-5085879",
-    "SG Banks|https://www.investing.com/news/company-news/metagenomi-shares-mgx001-hemophilia-a-preclinical-data-at-ash-93CH-5085880",
-    "SG Banks|https://www.investing.com/news/company-news/amdocs-expands-nvidia-collaboration-for-telecom-ai-agents-93CH-5085881",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/fifth-third-bancorp-stock-gets-outperform-rating-resumed-by-raymond-james-56-target-93CH-5085872",
-    "Watchlist|https://www.investing.com/news/earnings/oracle-earnings-beat-by-015-revenue-topped-estimates-5085873",
-    "Watchlist|https://www.investing.com/news/stock-market-news/apple-indefinitely-delays-launch-of-some-aipowered-smartwatch-features-bloomberg-news-reports-5085877",
-    "Watchlist|https://www.investing.com/news/stock-market-news/oracle-forecasts-thirdquarter-revenue-above-estimates-on-ai-cloud-demand-5085878",
-    "Watchlist|https://www.investing.com/news/company-news/liberty-defense-names-gvic-founder-jeff-geygan-to-its-board-93CH-5085879",
     "Watchlist|https://www.investing.com/news/company-news/metagenomi-shares-mgx001-hemophilia-a-preclinical-data-at-ash-93CH-5085880",
     "Watchlist|https://www.investing.com/news/company-news/amdocs-expands-nvidia-collaboration-for-telecom-ai-agents-93CH-5085881",
     "SG Banks|/companies-markets/singapores-temasek-plans-add-ai-exposure-after-stock-sell",
@@ -5000,7 +4992,15 @@
     "Iran|https://www.iranintl.com/en/202612110944",
     "SG Banks|1d6598f9-60a9-3843-a77f-89db24e2c99d",
     "Watchlist|1d6598f9-60a9-3843-a77f-89db24e2c99d",
-    "Crypto|fed6ed21-1b95-3122-8369-a681ad876c23"
+    "Crypto|fed6ed21-1b95-3122-8369-a681ad876c23",
+    "SG Banks|/companies-markets/analysts-raise-target-prices-sembcorp-citing-promising-energy-land-sale-deals",
+    "Watchlist|/companies-markets/analysts-raise-target-prices-sembcorp-citing-promising-energy-land-sale-deals",
+    "SG Banks|https://www.channelnewsasia.com/business/australias-woolworths-delays-online-shopping-restart-until-2027-after-cyberattacks-6719796",
+    "AI|93950b51-5430-3084-a5fa-09b33768ccff",
+    "AI|b9fcd094-3ac8-3d9f-bdb2-98fd95df63ee",
+    "Watchlist|b9fcd094-3ac8-3d9f-bdb2-98fd95df63ee",
+    "Watchlist|93950b51-5430-3084-a5fa-09b33768ccff",
+    "SG Banks|https://www.channelnewsasia.com/business/australia-woolworths-online-shopping-delays-cyberattacks-6719796"
   ],
   "topic_error": "",
   "last_digest": "2026-12-16",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797402567.8464847,
+  "last_check": 1797403485.4445279,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-15"
