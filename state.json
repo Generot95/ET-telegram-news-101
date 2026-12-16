@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|https://www.investing.com/news/world-news/farright-afd-poised-for-first-major-policy-win-in-german-state-on-regional-broadcasting-5085674",
     "War|https://www.investing.com/news/world-news/new-york-becomes-second-us-city-to-ban-personalized-pricing-5085679",
     "SG Banks|/companies-markets/del-monte-q2-net-profit-rises-7-6-us18-1-million-better-international-sales",
     "SG Banks|WP-MKTW-0003509216",
@@ -5000,7 +4999,8 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/commercial-vehicle-group-director-buys-74100-in-stock-93CH-5088594",
     "Watchlist|https://www.investing.com/news/stock-market-news/westpac-flags-higher-credit-impairment-charges-in-2027-shares-fall-5088596",
     "Watchlist|https://www.investing.com/news/economy-news/brazil-canada-mexico-agree-to-deepen-cooperation-after-g20-talks-5088010",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/home-bancorp-president-buys-27012-in-company-stock-93CH-5088608"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/home-bancorp-president-buys-27012-in-company-stock-93CH-5088608",
+    "SG Banks|https://www.channelnewsasia.com/business/japan-exports-rise-115-yearyear-in-november-6718951"
   ],
   "topic_error": "",
   "last_digest": "2026-12-16",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797379600.2270186,
+  "last_check": 1797380491.8790908,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-15"
