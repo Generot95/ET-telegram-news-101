@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|86746555-d809-3e0f-a219-f56e987e7771",
-    "AI|86746555-d809-3e0f-a219-f56e987e7771",
     "Watchlist|122e7ad1-e24e-412d-8c59-9c97340454d6",
     "War|cfe92cae-a7ed-3515-b046-a5c68d1539e5",
     "AI|8df38cd9-8be7-368a-bec7-9ec94b283471",
@@ -5000,7 +4998,9 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/axt-director-jesse-chen-sells-114880-in-company-stock-93CH-5088719",
     "Watchlist|https://www.investing.com/news/insider-trading-news/natera-director-rowan-chapman-sells-99739-in-common-stock-93CH-5088733",
     "Watchlist|9e73a9fa-a747-3530-afd6-82f61a4d43b5",
-    "Iran|https://www.iranintl.com/en/202612158682"
+    "Iran|https://www.iranintl.com/en/202612158682",
+    "War|d7c6ae79-caae-364f-b8d5-20f84728d642",
+    "SG Banks|https://www.channelnewsasia.com/business/openai-skydive-chatgpt-computer-ai-6718826"
   ],
   "topic_error": "",
   "last_digest": "2026-12-16",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797386946.3728688,
+  "last_check": 1797387876.2233784,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-15"
