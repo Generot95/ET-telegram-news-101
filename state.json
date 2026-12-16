@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/analyst-ratings/jefferies-reiterates-sarepta-stock-buy-rating-on-sirna-pipeline-data-93CH-5085715",
-    "SG Banks|https://www.investing.com/news/transcripts/cisco-at-campus-networking-tech-talk-ai-and-pqc-drive-refresh-93CH-5085718",
-    "SG Banks|https://www.investing.com/news/company-news/immix-biopharma-reports-89-cr-rate-in-cart-amyloidosis-trial-93CH-5085719",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-jpmorgan-chase-stock-sliding-today-93CH-5085720",
     "Watchlist|https://www.investing.com/news/analyst-ratings/jefferies-reiterates-sarepta-stock-buy-rating-on-sirna-pipeline-data-93CH-5085715",
     "Watchlist|https://www.investing.com/news/transcripts/cisco-at-campus-networking-tech-talk-ai-and-pqc-drive-refresh-93CH-5085718",
@@ -5000,7 +4997,10 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/cingulate-director-peter-j-werth-sells-206892-in-company-stock-93CH-5088678",
     "Watchlist|https://www.investing.com/news/insider-trading-news/matson-senior-vice-president-sells-96575-in-company-stock-93CH-5088679",
     "AI|cfcf8367-01cf-318d-88b1-9ea17c0a9297",
-    "Watchlist|cfcf8367-01cf-318d-88b1-9ea17c0a9297"
+    "Watchlist|cfcf8367-01cf-318d-88b1-9ea17c0a9297",
+    "Watchlist|9c1114d3-7197-39d8-93d7-128fb199c3a7",
+    "Watchlist|6ad33671-2db3-38cf-871a-4338a29d1009",
+    "SG Banks|https://www.channelnewsasia.com/east-asia/chinas-economy-factory-output-exports-trade-risks-6716491"
   ],
   "topic_error": "",
   "last_digest": "2026-12-16",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797383269.998836,
+  "last_check": 1797384214.6495414,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-15"
