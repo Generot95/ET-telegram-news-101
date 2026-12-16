@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/japan-to-delay-aegis-destroyer-upgrades-amid-budget-pressure-reuters-93CH-5086110",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/less-than-3-days-left-find-your-2027-stock-winners-for-under-2-a-week-5086109",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/japan-to-delay-aegis-destroyer-upgrades-amid-budget-pressure-reuters-93CH-5086110",
-    "SG Banks|https://www.investing.com/news/stock-market-news/less-than-3-days-left-find-your-2027-stock-winners-for-under-2-a-week-5086109",
-    "SG Banks|https://www.investing.com/news/stock-market-news/japan-to-delay-aegis-destroyer-upgrades-amid-budget-pressure-reuters-93CH-5086110",
-    "Watchlist|https://www.investing.com/news/stock-market-news/less-than-3-days-left-find-your-2027-stock-winners-for-under-2-a-week-5086109",
-    "Watchlist|https://www.investing.com/news/stock-market-news/japan-to-delay-aegis-destroyer-upgrades-amid-budget-pressure-reuters-93CH-5086110",
     "SG Banks|https://www.channelnewsasia.com/business/australias-macquarie-technology-soars-710-million-anthropic-data-centre-lease-6716441",
     "Iran|https://www.iranintl.com/en/202612155729",
     "SG Banks|https://www.straitstimes.com/business/asia-stocks-near-3-week-low-as-oracle-offers-little-relief-to-ai-worries",
@@ -5000,7 +4993,14 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-valero-energy-stock-gaining-today-93CH-5089428",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-cummins-stock-gaining-today-93CH-5089429",
     "Watchlist|https://www.investing.com/news/economy-news/analysisroundtheclock-us-stock-trading-starts-slow-but-american-market-rumbles-across-asia-5089434",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/planet-labs-stock-price-target-cut-to-18-by-morgan-stanley-on-mixed-guidance-93CH-5089436"
+    "Watchlist|https://www.investing.com/news/analyst-ratings/planet-labs-stock-price-target-cut-to-18-by-morgan-stanley-on-mixed-guidance-93CH-5089436",
+    "War|WP-MKTW-0005393934",
+    "AI|WP-MKTW-0005393934",
+    "Cybersecurity|WP-MKTW-0005393934",
+    "AI|2706c188-13a9-412c-9b2c-c0bb683748e8",
+    "SG Banks|/companies-markets/singapore-shares-dip-dfi-retail-drops-sti-down-0-1",
+    "Watchlist|/companies-markets/singapore-shares-dip-dfi-retail-drops-sti-down-0-1",
+    "Watchlist|2706c188-13a9-412c-9b2c-c0bb683748e8"
   ],
   "topic_error": "",
   "last_digest": "2026-12-16",
@@ -5091,8 +5091,8 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797418172.5510015,
+  "last_check": 1797419085.538872,
   "last_board": "2026-10-27",
   "commands_version": 9,
-  "last_report": "2026-12-15"
+  "last_report": "2026-12-16"
 }
