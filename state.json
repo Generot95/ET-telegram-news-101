@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/sec-filings/medifast-sets-annual-share-award-limit-for-participants-under-incentive-plan-93CH-5085967",
-    "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-champions-oncology-posts-q2-2027-profit-shares-rise-93CH-5085968",
-    "AI|https://www.investing.com/news/company-news/mineral-road-closes-second-tranche-raises-971k-in-placement-93CH-5085941",
-    "AI|https://www.investing.com/news/company-news/west-high-yield-closes-final-tranche-of-private-placement-93CH-5085942",
-    "Cybersecurity|19ea0e62-73cc-35bb-b13d-79927e7fef3c",
     "Cybersecurity|https://www.investing.com/news/earnings/dave--busters-entertainment-earnings-missed-by-005-revenue-topped-estimates-5085954",
     "Cybersecurity|https://www.investing.com/news/sec-filings/accendra-health-to-implement-1for30-reverse-stock-split-and-reduce-authorized-shares-93CH-5085955",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/relay-therapeutics-stock-surges-on-vascular-anomaly-trial-data-5085956",
@@ -5000,7 +4995,12 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/stmicroelectronics-strikes-multibilliondollar-amazon-deal-for-ai-data-centre-laser-chips-5089086",
     "Watchlist|https://www.investing.com/news/earnings/sthree-lifts-profit-outlook-as-new-business-momentum-builds-5089088",
     "AI|3414d58f-e8cd-3b69-a522-70ce66ec6730",
-    "Watchlist|3414d58f-e8cd-3b69-a522-70ce66ec6730"
+    "Watchlist|3414d58f-e8cd-3b69-a522-70ce66ec6730",
+    "AI|f688b196-2d71-3e8d-994f-b4d750016e6d",
+    "Crypto|c424ae67-19cc-3997-a89f-cb6243245fb1",
+    "Watchlist|f688b196-2d71-3e8d-994f-b4d750016e6d",
+    "AI|0cb61ed8-9d54-3d74-a3da-b88f4a5b6358",
+    "Watchlist|0cb61ed8-9d54-3d74-a3da-b88f4a5b6358"
   ],
   "topic_error": "",
   "last_digest": "2026-12-16",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797406225.6978471,
+  "last_check": 1797407151.6258311,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-15"
