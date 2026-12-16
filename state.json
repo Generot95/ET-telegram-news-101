@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|WP-MKTW-0005392553",
-    "AI|WP-MKTW-0005392553",
-    "Cybersecurity|WP-MKTW-0005392553",
-    "Watchlist|c6b49ca7-7556-3442-976a-4ce23c4d4951",
-    "Watchlist|dd4c61f8-64d8-4031-84f4-2985e4007a5c",
     "War|d68be03e-f613-4538-b16a-cb281a50ae8e",
     "AI|654d635b-96ab-3cae-8c08-b7bbea2260db",
     "AI|ffdc1ee4-5dbc-3f93-acbb-cb838b6f0fef",
@@ -5000,7 +4995,12 @@
     "Watchlist|21b188a0-1090-3d3a-91af-7a45b0b0871f",
     "Watchlist|https://www.investing.com/news/insider-trading-news/trinity-capital-director-irma-lockridge-buys-nearly-100000-in-stock-93CH-5088858",
     "Watchlist|https://www.investing.com/news/insider-trading-news/trinity-capital-director-buys-16630-in-common-stock-93CH-5088859",
-    "Iran|https://www.iranintl.com/en/202612118115"
+    "Iran|https://www.iranintl.com/en/202612118115",
+    "SG Banks|https://www.channelnewsasia.com/business/indias-infosys-tightens-return-office-mandate-raises-minimum-hours-memo-shows-6719501",
+    "Cybersecurity|dfdadaae-cda0-38a2-af5d-8daafe0b6447",
+    "War|a882867b-135f-3da8-ac7f-820843e54199",
+    "War|acbe1bcd-15e0-3aa2-a5ea-8112d08df8e3",
+    "Watchlist|feda4503-6652-33f3-8153-ae34a505bd04"
   ],
   "topic_error": "",
   "last_digest": "2026-12-16",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797395237.4802213,
+  "last_check": 1797396148.7136333,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-15"
