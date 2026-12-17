@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/sec-filings/ufp-industries-reports-temporary-suspension-of-401k-plan-transactions-93CH-5090736",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/oracle-stock-price-target-kept-at-184-by-goldman-sachs-after-earnings-beat-93CH-5090737",
-    "SG Banks|https://www.investing.com/news/stock-market-news/micron-accenture-nike-and-more-set-to-report-earnings-thursday-93CH-5090741",
-    "SG Banks|https://www.investing.com/news/stock-market-news/pending-home-sales-jobless-claims-and-philly-fed-among-key-data-due-thursday-93CH-5090743",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/truist-raises-alkermes-stock-price-target-to-75-on-strong-phase-2-data-93CH-5090749",
-    "SG Banks|https://www.investing.com/news/company-news/first-financial-corp-raises-quarterly-dividend-125-93CH-5090750",
-    "SG Banks|https://www.investing.com/news/company-news/uber-and-illumia-partner-to-expand-campus-dining-and-mobility-options-93CH-5090751",
-    "SG Banks|https://www.investing.com/news/company-news/wabash-partners-with-enduris-for-aipowered-trailer-parts-id-93CH-5090752",
     "Watchlist|https://www.investing.com/news/stock-market-news/brett-icahn-quits-his-fathers-firm-as-14-billion-debt-deadline-looms-5090733",
     "Watchlist|https://www.investing.com/news/sec-filings/ufp-industries-reports-temporary-suspension-of-401k-plan-transactions-93CH-5090736",
     "Watchlist|https://www.investing.com/news/analyst-ratings/oracle-stock-price-target-kept-at-184-by-goldman-sachs-after-earnings-beat-93CH-5090737",
@@ -5000,7 +4992,15 @@
     "Watchlist|https://www.investing.com/news/sec-filings/globa-terra-converts-58-million-class-b-shares-to-class-a-shares-on-nasdaq-93CH-5093810",
     "Watchlist|https://www.investing.com/news/sec-filings/pineapple-financial-recovers-funds-after-unauthorized-transfers-updates-on-governance-and-credit-facility-93CH-5093821",
     "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-forward-industries-posts-q4-profit-as-sol-strategy-lifts-2026-93CH-5093825",
-    "Watchlist|https://www.investing.com/news/earnings/blackberry-tops-q3-estimates-on-qnx-surge-but-soft-q4-guide-weighs-on-shares-5093826"
+    "Watchlist|https://www.investing.com/news/earnings/blackberry-tops-q3-estimates-on-qnx-surge-but-soft-q4-guide-weighs-on-shares-5093826",
+    "SG Banks|/companies-markets/update-2-micron-warns-demand-pressures-even-it-forecasts-revenue-above-estimates",
+    "Watchlist|/companies-markets/update-2-micron-warns-demand-pressures-even-it-forecasts-revenue-above-estimates",
+    "War|b71e670e-b324-4517-9ca0-959966b5b716",
+    "AI|ea2c1949-1055-3a2e-bd57-21e2b3a693c0",
+    "AI|b25e38f3-400c-3972-9c9d-3a647cdb59ef",
+    "Watchlist|b25e38f3-400c-3972-9c9d-3a647cdb59ef",
+    "Watchlist|ea2c1949-1055-3a2e-bd57-21e2b3a693c0",
+    "AI|bfb38ae9-fd42-32a1-b498-93203a5b5d9e"
   ],
   "topic_error": "",
   "last_digest": "2026-12-17",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797547063.6206133,
+  "last_check": 1797547986.5851932,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-17"
