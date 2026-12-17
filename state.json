@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Crypto|793c39fa-1074-3878-b20b-c3db9bfd8d27",
-    "War|1fff2fb6-93b9-3fdb-b043-94c7117c469e",
-    "SG Banks|/companies-markets/capital-markets-currencies/oracle-jumps-us-stocks-decline-oil-weighs",
-    "Watchlist|/companies-markets/capital-markets-currencies/oracle-jumps-us-stocks-decline-oil-weighs",
-    "SG Banks|https://www.channelnewsasia.com/business/nvidia-provided-oracles-157-billion-equipment-financing-semafor-reports-6718741",
     "War|WP-MKTW-0005393607",
     "AI|WP-MKTW-0005393607",
     "Cybersecurity|WP-MKTW-0005393607",
@@ -5000,7 +4995,12 @@
     "SG Banks|https://www.investing.com/news/insider-trading-news/lee-enterprises-director-buys-41415-in-stock-93CH-5091580",
     "SG Banks|https://www.investing.com/news/stock-market-news/australias-anz-escapes-third-strike-over-executive-pay-5091581",
     "Watchlist|https://www.investing.com/news/insider-trading-news/lee-enterprises-director-buys-41415-in-stock-93CH-5091580",
-    "Watchlist|https://www.investing.com/news/stock-market-news/australias-anz-escapes-third-strike-over-executive-pay-5091581"
+    "Watchlist|https://www.investing.com/news/stock-market-news/australias-anz-escapes-third-strike-over-executive-pay-5091581",
+    "AI|66951ec3-47c5-31c4-b6ae-e8b85bef09bd",
+    "Watchlist|66951ec3-47c5-31c4-b6ae-e8b85bef09bd",
+    "SG Banks|https://www.straitstimes.com/business/companies-markets/market-watch-dbs-falls-under-60-per-share-all-three-local-banks-slide",
+    "SG Banks|/companies-markets/capital-markets-currencies/oracle-jumps-us-stocks-decline-oil-weighs",
+    "Watchlist|/companies-markets/capital-markets-currencies/oracle-jumps-us-stocks-decline-oil-weighs"
   ],
   "topic_error": "",
   "last_digest": "2026-12-17",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797481667.5058298,
+  "last_check": 1797482580.3052464,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-16"
