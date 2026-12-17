@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/economy-news/brazil-canada-mexico-agree-to-deepen-cooperation-after-g20-talks-5088010",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/home-bancorp-president-buys-27012-in-company-stock-93CH-5088608",
-    "SG Banks|https://www.channelnewsasia.com/business/japan-exports-rise-115-yearyear-in-november-6718951",
-    "Crypto|d5f89e3e-4b63-368f-80c9-c29f9c2d57b6",
-    "AI|https://www.investing.com/news/insider-trading-news/biglari-holdings-ceo-purchases-nearly-4-million-in-company-stock-93CH-5088624",
-    "AI|https://www.investing.com/news/insider-trading-news/stellus-capital-ceo-buys-88586-in-common-stock-93CH-5088625",
-    "AI|https://www.investing.com/news/insider-trading-news/fluence-energy-director-ricardo-manuel-falu-buys-50000-in-stock-93CH-5088628",
     "AI|https://www.investing.com/news/company-news/gossan-resources-closes-c11m-flowthrough-share-offering-93CH-5088634",
     "AI|https://www.investing.com/news/company-news/lis-technologies-prices-ipo-at-6-per-share-on-nasdaq-93CH-5088636",
     "AI|https://www.investing.com/news/economy-news/japans-exports-rise-in-november-but-surging-imports-weigh-on-trade-balance-5088637",
@@ -5000,7 +4993,14 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/imperial-brands-rejects-3674billion-takeover-bid-from-altria-japan-tobacco-5091796",
     "Watchlist|https://www.investing.com/news/insider-trading-news/oxford-industries-evp-buys-267471-in-company-stock-93CH-5091793",
     "Watchlist|https://www.investing.com/news/economy-news/ecb-to-hike-rates-again-as-investors-look-ahead-to-2027-5091253",
-    "Watchlist|https://www.investing.com/news/stock-market-news/imperial-brands-rejects-3674billion-takeover-bid-from-altria-japan-tobacco-5091796"
+    "Watchlist|https://www.investing.com/news/stock-market-news/imperial-brands-rejects-3674billion-takeover-bid-from-altria-japan-tobacco-5091796",
+    "SG Banks|/companies-markets/one-five-sgx-issuers-disclose-all-four-core-governance-elements-ahead-2027-rules-report",
+    "Watchlist|/companies-markets/one-five-sgx-issuers-disclose-all-four-core-governance-elements-ahead-2027-rules-report",
+    "AI|11697e7c-bceb-3b04-a89b-a7fea19b5357",
+    "AI|c7c19a04-8bc4-3a57-9daa-1ddae19eaded",
+    "Watchlist|c7c19a04-8bc4-3a57-9daa-1ddae19eaded",
+    "Watchlist|11697e7c-bceb-3b04-a89b-a7fea19b5357",
+    "Watchlist|fabe3905-dd97-30dc-b577-a5c7a9d04115"
   ],
   "topic_error": "",
   "last_digest": "2026-12-17",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797493651.6621964,
+  "last_check": 1797494572.1594133,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-16"
