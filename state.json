@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|59d86113-9680-47ce-8fa0-9cc6a1eac9f8",
-    "AI|https://www.investing.com/news/stock-market-news/irregular-triples-valuation-to-15-billion-in-200m-series-b-round-93CH-5088061",
-    "AI|https://www.investing.com/news/stock-market-news/exclusive-extreme-networks-ceo-on-building-a-bigger-business-in-the-ai-era-5088066",
-    "AI|https://www.investing.com/news/company-news/valley-national-stock-hits-52week-low-at-2392-usd-93CH-5088067",
-    "AI|https://www.investing.com/news/company-news/sempra-energy-stock-hits-52week-low-at-1745-usd-93CH-5088068",
     "AI|https://www.investing.com/news/economy-news/us-regulators-tell-congress-consumers-money-is-safe-amid-rising-cyber-risks-5088064",
     "AI|https://www.investing.com/news/stock-market-news/venezuelas-rodriguez-asks-eu-to-drop-sanction-discussion-5088069",
     "AI|https://www.investing.com/news/stock-market-news/volvo-confirms-talks-with-geely-over-belgium-and-china-factories-5088071",
@@ -5000,10 +4995,15 @@
     "SG Banks|/companies-markets/energy-commodities/bp-agrees-sell-its-north-sea-operations-us3-6-billion",
     "Watchlist|4d9cc003-a3db-34ee-9ac5-9e9d378b63b8",
     "Watchlist|/companies-markets/energy-commodities/bp-agrees-sell-its-north-sea-operations-us3-6-billion",
-    "AI|7c6a22db-9e73-3850-ae1f-27e25b44ee64"
+    "AI|7c6a22db-9e73-3850-ae1f-27e25b44ee64",
+    "War|9cd3e362-c0e5-4020-9a43-1e87a47fd469",
+    "Cybersecurity|9cd3e362-c0e5-4020-9a43-1e87a47fd469",
+    "Watchlist|9cd3e362-c0e5-4020-9a43-1e87a47fd469",
+    "AI|3161a4cf-d679-3072-a451-adebfb0b7896",
+    "Watchlist|3161a4cf-d679-3072-a451-adebfb0b7896"
   ],
   "topic_error": "",
-  "last_digest": "2026-12-16",
+  "last_digest": "2026-12-17",
   "earnings": {
     "AMD": {
       "ts": 1801602000,
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797465131.1421669,
+  "last_check": 1797466041.4197178,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-16"
