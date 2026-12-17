@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/company-news/minerals-technologies-inc-stock-hits-52week-low-at-5424-usd-93CH-5088180",
-    "SG Banks|https://www.investing.com/news/company-news/core--main-acquires-texas-hdpe-pipe-distributor-gajeske-93CH-5088182",
-    "SG Banks|https://www.investing.com/news/press-releases/precoro-announces-spend-management-and-aiassisted-financial-control-guidelines-for-midsized-companies-5088183",
-    "SG Banks|https://www.investing.com/news/press-releases/phemex-marks-7th-anniversary-with-postquantum-security-preparations-5088184",
-    "SG Banks|https://www.investing.com/news/stock-market-news/microsoft-copilot-hits-80m-weekly-users-more-than-doubling-yoy-5088187",
-    "Watchlist|https://www.investing.com/news/company-news/warby-parker-stock-hits-52week-low-at-1978-usd-93CH-5088173",
-    "Watchlist|https://www.investing.com/news/stock-market-news/tech-themes-to-trade-in-ai-rotation-bottlenecks-and-etf-comparisons-93CH-5088174",
-    "Watchlist|https://www.investing.com/news/stock-market-news/heico-earnings-outlook-among-four-companies-reporting-dec-15-93CH-5088176",
-    "Watchlist|https://www.investing.com/news/stock-market-news/choosing-the-right-gold-etf-cost-liquidity-and-structure-compared-93CH-5088179",
-    "Watchlist|https://www.investing.com/news/company-news/minerals-technologies-inc-stock-hits-52week-low-at-5424-usd-93CH-5088180",
-    "Watchlist|https://www.investing.com/news/company-news/core--main-acquires-texas-hdpe-pipe-distributor-gajeske-93CH-5088182",
     "Watchlist|https://www.investing.com/news/press-releases/precoro-announces-spend-management-and-aiassisted-financial-control-guidelines-for-midsized-companies-5088183",
     "Watchlist|https://www.investing.com/news/press-releases/phemex-marks-7th-anniversary-with-postquantum-security-preparations-5088184",
     "Watchlist|https://www.investing.com/news/stock-market-news/microsoft-copilot-hits-80m-weekly-users-more-than-doubling-yoy-5088187",
@@ -5000,7 +4989,18 @@
     "SG Banks|https://www.straitstimes.com/business/as-turbulent-year-draws-to-a-close-ecb-to-hike-rates-again",
     "Watchlist|25b6a061-bab6-3937-88af-2058b8d31cbc",
     "War|d96b7662-9081-3ceb-859a-5b5363f6a725",
-    "SG Banks|https://www.channelnewsasia.com/business/rising-japanese-yields-spur-comeback-in-retail-yen-investment-products-6721956"
+    "SG Banks|https://www.channelnewsasia.com/business/rising-japanese-yields-spur-comeback-in-retail-yen-investment-products-6721956",
+    "AI|25b6a061-bab6-3937-88af-2058b8d31cbc",
+    "SG Banks|https://www.channelnewsasia.com/world/australia-woolworths-supermarket-supply-chain-disruption-cyberattack-6721946",
+    "AI|https://www.investing.com/news/stock-market-news/santos-jv-partners-approve-14-bln-investment-in-papua-lng-project-5091474",
+    "AI|https://www.investing.com/news/insider-trading-news/zeo-energy-ceo-buys-21044-in-stock-93CH-5091484",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/santos-jv-partners-approve-14-bln-investment-in-papua-lng-project-5091474",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/zeo-energy-ceo-buys-21044-in-stock-93CH-5091484",
+    "SG Banks|https://www.investing.com/news/stock-market-news/santos-jv-partners-approve-14-bln-investment-in-papua-lng-project-5091474",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/zeo-energy-ceo-buys-21044-in-stock-93CH-5091484",
+    "Watchlist|https://www.investing.com/news/stock-market-news/santos-jv-partners-approve-14-bln-investment-in-papua-lng-project-5091474",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/zeo-energy-ceo-buys-21044-in-stock-93CH-5091484",
+    "AI|03a359e7-85a9-33a2-9442-4fa290e80764"
   ],
   "topic_error": "",
   "last_digest": "2026-12-17",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797475232.3602414,
+  "last_check": 1797476145.5215695,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-16"
