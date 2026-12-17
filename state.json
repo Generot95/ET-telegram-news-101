@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/matson-senior-vice-president-sells-96575-in-company-stock-93CH-5088679",
-    "SG Banks|https://www.straitstimes.com/business/bankers-who-rode-asia-data-centre-boom-brace-for-sharp-slowdown",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/oruka-therapeutics-officer-sells-over-952000-in-common-stock-93CH-5088663",
-    "SG Banks|https://www.investing.com/news/stock-market-news/nvidia-ceo-huang-admitted-to-more-extramarital-affairs-in-congress-testimony-nyt-5088667",
-    "SG Banks|https://www.investing.com/news/company-news/codexis-grants-750000-stock-options-to-new-cco-93CH-5088669",
-    "SG Banks|https://www.investing.com/news/stock-market-news/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-reports-5088665",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/cingulate-director-peter-j-werth-sells-206892-in-company-stock-93CH-5088678",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/matson-senior-vice-president-sells-96575-in-company-stock-93CH-5088679",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/oruka-therapeutics-officer-sells-over-952000-in-common-stock-93CH-5088663",
     "Watchlist|https://www.investing.com/news/stock-market-news/nvidia-ceo-huang-admitted-to-more-extramarital-affairs-in-congress-testimony-nyt-5088667",
     "Watchlist|https://www.investing.com/news/company-news/codexis-grants-750000-stock-options-to-new-cco-93CH-5088669",
     "Watchlist|https://www.investing.com/news/stock-market-news/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-reports-5088665",
@@ -5000,7 +4991,16 @@
     "SG Banks|/companies-markets/capital-markets-currencies/beyond-pop-what-eqdp-needs-build-keep-sgx-liquidity-going",
     "SG Banks|/companies-markets/sgxs-ng-yao-loong-takes-stock-singapores-eqdp-roll-out",
     "Watchlist|/companies-markets/capital-markets-currencies/beyond-pop-what-eqdp-needs-build-keep-sgx-liquidity-going",
-    "Watchlist|/companies-markets/sgxs-ng-yao-loong-takes-stock-singapores-eqdp-roll-out"
+    "Watchlist|/companies-markets/sgxs-ng-yao-loong-takes-stock-singapores-eqdp-roll-out",
+    "War|5f336800-91aa-3c34-a1aa-a805946dd725",
+    "War|c62059bf-e434-3c7f-9b8a-406e97944907",
+    "AI|7fc9313a-68c3-3f6e-b3d9-275769994ed2",
+    "AI|4c8f3cac-8296-33e6-87ac-bc6cb8b7c5c7",
+    "Watchlist|7fc9313a-68c3-3f6e-b3d9-275769994ed2",
+    "Watchlist|4c8f3cac-8296-33e6-87ac-bc6cb8b7c5c7",
+    "SG Banks|https://www.straitstimes.com/business/bankers-who-rode-asia-data-centre-boom-brace-for-sharp-slowdown",
+    "SG Banks|https://www.channelnewsasia.com/business/imperial-brands-rejects-latest-37-billion-takeover-bid-6722671",
+    "AI|b317cd27-9d62-3ef5-a74b-1a1ef8bd61ea"
   ],
   "topic_error": "",
   "last_digest": "2026-12-17",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797496417.0711195,
+  "last_check": 1797497331.3020682,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-16"
