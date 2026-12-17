@@ -1,41 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|WP-MKTW-0005394020",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/sterling-infrastructure-vs-quanta-services-for-ai-infrastructure-exposure-93CH-5089897",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight-5089889",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-alkermes-stock-surging-today-93CH-5089898",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/dexcom-vs-medtronic-and-peers-which-medical-device-stock-stands-out-93CH-5089899",
-    "Cybersecurity|https://www.investing.com/news/company-news/organigram-posts-record-fiscal-2026-revenue-eyes-aurora-deal-93CH-5089908",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/exclusive-softbankbacked-provable-adds-private-trading-of-tokenized-us-stocks-5089911",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/matador-resources-director-monika-ehrman-buys-18245-in-stock-93CH-5089916",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/matador-resources-ceo-buys-190475-in-common-stock-93CH-5089917",
-    "Cybersecurity|https://www.investing.com/news/company-news/braiin-unveils-human--ai-strategy-for-bpo-transformation-93CH-5089890",
-    "Cybersecurity|WP-MKTW-0005394020",
-    "SG Banks|https://www.investing.com/news/stock-market-news/sterling-infrastructure-vs-quanta-services-for-ai-infrastructure-exposure-93CH-5089897",
-    "SG Banks|https://www.investing.com/news/stock-market-news/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight-5089889",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-alkermes-stock-surging-today-93CH-5089898",
-    "SG Banks|https://www.investing.com/news/stock-market-news/dexcom-vs-medtronic-and-peers-which-medical-device-stock-stands-out-93CH-5089899",
-    "SG Banks|https://www.investing.com/news/company-news/organigram-posts-record-fiscal-2026-revenue-eyes-aurora-deal-93CH-5089908",
-    "SG Banks|https://www.investing.com/news/stock-market-news/exclusive-softbankbacked-provable-adds-private-trading-of-tokenized-us-stocks-5089911",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/matador-resources-director-monika-ehrman-buys-18245-in-stock-93CH-5089916",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/matador-resources-ceo-buys-190475-in-common-stock-93CH-5089917",
-    "Watchlist|https://www.investing.com/news/stock-market-news/sterling-infrastructure-vs-quanta-services-for-ai-infrastructure-exposure-93CH-5089897",
-    "Watchlist|https://www.investing.com/news/stock-market-news/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight-5089889",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-alkermes-stock-surging-today-93CH-5089898",
-    "Watchlist|https://www.investing.com/news/stock-market-news/dexcom-vs-medtronic-and-peers-which-medical-device-stock-stands-out-93CH-5089899",
-    "Watchlist|https://www.investing.com/news/company-news/organigram-posts-record-fiscal-2026-revenue-eyes-aurora-deal-93CH-5089908",
-    "Watchlist|https://www.investing.com/news/stock-market-news/exclusive-softbankbacked-provable-adds-private-trading-of-tokenized-us-stocks-5089911",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/matador-resources-director-monika-ehrman-buys-18245-in-stock-93CH-5089916",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/matador-resources-ceo-buys-190475-in-common-stock-93CH-5089917",
-    "AI|791032dc-e686-4850-a9b5-f42e0a617fd6",
-    "Watchlist|b34fb60b-0b16-3ac2-b073-78b7a09e73a6",
-    "Watchlist|791032dc-e686-4850-a9b5-f42e0a617fd6",
-    "AI|4cbe631e-5f2b-3db5-9480-c5a61f52b1b3",
-    "AI|1cf9e5ce-f25d-3e6c-9a62-bb64903de450",
-    "AI|c5faa60e-4aa1-3faa-a3d2-eff9d3ff08a8",
-    "Crypto|4cbe631e-5f2b-3db5-9480-c5a61f52b1b3",
-    "Crypto|5b7a410b-6288-3072-9bb9-28c8d9d01525",
     "SG Banks|https://www.channelnewsasia.com/business/four-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight-6720581",
     "Watchlist|4cbe631e-5f2b-3db5-9480-c5a61f52b1b3",
     "Watchlist|1cf9e5ce-f25d-3e6c-9a62-bb64903de450",
@@ -5000,78 +4965,113 @@
     "AI|42b5844c-8c09-33c6-9ecc-52d91fe158f8",
     "AI|f7ccf125-d221-43d8-b86e-a09480665049",
     "SG Banks|/companies-markets/capital-markets-currencies/jefferies-cuts-2027-sp-500-target-8200-still-sees-17-4-upside",
-    "Watchlist|/companies-markets/capital-markets-currencies/jefferies-cuts-2027-sp-500-target-8200-still-sees-17-4-upside"
+    "Watchlist|/companies-markets/capital-markets-currencies/jefferies-cuts-2027-sp-500-target-8200-still-sees-17-4-upside",
+    "AI|918f48f5-328e-3a3f-870d-1afd67f45525",
+    "AI|a778200a-d66b-31ae-82dc-dd11e602362a",
+    "AI|47660237-46b7-37f5-a5bf-a05f8e0f9cdd",
+    "Cybersecurity|351ccdcd-c2da-3167-999b-afdfa6ee497f",
+    "Watchlist|918f48f5-328e-3a3f-870d-1afd67f45525",
+    "Watchlist|a778200a-d66b-31ae-82dc-dd11e602362a",
+    "Watchlist|47660237-46b7-37f5-a5bf-a05f8e0f9cdd",
+    "War|WP-MKTW-0005394926",
+    "Iran|https://www.iranintl.com/en/202612173888",
+    "AI|f9921f7a-1ad2-30e0-bf9a-190bbc50dac4",
+    "AI|WP-MKTW-0005394926",
+    "Cybersecurity|WP-MKTW-0005394926",
+    "Watchlist|f9921f7a-1ad2-30e0-bf9a-190bbc50dac4",
+    "AI|bc088f15-6cac-3b4e-859c-b3069286c004",
+    "AI|85918b98-80a5-3547-bfcf-9c23a95833e6",
+    "Crypto|42cd7afc-68c8-3f6c-8ad6-6ca060b36068",
+    "Watchlist|bc088f15-6cac-3b4e-859c-b3069286c004",
+    "Watchlist|85918b98-80a5-3547-bfcf-9c23a95833e6",
+    "War|830ab5be-f345-46d8-b3ef-f4349ef78bf3",
+    "AI|087d5883-b957-357b-9410-ceb7d7a0b955",
+    "Watchlist|087d5883-b957-357b-9410-ceb7d7a0b955",
+    "AI|aa680de1-e84a-3dc9-be05-26cbbf9e42de",
+    "AI|b5e3d5df-1ae9-3894-9f86-7ce7d257bc7b",
+    "Crypto|b5e3d5df-1ae9-3894-9f86-7ce7d257bc7b",
+    "Watchlist|aa680de1-e84a-3dc9-be05-26cbbf9e42de",
+    "Watchlist|b5e3d5df-1ae9-3894-9f86-7ce7d257bc7b",
+    "Watchlist|ee35db5d-09f0-35d8-8888-55f7e7fc16fa",
+    "Watchlist|42b5844c-8c09-33c6-9ecc-52d91fe158f8",
+    "War|baf30cf2-1abc-343d-9b1c-d43d7912f4b0",
+    "War|457ec967-2364-34aa-b3f3-d188147ce448",
+    "War|f9bcd16d-f551-3d01-8fa5-feaa5a8413da",
+    "War|bf1173f1-54b5-332c-b292-485470b5205f",
+    "War|623027ea-1e10-36f0-a6c4-e7ddd48c7102",
+    "AI|7938804d-fd16-3464-b849-798fc924d0c3",
+    "Watchlist|7938804d-fd16-3464-b849-798fc924d0c3"
   ],
   "topic_error": "",
   "last_digest": "2026-12-17",
   "earnings": {
     "AMD": {
       "ts": 1801602000,
-      "fetched": 1797435612.5649745
+      "fetched": 1797522063.645938
     },
     "NVDA": {
       "ts": 1803502800,
-      "fetched": 1797435612.5649745
+      "fetched": 1797522063.645938
     },
     "CRWD": {
       "ts": 1803994200,
-      "fetched": 1797435612.5649745
+      "fetched": 1797522063.645938
     },
     "MSFT": {
       "ts": 1801083600,
-      "fetched": 1797435612.5649745
+      "fetched": 1797522063.645938
     },
     "INTU": {
       "ts": 1803589200,
-      "fetched": 1797435612.5649745
+      "fetched": 1797522063.645938
     },
     "BRK-B": {
       "ts": 1803895200,
-      "fetched": 1797435612.5649745
+      "fetched": 1797522063.645938
     },
     "AMZN": {
       "ts": 1801774800,
-      "fetched": 1797435612.5649745
+      "fetched": 1797522063.645938
     },
     "GOOG": {
       "ts": 1801688400,
-      "fetched": 1797435612.5649745
+      "fetched": 1797522063.645938
     },
     "ZTS": {
       "ts": 1802352600,
-      "fetched": 1797435612.5649745
+      "fetched": 1797522063.645938
     },
     "LIN": {
       "ts": 1801747800,
-      "fetched": 1797435612.5649745
+      "fetched": 1797522063.645938
     },
     "VLO": {
       "ts": 1801143000,
-      "fetched": 1797435612.5649745
+      "fetched": 1797522063.645938
     },
     "D05.SI": {
       "ts": 1802685600,
-      "fetched": 1797435612.5649745
+      "fetched": 1797522063.645938
     },
     "O39.SI": {
       "ts": 1803636000,
-      "fetched": 1797435612.5649745
+      "fetched": 1797522063.645938
     },
     "U11.SI": {
       "ts": 1803463200,
-      "fetched": 1797435612.5649745
+      "fetched": 1797522063.645938
     },
     "A17U.SI": {
       "ts": 1801562400,
-      "fetched": 1797435612.5649745
+      "fetched": 1797522063.645938
     },
     "HMN.SI": {
       "ts": 1801130400,
-      "fetched": 1797435612.5649745
+      "fetched": 1797522063.645938
     },
     "JYEU.SI": {
       "ts": null,
-      "fetched": 1797435612.5649745
+      "fetched": 1797522063.645938
     }
   },
   "earnings_notified": [
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797521336.889149,
+  "last_check": 1797522249.4839463,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-17"
