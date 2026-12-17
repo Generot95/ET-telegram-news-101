@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/exclusiveamazon-to-face-new-labor-complaint-over-chicago-area-delivery-drivers-emails-show-5088484",
-    "Watchlist|https://www.investing.com/news/economic-indicators/foreign-us-treasury-holdings-rise-in-october-china-cutsexposure-furtherdata-show-5088499",
-    "Watchlist|https://www.investing.com/news/sec-filings/pearl-diver-credit-reports-904-net-asset-value-per-share-as-of-november-30-93CH-5088516",
-    "Watchlist|https://www.investing.com/news/stock-market-news/ntsb-chair-urges-congress-to-approve-aviation-safety-bill-before-adjourning-5088518",
-    "Watchlist|https://www.investing.com/news/sec-filings/salesforce-to-refile-hsr-notification-for-pending-braze-acquisition-93CH-5088519",
-    "Watchlist|https://www.investing.com/news/stock-market-news/kalshi-asks-us-supreme-court-to-intervene-in-prediction-markets-disputes-5088520",
     "War|https://www.investing.com/news/world-news/biden-to-bid-farewell-at-apec-and-g20-under-trumps-shadow-3722500",
     "War|https://www.investing.com/news/world-news/palestinians-say-north-gaza-destruction-is-widespread-as-rights-group-warns-some-may-never-return-3722562",
     "War|https://www.investing.com/news/world-news/israel-strikes-hezbollah-areas-in-beirut-southern-lebanon-for-third-day-3722209",
@@ -5000,7 +4994,13 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/precipio-director-david-seth-cohen-buys-115895-in-stock-93CH-5091704",
     "Watchlist|https://www.investing.com/news/stock-market-news/big-oil-faces-spending-tightrope-as-cash-piles-grow-5091694",
     "Watchlist|https://www.investing.com/news/insider-trading-news/gilead-sciences-cfo-andrew-dickinson-sells-623576-in-stock-93CH-5091709",
-    "War|114eea9b-8d14-36f7-955f-5e0f0d492798"
+    "War|114eea9b-8d14-36f7-955f-5e0f0d492798",
+    "AI|6bacfc39-2288-3a37-8428-79f0efcbde25",
+    "Watchlist|6bacfc39-2288-3a37-8428-79f0efcbde25",
+    "War|8911b72d-5e5c-3824-8f88-889bb8a61683",
+    "AI|8716f4b2-c998-3949-adeb-d7ee180db42b",
+    "Watchlist|8716f4b2-c998-3949-adeb-d7ee180db42b",
+    "SG Banks|https://www.channelnewsasia.com/business/philippine-central-bank-raises-key-interest-rate-25-basis-points-6722496"
   ],
   "topic_error": "",
   "last_digest": "2026-12-17",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797489048.7253194,
+  "last_check": 1797489972.6813438,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-16"
