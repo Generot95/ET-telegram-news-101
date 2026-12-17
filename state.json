@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|/companies-markets/banking-finance/anz-enforces-stricter-work-office-rules-under-sweeping-reset-ceo-nuno-matos",
-    "War|49806c3c-40f8-3e5b-98e8-8ad580ad5b6f",
-    "Crypto|c48ff186-5ed0-3cca-8698-6bf386c09f08",
-    "AI|0927899a-e82b-3fa1-8751-e3e5728a1888",
-    "AI|e300ba79-97ec-39a6-a8c1-658a07fda17a",
-    "Watchlist|0927899a-e82b-3fa1-8751-e3e5728a1888",
-    "AI|https://www.investing.com/news/stock-market-news/oracle-earnings-analysis-questions-answered-and-next-catalysts-93CH-5088154",
-    "AI|https://www.investing.com/news/stock-market-news/abivax-earnings-analysis-questions-answered-and-next-catalysts-93CH-5088156",
-    "AI|https://www.investing.com/news/stock-market-news/nokia-stock-analysis-fairly-valued-after-a-50-sixmonth-slide-93CH-5088160",
     "AI|https://www.investing.com/news/stock-market-news/blackberry-outlook-extended-rally-meets-valuation-concerns-ahead-of-earnings-93CH-5088161",
     "AI|https://www.investing.com/news/stock-market-news/brazil-stocks-lower-at-close-of-trade-bovespa-down-029-5088163",
     "War|f4923f7d-e30f-3417-a776-29eb988a2988",
@@ -5000,7 +4991,16 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/billiontoone-svp-sells-61593-in-company-stock-93CH-5091436",
     "Watchlist|https://www.investing.com/news/stock-market-news/missed-black-friday-and-cyber-monday-final-day-of-our-extended-sale-55-off-5091442",
     "Watchlist|https://www.investing.com/news/commodities-news/gold-edges-higher-but-stronger-dollar-and-fed-hike-bets-limit-upside-5091443",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/agora-ceo-zhao-bin-buys-153226-in-company-shares-93CH-5091454"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/agora-ceo-zhao-bin-buys-153226-in-company-shares-93CH-5091454",
+    "SG Banks|https://www.straitstimes.com/business/chinas-welfare-crackdown-risks-squeezing-the-consumers-it-needs",
+    "AI|77b5d0d3-bf7e-371d-b846-31ec594484a5",
+    "AI|68c70f10-d754-3292-8c6a-98ede84d40be",
+    "Watchlist|77b5d0d3-bf7e-371d-b846-31ec594484a5",
+    "Watchlist|68c70f10-d754-3292-8c6a-98ede84d40be",
+    "Cybersecurity|7b61ef8b-b5b1-3d55-b665-7a093acfefd1",
+    "Iran|https://www.iranintl.com/en/202612168660",
+    "AI|263e31d5-2212-341c-a94d-b66debac79b2",
+    "Watchlist|263e31d5-2212-341c-a94d-b66debac79b2"
   ],
   "topic_error": "",
   "last_digest": "2026-12-17",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797473404.0581234,
+  "last_check": 1797474324.7337196,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-16"
