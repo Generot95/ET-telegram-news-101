@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|e4268f57-cd77-378d-be05-956c43dfd5f9",
-    "Crypto|e9adf20c-5bcf-3945-8a25-3eab5d8c99f0",
-    "AI|be198dea-0aed-3f26-9929-92db9674f2a2",
     "AI|https://www.investing.com/news/stock-market-news/us-fires-air-traffic-controllers-for-time-card-fraud-5088110",
     "AI|https://www.investing.com/news/stock-market-news/american-express-falls-28-amid-weakness-in-financial-stocks-5088108",
     "AI|https://www.investing.com/news/stock-market-news/why-is-american-express-stock-sliding-to-a-52week-low-today-93CH-5088116",
@@ -5000,7 +4997,10 @@
     "Watchlist|https://www.investing.com/news/economic-indicators/australia-jobs-rise-below-forecasts-in-nov-unemployment-rate-falls-to-48-5091383",
     "Watchlist|https://www.investing.com/news/insider-trading-news/mannkind-executive-sells-156104-in-company-stock-93CH-5091391",
     "Watchlist|https://www.investing.com/news/insider-trading-news/arista-networks-coo-sells-243750-in-company-stock-93CH-5091392",
-    "Watchlist|https://www.investing.com/news/stock-market-news/trump-says-microsoft-amazon-to-join-white-house-ai-accord-5091393"
+    "Watchlist|https://www.investing.com/news/stock-market-news/trump-says-microsoft-amazon-to-join-white-house-ai-accord-5091393",
+    "War|WP-MKTW-0005390468",
+    "AI|WP-MKTW-0005390468",
+    "Cybersecurity|WP-MKTW-0005390468"
   ],
   "topic_error": "",
   "last_digest": "2026-12-17",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797469740.1818082,
+  "last_check": 1797470644.2617083,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-16"
