@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/company-news/blue-owl-technology-finance-corp-stock-hits-52week-low-at-838-usd-93CH-5088203",
-    "SG Banks|https://www.investing.com/news/company-news/cabot-corp-stock-hits-52week-low-at-6442-usd-93CH-5088204",
-    "SG Banks|https://www.investing.com/news/economy-news/bocs-macklem-urges-caution-as-ai-financing-and-cyber-risks-mount-5088206",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/major-atn-international-owner-cornelius-prior-jr-sells-39k-in-stock-93CH-5088213",
-    "SG Banks|https://www.investing.com/news/transcripts/outdoor-holding-at-geoinvesting-and-ms-microcaps-growth-buybacks-93CH-5088214",
-    "SG Banks|https://www.investing.com/news/stock-market-news/caesarstone-shares-plunge-61-on-report-of-expected-bankruptcy-filing-5088216",
-    "SG Banks|https://www.investing.com/news/transcripts/high-roller-technologies-at-noble-capital-markets-conference-pivot-gains-speed-93CH-5088219",
-    "SG Banks|https://www.investing.com/news/company-news/independent-bank-corp-approves-2027-share-buyback-of-11m-shares-93CH-5088223",
-    "SG Banks|https://www.investing.com/news/company-news/annexon-archer-ii-trial-passes-futility-review-continues-to-month-24-93CH-5088224",
     "Watchlist|https://www.investing.com/news/company-news/bank-first-corp-stock-hits-52week-low-at-12005-usd-93CH-5088202",
     "Watchlist|https://www.investing.com/news/company-news/blue-owl-technology-finance-corp-stock-hits-52week-low-at-838-usd-93CH-5088203",
     "Watchlist|https://www.investing.com/news/company-news/cabot-corp-stock-hits-52week-low-at-6442-usd-93CH-5088204",
@@ -5000,7 +4991,16 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/lumexa-imaging-ceo-caitlin-zulla-sells-107573-in-stock-93CH-5091520",
     "Watchlist|https://www.investing.com/news/insider-trading-news/ring-energy-ceo-paul-mckinney-buys-45635-in-company-stock-93CH-5091521",
     "Watchlist|https://www.investing.com/news/insider-trading-news/marqeta-director-sells-488-million-in-company-shares-93CH-5091522",
-    "Watchlist|https://www.investing.com/news/stock-market-news/asia-stocks-rise-on-chipmaker-gains-central-bank-decisions-loom-5091528"
+    "Watchlist|https://www.investing.com/news/stock-market-news/asia-stocks-rise-on-chipmaker-gains-central-bank-decisions-loom-5091528",
+    "SG Banks|/companies-markets/citi-appoints-kaustubh-kulkarni-head-asia-south-alex-co-head-asia-banking",
+    "Watchlist|/companies-markets/citi-appoints-kaustubh-kulkarni-head-asia-south-alex-co-head-asia-banking",
+    "AI|f8e7b469-baf6-3916-8831-243723608f5c",
+    "Watchlist|f8e7b469-baf6-3916-8831-243723608f5c",
+    "Crypto|30abecdf-cebe-3eb4-afba-ca4e1e5fe870",
+    "AI|b8de3d92-17c1-30e1-83ef-bb1f5ef1ac51",
+    "Cybersecurity|df869d1c-b76f-3e5a-9752-377545d2dcd8",
+    "AI|cab434a5-6912-344f-aa0b-5cf50b2bc267",
+    "Watchlist|cab434a5-6912-344f-aa0b-5cf50b2bc267"
   ],
   "topic_error": "",
   "last_digest": "2026-12-17",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797477983.6745803,
+  "last_check": 1797478893.360742,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-16"
