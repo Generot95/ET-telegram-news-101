@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|313e4bf8-46d6-3a29-8206-b1f84597af99",
-    "Watchlist|313e4bf8-46d6-3a29-8206-b1f84597af99",
-    "AI|ef6b2379-15a6-3905-b1c0-2b0ba7951945",
-    "Watchlist|ef6b2379-15a6-3905-b1c0-2b0ba7951945",
-    "AI|16f55493-0616-32f4-b03a-2b2985bf5fc3",
-    "Crypto|29865dc7-22dd-355c-9ec9-7fb09885d9c0",
-    "Watchlist|16f55493-0616-32f4-b03a-2b2985bf5fc3",
     "AI|f517ae11-3b9c-35ce-8c8f-06434780f0d3",
     "Watchlist|f517ae11-3b9c-35ce-8c8f-06434780f0d3",
     "Watchlist|cd2de971-df05-42bb-938a-4f54fcbff0d7",
@@ -5000,7 +4993,14 @@
     "War|https://www.investing.com/news/world-news/human-rights-watch-accuses-israel-of-war-crimes-over-gaza-displacements-3722151",
     "War|https://www.investing.com/news/world-news/brazils-top-court-evacuates-after-two-nearby-explosions-man-dead-3721910",
     "War|https://www.investing.com/news/world-news/borderless-europe-fights-brain-drain-as-talent-heads-north-3722224",
-    "Watchlist|5bce429d-b623-3023-8d3b-603adef0e62b"
+    "Watchlist|5bce429d-b623-3023-8d3b-603adef0e62b",
+    "War|https://www.investing.com/news/world-news/in-shadow-of-new-trump-term-japan-and-skorea-join-us-in-asian-naval-drill-3722456",
+    "SG Banks|dce860f4-4c7b-3a84-9723-a6ee29913f15",
+    "Watchlist|2b403b96-8bb0-3da3-aea6-ae307f9ed1c6",
+    "AI|8e4a9a7e-05da-34ad-87b6-77007aaeffc6",
+    "Watchlist|8e4a9a7e-05da-34ad-87b6-77007aaeffc6",
+    "SG Banks|https://www.channelnewsasia.com/business/japan-consider-selling-y40-trln-in-new-debt-next-year-sources-say-6722131",
+    "SG Banks|https://www.channelnewsasia.com/business/australia-warns-against-panic-buying-woolworths-hack-leaves-some-shelves-bare-6721841"
   ],
   "topic_error": "",
   "last_digest": "2026-12-17",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797485326.1023886,
+  "last_check": 1797486252.6077597,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-16"
