@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/insider-trading-news/onewater-marine-executive-chairman-buys-206598-in-stock-93CH-5088746",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/1stdibscom-cfo-thomas-j-etergino-sells-130902-in-stock-93CH-5088749",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/rimini-street-executive-sells-629015-in-common-stock-93CH-5088750",
-    "SG Banks|https://www.investing.com/news/company-news/sealsq-raises-150m-in-share-offering-at-300-per-share-93CH-5088752",
-    "SG Banks|https://www.investing.com/news/economy-news/dollarholds-groundas-traders-brace-for-more-rate-rises-5088739",
-    "Watchlist|https://www.investing.com/news/company-news/rbc-completes-yarra-capital-management-acquisition-in-australia-93CH-5088734",
     "Watchlist|https://www.investing.com/news/commodities-news/oil-holds-near-4mth-lows-amid-supply-glut-concerns-us-inventory-in-focus-5088736",
     "Watchlist|https://www.investing.com/news/commodities-news/oil-prices-edge-higher-on-us-inventory-draw-5088737",
     "Watchlist|https://www.investing.com/news/economy-news/asian-stocks-fall-sharply-as-worries-over-ai-trade-us-rate-hikes-swirl-5088740",
@@ -5000,7 +4994,13 @@
     "War|https://www.investing.com/news/commodities-news/oil-holds-near-4mth-lows-amid-supply-glut-concerns-us-inventory-in-focus-5088736",
     "Iran|https://www.iranintl.com/en/202612158682",
     "Watchlist|9e73a9fa-a747-3530-afd6-82f61a4d43b5",
-    "SG Banks|https://www.channelnewsasia.com/business/music-labels-seek-overturn-openais-landmark-court-win-in-india-6722726"
+    "SG Banks|https://www.channelnewsasia.com/business/music-labels-seek-overturn-openais-landmark-court-win-in-india-6722726",
+    "AI|9ac0a2cf-4115-3b8a-a99b-bbd5c7e27de7",
+    "Watchlist|9ac0a2cf-4115-3b8a-a99b-bbd5c7e27de7",
+    "SG Banks|/companies-markets/singapore-robot-maker-lionsbot-raises-us84-4-million-germanys-freudenberg-physical-ai-push",
+    "Watchlist|/companies-markets/singapore-robot-maker-lionsbot-raises-us84-4-million-germanys-freudenberg-physical-ai-push",
+    "Cybersecurity|6083ba3a-dfca-313a-9136-3229f92736c2",
+    "Watchlist|dbf2cc91-9afb-305a-8b27-e79d53a94912"
   ],
   "topic_error": "",
   "last_digest": "2026-12-17",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797499140.5871363,
+  "last_check": 1797500063.379348,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-16"
