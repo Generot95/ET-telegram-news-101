@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/insider-trading-news/hershey-trust-sells-52m-in-hershey-stock-across-three-days-93CH-5091276",
-    "Watchlist|https://www.investing.com/news/sec-filings/par-technology-chairperson-james-c-stoffel-to-retire-after-2027-annual-meeting-93CH-5091277",
-    "Watchlist|https://www.investing.com/news/stock-market-news/japan-australia-drive-asia-pe-revival-with-surge-in-takeprivate-deals-5091254",
-    "Watchlist|https://www.investing.com/news/sec-filings/exozymes-signs-supply-agreement-with-max-international-for-tyferyn-product-93CH-5091282",
-    "Iran|https://www.iranintl.com/en/202612144805",
-    "AI|4a8550cb-95a0-3c66-9cbb-b3ee8dc8fb2c",
-    "Crypto|2487079c-e0f6-3929-b3a9-23df09eb1083",
-    "Watchlist|4a8550cb-95a0-3c66-9cbb-b3ee8dc8fb2c",
-    "War|WP-MKTW-0005394629",
     "AI|WP-MKTW-0005394629",
     "Cybersecurity|WP-MKTW-0005394629",
     "War|3ba0be7e-1bf4-4e27-a709-b71de3b9e5d6",
@@ -5000,7 +4991,16 @@
     "SG Banks|https://www.investing.com/news/insider-trading-news/soundhound-ai-coo-sells-198636-in-stock-for-tax-obligations-93CH-5094209",
     "Watchlist|https://www.investing.com/news/insider-trading-news/soundhound-ai-ceo-sells-392145-in-stock-to-cover-taxes-93CH-5094208",
     "Watchlist|https://www.investing.com/news/insider-trading-news/soundhound-ai-coo-sells-198636-in-stock-for-tax-obligations-93CH-5094209",
-    "SG Banks|https://www.straitstimes.com/business/economy/inflation-and-your-daily-essentials-what-got-cheaper-or-more-expensive-in-singapore-in-2026"
+    "SG Banks|https://www.straitstimes.com/business/economy/inflation-and-your-daily-essentials-what-got-cheaper-or-more-expensive-in-singapore-in-2026",
+    "AI|9ddb9042-5209-3dd8-a5b9-24479185176f",
+    "Watchlist|9ddb9042-5209-3dd8-a5b9-24479185176f",
+    "SG Banks|/companies-markets/energy-commodities/gold-holds-gain-us-dollar-softens-and-risk-appetite-returns",
+    "Watchlist|/companies-markets/energy-commodities/gold-holds-gain-us-dollar-softens-and-risk-appetite-returns",
+    "SG Banks|https://www.channelnewsasia.com/business/exclusive-dimon-told-bank-ceos-jpmorgan-targeting-july-post-quantum-encryption-6724946",
+    "Iran|https://www.iranintl.com/en/202612144805",
+    "War|6d764e69-8e04-38f0-b8da-13012b89c3dd",
+    "AI|d3831ddb-18f5-3bb1-9945-190cf0e2633a",
+    "Watchlist|d3831ddb-18f5-3bb1-9945-190cf0e2633a"
   ],
   "topic_error": "",
   "last_digest": "2026-12-18",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797570106.403094,
+  "last_check": 1797571017.3594646,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-17"
