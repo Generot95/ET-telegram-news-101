@@ -1,61 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/company-news/gix-internets-deliverzai-wins-2026-supply-chain-award-93CH-5092472",
-    "AI|https://www.investing.com/news/insider-trading-news/crescent-biopharma-cfo-sells-12728-in-company-shares-93CH-5092474",
-    "AI|https://www.investing.com/news/insider-trading-news/crescent-biopharma-chief-medical-officer-sells-13961-in-stock-93CH-5092473",
-    "AI|https://www.investing.com/news/insider-trading-news/crescent-biopharma-officer-sells-14745-in-stock-93CH-5092475",
-    "AI|https://www.investing.com/news/stock-market-news/t1-energy-slumps-15-after-8025m-equity-offering-priced-at-discount-93CH-5092438",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-accenture-stock-surging-today-93CH-5092440",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-seco-stock-tumbling-today-93CH-5092441",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-083-5092445",
-    "Cybersecurity|https://www.investing.com/news/company-news/allstate-posts-net-catastrophe-benefit-of-123m-in-november-93CH-5092461",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/wulf-vs-iren-comparing-dilution-risk-growth-estimates-and-valuation-93CH-5092464",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/nvidia-and-broadcom-two-ai-growth-stocks-compared-93CH-5092465",
-    "Cybersecurity|https://www.investing.com/news/company-news/gix-internets-deliverzai-wins-2026-supply-chain-award-93CH-5092472",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/crescent-biopharma-cfo-sells-12728-in-company-shares-93CH-5092474",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/crescent-biopharma-chief-medical-officer-sells-13961-in-stock-93CH-5092473",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/crescent-biopharma-officer-sells-14745-in-stock-93CH-5092475",
-    "SG Banks|https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-083-5092445",
-    "SG Banks|https://www.investing.com/news/company-news/allstate-posts-net-catastrophe-benefit-of-123m-in-november-93CH-5092461",
-    "SG Banks|https://www.investing.com/news/stock-market-news/wulf-vs-iren-comparing-dilution-risk-growth-estimates-and-valuation-93CH-5092464",
-    "SG Banks|https://www.investing.com/news/stock-market-news/nvidia-and-broadcom-two-ai-growth-stocks-compared-93CH-5092465",
-    "SG Banks|https://www.investing.com/news/company-news/gix-internets-deliverzai-wins-2026-supply-chain-award-93CH-5092472",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/crescent-biopharma-cfo-sells-12728-in-company-shares-93CH-5092474",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/crescent-biopharma-chief-medical-officer-sells-13961-in-stock-93CH-5092473",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/crescent-biopharma-officer-sells-14745-in-stock-93CH-5092475",
-    "Watchlist|137b32d8-d92f-3e76-9eeb-bbb8dd6506f7",
-    "Watchlist|89fda8d7-1e92-323f-9ef3-b98ba1f3f90b",
-    "Watchlist|b0ce8be2-e487-393a-bef5-7500976dcbbd",
-    "Watchlist|7052a68b-4aad-3fb2-9da6-dfcd2858988e",
-    "Watchlist|14b05ebd-50fc-3a4c-80c8-792ef4c21ad6",
-    "Watchlist|https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-083-5092445",
-    "Watchlist|https://www.investing.com/news/company-news/allstate-posts-net-catastrophe-benefit-of-123m-in-november-93CH-5092461",
-    "Watchlist|https://www.investing.com/news/stock-market-news/wulf-vs-iren-comparing-dilution-risk-growth-estimates-and-valuation-93CH-5092464",
-    "Watchlist|https://www.investing.com/news/stock-market-news/nvidia-and-broadcom-two-ai-growth-stocks-compared-93CH-5092465",
-    "Watchlist|https://www.investing.com/news/company-news/gix-internets-deliverzai-wins-2026-supply-chain-award-93CH-5092472",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/crescent-biopharma-cfo-sells-12728-in-company-shares-93CH-5092474",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/crescent-biopharma-chief-medical-officer-sells-13961-in-stock-93CH-5092473",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/crescent-biopharma-officer-sells-14745-in-stock-93CH-5092475",
-    "War|WP-MKTW-0005394908",
-    "AI|a18db8e1-aa9b-389b-bb1a-efea827291c2",
-    "AI|WP-MKTW-0005394908",
-    "Cybersecurity|WP-MKTW-0005394908",
-    "SG Banks|/companies-markets/banking-finance/hsbc-write-down-us8-5-billion-equity-change-bocom-accounting",
-    "Watchlist|a18db8e1-aa9b-389b-bb1a-efea827291c2",
-    "Watchlist|/companies-markets/banking-finance/hsbc-write-down-us8-5-billion-equity-change-bocom-accounting",
-    "AI|93f677b6-7230-3938-9669-2f8f801cc3fe",
-    "AI|693346b5-ccc9-346e-87c5-582dc136ffee",
-    "Watchlist|93f677b6-7230-3938-9669-2f8f801cc3fe",
-    "Watchlist|693346b5-ccc9-346e-87c5-582dc136ffee",
-    "Watchlist|b60d41b4-9c0e-3ed9-8da9-04c9a19614b9",
-    "AI|6f98260d-e1c3-3477-b43b-b6d2635a1a9e",
-    "Watchlist|6f98260d-e1c3-3477-b43b-b6d2635a1a9e",
-    "AI|4f7fc0b2-fb66-446c-bdfa-c27416a2d3d2",
-    "Watchlist|4f7fc0b2-fb66-446c-bdfa-c27416a2d3d2",
-    "AI|5ae1c472-e7c2-3e7e-a5ad-82db683d7ab8",
-    "SG Banks|https://www.channelnewsasia.com/business/polands-orlen-halts-gas-trading-after-cyberattack-6723206",
-    "Watchlist|5ae1c472-e7c2-3e7e-a5ad-82db683d7ab8",
     "AI|84177bdc-3da0-314b-b965-196199c80108",
     "Watchlist|84177bdc-3da0-314b-b965-196199c80108",
     "Watchlist|15f631b9-78ed-38d0-b300-a7796202206b",
@@ -5000,78 +4945,133 @@
     "War|8a2847bb-37a8-37cf-9d39-e93b23a4e957",
     "Watchlist|a7914daa-f01c-3abc-bd2e-00a97140a74e",
     "Watchlist|ba06c112-985a-3026-99f4-a5d96d8237d3",
-    "Watchlist|b58d8bec-6f31-3c6c-8ec7-9fab43a39d90"
+    "Watchlist|b58d8bec-6f31-3c6c-8ec7-9fab43a39d90",
+    "War|2ce714ca-6297-31f3-9331-30a4fdbdce3e",
+    "AI|52ce8aa1-47f1-3440-b55b-357efa0d984f",
+    "AI|656e1f4c-b807-3acb-86db-14974197d725",
+    "AI|2ce714ca-6297-31f3-9331-30a4fdbdce3e",
+    "Watchlist|52ce8aa1-47f1-3440-b55b-357efa0d984f",
+    "Watchlist|656e1f4c-b807-3acb-86db-14974197d725",
+    "AI|https://www.investing.com/news/stock-market-news/why-is-eledon-pharmaceuticals-stock-tumbling-today-93CH-5095296",
+    "AI|https://www.investing.com/news/company-news/avepoint-stock-hits-52week-high-at-193-usd-93CH-5095298",
+    "AI|https://www.investing.com/news/stock-market-news/why-is-norwegian-cruise-line-stock-surging-today-93CH-5095299",
+    "AI|https://www.investing.com/news/economic-indicators/us-consumer-sentiment-improves-in-december-5095300",
+    "AI|https://www.investing.com/news/economy-news/feds-williams-says-demanddriven-inflation-calls-for-tighter-monetary-policy--cnbc-5095302",
+    "AI|https://www.investing.com/news/stock-market-news/why-is-palantir-stock-surging-today-93CH-5095303",
+    "AI|https://www.investing.com/news/stock-market-news/turkey-stocks-higher-at-close-of-trade-bist-100-up-109-5095304",
+    "AI|https://www.investing.com/news/stock-market-news/mizuho-outlines-its-preferred-oil-and-gas-stocks-for-2027-5095305",
+    "AI|https://www.investing.com/news/company-news/cisco-stock-hits-alltime-high-at-13037-usd-93CH-5095308",
+    "AI|https://www.investing.com/news/stock-market-news/why-is-rigetti-computing-stock-surging-today-93CH-5095294",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-eledon-pharmaceuticals-stock-tumbling-today-93CH-5095296",
+    "Cybersecurity|https://www.investing.com/news/company-news/avepoint-stock-hits-52week-high-at-193-usd-93CH-5095298",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-norwegian-cruise-line-stock-surging-today-93CH-5095299",
+    "Cybersecurity|https://www.investing.com/news/economic-indicators/us-consumer-sentiment-improves-in-december-5095300",
+    "Cybersecurity|https://www.investing.com/news/economy-news/feds-williams-says-demanddriven-inflation-calls-for-tighter-monetary-policy--cnbc-5095302",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-palantir-stock-surging-today-93CH-5095303",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/turkey-stocks-higher-at-close-of-trade-bist-100-up-109-5095304",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/mizuho-outlines-its-preferred-oil-and-gas-stocks-for-2027-5095305",
+    "Cybersecurity|https://www.investing.com/news/company-news/cisco-stock-hits-alltime-high-at-13037-usd-93CH-5095308",
+    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-eledon-pharmaceuticals-stock-tumbling-today-93CH-5095296",
+    "SG Banks|https://www.investing.com/news/company-news/avepoint-stock-hits-52week-high-at-193-usd-93CH-5095298",
+    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-norwegian-cruise-line-stock-surging-today-93CH-5095299",
+    "SG Banks|https://www.investing.com/news/economic-indicators/us-consumer-sentiment-improves-in-december-5095300",
+    "SG Banks|https://www.investing.com/news/economy-news/feds-williams-says-demanddriven-inflation-calls-for-tighter-monetary-policy--cnbc-5095302",
+    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-palantir-stock-surging-today-93CH-5095303",
+    "SG Banks|https://www.investing.com/news/stock-market-news/turkey-stocks-higher-at-close-of-trade-bist-100-up-109-5095304",
+    "SG Banks|https://www.investing.com/news/stock-market-news/mizuho-outlines-its-preferred-oil-and-gas-stocks-for-2027-5095305",
+    "SG Banks|https://www.investing.com/news/company-news/cisco-stock-hits-alltime-high-at-13037-usd-93CH-5095308",
+    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-eledon-pharmaceuticals-stock-tumbling-today-93CH-5095296",
+    "Watchlist|https://www.investing.com/news/company-news/avepoint-stock-hits-52week-high-at-193-usd-93CH-5095298",
+    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-norwegian-cruise-line-stock-surging-today-93CH-5095299",
+    "Watchlist|https://www.investing.com/news/economic-indicators/us-consumer-sentiment-improves-in-december-5095300",
+    "Watchlist|https://www.investing.com/news/economy-news/feds-williams-says-demanddriven-inflation-calls-for-tighter-monetary-policy--cnbc-5095302",
+    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-palantir-stock-surging-today-93CH-5095303",
+    "Watchlist|https://www.investing.com/news/stock-market-news/turkey-stocks-higher-at-close-of-trade-bist-100-up-109-5095304",
+    "Watchlist|https://www.investing.com/news/stock-market-news/mizuho-outlines-its-preferred-oil-and-gas-stocks-for-2027-5095305",
+    "Watchlist|https://www.investing.com/news/company-news/cisco-stock-hits-alltime-high-at-13037-usd-93CH-5095308",
+    "SG Banks|/companies-markets/banking-finance/hsbc-write-down-us8-5-billion-equity-change-bocom-accounting",
+    "Watchlist|/companies-markets/banking-finance/hsbc-write-down-us8-5-billion-equity-change-bocom-accounting",
+    "Crypto|5bb68395-5184-37ed-8fe1-2b47430e57e0",
+    "AI|722d61a3-7f81-3a42-bdb9-1084302c2cc3",
+    "Watchlist|722d61a3-7f81-3a42-bdb9-1084302c2cc3",
+    "Watchlist|1db695ae-d96a-36da-b4d0-e8ef961415dd",
+    "AI|2370aef2-b9aa-3d46-9d12-9de429fa7457",
+    "Watchlist|2370aef2-b9aa-3d46-9d12-9de429fa7457",
+    "AI|463d7918-fef6-36b1-819a-1dcd6d7857ab",
+    "Crypto|f05bb763-d2ca-3a9e-92b2-c0c9c85f94f2",
+    "Watchlist|463d7918-fef6-36b1-819a-1dcd6d7857ab",
+    "Watchlist|6273a99e-0fe6-4e3e-bc73-1520b3595293"
   ],
   "topic_error": "",
   "last_digest": "2026-12-18",
   "earnings": {
     "AMD": {
       "ts": 1801602000,
-      "fetched": 1797522063.645938
+      "fetched": 1797608465.8033967
     },
     "NVDA": {
       "ts": 1803502800,
-      "fetched": 1797522063.645938
+      "fetched": 1797608465.8033967
     },
     "CRWD": {
       "ts": 1803994200,
-      "fetched": 1797522063.645938
+      "fetched": 1797608465.8033967
     },
     "MSFT": {
       "ts": 1801083600,
-      "fetched": 1797522063.645938
+      "fetched": 1797608465.8033967
     },
     "INTU": {
       "ts": 1803589200,
-      "fetched": 1797522063.645938
+      "fetched": 1797608465.8033967
     },
     "BRK-B": {
       "ts": 1803895200,
-      "fetched": 1797522063.645938
+      "fetched": 1797608465.8033967
     },
     "AMZN": {
       "ts": 1801774800,
-      "fetched": 1797522063.645938
+      "fetched": 1797608465.8033967
     },
     "GOOG": {
       "ts": 1801688400,
-      "fetched": 1797522063.645938
+      "fetched": 1797608465.8033967
     },
     "ZTS": {
       "ts": 1802352600,
-      "fetched": 1797522063.645938
+      "fetched": 1797608465.8033967
     },
     "LIN": {
       "ts": 1801747800,
-      "fetched": 1797522063.645938
+      "fetched": 1797608465.8033967
     },
     "VLO": {
       "ts": 1801143000,
-      "fetched": 1797522063.645938
+      "fetched": 1797608465.8033967
     },
     "D05.SI": {
       "ts": 1802685600,
-      "fetched": 1797522063.645938
+      "fetched": 1797608465.8033967
     },
     "O39.SI": {
       "ts": 1803636000,
-      "fetched": 1797522063.645938
+      "fetched": 1797608465.8033967
     },
     "U11.SI": {
       "ts": 1803463200,
-      "fetched": 1797522063.645938
+      "fetched": 1797608465.8033967
     },
     "A17U.SI": {
       "ts": 1801562400,
-      "fetched": 1797522063.645938
+      "fetched": 1797608465.8033967
     },
     "HMN.SI": {
       "ts": 1801130400,
-      "fetched": 1797522063.645938
+      "fetched": 1797608465.8033967
     },
     "JYEU.SI": {
       "ts": null,
-      "fetched": 1797522063.645938
+      "fetched": 1797608465.8033967
     }
   },
   "earnings_notified": [
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797608025.9139364,
+  "last_check": 1797608949.3005555,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-18"
