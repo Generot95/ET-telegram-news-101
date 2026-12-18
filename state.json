@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|WP-MKTW-0005392203",
-    "SG Banks|https://www.channelnewsasia.com/business/australias-opposition-plans-summon-woolworths-executives-over-cyberattack-6721841",
-    "Watchlist|53c12715-7e23-3f69-8832-77e1eb1928b5",
-    "AI|53c12715-7e23-3f69-8832-77e1eb1928b5",
     "SG Banks|/companies-markets/china-leans-novel-chip-designs-outsmart-us-tech-curbs-raising-hope-deepseek-moments",
     "Watchlist|/companies-markets/china-leans-novel-chip-designs-outsmart-us-tech-curbs-raising-hope-deepseek-moments",
     "War|https://www.investing.com/news/commodities-news/gold-edges-higher-but-stronger-dollar-and-fed-hike-bets-limit-upside-5091443",
@@ -5000,7 +4996,11 @@
     "Watchlist|https://www.investing.com/news/economic-indicators/inflationwary-germans-keep-wallets-shut-for-christmas-in-hit-to-retailers-5094366",
     "Watchlist|https://www.investing.com/news/stock-market-news/vietjet-settles-lessor-dispute-clearing-way-for-airbus-boeing-deliveries-sources-say-5094367",
     "Watchlist|https://www.investing.com/news/economic-indicators/german-producer-prices-rise-85-in-november-above-forecast-93CH-5094368",
-    "War|https://www.investing.com/news/commodities-news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns-5091414"
+    "War|https://www.investing.com/news/commodities-news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns-5091414",
+    "SG Banks|/companies-markets/telcos-media-tech/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-sources",
+    "Watchlist|/companies-markets/telcos-media-tech/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-sources",
+    "AI|3570d494-9c2e-3d32-a9f7-f953945b99ee",
+    "SG Banks|https://www.channelnewsasia.com/business/vietjet-settles-lessor-dispute-clearing-way-airbus-boeing-deliveries-sources-say-6725131"
   ],
   "topic_error": "",
   "last_digest": "2026-12-18",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797578423.2038205,
+  "last_check": 1797579356.404102,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-17"
