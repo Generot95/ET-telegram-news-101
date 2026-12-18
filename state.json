@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/economy-news/bessent-says-dollar-will-still-be-worlds-reserve-currency-in-25-years-5090857",
-    "SG Banks|https://www.investing.com/news/transcripts/branchout-food-at-geoinvesting-and-ms-microcaps-virtual-conference-scaling-up-93CH-5090858",
-    "Watchlist|https://www.investing.com/news/stock-market-news/premarket-earnings-trading-risks-for-acn-kmx-gis-fds-and-ctas-93CH-5090852",
-    "Watchlist|https://www.investing.com/news/stock-market-news/northrop-grumman-falls-as-185b-sentinel-program-faces-fiveyear-delay-5090850",
-    "Watchlist|https://www.investing.com/news/stock-market-news/energy-etf-holdings-and-concentration-xle-and-vde-compared-after-the-selloff-93CH-5090853",
-    "Watchlist|https://www.investing.com/news/stock-market-news/hood-vs-coin-pair-trade-valuation-gap-setup-and-timing-risks-93CH-5090854",
-    "Watchlist|https://www.investing.com/news/transcripts/armour-residential-reit-at-noble-capital-markets-conference-rates-test-strategy-93CH-5090856",
     "Watchlist|https://www.investing.com/news/economy-news/bessent-says-dollar-will-still-be-worlds-reserve-currency-in-25-years-5090857",
     "Watchlist|https://www.investing.com/news/transcripts/branchout-food-at-geoinvesting-and-ms-microcaps-virtual-conference-scaling-up-93CH-5090858",
     "Iran|https://www.iranintl.com/en/202612114649",
@@ -5000,7 +4993,14 @@
     "War|7995d28c-94d0-4af9-94bd-2e313309c349",
     "SG Banks|/companies-markets/banking-finance/ageing-populations-could-push-75-sovereign-borrowers-junk-territory-sp-warns",
     "SG Banks|https://www.straitstimes.com/business/japans-core-consumer-inflation-jumps-in-november",
-    "Watchlist|/companies-markets/banking-finance/ageing-populations-could-push-75-sovereign-borrowers-junk-territory-sp-warns"
+    "Watchlist|/companies-markets/banking-finance/ageing-populations-could-push-75-sovereign-borrowers-junk-territory-sp-warns",
+    "AI|8bf524cd-41d2-3506-a5f2-cdccef35a797",
+    "Watchlist|8bf524cd-41d2-3506-a5f2-cdccef35a797",
+    "SG Banks|https://www.straitstimes.com/business/micron-flags-pressure-on-chip-demand-from-export-controls-china-weakness",
+    "SG Banks|/companies-markets/sembcorps-senoko-energy-invest-s2-5-billion-new-gas-turbines",
+    "Watchlist|/companies-markets/sembcorps-senoko-energy-invest-s2-5-billion-new-gas-turbines",
+    "AI|e0791836-322c-3b2a-b086-bc428692cbb5",
+    "Watchlist|e0791836-322c-3b2a-b086-bc428692cbb5"
   ],
   "topic_error": "",
   "last_digest": "2026-12-18",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797554413.0048347,
+  "last_check": 1797555327.3165953,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-17"
