@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/insider-trading-news/sprouts-farmers-market-ceo-sells-991839-in-company-stock-93CH-5091594",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/lifemd-director-joan-larovere-buys-6250-in-company-stock-93CH-5091596",
-    "SG Banks|https://www.investing.com/news/stock-market-news/spacex-eases-musk-lockup-restrictions-so-he-can-fund-child-trump-accounts-5091600",
-    "Watchlist|https://www.investing.com/news/economic-indicators/singapore-nonoil-exports-grow-less-than-expected-in-nov-5091585",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/towerview-buys-4350-in-gyrodyne-shares-93CH-5091592",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/contextlogic-director-paul-s-levy-buys-967809-in-company-stock-93CH-5091591",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/jack-in-the-box-coo-sells-23247-in-common-stock-93CH-5091593",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/sprouts-farmers-market-ceo-sells-991839-in-company-stock-93CH-5091594",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/lifemd-director-joan-larovere-buys-6250-in-company-stock-93CH-5091596",
-    "Watchlist|https://www.investing.com/news/stock-market-news/spacex-eases-musk-lockup-restrictions-so-he-can-fund-child-trump-accounts-5091600",
-    "AI|eec80c4b-146d-3d83-88c6-2cc778ffb574",
     "Watchlist|eec80c4b-146d-3d83-88c6-2cc778ffb574",
     "SG Banks|https://www.channelnewsasia.com/business/spacex-eases-musk-lock-up-restrictions-so-he-can-fund-child-trump-accounts-6722236",
     "SG Banks|/companies-markets/energy-commodities/gold-rebounds-two-week-low-markets-assess-fed-rate-outlook",
@@ -5000,7 +4989,18 @@
     "SG Banks|/companies-markets/capital-markets-currencies/oracle-jumps-us-stocks-decline-oil-weighs",
     "Watchlist|5d73baad-c563-3e4f-80cd-d1028b17d13e",
     "Watchlist|edc22df2-c982-3207-8d94-e9a1b4d8a71b",
-    "Watchlist|/companies-markets/capital-markets-currencies/oracle-jumps-us-stocks-decline-oil-weighs"
+    "Watchlist|/companies-markets/capital-markets-currencies/oracle-jumps-us-stocks-decline-oil-weighs",
+    "Cybersecurity|f758f3c0-0183-3f04-b563-87ca439870ca",
+    "Watchlist|f758f3c0-0183-3f04-b563-87ca439870ca",
+    "AI|62e80aa2-204e-3131-aaeb-b75c0fc5b062",
+    "Crypto|62e80aa2-204e-3131-aaeb-b75c0fc5b062",
+    "SG Banks|https://www.channelnewsasia.com/business/japan-unveils-data-centre-action-plan-activists-stress-follow-through-6725316",
+    "Watchlist|62e80aa2-204e-3131-aaeb-b75c0fc5b062",
+    "AI|c57156e1-a114-32bc-a90a-6ffe649157b9",
+    "Watchlist|c57156e1-a114-32bc-a90a-6ffe649157b9",
+    "AI|54f675e9-2d64-30f7-8479-85595309f254",
+    "AI|4f6a308b-79fb-34ef-afc9-f162ea5bbd6d",
+    "Watchlist|54f675e9-2d64-30f7-8479-85595309f254"
   ],
   "topic_error": "",
   "last_digest": "2026-12-18",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797586718.8317633,
+  "last_check": 1797587643.520282,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-17"
