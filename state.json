@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/trump-says-amazon-microsoft-will-be-allowed-to-sign-white-house-accord-5091367",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/tesla-svp-xiaotong-zhu-sells-120-million-in-stock-93CH-5091377",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/hilton-executive-laura-fuentes-sells-20-million-in-stock-93CH-5091378",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/snowflake-ceo-sells-139601-in-common-stock-93CH-5091379",
-    "Iran|https://www.iranintl.com/en/202612157259",
-    "War|efc7b068-555c-3b59-a48f-ac6eeaadc717",
-    "AI|9b8842b9-b4c0-3cef-882a-9302bcbde0d0",
     "War|170431d3-b955-3006-9d17-9c329526fe79",
     "War|486bc873-0170-3bf0-adcb-ec87915f845e",
     "Watchlist|170431d3-b955-3006-9d17-9c329526fe79",
@@ -5000,7 +4993,14 @@
     "SG Banks|/companies-markets/stocks-watch-mapletree-industrial-trust-top-glove-oue-healthcare-eurosports-global",
     "SG Banks|/companies-markets/samsung-spend-us133-billion-expand-us-chipmaking-operations",
     "Watchlist|/companies-markets/stocks-watch-mapletree-industrial-trust-top-glove-oue-healthcare-eurosports-global",
-    "Watchlist|/companies-markets/samsung-spend-us133-billion-expand-us-chipmaking-operations"
+    "Watchlist|/companies-markets/samsung-spend-us133-billion-expand-us-chipmaking-operations",
+    "AI|f3c06819-9c8f-3f48-a34f-b10813c57d39",
+    "SG Banks|https://www.channelnewsasia.com/business/jpmorgan-bofa-finance-japan-backed-us-chip-project-6725021",
+    "Watchlist|f3c06819-9c8f-3f48-a34f-b10813c57d39",
+    "Watchlist|6a559af0-7b34-36b5-814a-685f18d1fdbd",
+    "Watchlist|b1f68e09-8d5b-34e3-9e17-40b8e4fe3961",
+    "War|0de9794b-aa33-3232-845f-c0164d91fe48",
+    "Iran|https://www.iranintl.com/en/202612157259"
   ],
   "topic_error": "",
   "last_digest": "2026-12-18",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797574720.443828,
+  "last_check": 1797575644.975245,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-17"
