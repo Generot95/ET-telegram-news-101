@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|WP-MKTW-0005390802",
-    "Cybersecurity|WP-MKTW-0005390802",
-    "SG Banks|https://www.straitstimes.com/business/data-storytelling-platform-kontinentalist-to-cease-operations-by-end-jan-2027-17-employees-laid-off",
-    "Watchlist|8965e663-bba3-3771-ada0-b69919d9d4f7",
-    "Watchlist|2ba29e5b-9d6f-3642-841e-1be58a84ab16",
-    "War|e057a4af-fa55-3453-ba71-63902ac0d91b",
-    "War|9cc210b7-33ab-3781-9d2c-269a305a6d50",
-    "War|08681e5a-12bc-318f-90d0-c3d3742217e4",
-    "AI|126380d8-22f4-3470-9cb5-e78d6dd9f5c1",
     "AI|67af38a1-91f2-38f5-915a-5729d130c17d",
     "AI|0aac57e4-d3d2-3222-9258-5c27cc998e27",
     "AI|b2f8c9fb-9697-343c-801a-e6e0f11c674a",
@@ -5000,7 +4991,16 @@
     "Watchlist|https://www.investing.com/news/commodities-news/exclusivebrazils-jf-owner-of-meatpacker-jbs-aims-for-investment-grade-rating-from-2028-5095452",
     "Watchlist|f7e9d5cb-c601-31de-9dea-557b86e5228e",
     "Watchlist|f36cc027-8146-3cb7-b8ad-10d94fd7b05c",
-    "Watchlist|df852d33-53d7-3ed9-bbfb-0ed8d06b58c9"
+    "Watchlist|df852d33-53d7-3ed9-bbfb-0ed8d06b58c9",
+    "War|WP-MKTW-0005393650",
+    "AI|fc712159-81cd-3641-a468-aec96a146532",
+    "AI|WP-MKTW-0005393650",
+    "Cybersecurity|WP-MKTW-0005393650",
+    "Watchlist|fc712159-81cd-3641-a468-aec96a146532",
+    "AI|e2f29f7e-ac15-37aa-b494-2a48a418c2b5",
+    "Watchlist|e2f29f7e-ac15-37aa-b494-2a48a418c2b5",
+    "AI|146cd904-c230-3583-978e-c7af0f10d2f6",
+    "Watchlist|146cd904-c230-3583-978e-c7af0f10d2f6"
   ],
   "topic_error": "",
   "last_digest": "2026-12-18",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797619094.2851672,
+  "last_check": 1797620031.2936866,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-18"
