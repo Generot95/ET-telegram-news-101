@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|dfc0d1f1-de9e-3148-970f-d8996c023075",
-    "Watchlist|d176d63a-e5f1-3628-a3a9-54db5af87cf5",
-    "Watchlist|ac828afe-213e-33e0-bf0a-b44b6b685538",
-    "Watchlist|c7430102-620a-30f9-8c87-81ef31cbc389",
-    "Watchlist|5347ab34-252d-39a5-a73c-793034d4f63f",
-    "Watchlist|4d8f250d-e711-339f-ac1f-cd75a83de9ca",
-    "AI|8248a4e7-107d-484a-84df-db2d9c5323a2",
-    "Watchlist|8248a4e7-107d-484a-84df-db2d9c5323a2",
-    "Crypto|2668ddb9-c0a7-3dae-9e96-3a30d7a8ad08",
-    "AI|ae739ba7-89c3-48c2-9aac-764b3026d5b3",
-    "AI|2f9a90d7-04e0-3994-9d65-b0619ee19e11",
     "Cybersecurity|e78ce4e1-68f8-3ab0-ad2b-af2d8202dfae",
     "Watchlist|ae739ba7-89c3-48c2-9aac-764b3026d5b3",
     "Watchlist|2f9a90d7-04e0-3994-9d65-b0619ee19e11",
@@ -5000,7 +4989,18 @@
     "Cybersecurity|WP-MKTW-0005392705",
     "Watchlist|/companies-markets/capital-markets-currencies/dollar-scales-fresh-highs-fed-rate-hike-bets-swedish-crown-slides",
     "AI|2ba6b7d1-e9c4-3ac7-9311-ecea897df2ce",
-    "AI|b31a3cc2-9de0-301b-8e4f-5d143671e34f"
+    "AI|b31a3cc2-9de0-301b-8e4f-5d143671e34f",
+    "Watchlist|2ba6b7d1-e9c4-3ac7-9311-ecea897df2ce",
+    "Watchlist|b31a3cc2-9de0-301b-8e4f-5d143671e34f",
+    "Crypto|e027bf9d-48bb-3f35-8a6f-f1929003a26f",
+    "Cybersecurity|990204ce-6630-32db-a7d9-c2968fa976ea",
+    "Watchlist|990204ce-6630-32db-a7d9-c2968fa976ea",
+    "AI|4cdafb80-a8ee-3190-9cfe-5db72faa750a",
+    "Watchlist|8d16b88c-c037-3edc-9293-307526e1188b",
+    "Iran|https://www.iranintl.com/en/202612180989",
+    "War|5b7d1629-1e0b-3071-a78c-9cd919e0a4e1",
+    "AI|1965748e-1894-32ef-9c70-5c84cfbbf15b",
+    "Watchlist|1965748e-1894-32ef-9c70-5c84cfbbf15b"
   ],
   "topic_error": "",
   "last_digest": "2026-12-18",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797622799.1459482,
+  "last_check": 1797623719.2725453,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-18"
