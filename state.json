@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/sec-filings/ovintiv-ends-employee-benefit-plan-trading-suspension-after-system-restoration-93CH-5091211",
-    "Watchlist|https://www.investing.com/news/company-news/tinone-resources-plans-c425m-private-placement-93CH-5091213",
-    "Watchlist|12893cf7-6619-3eed-ae05-286af33976c6",
-    "Watchlist|ccb01b2e-8694-3086-a27c-05e8b78f6b95",
-    "AI|b2b9a118-767b-317b-acb6-1f1b62940a2e",
-    "AI|e02845bb-333c-32f2-9a9b-ad86d5bc3329",
-    "Cybersecurity|e0d05934-9e2b-3622-8f74-352675944fd4",
-    "Watchlist|e02845bb-333c-32f2-9a9b-ad86d5bc3329",
-    "Watchlist|b2b9a118-767b-317b-acb6-1f1b62940a2e",
-    "SG Banks|/companies-markets/spacex-developing-house-ai-chip-broadcom-potentially-reducing-reliance-nvidia-sources",
     "Watchlist|83c4e9bd-8253-3e14-9d9d-68b3bd6dc61c",
     "Watchlist|/companies-markets/spacex-developing-house-ai-chip-broadcom-potentially-reducing-reliance-nvidia-sources",
     "SG Banks|/singapore/light-it-what-does-bts-arirang-world-tour-mean-singapore-economy",
@@ -5000,7 +4990,17 @@
     "Watchlist|https://www.investing.com/news/commodities-news/shipping-costs-to-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says-5094139",
     "Watchlist|https://www.investing.com/news/insider-trading-news/limbach-holdings-executive-jay-sharp-sells-267434-in-stock-93CH-5094150",
     "Watchlist|https://www.investing.com/news/insider-trading-news/bloom-energy-coo-sells-532310-in-common-stock-93CH-5094151",
-    "Watchlist|https://www.investing.com/news/world-news/australian-inquiry-into-bondi-beach-mass-shooting-submits-final-report-5093883"
+    "Watchlist|https://www.investing.com/news/world-news/australian-inquiry-into-bondi-beach-mass-shooting-submits-final-report-5093883",
+    "Iran|https://www.iranintl.com/en/202612176208",
+    "AI|c94b58e1-b146-3687-8bae-dea643be7aba",
+    "AI|7df70b91-9fbb-3210-b999-fba13d3e0bd0",
+    "Watchlist|c94b58e1-b146-3687-8bae-dea643be7aba",
+    "Watchlist|7df70b91-9fbb-3210-b999-fba13d3e0bd0",
+    "Crypto|b9646105-6486-3c39-9089-db08cbb0daef",
+    "AI|639e91b0-f6f4-3777-9685-b0545683cdc6",
+    "SG Banks|https://www.straitstimes.com/business/companies-markets/sembcorp-shares-jump-2-on-micron-power-deal-2-5b-senoko-expansion",
+    "Watchlist|639e91b0-f6f4-3777-9685-b0545683cdc6",
+    "SG Banks|https://www.channelnewsasia.com/business/malaysias-november-exports-rise-754-year-largest-monthly-gain-in-decades-6724811"
   ],
   "topic_error": "",
   "last_digest": "2026-12-18",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797566442.9368162,
+  "last_check": 1797567350.8060904,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-17"
