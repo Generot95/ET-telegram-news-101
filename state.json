@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/us-house-votes-overwhelmingly-to-approve-chinese-car-ban-5093220",
-    "Watchlist|https://www.investing.com/news/stock-market-news/fcc-chair-says-disney-diversity-probe-continues-despite-court-ruling-5093234",
-    "Watchlist|https://www.investing.com/news/company-news/a10-networks-stock-hits-alltime-high-at-4086-usd-93CH-5093235",
-    "Watchlist|https://www.investing.com/news/stock-market-news/four-takeaways-from-commerce-secretary-lutnicks-testimony-on-nvidia-5093236",
-    "Watchlist|https://www.investing.com/news/economy-news/boe-rate-pause-ecb-hike-open-door-to-possible-policy-divergence-from-fed-5093231",
-    "Watchlist|https://www.investing.com/news/company-news/caredx-inc-stock-hits-52week-high-of-909-usd-93CH-5093238",
-    "War|c0856144-dd37-30e3-ac41-c8fad0f403cc",
     "AI|be0a8c0f-efa3-311d-a41b-429c401f8984",
     "SG Banks|/companies-markets/us-wall-street-opens-higher-ai-sector-recovers",
     "Watchlist|be0a8c0f-efa3-311d-a41b-429c401f8984",
@@ -5000,7 +4993,14 @@
     "Watchlist|https://www.investing.com/news/sec-filings/yhn-acquisition-i-to-redeem-public-shares-and-proceed-with-nasdaq-delisting-93CH-5095872",
     "Watchlist|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-stock-purchases-in-custody-accounts-93CH-5095873",
     "Watchlist|https://www.investing.com/news/sec-filings/nrx-pharmaceuticals-elects-dennis-mcbride-as-director-and-ratifies-auditors-93CH-5095874",
-    "Watchlist|https://www.investing.com/news/sec-filings/carlyle-group-sets-new-compensation-terms-for-ceo-harvey-schwartz-and-launches-executive-incentive-pool-93CH-5095875"
+    "Watchlist|https://www.investing.com/news/sec-filings/carlyle-group-sets-new-compensation-terms-for-ceo-harvey-schwartz-and-launches-executive-incentive-pool-93CH-5095875",
+    "Crypto|https://www.investing.com/news/cryptocurrency-news/alkn-admitted-to-trading-on-bitfinex-securities-el-salvador-5093224",
+    "AI|14564fd6-6f49-3c2a-bead-ab4e5a7251c6",
+    "Crypto|83b4d292-a2b1-3442-bca4-bd6cbeb44511",
+    "Watchlist|14564fd6-6f49-3c2a-bead-ab4e5a7251c6",
+    "War|a8e6b6ad-ca70-439d-87c1-e837aa998afe",
+    "Cybersecurity|a3f020ef-1359-3726-bf3d-bc46ac80c382",
+    "Watchlist|a3f020ef-1359-3726-bf3d-bc46ac80c382"
   ],
   "topic_error": "",
   "last_digest": "2026-12-18",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797635763.8200977,
+  "last_check": 1797636678.9156795,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-18"
