@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/sec-filings/pangaea-logistics-solutions-appoints-paul-m-leand-jr-as-new-board-chair-93CH-5091144",
-    "SG Banks|https://www.investing.com/news/stock-market-news/spacex-partners-with-broadcom-to-develop-custom-ai-chip-reuters-reports-5091145",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/workday-owner-david-duffield-sells-177m-in-company-stock-93CH-5091107",
-    "Watchlist|https://www.investing.com/news/sec-filings/digital-brands-group-receives-nasdaq-delisting-notice-after-bid-price-rule-violation-93CH-5091110",
-    "Watchlist|https://www.investing.com/news/earnings/lennar-stock-drops-9-after-q4-earnings-and-revenue-miss-5091123",
-    "Watchlist|https://www.investing.com/news/sec-filings/aiai-holdings-director-dr-melvin-greer-resigns-from-board-93CH-5091124",
-    "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-sidechannel-posts-q4-2026-margin-gains-flags-going-concern-93CH-5091126",
-    "Watchlist|https://www.investing.com/news/sec-filings/livewire-group-files-for-chapter-11-and-faces-nyse-delisting-as-harleydavidson-offers-financing-93CH-5091127",
-    "Watchlist|https://www.investing.com/news/economy-news/new-zealand-economy-grows-in-q3-misses-forecasts-5091125",
-    "Watchlist|https://www.investing.com/news/economy-news/eu-leaders-appoint-de-cos-as-next-ecb-head-5091140",
     "Watchlist|https://www.investing.com/news/sec-filings/pangaea-logistics-solutions-appoints-paul-m-leand-jr-as-new-board-chair-93CH-5091144",
     "Watchlist|https://www.investing.com/news/stock-market-news/spacex-partners-with-broadcom-to-develop-custom-ai-chip-reuters-reports-5091145",
     "SG Banks|/companies-markets/us-stocks-rally-powered-tech-shares",
@@ -5000,7 +4990,17 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/elon-musk-says-spacex-and-he-will-donate-incremental-shares-monthly-5094080",
     "Watchlist|https://www.investing.com/news/stock-market-news/truist-names-six-energy-stocks-to-buy-for-2027-as-oil-volatility-persists-5094082",
     "Watchlist|https://www.investing.com/news/insider-trading-news/cypherpunk-technologies-director-sells-949895-in-stock-93CH-5094092",
-    "Watchlist|https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-45k-set-for-weekly-losses-as-crypto-appetite-remains-dull-5094094"
+    "Watchlist|https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-45k-set-for-weekly-losses-as-crypto-appetite-remains-dull-5094094",
+    "Watchlist|b580d751-056a-32c7-ac8c-2ec2ab2388d3",
+    "AI|a413c122-02ce-3119-bdfd-d7d85bcba42b",
+    "Watchlist|a413c122-02ce-3119-bdfd-d7d85bcba42b",
+    "AI|ba3cd705-0e38-370c-94ac-303bca4ada86",
+    "SG Banks|https://www.channelnewsasia.com/business/rayson-hi-tech-hong-kong-ipo-6724586",
+    "SG Banks|https://www.channelnewsasia.com/business/boj-raises-interest-rates-31-year-high-6724681",
+    "AI|f165def1-b20c-3e80-ad8d-39e04f75c6fc",
+    "Watchlist|f165def1-b20c-3e80-ad8d-39e04f75c6fc",
+    "Watchlist|ba3cd705-0e38-370c-94ac-303bca4ada86",
+    "SG Banks|https://www.straitstimes.com/business/asian-stocks-rise-after-us-tech-rally-yen-frail-before-boj"
   ],
   "topic_error": "",
   "last_digest": "2026-12-18",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797562736.875811,
+  "last_check": 1797563673.0248523,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-17"
