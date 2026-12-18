@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/insider-trading-news/dollar-tree-cio-robert-aflatooni-sells-331318-in-stock-93CH-5091275",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/hershey-trust-sells-52m-in-hershey-stock-across-three-days-93CH-5091276",
-    "SG Banks|https://www.investing.com/news/sec-filings/par-technology-chairperson-james-c-stoffel-to-retire-after-2027-annual-meeting-93CH-5091277",
-    "SG Banks|https://www.investing.com/news/stock-market-news/japan-australia-drive-asia-pe-revival-with-surge-in-takeprivate-deals-5091254",
-    "SG Banks|https://www.investing.com/news/sec-filings/exozymes-signs-supply-agreement-with-max-international-for-tyferyn-product-93CH-5091282",
-    "Watchlist|https://www.investing.com/news/stock-market-news/lawmakers-yearend-dilemma-how-to-pass-mustpass-us-defense-bill-5091255",
-    "Watchlist|https://www.investing.com/news/sec-filings/immucell-revises-vesting-schedules-for-executive-stock-options-93CH-5091266",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/saba-capital-buys-25000-in-bny-mellon-strategic-municipals-93CH-5091272",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/first-busey-director-karen-m-jensen-buys-121000-in-stock-93CH-5091274",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/dollar-tree-cio-robert-aflatooni-sells-331318-in-stock-93CH-5091275",
     "Watchlist|https://www.investing.com/news/insider-trading-news/hershey-trust-sells-52m-in-hershey-stock-across-three-days-93CH-5091276",
     "Watchlist|https://www.investing.com/news/sec-filings/par-technology-chairperson-james-c-stoffel-to-retire-after-2027-annual-meeting-93CH-5091277",
     "Watchlist|https://www.investing.com/news/stock-market-news/japan-australia-drive-asia-pe-revival-with-surge-in-takeprivate-deals-5091254",
@@ -5000,7 +4990,17 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/soundhound-ai-officer-james-ming-hom-sells-106972-in-stock-93CH-5094193",
     "Watchlist|https://www.investing.com/news/insider-trading-news/soundhound-ai-officer-sells-106972-in-class-a-shares-93CH-5094194",
     "AI|fe457f09-0350-3316-b6d4-5646c67ef26b",
-    "Watchlist|fe457f09-0350-3316-b6d4-5646c67ef26b"
+    "Watchlist|fe457f09-0350-3316-b6d4-5646c67ef26b",
+    "SG Banks|https://www.channelnewsasia.com/business/japans-nikkei-extends-gains-yen-remains-firm-after-boj-rate-hike-6724721",
+    "AI|https://www.investing.com/news/insider-trading-news/soundhound-ai-ceo-sells-392145-in-stock-to-cover-taxes-93CH-5094208",
+    "AI|https://www.investing.com/news/insider-trading-news/soundhound-ai-coo-sells-198636-in-stock-for-tax-obligations-93CH-5094209",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/soundhound-ai-ceo-sells-392145-in-stock-to-cover-taxes-93CH-5094208",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/soundhound-ai-coo-sells-198636-in-stock-for-tax-obligations-93CH-5094209",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/soundhound-ai-ceo-sells-392145-in-stock-to-cover-taxes-93CH-5094208",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/soundhound-ai-coo-sells-198636-in-stock-for-tax-obligations-93CH-5094209",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/soundhound-ai-ceo-sells-392145-in-stock-to-cover-taxes-93CH-5094208",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/soundhound-ai-coo-sells-198636-in-stock-for-tax-obligations-93CH-5094209",
+    "SG Banks|https://www.straitstimes.com/business/economy/inflation-and-your-daily-essentials-what-got-cheaper-or-more-expensive-in-singapore-in-2026"
   ],
   "topic_error": "",
   "last_digest": "2026-12-18",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797569189.401663,
+  "last_check": 1797570106.403094,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-17"
