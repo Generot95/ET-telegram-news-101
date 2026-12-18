@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|8c835284-a682-3a2e-8cef-f2342fb5c23d",
-    "AI|123b5a3e-d6a8-38cc-a301-2ca63b43f624",
     "AI|https://www.investing.com/news/company-news/truist-financial-adds-pseg-chief-larossa-to-its-board-93CH-5091075",
     "AI|https://www.investing.com/news/company-news/alcoa-units-price-tender-offers-for-1b-in-senior-notes-93CH-5091076",
     "AI|https://www.investing.com/news/sec-filings/nu-skin-enterprises-updates-bylaws-to-include-exclusive-forum-provisions-93CH-5091077",
@@ -5000,7 +4998,9 @@
     "Watchlist|https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025",
     "Watchlist|https://www.investing.com/news/insider-trading-news/guidewire-software-president-sells-516282-in-common-stock-93CH-5094034",
     "Watchlist|https://www.investing.com/news/insider-trading-news/guidewire-software-ceo-sells-722848-in-common-stock-93CH-5094035",
-    "Watchlist|https://www.investing.com/news/economy-news/asian-stocks-riseafter-us-tech-rally-yen-frail-beforeboj-5094036"
+    "Watchlist|https://www.investing.com/news/economy-news/asian-stocks-riseafter-us-tech-rally-yen-frail-beforeboj-5094036",
+    "SG Banks|https://www.straitstimes.com/business/britain-prepares-for-a-more-frugal-christmas-this-year",
+    "SG Banks|https://www.channelnewsasia.com/business/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-6724551"
   ],
   "topic_error": "",
   "last_digest": "2026-12-18",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797559081.9677012,
+  "last_check": 1797559994.8197973,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-17"
