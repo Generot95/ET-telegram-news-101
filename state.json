@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/economy-news/bank-of-japan-preview-december-25-bps-rate-hike-on-tap-outlook-in-focus-5091499",
     "Watchlist|https://www.investing.com/news/insider-trading-news/marqeta-officer-sells-20412-in-company-stock-93CH-5091503",
     "Watchlist|https://www.investing.com/news/insider-trading-news/tko-director-nick-khan-sells-208-million-in-company-stock-93CH-5091504",
     "Watchlist|https://www.investing.com/news/insider-trading-news/lumexa-imaging-officer-sells-7698-in-common-stock-93CH-5091505",
@@ -5000,7 +4999,8 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/factboxairlines-strained-by-iranwar-fuel-price-shock-5094442",
     "Watchlist|https://www.investing.com/news/insider-trading-news/aka-brands-ceo-buys-nearly-50000-in-common-stock-93CH-5094447",
     "Watchlist|https://www.investing.com/news/insider-trading-news/definium-therapeutics-ceo-sells-321514-in-stock-93CH-5094448",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/kodiak-sciences-cfo-sells-379m-in-stock-under-trading-plan-93CH-5094449"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/kodiak-sciences-cfo-sells-379m-in-stock-under-trading-plan-93CH-5094449",
+    "Crypto|e056b4f9-a27a-39d3-b44a-44e27e638e3e"
   ],
   "topic_error": "",
   "last_digest": "2026-12-18",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797583046.6960905,
+  "last_check": 1797583947.0820882,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-17"
