@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/how-big-of-a-rebound-could-nike-stock-see-after-earnings-tonight-93CH-5093055",
-    "AI|https://www.investing.com/news/stock-market-news/turkey-stocks-higher-at-close-of-trade-bist-100-up-172-5093056",
-    "AI|https://www.investing.com/news/stock-market-news/bitcoin-vs-mstr-structural-differences-as-the-premium-fades-93CH-5093075",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-vanguard-sp-500-etf-rallying-today-93CH-5093064",
-    "Cybersecurity|https://www.investing.com/news/economic-indicators/natural-gas-storage-sees-unexpected-decline-impacting-market-dynamics-93CH-5093065",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/schwab-traders-scramble-as-thinkorswim-outage-stretches-into-a-second-day-5093067",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/nvidia-and-amd-among-market-cap-stock-movers-on-thursday-93CH-5093068",
     "Cybersecurity|https://www.investing.com/news/economy-news/feds-goolsbee-warns-aidriven-demand-is-fueling-persistent-inflation-risks-5093069",
     "Cybersecurity|https://www.investing.com/news/company-news/aramark-acquires-spanish-procurement-firm-coperama-93CH-5093073",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/investar-holding-stock-rises-on-new-685000share-buyback-plan-5093076",
@@ -5000,7 +4993,14 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/canadian-yields-rise-set-for-weekly-gains-as-traders-move-into-stocks-from-bonds-5095564",
     "Watchlist|https://www.investing.com/news/sec-filings/alpha-modus-holdings-announces-board-and-executive-changes-following-settlement-93CH-5095565",
     "AI|a32d8dfd-b723-3adb-8011-eb67cab1d7b5",
-    "Watchlist|a32d8dfd-b723-3adb-8011-eb67cab1d7b5"
+    "Watchlist|a32d8dfd-b723-3adb-8011-eb67cab1d7b5",
+    "Watchlist|94ebc9f7-b8a4-3ca2-9470-a8def0a751da",
+    "AI|94ebc9f7-b8a4-3ca2-9470-a8def0a751da",
+    "AI|41fc7ad8-2fa1-313a-a325-694728e6aaa5",
+    "Watchlist|41fc7ad8-2fa1-313a-a325-694728e6aaa5",
+    "War|WP-MKTW-0005396148",
+    "AI|WP-MKTW-0005396148",
+    "Cybersecurity|WP-MKTW-0005396148"
   ],
   "topic_error": "",
   "last_digest": "2026-12-18",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797626516.8929508,
+  "last_check": 1797627420.1982498,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-18"
