@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/spinnova-delays-us-ipo-and-nasdaq-dual-listing-to-early-2027-432SI-5093732",
-    "AI|https://www.investing.com/news/company-news/iforex-launches-gold-market-experience-as-gold-price-searches-almost-double-since-2024-5093757",
-    "AI|https://www.investing.com/news/company-news/state-street-declares-092-quarterly-dividend-per-share-93CH-5093762",
-    "AI|https://www.investing.com/news/company-news/primis-financial-approves-buyback-of-up-to-750000-shares-93CH-5093761",
-    "AI|https://www.investing.com/news/company-news/storagevault-to-buy-5-storage-assets-for-58m-fixes-rate-on-debt-93CH-5093763",
-    "AI|https://www.investing.com/news/company-news/class-1-nickel-closes-160000-private-placement-93CH-5093764",
-    "AI|https://www.investing.com/news/company-news/ascend-wellness-buys-back-56-of-shares-in-private-deal-93CH-5093766",
-    "AI|https://www.investing.com/news/company-news/lightspeed-commerce-adds-katya-laviolette-to-its-board-93CH-5093765",
     "Cybersecurity|https://www.investing.com/news/sec-filings/equity-bancshares-announces-quarterly-dividend-of-022-per-share-93CH-5093768",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/ai-startup-mercor-confirms-second-cyberattack-this-year-after-anthropic-pause-5093769",
     "Cybersecurity|https://www.investing.com/news/transcripts/earnings-call-transcript-altigen-technologies-posts-mixed-q4-2026-results-93CH-5093770",
@@ -5000,7 +4992,15 @@
     "Watchlist|25be79ec-b087-3441-ae5b-0efce9d31ca7",
     "War|WP-MKTW-0005396076",
     "AI|WP-MKTW-0005396076",
-    "Cybersecurity|WP-MKTW-0005396076"
+    "Cybersecurity|WP-MKTW-0005396076",
+    "AI|f537c132-8aec-36e7-98fb-4e9bdd0c66e6",
+    "Cybersecurity|f537c132-8aec-36e7-98fb-4e9bdd0c66e6",
+    "AI|622b6155-565e-3d34-9a0b-22938ac6f41c",
+    "Watchlist|622b6155-565e-3d34-9a0b-22938ac6f41c",
+    "AI|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-stock-purchases-in-custody-accounts-93CH-5096480",
+    "Cybersecurity|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-stock-purchases-in-custody-accounts-93CH-5096480",
+    "SG Banks|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-stock-purchases-in-custody-accounts-93CH-5096480",
+    "Watchlist|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-stock-purchases-in-custody-accounts-93CH-5096480"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797685579.4096513,
+  "last_check": 1797686507.584065,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
