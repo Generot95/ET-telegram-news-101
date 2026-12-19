@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.channelnewsasia.com/commentary/india-modi-trade-deals-europe-us-canada-6722781",
-    "AI|3d57e7db-4fa2-3642-981c-23e6e05422c7",
-    "SG Banks|/companies-markets/capital-markets-currencies/european-shares-rebound-tech-commodity-stocks-gain-ecb-raises-rates",
-    "Watchlist|3d57e7db-4fa2-3642-981c-23e6e05422c7",
-    "Watchlist|/companies-markets/capital-markets-currencies/european-shares-rebound-tech-commodity-stocks-gain-ecb-raises-rates",
-    "Crypto|90f10a2d-16d9-34a4-99b3-2211691adef4",
-    "AI|7e0c34c6-ab8b-30e2-a340-c036cd4aeb0e",
     "War|468fa323-322f-3d6d-8c04-17012020a09a",
     "AI|d19295f6-ac25-4f2d-87dc-75b9a96235f7",
     "AI|63f067ee-af9e-368e-99ea-8aaf417e681a",
@@ -5000,7 +4993,14 @@
     "AI|https://www.investing.com/news/insider-trading-news/clean-harbors-coceo-sells-245748-in-company-stock-93CH-5096458",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/clean-harbors-coceo-sells-245748-in-company-stock-93CH-5096458",
     "SG Banks|https://www.investing.com/news/insider-trading-news/clean-harbors-coceo-sells-245748-in-company-stock-93CH-5096458",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/clean-harbors-coceo-sells-245748-in-company-stock-93CH-5096458"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/clean-harbors-coceo-sells-245748-in-company-stock-93CH-5096458",
+    "Crypto|e29ec899-7aa7-3ece-adbe-51a340497b60",
+    "Crypto|028457f3-41b5-3550-9eb4-11df66fb3984",
+    "War|WP-MKTW-0005396343",
+    "AI|WP-MKTW-0005396343",
+    "Cybersecurity|WP-MKTW-0005396343",
+    "SG Banks|/companies-markets/capital-markets-currencies/european-shares-rebound-tech-commodity-stocks-gain-ecb-raises-rates",
+    "Watchlist|/companies-markets/capital-markets-currencies/european-shares-rebound-tech-commodity-stocks-gain-ecb-raises-rates"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797682837.0114086,
+  "last_check": 1797683747.9389725,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
