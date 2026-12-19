@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/transcripts/earnings-call-transcript-nike-q2-2027-misses-estimates-as-sales-fall-11-93CH-5093865",
-    "Cybersecurity|https://www.investing.com/news/transcripts/earnings-call-transcript-mission-produce-tops-q4-2026-estimates-shares-slip-93CH-5093866",
-    "Cybersecurity|https://www.investing.com/news/company-news/6k-inc-to-go-public-via-spac-merger-at-550m-valuation-93CH-5093870",
-    "Cybersecurity|https://www.investing.com/news/economy-news/behind-chinas-renewed-push-to-turn-geopolitical-turmoil-into-yuan-gains-5093869",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/brazilian-airline-gol-secures-guarantee-to-unlock-470-million-bndes-loan-5093872",
-    "SG Banks|https://www.investing.com/news/company-news/byline-bancorp-to-acquire-fnbc-bank--trust-in-665m-deal-93CH-5093862",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/aflac-director-karole-lloyd-sells-594259-in-stock-93CH-5093863",
-    "SG Banks|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-and-l3harris-sale-93CH-5093864",
-    "SG Banks|https://www.investing.com/news/transcripts/earnings-call-transcript-nike-q2-2027-misses-estimates-as-sales-fall-11-93CH-5093865",
-    "SG Banks|https://www.investing.com/news/transcripts/earnings-call-transcript-mission-produce-tops-q4-2026-estimates-shares-slip-93CH-5093866",
     "SG Banks|https://www.investing.com/news/company-news/6k-inc-to-go-public-via-spac-merger-at-550m-valuation-93CH-5093870",
     "SG Banks|https://www.investing.com/news/economy-news/behind-chinas-renewed-push-to-turn-geopolitical-turmoil-into-yuan-gains-5093869",
     "SG Banks|https://www.investing.com/news/stock-market-news/brazilian-airline-gol-secures-guarantee-to-unlock-470-million-bndes-loan-5093872",
@@ -5000,7 +4990,17 @@
     "War|https://www.investing.com/news/world-news/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-four-peacekeepers-5096493",
     "War|https://www.investing.com/news/world-news/mexican-waterways-choked-with-waste-from-booming-tequila-industry-5096460",
     "War|https://www.investing.com/news/world-news/un-security-council-backs-phased-unifil-exit-from-lebanon-5095451",
-    "War|https://www.investing.com/news/world-news/costa-rica-extradites-suspected-drug-trafficking-ringleader-to-us-5096525"
+    "War|https://www.investing.com/news/world-news/costa-rica-extradites-suspected-drug-trafficking-ringleader-to-us-5096525",
+    "War|6afdfd2c-4870-4fa4-9d72-f2bf6ad768c1",
+    "Crypto|84e5df08-1d7d-33c5-8f69-86a699707e02",
+    "War|645f471e-b866-34fa-83e1-4c984a6ce48c",
+    "Crypto|ed4db0d0-89d8-329b-96fb-7257b4a24a27",
+    "AI|https://www.investing.com/news/economy-news/why-bca-says-we-are-seeing-the-end-of-the-real-asset-bull-market-5096544",
+    "Cybersecurity|https://www.investing.com/news/economy-news/why-bca-says-we-are-seeing-the-end-of-the-real-asset-bull-market-5096544",
+    "SG Banks|https://www.investing.com/news/economy-news/why-bca-says-we-are-seeing-the-end-of-the-real-asset-bull-market-5096544",
+    "Watchlist|1a69e336-7eb5-3e0b-bc75-ccf4ff7f56f5",
+    "Watchlist|https://www.investing.com/news/economy-news/why-bca-says-we-are-seeing-the-end-of-the-real-asset-bull-market-5096544",
+    "AI|b341ee31-1008-3eb8-bc13-9f992eb93bad"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797701299.2326617,
+  "last_check": 1797702200.2523997,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
