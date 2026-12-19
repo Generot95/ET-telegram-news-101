@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/company-news/micron-fq1-2027-slides-record-636b-revenue-shares-swing-on-costs-93CH-5093935",
-    "SG Banks|https://www.investing.com/news/earnings/forward-industries-earnings-beat-by-449-revenue-fell-short-of-estimates-5093938",
-    "SG Banks|https://www.investing.com/news/economic-indicators/japans-core-inflation-accelerates-in-nov-reinforcing-boj-rate-hike-5093939",
-    "SG Banks|https://www.investing.com/news/economy-news/australian-shares-climb-on-bank-rebound-woolworths-hits-multimonth-low-5093940",
-    "SG Banks|https://www.investing.com/news/economy-news/uk-consumer-sentiment-stays-soft-in-runup-to-christmas-5093937",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-electro-optic-systems-stock-gaining-today-93CH-5093922",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/evercommerce-director-eric-richard-remer-sells-37040-in-stock-93CH-5093930",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/nlight-director-geoffrey-moore-sells-172826-in-stock-93CH-5093931",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/trinity-capital-ceo-buys-55120-in-company-stock-93CH-5093932",
-    "Watchlist|https://www.investing.com/news/company-news/micron-fq1-2027-slides-record-636b-revenue-shares-swing-on-costs-93CH-5093935",
     "Watchlist|https://www.investing.com/news/earnings/forward-industries-earnings-beat-by-449-revenue-fell-short-of-estimates-5093938",
     "Watchlist|https://www.investing.com/news/economic-indicators/japans-core-inflation-accelerates-in-nov-reinforcing-boj-rate-hike-5093939",
     "Watchlist|https://www.investing.com/news/economy-news/australian-shares-climb-on-bank-rebound-woolworths-hits-multimonth-low-5093940",
@@ -5000,7 +4990,17 @@
     "Watchlist|https://www.investing.com/news/world-news/us-links-russias-gru-military-intelligence-to-serbia-plant-blasts-nyt-reports-5096562",
     "Watchlist|https://www.investing.com/news/world-news/russian-shelling-kills-two-in-ukraines-zaporizhzhia-governor-says-5096578",
     "Watchlist|https://www.investing.com/news/world-news/vandals-daub-paint-on-mural-at-ukraines-babyn-yar-site-of-mass-nazi-killings-5096583",
-    "War|ad262abf-989d-30b4-afda-82e9f456414e"
+    "War|ad262abf-989d-30b4-afda-82e9f456414e",
+    "AI|42da9b42-41e8-3124-9ae2-83c938a3424b",
+    "AI|https://www.investing.com/news/insider-trading-news/ani-pharmaceuticals-ceo-nikhil-lalwani-sells-385230-in-stock-93CH-5096597",
+    "AI|https://www.investing.com/news/insider-trading-news/general-american-investors-ceo-buys-7424-in-common-stock-93CH-5096598",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/ani-pharmaceuticals-ceo-nikhil-lalwani-sells-385230-in-stock-93CH-5096597",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/general-american-investors-ceo-buys-7424-in-common-stock-93CH-5096598",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/ani-pharmaceuticals-ceo-nikhil-lalwani-sells-385230-in-stock-93CH-5096597",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/general-american-investors-ceo-buys-7424-in-common-stock-93CH-5096598",
+    "Watchlist|42da9b42-41e8-3124-9ae2-83c938a3424b",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/ani-pharmaceuticals-ceo-nikhil-lalwani-sells-385230-in-stock-93CH-5096597",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/general-american-investors-ceo-buys-7424-in-common-stock-93CH-5096598"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797719758.6811075,
+  "last_check": 1797720667.9879627,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
