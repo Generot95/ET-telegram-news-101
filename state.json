@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|a2ad5d8c-980f-32c8-9759-53099ccbb97a",
-    "AI|https://www.investing.com/news/economy-news/banxico-holds-key-rate-at-625-in-41-vote-lifts-nearterm-inflation-view-5093433",
-    "AI|https://www.investing.com/news/insider-trading-news/equity-bancshares-director-purchases-62114-in-stock-93CH-5093441",
     "AI|https://www.investing.com/news/stock-market-news/musk-spacex-sued-over-claims-groks-advice-pushed-a-man-into-gambling-debt-suicide-5093442",
     "AI|https://www.investing.com/news/stock-market-news/brazils-csn-seeks-up-to-1-billion-loan--bloomberg-93CH-5093445",
     "AI|https://www.investing.com/news/analyst-ratings/fuelcell-energy-stock-rating-reiterated-by-jefferies-amid-profitability-target-withdrawal-93CH-5093451",
@@ -5000,7 +4997,10 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/akamai-technologies-cto-sells-472000-in-common-stock-93CH-5096291",
     "Watchlist|https://www.investing.com/news/insider-trading-news/topline-capital-buys-116-million-in-zevia-pbc-stock-93CH-5096293",
     "Watchlist|https://www.investing.com/news/insider-trading-news/tyra-biosciences-vp-of-finance-sells-22400-in-company-stock-93CH-5096292",
-    "SG Banks|/companies-markets/telcos-media-tech/nvidias-stock-swings-wildly-scrutiny-ceo-jensen-huang-lingers-over-firm"
+    "SG Banks|/companies-markets/telcos-media-tech/nvidias-stock-swings-wildly-scrutiny-ceo-jensen-huang-lingers-over-firm",
+    "AI|88b0ba26-ab64-36e5-b16c-1db7848326a9",
+    "Cybersecurity|88b0ba26-ab64-36e5-b16c-1db7848326a9",
+    "Watchlist|88b0ba26-ab64-36e5-b16c-1db7848326a9"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797665317.9565835,
+  "last_check": 1797666253.5055995,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-18"
