@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/company-news/westbridge-closes-red-willow-solar-sale-for-c105m-93CH-5093850",
-    "Cybersecurity|https://www.investing.com/news/company-news/fnx-inc-closes-first-tranche-of-private-placement-at-366m-93CH-5093851",
     "Cybersecurity|https://www.investing.com/news/sec-filings/generation-income-properties-receives-nasdaq-notice-on-minimum-market-value-93CH-5093852",
     "Cybersecurity|https://www.investing.com/news/company-news/micron-fq1-2027-slides-record-636b-revenue-ai-demand-drives-outlook-93CH-5093856",
     "Cybersecurity|https://www.investing.com/news/company-news/nanobiotix-updates-jnj1900-trial-timelines-across-cancer-studies-93CH-5093833",
@@ -5000,78 +4998,80 @@
     "AI|f0fe4c3a-c07d-3cac-bc59-c7c6f35e6f4b",
     "Watchlist|98ad85d7-ee5f-33d5-ad45-a646e9c696bd",
     "Watchlist|54b03ce9-94f6-3102-8db9-961df35812bf",
-    "Watchlist|f0fe4c3a-c07d-3cac-bc59-c7c6f35e6f4b"
+    "Watchlist|f0fe4c3a-c07d-3cac-bc59-c7c6f35e6f4b",
+    "AI|09e4f4d0-d8e5-30a1-8ee6-bd44415cb64a",
+    "Watchlist|09e4f4d0-d8e5-30a1-8ee6-bd44415cb64a"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
   "earnings": {
     "AMD": {
       "ts": 1801602000,
-      "fetched": 1797608465.8033967
+      "fetched": 1797694883.2917516
     },
     "NVDA": {
       "ts": 1803502800,
-      "fetched": 1797608465.8033967
+      "fetched": 1797694883.2917516
     },
     "CRWD": {
       "ts": 1803994200,
-      "fetched": 1797608465.8033967
+      "fetched": 1797694883.2917516
     },
     "MSFT": {
       "ts": 1801083600,
-      "fetched": 1797608465.8033967
+      "fetched": 1797694883.2917516
     },
     "INTU": {
       "ts": 1803589200,
-      "fetched": 1797608465.8033967
+      "fetched": 1797694883.2917516
     },
     "BRK-B": {
       "ts": 1803895200,
-      "fetched": 1797608465.8033967
+      "fetched": 1797694883.2917516
     },
     "AMZN": {
       "ts": 1801774800,
-      "fetched": 1797608465.8033967
+      "fetched": 1797694883.2917516
     },
     "GOOG": {
       "ts": 1801688400,
-      "fetched": 1797608465.8033967
+      "fetched": 1797694883.2917516
     },
     "ZTS": {
       "ts": 1802352600,
-      "fetched": 1797608465.8033967
+      "fetched": 1797694883.2917516
     },
     "LIN": {
       "ts": 1801747800,
-      "fetched": 1797608465.8033967
+      "fetched": 1797694883.2917516
     },
     "VLO": {
       "ts": 1801143000,
-      "fetched": 1797608465.8033967
+      "fetched": 1797694883.2917516
     },
     "D05.SI": {
       "ts": 1802685600,
-      "fetched": 1797608465.8033967
+      "fetched": 1797694883.2917516
     },
     "O39.SI": {
       "ts": 1803636000,
-      "fetched": 1797608465.8033967
+      "fetched": 1797694883.2917516
     },
     "U11.SI": {
       "ts": 1803463200,
-      "fetched": 1797608465.8033967
+      "fetched": 1797694883.2917516
     },
     "A17U.SI": {
       "ts": 1801562400,
-      "fetched": 1797608465.8033967
+      "fetched": 1797694883.2917516
     },
     "HMN.SI": {
       "ts": 1801130400,
-      "fetched": 1797608465.8033967
+      "fetched": 1797694883.2917516
     },
     "JYEU.SI": {
       "ts": null,
-      "fetched": 1797608465.8033967
+      "fetched": 1797694883.2917516
     }
   },
   "earnings_notified": [
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797694810.1673186,
+  "last_check": 1797695729.5592027,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
