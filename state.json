@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|https://www.investing.com/news/world-news/fitch-affirms-japan-at-a-as-inflation-supports-debt-decline-5093072",
-    "War|https://www.investing.com/news/world-news/philippine-senate-convenes-for-makeorbreak-ruling-in-vp-duterte-impeachment-trial-5091638",
-    "War|https://www.investing.com/news/world-news/analysistrump-gambles-on-saudi-nuclear-deal-to-win-israel-recognition-riyadh-holds-firm-5092058",
-    "War|https://www.investing.com/news/world-news/factboxjeffrey-epsteins-ties-to-politicians-business-titans-and-other-figures-5093237",
-    "War|https://www.investing.com/news/world-news/lutnick-blames-trumps-trade-team-for-shelving-blacklisting-of-chinese-firms-5093169",
-    "War|https://www.investing.com/news/world-news/exclusiveus-state-department-takes-some-systems-offline-following-potential-security-incident-internal-memo-shows-5093230",
     "War|https://www.investing.com/news/world-news/trump-fires-deputy-un-envoy-after-reports-of-friction-at-us-mission-5093276",
     "War|https://www.investing.com/news/world-news/us-records-first-net-migration-loss-in-more-than-70-years-census-bureausays-5093221",
     "War|https://www.investing.com/news/world-news/venezuelas-maduro-due-in-court-to-argue-for-immunity-from-us-charges-5092133",
@@ -5000,7 +4994,13 @@
     "SG Banks|/companies-markets/capital-markets-currencies/us-dollar-rises-slew-central-bank-meetings",
     "Watchlist|/companies-markets/capital-markets-currencies/us-dollar-rises-slew-central-bank-meetings",
     "Iran|https://exclusive.iranintl.com/iran-repression-sites-satellite-images-en",
-    "Cybersecurity|WP-MKTW-0005394176"
+    "Cybersecurity|WP-MKTW-0005394176",
+    "AI|https://www.investing.com/news/insider-trading-news/ascent-solar-director-buys-shares-for-3197-93CH-5096263",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/ascent-solar-director-buys-shares-for-3197-93CH-5096263",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/ascent-solar-director-buys-shares-for-3197-93CH-5096263",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/ascent-solar-director-buys-shares-for-3197-93CH-5096263",
+    "SG Banks|/wealth/wealth-investing/buying-dip-got-harder-wall-streets-favourite-trades-faltered-2026",
+    "Watchlist|/wealth/wealth-investing/buying-dip-got-harder-wall-streets-favourite-trades-faltered-2026"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797660686.522807,
+  "last_check": 1797661644.2426062,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-18"
