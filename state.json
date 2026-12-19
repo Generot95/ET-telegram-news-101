@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/economy-news/mexico-central-bank-holds-rate-at-625-suggests-rates-will-remain-steady-5093343",
-    "Watchlist|https://www.investing.com/news/commodities-news/russia-says-holiday-ceasefires-with-ukraine-will-extend-to-black-sea-5093344",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-spotify-stock-sliding-today-93CH-5093349",
     "Watchlist|https://www.investing.com/news/company-news/geo-group-stock-hits-52week-high-at-3502-usd-93CH-5093352",
     "Watchlist|https://www.investing.com/news/stock-market-news/nvda-vs-amd-valuation-comparison-after-nvdas-37-pullback-93CH-5093356",
@@ -5000,7 +4998,9 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/fastly-officer-sells-over-14-million-in-common-stock-93CH-5096181",
     "Watchlist|https://www.investing.com/news/insider-trading-news/walmart-ceo-john-furner-sells-156-million-in-company-stock-93CH-5096182",
     "Iran|https://www.iranintl.com/en/202612172175",
-    "SG Banks|ce8b5c57-06af-3705-9c61-09d11c14e6c3"
+    "SG Banks|ce8b5c57-06af-3705-9c61-09d11c14e6c3",
+    "AI|617885d1-a0eb-334f-a4f7-094d4589a440",
+    "Watchlist|617885d1-a0eb-334f-a4f7-094d4589a440"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797653290.60572,
+  "last_check": 1797654208.408029,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-18"
