@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|de257670-38fd-32bb-aaa1-2280066e7780",
-    "War|b0816be6-43e7-3628-a047-fc51db844e70",
-    "SG Banks|https://www.channelnewsasia.com/business/stocks-surge-nasdaq-jumps-about-4-tech-powers-rally-6724121",
-    "War|7db0ef4c-9ff5-4809-84ba-8e045748b3b1",
     "AI|d89ce01d-35ff-4db8-bda2-5d593fd528cf",
     "AI|d8749cbc-c1b5-38a5-827b-a72c852b701e",
     "AI|a8bfaa40-8562-338e-b76a-394aae3e0448",
@@ -5000,7 +4996,11 @@
     "Watchlist|https://www.investing.com/news/economy-news/faa-weighs-letting-ai-direct-aircraft-with-limited-human-intervention--nyt-5096354",
     "Watchlist|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-buys-l3harris-stock-sale-93CH-5096366",
     "Watchlist|https://www.investing.com/news/economy-news/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers-5096374",
-    "War|62917f01-27bd-3d95-a59a-68b032322bef"
+    "War|62917f01-27bd-3d95-a59a-68b032322bef",
+    "AI|bfc54462-d8f0-3db8-a157-a6608992d49a",
+    "AI|6aa8bd16-0f2a-3254-b2ce-0ff85212ee0c",
+    "Watchlist|bfc54462-d8f0-3db8-a157-a6608992d49a",
+    "Watchlist|6aa8bd16-0f2a-3254-b2ce-0ff85212ee0c"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797672719.5642862,
+  "last_check": 1797673644.2064152,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-18"
