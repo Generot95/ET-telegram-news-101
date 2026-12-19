@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/company-news/victory-capital-duallists-vctr-stock-on-nasdaq-texas-93CH-5093534",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/micron-forecasts-secondquarter-revenue-above-estimates-on-steady-memory-chip-demand-5093496",
-    "Cybersecurity|https://www.investing.com/news/company-news/beyond-air-sells-neuronos-stake-to-univo-for-equity-and-milestones-93CH-5093539",
-    "Cybersecurity|https://www.investing.com/news/company-news/progress-software-misses-q4-revenue-guidance-cites-sales-delays-93CH-5093538",
-    "Cybersecurity|https://www.investing.com/news/company-news/knop-board-rejects-iss-recommendation-backs-own-director-nominees-93CH-5093537",
     "Cybersecurity|https://www.investing.com/news/company-news/mobilewalla-forms-telecom-advisory-board-ahead-of-spac-merger-93CH-5093536",
     "Cybersecurity|https://www.investing.com/news/company-news/advantage-solutions-names-ken-hannah-as-cfo-starting-january-2027-93CH-5093535",
     "Cybersecurity|https://www.investing.com/news/company-news/first-tracks-bio-adds-two-directors-one-board-member-to-retire-93CH-5093540",
@@ -5000,7 +4995,12 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/jabil-ceo-michael-dastoor-sells-626m-in-company-stock-93CH-5096336",
     "Watchlist|https://www.investing.com/news/insider-trading-news/jabil-executive-adam-e-berry-sells-295590-in-company-stock-93CH-5096337",
     "Watchlist|https://www.investing.com/news/company-news/first-brands-trustee-challenges-165-million-in-weil-bankruptcy-fees-5096338",
-    "Watchlist|https://www.investing.com/news/commodities-news/three-injured-fire-breaks-out-at-enterprise-in-drone-attacks-on-southern-russia-authorities-say-5096341"
+    "Watchlist|https://www.investing.com/news/commodities-news/three-injured-fire-breaks-out-at-enterprise-in-drone-attacks-on-southern-russia-authorities-say-5096341",
+    "Crypto|5c22413e-79ad-3a1e-afb3-ee80fe53803e",
+    "AI|cb222490-01b7-3b2b-8ff1-c025a5ae317d",
+    "AI|88aaa104-20d5-3c07-97ea-efe1d941eefd",
+    "Watchlist|cb222490-01b7-3b2b-8ff1-c025a5ae317d",
+    "Watchlist|88aaa104-20d5-3c07-97ea-efe1d941eefd"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797669946.0373971,
+  "last_check": 1797670872.8573127,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-18"
