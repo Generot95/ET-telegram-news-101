@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/ftc-doj-tighten-antitrust-oversight-on-reverse-acquihire-transactions-5093809",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/beta-bionics-officer-sells-664550-in-common-stock-93CH-5093790",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/first-mid-bancshares-approves-new-stock-repurchase-program-for-2027-93CH-5093793",
-    "Cybersecurity|https://www.investing.com/news/company-news/minnova-closes-3m-private-placement-for-pl-gold-mine-project-93CH-5093800",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/agco-grants-special-15-million-equity-award-to-ceo-eric-hansotia-93CH-5093807",
-    "Cybersecurity|https://www.investing.com/news/transcripts/earnings-call-transcript-scholastic-tops-q2-2027-forecasts-as-stock-rises-93CH-5093808",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/ftc-doj-tighten-antitrust-oversight-on-reverse-acquihire-transactions-5093809",
     "SG Banks|/companies-markets/energy-commodities/oil-gains-gulf-attacks-and-signs-recent-sell-was-overdone",
     "SG Banks|/companies-markets/nvidia-proposes-new-revenue-sharing-terms-cloud-providers",
     "SG Banks|https://www.investing.com/news/insider-trading-news/beta-bionics-officer-sells-664550-in-common-stock-93CH-5093790",
@@ -5000,7 +4993,14 @@
     "AI|https://www.investing.com/news/stock-market-news/chile-regulator-seeks-30day-halt-at-anglo-american-copper-mine-5096508",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/chile-regulator-seeks-30day-halt-at-anglo-american-copper-mine-5096508",
     "SG Banks|https://www.investing.com/news/stock-market-news/chile-regulator-seeks-30day-halt-at-anglo-american-copper-mine-5096508",
-    "Watchlist|https://www.investing.com/news/stock-market-news/chile-regulator-seeks-30day-halt-at-anglo-american-copper-mine-5096508"
+    "Watchlist|https://www.investing.com/news/stock-market-news/chile-regulator-seeks-30day-halt-at-anglo-american-copper-mine-5096508",
+    "Watchlist|d6e2c746-dd19-3e4d-910a-9fd9e5ebbe4e",
+    "AI|a5574b8e-0b11-34d3-92bd-64181438b043",
+    "Crypto|a5574b8e-0b11-34d3-92bd-64181438b043",
+    "Watchlist|a5574b8e-0b11-34d3-92bd-64181438b043",
+    "War|5d3563e3-27f5-3a1e-bcab-c71316b01193",
+    "Crypto|eace01ad-e51c-3681-bc0d-750bd16a0b70",
+    "Watchlist|5d3563e3-27f5-3a1e-bcab-c71316b01193"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797691113.5024486,
+  "last_check": 1797692023.893162,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
