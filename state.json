@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/two-air-traffic-controllers-who-left-work-before-new-york-crash-not-fired-union-says-5093888",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/tarsus-pharmaceuticals-director-sells-174441-in-common-stock-93CH-5093899",
-    "SG Banks|https://www.investing.com/news/stock-market-news/nvidia-samsung-collaborate-over-hdr10-gaming-in-geforce-now-5093900",
-    "SG Banks|https://www.investing.com/news/company-news/osiris-copper-names-sam-sumer-to-board-thompson-resigns-93CH-5093901",
-    "SG Banks|https://www.investing.com/news/transcripts/earnings-call-transcript-blackberry-tops-q3-2027-estimates-shares-slip-after-hours-93CH-5093902",
-    "SG Banks|https://www.investing.com/news/stock-market-news/nvidias-h200-is-most-advanced-chip-us-will-sell-to-china-but-limit-will-rise-bessent-says-5091953",
-    "Watchlist|https://www.investing.com/news/stock-market-news/senate-democrats-say-trump-broadband-access-program-unfairly-favors-spacex-5093884",
-    "Watchlist|https://www.investing.com/news/stock-market-news/two-air-traffic-controllers-who-left-work-before-new-york-crash-not-fired-union-says-5093888",
     "Watchlist|https://www.investing.com/news/insider-trading-news/tarsus-pharmaceuticals-director-sells-174441-in-common-stock-93CH-5093899",
     "Watchlist|https://www.investing.com/news/stock-market-news/nvidia-samsung-collaborate-over-hdr10-gaming-in-geforce-now-5093900",
     "Watchlist|https://www.investing.com/news/company-news/osiris-copper-names-sam-sumer-to-board-thompson-resigns-93CH-5093901",
@@ -5000,7 +4992,15 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/vietjet-to-take-14-new-planes-including-first-a330neo-jets-93CH-5096560",
     "Watchlist|https://www.investing.com/news/stock-market-news/vietjet-to-take-14-new-planes-including-first-a330neo-jets-93CH-5096560",
     "AI|a03473e8-5941-3175-a243-bf8a0cae71c7",
-    "Watchlist|a03473e8-5941-3175-a243-bf8a0cae71c7"
+    "Watchlist|a03473e8-5941-3175-a243-bf8a0cae71c7",
+    "War|cd1c2162-cc3f-44fb-8204-0e43f6f4e2e6",
+    "AI|122ccc82-3420-3db0-bb79-4f3c4219bfa3",
+    "Watchlist|122ccc82-3420-3db0-bb79-4f3c4219bfa3",
+    "AI|fc7c7982-67d1-3ab6-aca0-693dcb912a55",
+    "AI|5ac47ded-b0f9-36fc-9404-88a5af651ca5",
+    "Watchlist|fc7c7982-67d1-3ab6-aca0-693dcb912a55",
+    "Watchlist|5ac47ded-b0f9-36fc-9404-88a5af651ca5",
+    "Iran|https://www.iranintl.com/en/202612196668"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797710538.6890543,
+  "last_check": 1797711464.2306645,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
