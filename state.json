@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/insider-trading-news/tarsus-pharmaceuticals-director-sells-174441-in-common-stock-93CH-5093899",
-    "AI|https://www.investing.com/news/stock-market-news/nvidia-samsung-collaborate-over-hdr10-gaming-in-geforce-now-5093900",
-    "AI|https://www.investing.com/news/company-news/osiris-copper-names-sam-sumer-to-board-thompson-resigns-93CH-5093901",
-    "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-blackberry-tops-q3-2027-estimates-shares-slip-after-hours-93CH-5093902",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/senate-democrats-say-trump-broadband-access-program-unfairly-favors-spacex-5093884",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/two-air-traffic-controllers-who-left-work-before-new-york-crash-not-fired-union-says-5093888",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/tarsus-pharmaceuticals-director-sells-174441-in-common-stock-93CH-5093899",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/nvidia-samsung-collaborate-over-hdr10-gaming-in-geforce-now-5093900",
@@ -5000,7 +4995,12 @@
     "Watchlist|7142037a-c686-3e66-9a58-6d21dec21f0d",
     "AI|3365a398-2351-3a98-acd5-0cb7fc027c1d",
     "SG Banks|https://www.straitstimes.com/business/nvidia-shares-jump-as-lutnick-defends-china-chip-controls",
-    "Iran|https://www.iranintl.com/en/202612194992"
+    "Iran|https://www.iranintl.com/en/202612194992",
+    "War|WP-MKTW-0005396529",
+    "AI|WP-MKTW-0005396529",
+    "Cybersecurity|WP-MKTW-0005396529",
+    "Watchlist|ccca13bf-5325-3cf5-a513-8f94904feb02",
+    "Watchlist|14bdacf3-ac85-3cc6-bf68-2f9ce9bafd87"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797708680.0759506,
+  "last_check": 1797709614.421598,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
