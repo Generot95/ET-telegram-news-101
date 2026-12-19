@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|e122a1e7-6770-3cbd-9e5b-1a80f99eb722",
-    "SG Banks|b309ed38-c407-38d7-9f88-4a68a33a4592",
-    "AI|5915bac4-5af2-30a6-8b9c-f9774584e3fd",
     "Watchlist|5915bac4-5af2-30a6-8b9c-f9774584e3fd",
     "AI|d5fa177b-9b82-4034-b334-026961ebe11e",
     "Watchlist|d5fa177b-9b82-4034-b334-026961ebe11e",
@@ -5000,7 +4997,10 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/crescent-biopharma-ceo-sells-219207-in-shares-for-taxes-93CH-5096485",
     "Watchlist|https://www.investing.com/news/insider-trading-news/crescent-biopharma-coo-sells-106053-in-company-stock-93CH-5096486",
     "Watchlist|https://www.investing.com/news/insider-trading-news/destination-xl-director-elaine-rubin-sells-220-in-stock-93CH-5096487",
-    "AI|32121e9d-0c88-379b-a38e-14d3823c42df"
+    "AI|32121e9d-0c88-379b-a38e-14d3823c42df",
+    "Watchlist|32121e9d-0c88-379b-a38e-14d3823c42df",
+    "Watchlist|7d5bb71e-9827-3210-8e5f-cf172a72578e",
+    "SG Banks|b309ed38-c407-38d7-9f88-4a68a33a4592"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797687420.2329853,
+  "last_check": 1797688354.0352204,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
