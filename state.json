@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/company-news/prequel-skincare-to-launch-at-ulta-beauty-stores-dec-26-93CH-5093258",
-    "AI|https://www.investing.com/news/stock-market-news/citis-names-preferred-software-picks-after-ai-summit-5093244",
-    "AI|https://www.investing.com/news/stock-market-news/vinci-motorway-traffic-falls-62-in-november-as-high-fuel-prices-hit-light-vehicl-5093245",
-    "AI|https://www.investing.com/news/stock-market-news/who-said-what-at-senate-hearing-with-commerce-secretary-lutnick-5093246",
-    "AI|https://www.investing.com/news/stock-market-news/anthropic-rolls-out-dictation-tool-for-desktop-expands-language-support-5093260",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/2026-box-office-roared-back-as-media-underwent-transformation-5092175",
-    "Cybersecurity|https://www.investing.com/news/economy-news/brazils-galipolo-welcomes-fiscal-package-but-warns-of-structural-challenges-5093196",
-    "Cybersecurity|https://www.investing.com/news/economy-news/tsx-futures-point-higher-amid-upbeat-ai-sentiment-rising-commodity-prices-5092890",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/ageing-populations-could-push-75-of-sovereigns-into-junk-territory-sp-warns-5093247",
     "Cybersecurity|https://www.investing.com/news/analyst-ratings/oportun-financial-stock-price-target-raised-to-15-by-briley-on-eps-growth-93CH-5093252",
     "Cybersecurity|https://www.investing.com/news/analyst-ratings/bausch-health-stock-price-target-raised-to-9-by-raymond-james-on-fcf-strength-93CH-5093253",
@@ -5000,7 +4992,15 @@
     "SG Banks|/companies-markets/sia-passenger-traffic-rises-0-5-november-cargo-loads-decline",
     "SG Banks|/companies-markets/micron-apple-sign-us8-5-billion-deal-us-made-memory-chips",
     "Watchlist|/companies-markets/sia-passenger-traffic-rises-0-5-november-cargo-loads-decline",
-    "Watchlist|/companies-markets/micron-apple-sign-us8-5-billion-deal-us-made-memory-chips"
+    "Watchlist|/companies-markets/micron-apple-sign-us8-5-billion-deal-us-made-memory-chips",
+    "AI|4862c3c4-746a-3287-8bac-01a93618b2ae",
+    "AI|c7140069-a8a8-3719-8db3-b471051d90a7",
+    "Watchlist|c7140069-a8a8-3719-8db3-b471051d90a7",
+    "Watchlist|4862c3c4-746a-3287-8bac-01a93618b2ae",
+    "Crypto|04159ca1-696c-336d-b358-a081ea415ec7",
+    "AI|867c556f-6626-3a85-a301-729929e33f26",
+    "Watchlist|867c556f-6626-3a85-a301-729929e33f26",
+    "AI|4f93dc9a-dc66-3a57-846a-4f164d9b74d4"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797638510.074245,
+  "last_check": 1797639446.618003,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-18"
