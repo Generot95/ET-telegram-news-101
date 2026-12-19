@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|/companies-markets/capital-markets-currencies/us-wall-street-opens-higher-oracle-results-rekindle-ai-trade",
-    "Watchlist|819bc989-716e-3379-bff3-51490ed5e5cb",
-    "Watchlist|/companies-markets/energy-commodities/gold-pares-gains-inflation-fears-keep-fed-hike-bets-alive",
-    "Watchlist|/companies-markets/capital-markets-currencies/us-wall-street-opens-higher-oracle-results-rekindle-ai-trade",
-    "AI|bd899aa5-67a4-3b6f-ba7e-bc9336ad52a0",
-    "SG Banks|https://www.channelnewsasia.com/business/senate-democrats-say-trump-broadband-access-program-unfairly-favors-spacex-6724326",
-    "Watchlist|bd899aa5-67a4-3b6f-ba7e-bc9336ad52a0",
-    "AI|96afab04-058d-3097-8ccb-331bd8715ab1",
-    "AI|59d3466e-45d8-3300-a240-b0c6bf400959",
     "Watchlist|59d3466e-45d8-3300-a240-b0c6bf400959",
     "Watchlist|96afab04-058d-3097-8ccb-331bd8715ab1",
     "War|f42f3600-cf0c-47a9-b2d5-ad297fe00c3a",
@@ -5000,7 +4991,16 @@
     "Watchlist|c93874fa-ebc5-3650-a53e-400f823d0877",
     "Watchlist|ed82038e-b215-356b-b91e-3eae26187a7e",
     "Iran|https://www.iranintl.com/en/202612168785",
-    "SG Banks|/companies-markets/banking-finance/dbs-grows-china-wealth-presence-launch-treasures-private-client-new-centres"
+    "SG Banks|/companies-markets/banking-finance/dbs-grows-china-wealth-presence-launch-treasures-private-client-new-centres",
+    "AI|https://www.investing.com/news/economy-news/iran-says-two-more-tankers-hit-mines-in-hormuz-raising-risk-of-clash-with-us-5096549",
+    "Cybersecurity|https://www.investing.com/news/economy-news/iran-says-two-more-tankers-hit-mines-in-hormuz-raising-risk-of-clash-with-us-5096549",
+    "SG Banks|https://www.investing.com/news/economy-news/iran-says-two-more-tankers-hit-mines-in-hormuz-raising-risk-of-clash-with-us-5096549",
+    "Watchlist|https://www.investing.com/news/economy-news/iran-says-two-more-tankers-hit-mines-in-hormuz-raising-risk-of-clash-with-us-5096549",
+    "SG Banks|/companies-markets/capital-markets-currencies/us-wall-street-opens-higher-oracle-results-rekindle-ai-trade",
+    "Watchlist|/companies-markets/capital-markets-currencies/us-wall-street-opens-higher-oracle-results-rekindle-ai-trade",
+    "War|ef671364-43de-4fdf-839e-88a7ce4bee03",
+    "AI|448d5c5d-df2e-3a39-b718-71c95addbfb6",
+    "Watchlist|448d5c5d-df2e-3a39-b718-71c95addbfb6"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797704983.2763422,
+  "last_check": 1797705898.924876,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
