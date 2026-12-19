@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/company-news/fnx-inc-closes-first-tranche-of-private-placement-at-366m-93CH-5093851",
-    "AI|https://www.investing.com/news/sec-filings/generation-income-properties-receives-nasdaq-notice-on-minimum-market-value-93CH-5093852",
-    "AI|https://www.investing.com/news/company-news/micron-fq1-2027-slides-record-636b-revenue-ai-demand-drives-outlook-93CH-5093856",
-    "AI|https://www.investing.com/news/stock-market-news/laris-growth-acquisition-corp-prices-150m-ipo-on-nasdaq-432SI-5093811",
-    "AI|https://www.investing.com/news/stock-market-news/novo-nordisk-wins-fda-approval-for-nextgeneration-obesity-shot-glemway-5093835",
-    "AI|https://www.investing.com/news/company-news/nanobiotix-updates-jnj1900-trial-timelines-across-cancer-studies-93CH-5093833",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/telephone--data-systems-files-8k-on-array-2027-annual-incentive-plan-93CH-5093844",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/alexandria-real-estate-copresident-sells-172m-in-stock-93CH-5093846",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/freshpet-officer-sells-550689-in-company-stock-93CH-5093847",
-    "Cybersecurity|https://www.investing.com/news/company-news/forward-industries-q4-fy26-slides-sol-gains-fuel-390m-profit-93CH-5093849",
     "Cybersecurity|https://www.investing.com/news/company-news/westbridge-closes-red-willow-solar-sale-for-c105m-93CH-5093850",
     "Cybersecurity|https://www.investing.com/news/company-news/fnx-inc-closes-first-tranche-of-private-placement-at-366m-93CH-5093851",
     "Cybersecurity|https://www.investing.com/news/sec-filings/generation-income-properties-receives-nasdaq-notice-on-minimum-market-value-93CH-5093852",
@@ -5000,7 +4990,17 @@
     "War|4d441f00-4b51-311f-8481-afea23668165",
     "AI|2a03a06e-79cc-3f07-8647-0c5ca77912ef",
     "Cybersecurity|2a03a06e-79cc-3f07-8647-0c5ca77912ef",
-    "Watchlist|2a03a06e-79cc-3f07-8647-0c5ca77912ef"
+    "Watchlist|2a03a06e-79cc-3f07-8647-0c5ca77912ef",
+    "AI|1d72b60c-d9eb-357d-af82-1c85cda65b1f",
+    "Watchlist|1d72b60c-d9eb-357d-af82-1c85cda65b1f",
+    "AI|32495efe-0c96-318d-a95e-826e5b8417ab",
+    "Watchlist|32495efe-0c96-318d-a95e-826e5b8417ab",
+    "AI|98ad85d7-ee5f-33d5-ad45-a646e9c696bd",
+    "AI|54b03ce9-94f6-3102-8db9-961df35812bf",
+    "AI|f0fe4c3a-c07d-3cac-bc59-c7c6f35e6f4b",
+    "Watchlist|98ad85d7-ee5f-33d5-ad45-a646e9c696bd",
+    "Watchlist|54b03ce9-94f6-3102-8db9-961df35812bf",
+    "Watchlist|f0fe4c3a-c07d-3cac-bc59-c7c6f35e6f4b"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797693887.481196,
+  "last_check": 1797694810.1673186,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
