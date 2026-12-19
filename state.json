@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/micron-earnings-preview-key-levels-guidance-bar-and-memory-market-signals-93CH-5093414",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/nike-fiscal-q2-earnings-outlook-low-bar-high-stakes-for-recovery-signals-93CH-5093415",
-    "Cybersecurity|https://www.investing.com/news/company-news/pubmatic-inc-stock-hits-52week-high-at-2350-93CH-5093416",
-    "Cybersecurity|https://www.investing.com/news/company-news/globalstar-stock-hits-52week-high-at-8733-usd-93CH-5093417",
-    "Cybersecurity|https://www.investing.com/news/economy-news/trump-disappointed-so-far-with-feds-warsh-says-rate-cuts-could-help-pay-down-debt-5093430",
-    "SG Banks|https://www.investing.com/news/stock-market-news/lennar-earnings-analysis-questions-answered-and-next-catalysts-93CH-5093411",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/axsome-therapeutics-stock-rating-reiterated-by-mizuho-after-cco-departure-93CH-5093412",
-    "SG Banks|https://www.investing.com/news/stock-market-news/micron-earnings-preview-key-levels-guidance-bar-and-memory-market-signals-93CH-5093414",
-    "SG Banks|https://www.investing.com/news/stock-market-news/nike-fiscal-q2-earnings-outlook-low-bar-high-stakes-for-recovery-signals-93CH-5093415",
-    "SG Banks|https://www.investing.com/news/company-news/pubmatic-inc-stock-hits-52week-high-at-2350-93CH-5093416",
-    "SG Banks|https://www.investing.com/news/company-news/globalstar-stock-hits-52week-high-at-8733-usd-93CH-5093417",
     "SG Banks|https://www.investing.com/news/economy-news/trump-disappointed-so-far-with-feds-warsh-says-rate-cuts-could-help-pay-down-debt-5093430",
     "Watchlist|https://www.investing.com/news/stock-market-news/lennar-earnings-analysis-questions-answered-and-next-catalysts-93CH-5093411",
     "Watchlist|https://www.investing.com/news/analyst-ratings/axsome-therapeutics-stock-rating-reiterated-by-mizuho-after-cco-departure-93CH-5093412",
@@ -5000,7 +4989,18 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/tillys-director-sells-151378-in-company-stock-93CH-5096266",
     "Watchlist|https://www.investing.com/news/insider-trading-news/trimble-ceo-sells-479970-in-company-stock-93CH-5096267",
     "SG Banks|/companies-markets/transport-logistics/vietjet-take-delivery-14-new-aircraft-after-legal-dispute",
-    "Watchlist|/companies-markets/transport-logistics/vietjet-take-delivery-14-new-aircraft-after-legal-dispute"
+    "Watchlist|/companies-markets/transport-logistics/vietjet-take-delivery-14-new-aircraft-after-legal-dispute",
+    "AI|cd3963cf-016f-37b4-be84-10d19b407453",
+    "Watchlist|cd3963cf-016f-37b4-be84-10d19b407453",
+    "AI|https://www.investing.com/news/economy-news/iran-war-threatens-gulf-recovery-as-us-tightens-oil-sanctions-5096270",
+    "AI|https://www.investing.com/news/insider-trading-news/kevin-tang-buys-2754-in-skye-bioscience-shares-93CH-5096282",
+    "Cybersecurity|https://www.investing.com/news/economy-news/iran-war-threatens-gulf-recovery-as-us-tightens-oil-sanctions-5096270",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/kevin-tang-buys-2754-in-skye-bioscience-shares-93CH-5096282",
+    "SG Banks|https://www.investing.com/news/economy-news/iran-war-threatens-gulf-recovery-as-us-tightens-oil-sanctions-5096270",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/kevin-tang-buys-2754-in-skye-bioscience-shares-93CH-5096282",
+    "Watchlist|https://www.investing.com/news/economy-news/iran-war-threatens-gulf-recovery-as-us-tightens-oil-sanctions-5096270",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/kevin-tang-buys-2754-in-skye-bioscience-shares-93CH-5096282",
+    "War|73330bd5-50e8-34e0-8789-f84d83d942b4"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797663443.2727563,
+  "last_check": 1797664377.822333,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-18"
