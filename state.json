@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/insider-trading-news/beta-bionics-officer-sells-664550-in-common-stock-93CH-5093790",
-    "AI|https://www.investing.com/news/sec-filings/first-mid-bancshares-approves-new-stock-repurchase-program-for-2027-93CH-5093793",
-    "AI|https://www.investing.com/news/company-news/minnova-closes-3m-private-placement-for-pl-gold-mine-project-93CH-5093800",
-    "AI|https://www.investing.com/news/sec-filings/agco-grants-special-15-million-equity-award-to-ceo-eric-hansotia-93CH-5093807",
-    "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-scholastic-tops-q2-2027-forecasts-as-stock-rises-93CH-5093808",
     "AI|https://www.investing.com/news/stock-market-news/ftc-doj-tighten-antitrust-oversight-on-reverse-acquihire-transactions-5093809",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/beta-bionics-officer-sells-664550-in-common-stock-93CH-5093790",
     "Cybersecurity|https://www.investing.com/news/sec-filings/first-mid-bancshares-approves-new-stock-repurchase-program-for-2027-93CH-5093793",
@@ -5000,7 +4995,12 @@
     "AI|85ed2746-8f9f-388c-92d5-42a5b4e3800c",
     "Watchlist|85ed2746-8f9f-388c-92d5-42a5b4e3800c",
     "AI|f7bb3684-d520-3cd8-8483-aecb1e5c75e8",
-    "Watchlist|f7bb3684-d520-3cd8-8483-aecb1e5c75e8"
+    "Watchlist|f7bb3684-d520-3cd8-8483-aecb1e5c75e8",
+    "AI|fa01fdc7-9469-37a7-b310-135254eeb844",
+    "AI|https://www.investing.com/news/stock-market-news/chile-regulator-seeks-30day-halt-at-anglo-american-copper-mine-5096508",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/chile-regulator-seeks-30day-halt-at-anglo-american-copper-mine-5096508",
+    "SG Banks|https://www.investing.com/news/stock-market-news/chile-regulator-seeks-30day-halt-at-anglo-american-copper-mine-5096508",
+    "Watchlist|https://www.investing.com/news/stock-market-news/chile-regulator-seeks-30day-halt-at-anglo-american-copper-mine-5096508"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797690182.784516,
+  "last_check": 1797691113.5024486,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
