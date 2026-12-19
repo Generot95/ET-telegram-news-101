@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|468fa323-322f-3d6d-8c04-17012020a09a",
-    "AI|d19295f6-ac25-4f2d-87dc-75b9a96235f7",
-    "AI|63f067ee-af9e-368e-99ea-8aaf417e681a",
-    "AI|4944cb7c-a908-3118-97c4-0225c3aa1cd2",
-    "AI|44f73f4f-df1c-38ec-81d7-6651d148fbb3",
-    "AI|79dff516-6886-316e-a581-ebddbfebc9d9",
-    "AI|cba70b96-9023-3840-a7fa-77a273445135",
-    "Watchlist|d19295f6-ac25-4f2d-87dc-75b9a96235f7",
     "Watchlist|63f067ee-af9e-368e-99ea-8aaf417e681a",
     "Watchlist|4944cb7c-a908-3118-97c4-0225c3aa1cd2",
     "Watchlist|44f73f4f-df1c-38ec-81d7-6651d148fbb3",
@@ -5000,7 +4992,15 @@
     "AI|WP-MKTW-0005396343",
     "Cybersecurity|WP-MKTW-0005396343",
     "SG Banks|/companies-markets/capital-markets-currencies/european-shares-rebound-tech-commodity-stocks-gain-ecb-raises-rates",
-    "Watchlist|/companies-markets/capital-markets-currencies/european-shares-rebound-tech-commodity-stocks-gain-ecb-raises-rates"
+    "Watchlist|/companies-markets/capital-markets-currencies/european-shares-rebound-tech-commodity-stocks-gain-ecb-raises-rates",
+    "AI|c66acf39-febf-358a-96ae-43cecef6ac0d",
+    "Watchlist|c66acf39-febf-358a-96ae-43cecef6ac0d",
+    "AI|893ba0b1-409a-3f5c-a699-cb7f43220ad7",
+    "Watchlist|893ba0b1-409a-3f5c-a699-cb7f43220ad7",
+    "AI|c4c32886-9611-3615-ab31-f87fbf9d8638",
+    "Watchlist|c4c32886-9611-3615-ab31-f87fbf9d8638",
+    "AI|89de4379-e4a7-3708-a8c6-22f480b55f7e",
+    "Watchlist|89de4379-e4a7-3708-a8c6-22f480b55f7e"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797683747.9389725,
+  "last_check": 1797684654.7243497,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
