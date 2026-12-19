@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|03e495d7-ea7d-3c60-bb2c-da9fc78e067c",
-    "Watchlist|e91ff4b6-d949-4a63-8874-c5b1ef2b93b5",
-    "AI|https://www.investing.com/news/stock-market-news/att-pays-59-million-to-settle-state-lawsuits-over-data-breaches-5093290",
-    "AI|https://www.investing.com/news/insider-trading-news/huron-consulting-director-james-h-roth-sells-90400-in-stock-93CH-5093297",
-    "AI|https://www.investing.com/news/stock-market-news/nvidia-mulls-revsharing-for-nonus-data-centers-to-avoid-chip-diversions-5093299",
-    "AI|https://www.investing.com/news/stock-market-news/mizuho-names-top-software-picks-for-2027-as-sector-eyes-rebound-5093300",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/att-pays-59-million-to-settle-state-lawsuits-over-data-breaches-5093290",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/who-said-what-at-senate-hearing-with-commerce-secretary-lutnick-5093246",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/huron-consulting-director-james-h-roth-sells-90400-in-stock-93CH-5093297",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/nvidia-mulls-revsharing-for-nonus-data-centers-to-avoid-chip-diversions-5093299",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/mizuho-names-top-software-picks-for-2027-as-sector-eyes-rebound-5093300",
@@ -5000,7 +4992,15 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/lightspeed-funds-sell-118-million-in-navan-shares-93CH-5096028",
     "Watchlist|https://www.investing.com/news/stock-market-news/vietnams-vietjet-to-take-delivery-of-14-new-airbus-boeing-aircraft-over-2-weeks-5096029",
     "Watchlist|https://www.investing.com/news/stock-market-news/once-shunned-chinese-brands-become-prized-tenants-at-shanghais-luxury-malls-5096015",
-    "Crypto|8bfccbf9-b8b2-3c3b-b6b9-379cbca935a6"
+    "Crypto|8bfccbf9-b8b2-3c3b-b6b9-379cbca935a6",
+    "AI|e9201d04-f27d-3776-a56b-a7369efbf434",
+    "Watchlist|e9201d04-f27d-3776-a56b-a7369efbf434",
+    "AI|https://www.investing.com/news/insider-trading-news/arcus-biosciences-cmo-reports-stock-sales-worth-203210-93CH-5096043",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/arcus-biosciences-cmo-reports-stock-sales-worth-203210-93CH-5096043",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/arcus-biosciences-cmo-reports-stock-sales-worth-203210-93CH-5096043",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/arcus-biosciences-cmo-reports-stock-sales-worth-203210-93CH-5096043",
+    "Cybersecurity|72d84e59-c610-3a2d-90ab-9d50b255ffb7",
+    "Watchlist|72d84e59-c610-3a2d-90ab-9d50b255ffb7"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797644049.1456416,
+  "last_check": 1797644993.3353846,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-18"
