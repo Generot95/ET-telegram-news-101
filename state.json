@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|dc27c49c-8c33-39cb-a9e5-1a8fcdb09d8e",
-    "Watchlist|/international/opec-set-output-quotas-when-security-issues-resolved-saudi-arabia-says",
-    "AI|40691357-a674-3522-9ce0-f865e7ee0926",
-    "Watchlist|40691357-a674-3522-9ce0-f865e7ee0926",
-    "War|3e46598f-869c-3359-b8ca-3d1f8f438f99",
-    "Watchlist|922375dd-3759-328e-8ef3-a8b27f112bc7",
-    "AI|21dadd49-dd71-327f-ae7e-92117c7dd729",
-    "AI|https://www.investing.com/news/world-news/exclusiveus-state-department-takes-some-systems-offline-following-potential-security-incident-internal-memo-shows-5093230",
-    "AI|https://www.investing.com/news/world-news/us-records-first-net-migration-loss-in-more-than-70-years-census-bureausays-5093221",
     "AI|https://www.investing.com/news/stock-market-news/two-sigma-founders-seek-valuation-well-above-20-billion-in-stake-sale--bloomberg-5093265",
     "AI|https://www.investing.com/news/analyst-ratings/terawulf-stock-price-target-cut-to-15-by-freedom-capital-on-risk-valuation-93CH-5093267",
     "AI|https://www.investing.com/news/insider-trading-news/kewaunee-scientific-cfo-sells-514831-in-company-stock-93CH-5093271",
@@ -5000,7 +4991,16 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/arista-networks-director-giancarlo-sells-1m-in-stock-93CH-5095978",
     "Watchlist|https://www.investing.com/news/insider-trading-news/butterfly-network-director-sells-98-million-in-company-stock-93CH-5095979",
     "Watchlist|https://www.investing.com/news/commodities-news/russia-accuses-ukraine-of-black-sea-escalation-5095983",
-    "SG Banks|/international/opec-set-output-quotas-when-security-issues-resolved-saudi-arabia-says"
+    "SG Banks|/international/opec-set-output-quotas-when-security-issues-resolved-saudi-arabia-says",
+    "SG Banks|/companies-markets/energy-commodities/oil-set-weekly-gain-middle-east-tanker-attacks",
+    "Watchlist|/companies-markets/energy-commodities/oil-set-weekly-gain-middle-east-tanker-attacks",
+    "Watchlist|/international/opec-set-output-quotas-when-security-issues-resolved-saudi-arabia-says",
+    "AI|cfc76e92-3145-364b-ba7c-69e8448c67fc",
+    "Watchlist|cfc76e92-3145-364b-ba7c-69e8448c67fc",
+    "AI|2bd009ee-73b0-3b05-835b-6989fa211baf",
+    "AI|f0ca9ce8-911a-3723-9cb0-06b52d9f23c4",
+    "Watchlist|2bd009ee-73b0-3b05-835b-6989fa211baf",
+    "Watchlist|f0ca9ce8-911a-3723-9cb0-06b52d9f23c4"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797641275.6040988,
+  "last_check": 1797642200.8457294,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-18"
