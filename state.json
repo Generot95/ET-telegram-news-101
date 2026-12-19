@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-and-l3harris-sale-93CH-5093864",
-    "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-nike-q2-2027-misses-estimates-as-sales-fall-11-93CH-5093865",
     "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-mission-produce-tops-q4-2026-estimates-shares-slip-93CH-5093866",
     "Watchlist|https://www.investing.com/news/company-news/6k-inc-to-go-public-via-spac-merger-at-550m-valuation-93CH-5093870",
     "Watchlist|https://www.investing.com/news/economy-news/behind-chinas-renewed-push-to-turn-geopolitical-turmoil-into-yuan-gains-5093869",
@@ -5000,7 +4998,9 @@
     "Watchlist|401b1238-4a96-3934-9f06-6355de466398",
     "AI|5d1807a3-7d23-37bd-a943-e0d916975497",
     "Watchlist|5d1807a3-7d23-37bd-a943-e0d916975497",
-    "Watchlist|fceaf3a1-81ef-398e-8177-96fb9977609e"
+    "Watchlist|fceaf3a1-81ef-398e-8177-96fb9977609e",
+    "Crypto|cc8c1c8a-2512-3ab8-87ce-e5514035d408",
+    "War|a9a4adfd-dc2c-353a-af9b-339ad35bc287"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797703115.8994849,
+  "last_check": 1797704033.1107464,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
