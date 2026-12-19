@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/insider-trading-news/tarsus-pharmaceuticals-director-sells-174441-in-common-stock-93CH-5093899",
-    "Watchlist|https://www.investing.com/news/stock-market-news/nvidia-samsung-collaborate-over-hdr10-gaming-in-geforce-now-5093900",
-    "Watchlist|https://www.investing.com/news/company-news/osiris-copper-names-sam-sumer-to-board-thompson-resigns-93CH-5093901",
-    "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-blackberry-tops-q3-2027-estimates-shares-slip-after-hours-93CH-5093902",
-    "Watchlist|https://www.investing.com/news/stock-market-news/nvidias-h200-is-most-advanced-chip-us-will-sell-to-china-but-limit-will-rise-bessent-says-5091953",
-    "SG Banks|https://www.straitstimes.com/business/companies-markets/brunello-cucinelli-loro-piana-probe-reported-cyberattack-on-italian-luxury-firms",
-    "AI|c4ed8122-e15a-32d7-b637-a6a80772980d",
-    "AI|c691446b-89dd-37c6-b273-2c953bf2015e",
-    "AI|c6965d32-c320-32f1-87a9-b2cda2c0bf0f",
-    "Watchlist|c691446b-89dd-37c6-b273-2c953bf2015e",
     "Watchlist|c6965d32-c320-32f1-87a9-b2cda2c0bf0f",
     "Watchlist|c4ed8122-e15a-32d7-b637-a6a80772980d",
     "Watchlist|7df0db52-2c19-3311-b87a-11312b8ab17b",
@@ -5000,7 +4990,17 @@
     "AI|5ac47ded-b0f9-36fc-9404-88a5af651ca5",
     "Watchlist|fc7c7982-67d1-3ab6-aca0-693dcb912a55",
     "Watchlist|5ac47ded-b0f9-36fc-9404-88a5af651ca5",
-    "Iran|https://www.iranintl.com/en/202612196668"
+    "Iran|https://www.iranintl.com/en/202612196668",
+    "War|https://www.investing.com/news/world-news/three-people-rescued-after-us-strike-on-suspected-drug-boat-wsj-reports-5096557",
+    "AI|https://www.investing.com/news/world-news/three-people-rescued-after-us-strike-on-suspected-drug-boat-wsj-reports-5096557",
+    "Cybersecurity|https://www.investing.com/news/world-news/three-people-rescued-after-us-strike-on-suspected-drug-boat-wsj-reports-5096557",
+    "SG Banks|https://www.investing.com/news/world-news/three-people-rescued-after-us-strike-on-suspected-drug-boat-wsj-reports-5096557",
+    "Watchlist|https://www.investing.com/news/world-news/three-people-rescued-after-us-strike-on-suspected-drug-boat-wsj-reports-5096557",
+    "AI|db459965-26ad-3b39-be7f-a8ffa67c6611",
+    "Watchlist|a43241f5-3e88-36c7-8992-7ed2ce8c3919",
+    "AI|eaf1a957-7812-3635-880f-3fa33e359d4b",
+    "Watchlist|db459965-26ad-3b39-be7f-a8ffa67c6611",
+    "Watchlist|eaf1a957-7812-3635-880f-3fa33e359d4b"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797711464.2306645,
+  "last_check": 1797712391.2998853,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
