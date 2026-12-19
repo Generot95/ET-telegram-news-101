@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/company-news/trinity-capital-declares-051-q1-2027-dividend-29th-straight-quarter-93CH-5093614",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/guidewire-software-shareholders-approve-board-proposals-at-annual-meeting-93CH-5093619",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/canada-stocks-higher-at-close-of-trade-sptsx-composite-up-084-5093622",
-    "Cybersecurity|https://www.investing.com/news/economy-news/lutnick-says-chiptracking-requirement-in-the-works-5093632",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/mexico-stocks-higher-at-close-of-trade-spbmv-ipc-up-099-5093634",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-221-5093645",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/regeneron-evp-marion-mccourt-sells-577904-in-company-stock-93CH-5093646",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/bausch--lomb-appoints-interim-ceo-under-management-agreement-with-bausch-health-93CH-5093660",
-    "Cybersecurity|https://www.investing.com/news/company-news/im-cannabis-completes-51-acquisition-of-polish-defense-firm-sdi-93CH-5093661",
-    "Cybersecurity|https://www.investing.com/news/company-news/oruka-therapeutics-closes-920m-public-offering-of-common-stock-93CH-5093606",
-    "Cybersecurity|https://www.investing.com/news/company-news/lennar-buys-las-vegas-cashman-center-site-for-housing-93CH-5093608",
     "Cybersecurity|https://www.investing.com/news/company-news/mp-materials-adds-former-valero-energy-ceo-to-its-board-93CH-5093611",
     "Cybersecurity|https://www.investing.com/news/company-news/cousins-properties-declares-q4-2026-dividend-of-032-per-share-93CH-5093610",
     "Cybersecurity|https://www.investing.com/news/company-news/farmer-mac-completes-first-mortgage-reinsurance-deal-for-81m-capacity-93CH-5093609",
@@ -5000,7 +4989,18 @@
     "Iran|https://www.iranintl.com/en/202612170633",
     "AI|40c18260-c6ea-3bf7-8d8b-439b9d912637",
     "Cybersecurity|34d501a9-c1f0-3e51-960b-836d27b6d7d6",
-    "Watchlist|40c18260-c6ea-3bf7-8d8b-439b9d912637"
+    "Watchlist|40c18260-c6ea-3bf7-8d8b-439b9d912637",
+    "Crypto|9dcc918a-3be1-3044-843b-57f8d117abc3",
+    "Cybersecurity|7615803b-8110-3aa4-9368-866e882e966f",
+    "Watchlist|7615803b-8110-3aa4-9368-866e882e966f",
+    "Watchlist|f7deec44-3882-3135-9591-934d4e3537cf",
+    "AI|https://www.investing.com/news/insider-trading-news/korro-bio-executive-oliver-dolan-sells-17585-in-common-stock-93CH-5096417",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/korro-bio-executive-oliver-dolan-sells-17585-in-common-stock-93CH-5096417",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/korro-bio-executive-oliver-dolan-sells-17585-in-common-stock-93CH-5096417",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/korro-bio-executive-oliver-dolan-sells-17585-in-common-stock-93CH-5096417",
+    "AI|109703c0-8193-34da-8d07-da5063d83b9b",
+    "Watchlist|109703c0-8193-34da-8d07-da5063d83b9b",
+    "Crypto|b721c49e-15a9-33dd-abc0-853942c134c6"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797675486.5414677,
+  "last_check": 1797676388.18708,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-18"
