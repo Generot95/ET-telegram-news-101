@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|052f8013-abf9-33cd-824e-28a1fb4e63b4",
-    "War|8e9e6016-664e-30d2-9744-09c4985f7c28",
     "Iran|https://www.iranintl.com/en/202612151591",
     "AI|5365c834-e13c-33d7-84af-794d954d103d",
     "Watchlist|5365c834-e13c-33d7-84af-794d954d103d",
@@ -5000,7 +4998,9 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/evolent-health-ceo-sells-68428-in-common-stock-93CH-5096311",
     "Watchlist|https://www.investing.com/news/stock-market-news/what-is-the-revenue-and-earnings-potential-for-tesla-from-fsd-eu-adoption-5096313",
     "SG Banks|https://www.straitstimes.com/business/invest/is-your-career-at-risk-here-are-the-jobs-in-the-ai-line-of-fire",
-    "Watchlist|/companies-markets/telcos-media-tech/nvidias-stock-swings-wildly-scrutiny-ceo-jensen-huang-lingers-over-firm"
+    "Watchlist|/companies-markets/telcos-media-tech/nvidias-stock-swings-wildly-scrutiny-ceo-jensen-huang-lingers-over-firm",
+    "SG Banks|/companies-markets/telcos-media-tech/seedly-hit-data-breach-some-users-financial-account-details-personal-information-exposed",
+    "Watchlist|/companies-markets/telcos-media-tech/seedly-hit-data-breach-some-users-financial-account-details-personal-information-exposed"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797668111.7010615,
+  "last_check": 1797669021.5270166,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-18"
