@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-mission-produce-tops-q4-2026-estimates-shares-slip-93CH-5093866",
-    "Watchlist|https://www.investing.com/news/company-news/6k-inc-to-go-public-via-spac-merger-at-550m-valuation-93CH-5093870",
-    "Watchlist|https://www.investing.com/news/economy-news/behind-chinas-renewed-push-to-turn-geopolitical-turmoil-into-yuan-gains-5093869",
-    "Watchlist|https://www.investing.com/news/stock-market-news/brazilian-airline-gol-secures-guarantee-to-unlock-470-million-bndes-loan-5093872",
-    "Iran|https://www.iranintl.com/en/202612168785",
-    "AI|819bc989-716e-3379-bff3-51490ed5e5cb",
-    "Crypto|186036cd-3f25-3fe7-b152-ea3d18616c6e",
-    "SG Banks|/companies-markets/banking-finance/dbs-grows-china-wealth-presence-launch-treasures-private-client-new-centres",
-    "SG Banks|/companies-markets/energy-commodities/gold-pares-gains-inflation-fears-keep-fed-hike-bets-alive",
     "SG Banks|/companies-markets/capital-markets-currencies/us-wall-street-opens-higher-oracle-results-rekindle-ai-trade",
     "Watchlist|819bc989-716e-3379-bff3-51490ed5e5cb",
     "Watchlist|/companies-markets/energy-commodities/gold-pares-gains-inflation-fears-keep-fed-hike-bets-alive",
@@ -5000,7 +4991,16 @@
     "Watchlist|5d1807a3-7d23-37bd-a943-e0d916975497",
     "Watchlist|fceaf3a1-81ef-398e-8177-96fb9977609e",
     "Crypto|cc8c1c8a-2512-3ab8-87ce-e5514035d408",
-    "War|a9a4adfd-dc2c-353a-af9b-339ad35bc287"
+    "War|a9a4adfd-dc2c-353a-af9b-339ad35bc287",
+    "Iran|https://www.iranintl.com/en/202612192554",
+    "War|c7194a73-b1c4-3014-92b7-b9f5586a5ca7",
+    "Watchlist|c7194a73-b1c4-3014-92b7-b9f5586a5ca7",
+    "AI|c93874fa-ebc5-3650-a53e-400f823d0877",
+    "AI|ed82038e-b215-356b-b91e-3eae26187a7e",
+    "Watchlist|c93874fa-ebc5-3650-a53e-400f823d0877",
+    "Watchlist|ed82038e-b215-356b-b91e-3eae26187a7e",
+    "Iran|https://www.iranintl.com/en/202612168785",
+    "SG Banks|/companies-markets/banking-finance/dbs-grows-china-wealth-presence-launch-treasures-private-client-new-centres"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797704033.1107464,
+  "last_check": 1797704983.2763422,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
