@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/nike-fiscal-q2-earnings-outlook-low-bar-high-stakes-for-recovery-signals-93CH-5093415",
-    "AI|https://www.investing.com/news/company-news/pubmatic-inc-stock-hits-52week-high-at-2350-93CH-5093416",
-    "AI|https://www.investing.com/news/company-news/globalstar-stock-hits-52week-high-at-8733-usd-93CH-5093417",
-    "AI|https://www.investing.com/news/economy-news/trump-disappointed-so-far-with-feds-warsh-says-rate-cuts-could-help-pay-down-debt-5093430",
-    "AI|https://www.investing.com/news/stock-market-news/general-mills-earnings-analysis-questions-answered-and-next-catalysts-93CH-5093391",
-    "AI|https://www.investing.com/news/stock-market-news/factset-earnings-analysis-questions-answered-and-next-catalysts-93CH-5093392",
-    "AI|https://www.investing.com/news/stock-market-news/vail-resorts-backs-chapeks-election-to-board-marking-shift-in-oasis-proxy-fight-5093409",
-    "AI|https://www.investing.com/news/stock-market-news/millerknoll-earnings-analysis-questions-answered-and-next-catalysts-93CH-5093410",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/lennar-earnings-analysis-questions-answered-and-next-catalysts-93CH-5093411",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/axsome-therapeutics-stock-rating-reiterated-by-mizuho-after-cco-departure-93CH-5093412",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/micron-earnings-preview-key-levels-guidance-bar-and-memory-market-signals-93CH-5093414",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/nike-fiscal-q2-earnings-outlook-low-bar-high-stakes-for-recovery-signals-93CH-5093415",
     "Cybersecurity|https://www.investing.com/news/company-news/pubmatic-inc-stock-hits-52week-high-at-2350-93CH-5093416",
@@ -5000,7 +4990,17 @@
     "Watchlist|24343692-301a-3f21-804b-15d2945c1ff0",
     "Crypto|d9cd0774-23e5-36c5-b6fb-c95efe7d7ea4",
     "Watchlist|9aeafa0d-1d36-34db-86bc-1b4eb171c00c",
-    "AI|9aeafa0d-1d36-34db-86bc-1b4eb171c00c"
+    "AI|9aeafa0d-1d36-34db-86bc-1b4eb171c00c",
+    "AI|https://www.investing.com/news/insider-trading-news/tillys-director-sells-151378-in-company-stock-93CH-5096266",
+    "AI|https://www.investing.com/news/insider-trading-news/trimble-ceo-sells-479970-in-company-stock-93CH-5096267",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/tillys-director-sells-151378-in-company-stock-93CH-5096266",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/trimble-ceo-sells-479970-in-company-stock-93CH-5096267",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/tillys-director-sells-151378-in-company-stock-93CH-5096266",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/trimble-ceo-sells-479970-in-company-stock-93CH-5096267",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/tillys-director-sells-151378-in-company-stock-93CH-5096266",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/trimble-ceo-sells-479970-in-company-stock-93CH-5096267",
+    "SG Banks|/companies-markets/transport-logistics/vietjet-take-delivery-14-new-aircraft-after-legal-dispute",
+    "Watchlist|/companies-markets/transport-logistics/vietjet-take-delivery-14-new-aircraft-after-legal-dispute"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797662540.4563904,
+  "last_check": 1797663443.2727563,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-18"
