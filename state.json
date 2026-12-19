@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/insider-trading-news/eastern-co-director-john-everets-buys-25877-in-stock-93CH-5093912",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/tarsus-pharmaceuticals-cmo-sells-over-605000-in-common-stock-93CH-5093914",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/replimune-director-sells-679-million-in-stock-93CH-5093915",
-    "SG Banks|https://www.investing.com/news/economy-news/japans-core-consumer-inflation-jumps-in-november-5093916",
-    "SG Banks|https://www.investing.com/news/economy-news/arkansas-supreme-court-suspends-chief-justice-amid-bar-exam-scandal-5093917",
     "SG Banks|https://www.investing.com/news/stock-market-news/nike-misses-quarterly-revenue-estimates-as-china-weakness-drags-turnaround-5093563",
     "SG Banks|https://www.investing.com/news/transcripts/earnings-call-transcript-micron-tops-q1-2027-estimates-shares-swing-lower-93CH-5093921",
     "Watchlist|https://www.investing.com/news/insider-trading-news/eastern-co-director-john-everets-buys-25877-in-stock-93CH-5093912",
@@ -5000,7 +4995,12 @@
     "SG Banks|https://www.investing.com/news/insider-trading-news/clean-energy-fuels-ceo-buys-57000-in-common-stock-93CH-5096567",
     "SG Banks|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-in-custody-accounts-93CH-5096568",
     "Watchlist|https://www.investing.com/news/insider-trading-news/clean-energy-fuels-ceo-buys-57000-in-common-stock-93CH-5096567",
-    "Watchlist|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-in-custody-accounts-93CH-5096568"
+    "Watchlist|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-in-custody-accounts-93CH-5096568",
+    "AI|e39a3611-9d5a-3714-a838-c238ae73285c",
+    "Watchlist|e39a3611-9d5a-3714-a838-c238ae73285c",
+    "AI|10a5d894-8c5a-35f9-8133-18d12ec4a42f",
+    "Watchlist|10a5d894-8c5a-35f9-8133-18d12ec4a42f",
+    "War|49a8e504-5c21-4b43-8916-78fa7db1a554"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797715145.1073964,
+  "last_check": 1797716061.3262398,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
