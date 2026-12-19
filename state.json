@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|WP-MKTW-0005395433",
-    "AI|WP-MKTW-0005395433",
-    "Cybersecurity|WP-MKTW-0005395433",
     "Iran|https://www.iranintl.com/en/202612161598",
     "AI|3c664bdc-c722-34c8-8b0b-8dc8e1a722ef",
     "AI|c2c26b3c-2c8b-3e85-ad16-002d440e480f",
@@ -5000,7 +4997,10 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/balloons-with-cigarettes-hit-ryanair-plane-at-kaunas-airport-5096443",
     "Watchlist|https://www.investing.com/news/investment-ideas/bumble-stock-delivers-68-return-after-investingpro-fair-value-call-93CH-5096444",
     "SG Banks|8d2f333c-5153-312b-afa8-ece92f09c923",
-    "SG Banks|https://www.straitstimes.com/business/companies-markets/stocks-surge-nasdaq-jumps-about-4-as-tech-powers-rally"
+    "SG Banks|https://www.straitstimes.com/business/companies-markets/stocks-surge-nasdaq-jumps-about-4-as-tech-powers-rally",
+    "Cybersecurity|b48ade0b-5c64-39e5-bb3e-b3c990e5ae42",
+    "AI|749aae9d-b165-3a44-8975-342f3b054795",
+    "Watchlist|749aae9d-b165-3a44-8975-342f3b054795"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797679157.9691963,
+  "last_check": 1797680070.3115757,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
