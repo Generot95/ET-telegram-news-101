@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/insider-trading-news/aflac-director-karole-lloyd-sells-594259-in-stock-93CH-5093863",
-    "AI|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-and-l3harris-sale-93CH-5093864",
-    "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-nike-q2-2027-misses-estimates-as-sales-fall-11-93CH-5093865",
-    "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-mission-produce-tops-q4-2026-estimates-shares-slip-93CH-5093866",
-    "AI|https://www.investing.com/news/company-news/6k-inc-to-go-public-via-spac-merger-at-550m-valuation-93CH-5093870",
-    "AI|https://www.investing.com/news/economy-news/behind-chinas-renewed-push-to-turn-geopolitical-turmoil-into-yuan-gains-5093869",
-    "AI|https://www.investing.com/news/stock-market-news/brazilian-airline-gol-secures-guarantee-to-unlock-470-million-bndes-loan-5093872",
-    "AI|https://www.investing.com/news/stock-market-news/amazon-faces-new-nyc-delivery-curbs-as-lawmakers-pass-mamdanibacked-bill-5093859",
-    "Cybersecurity|https://www.investing.com/news/company-news/byline-bancorp-to-acquire-fnbc-bank--trust-in-665m-deal-93CH-5093862",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/aflac-director-karole-lloyd-sells-594259-in-stock-93CH-5093863",
-    "Cybersecurity|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-and-l3harris-sale-93CH-5093864",
     "Cybersecurity|https://www.investing.com/news/transcripts/earnings-call-transcript-nike-q2-2027-misses-estimates-as-sales-fall-11-93CH-5093865",
     "Cybersecurity|https://www.investing.com/news/transcripts/earnings-call-transcript-mission-produce-tops-q4-2026-estimates-shares-slip-93CH-5093866",
     "Cybersecurity|https://www.investing.com/news/company-news/6k-inc-to-go-public-via-spac-merger-at-550m-valuation-93CH-5093870",
@@ -5000,7 +4989,18 @@
     "Crypto|f22927d2-95da-3c42-8078-e1012d4ea897",
     "Watchlist|7031073b-b0ea-3b99-9e55-20e798349f20",
     "War|8fcb05e0-039d-33e0-ac01-762ddf3fe49a",
-    "SG Banks|https://www.channelnewsasia.com/world/us-faa-denies-ai-air-traffic-control-6727306"
+    "SG Banks|https://www.channelnewsasia.com/world/us-faa-denies-ai-air-traffic-control-6727306",
+    "AI|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-and-l3harris-sale-93CH-5096541",
+    "Cybersecurity|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-and-l3harris-sale-93CH-5096541",
+    "SG Banks|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-and-l3harris-sale-93CH-5096541",
+    "Watchlist|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-and-l3harris-sale-93CH-5096541",
+    "Watchlist|ef74ae04-d285-36ab-a73d-7cc08ca177ae",
+    "Crypto|b9ff8303-5ed5-384f-a4a8-5e2d1e5d30f8",
+    "Iran|https://www.iranintl.com/en/202612197211",
+    "War|https://www.investing.com/news/world-news/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-four-peacekeepers-5096493",
+    "War|https://www.investing.com/news/world-news/mexican-waterways-choked-with-waste-from-booming-tequila-industry-5096460",
+    "War|https://www.investing.com/news/world-news/un-security-council-backs-phased-unifil-exit-from-lebanon-5095451",
+    "War|https://www.investing.com/news/world-news/costa-rica-extradites-suspected-drug-trafficking-ringleader-to-us-5096525"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797700354.1966035,
+  "last_check": 1797701299.2326617,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
