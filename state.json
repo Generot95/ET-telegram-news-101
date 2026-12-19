@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/ceribell-stock-price-target-raised-to-37-by-td-cowen-on-patent-case-confidence-93CH-5093397",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/t1-energy-stock-rating-reiterated-by-needham-amid-equity-raise-and-g2-debt-financing-hopes-93CH-5093398",
     "Cybersecurity|https://www.investing.com/news/company-news/plumas-bancorp-extends-25m-buyback-program-through-2027-93CH-5093377",
     "Cybersecurity|https://www.investing.com/news/company-news/donegal-group-declares-quarterly-dividend-for-class-a-and-b-shares-93CH-5093376",
     "SG Banks|https://www.investing.com/news/company-news/necb-declares-special-and-quarterly-dividends-of-025-each-93CH-5093378",
@@ -5000,7 +4998,9 @@
     "Watchlist|https://www.investing.com/news/company-news/kroger-to-hire-former-walmart-executive-as-chief-merchant-officer--wsj-5096216",
     "Watchlist|https://www.investing.com/news/insider-trading-news/farmers--merchants-bancorp-director-buys-30830-in-stock-93CH-5096226",
     "Watchlist|https://www.investing.com/news/insider-trading-news/guidewire-software-officer-sells-over-276000-in-stock-93CH-5096227",
-    "Watchlist|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-buys-and-l3harris-stock-sale-93CH-5096228"
+    "Watchlist|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-buys-and-l3harris-stock-sale-93CH-5096228",
+    "SG Banks|https://www.channelnewsasia.com/business/faa-officials-push-ai-take-some-air-traffic-control-duties-nyt-reports-6726741",
+    "War|fcebc893-5041-319b-aca5-a20c49d9f887"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797656991.3547492,
+  "last_check": 1797657895.0324838,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-18"
