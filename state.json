@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/sec-filings/generation-income-properties-receives-nasdaq-notice-on-minimum-market-value-93CH-5093852",
-    "Watchlist|https://www.investing.com/news/company-news/micron-fq1-2027-slides-record-636b-revenue-ai-demand-drives-outlook-93CH-5093856",
-    "AI|929fe89d-fd6a-3684-a68a-1b324475a900",
-    "AI|8cc78b7a-0b01-38cb-b38d-4b308d647d5a",
-    "Cybersecurity|8cc78b7a-0b01-38cb-b38d-4b308d647d5a",
-    "Watchlist|929fe89d-fd6a-3684-a68a-1b324475a900",
-    "Watchlist|8cc78b7a-0b01-38cb-b38d-4b308d647d5a",
-    "Watchlist|7031264d-ffd2-3e0d-81b3-997458c018b1",
-    "SG Banks|/companies-markets/billion-dollar-company-s80-million-del-monte-pacifics-rise-and-fall",
-    "SG Banks|/companies-markets/stis-recent-decline-opens-better-entry-point-acquire-singapore-stocks-2027-jpmorgan",
-    "Watchlist|/companies-markets/billion-dollar-company-s80-million-del-monte-pacifics-rise-and-fall",
-    "Watchlist|/companies-markets/stis-recent-decline-opens-better-entry-point-acquire-singapore-stocks-2027-jpmorgan",
     "Watchlist|4a1840f5-3a52-3c9d-b892-9dbf39792e8e",
     "Watchlist|18e09864-edda-3d5e-ae7a-f70677445736",
     "War|WP-MKTW-0005374022",
@@ -5000,7 +4988,19 @@
     "Watchlist|b2565ca4-e075-365a-9043-350e2e1e531d",
     "Watchlist|https://www.investing.com/news/world-news/costa-rica-extradites-suspected-drug-trafficking-ringleader-to-us-5096525",
     "Watchlist|https://www.investing.com/news/world-news/trump-administration-moved-to-send-7-billion-in-arms-to-israel-ny-times-reports-5096106",
-    "Watchlist|https://www.investing.com/news/stock-market-news/iraq-clears-preliminary-chevron-exxon-oilfield-deals-tied-to-oil-prices--report-5096526"
+    "Watchlist|https://www.investing.com/news/stock-market-news/iraq-clears-preliminary-chevron-exxon-oilfield-deals-tied-to-oil-prices--report-5096526",
+    "Watchlist|83f28278-9bd1-384a-a66d-1519b165ba1d",
+    "AI|f2015efd-027e-37da-85ba-4c4ceb4346e0",
+    "Watchlist|f2015efd-027e-37da-85ba-4c4ceb4346e0",
+    "AI|https://www.investing.com/news/economy-news/andy-burnham-pushes-to-replace-house-of-lords-with-senate-5096529",
+    "Cybersecurity|https://www.investing.com/news/economy-news/andy-burnham-pushes-to-replace-house-of-lords-with-senate-5096529",
+    "SG Banks|https://www.investing.com/news/economy-news/andy-burnham-pushes-to-replace-house-of-lords-with-senate-5096529",
+    "Watchlist|https://www.investing.com/news/economy-news/andy-burnham-pushes-to-replace-house-of-lords-with-senate-5096529",
+    "AI|f1d799f6-373b-3cc8-9115-5b76513d2d73",
+    "Watchlist|f1d799f6-373b-3cc8-9115-5b76513d2d73",
+    "SG Banks|/companies-markets/billion-dollar-company-s80-million-del-monte-pacifics-rise-and-fall",
+    "Watchlist|7031264d-ffd2-3e0d-81b3-997458c018b1",
+    "Watchlist|/companies-markets/billion-dollar-company-s80-million-del-monte-pacifics-rise-and-fall"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797696655.5398397,
+  "last_check": 1797697567.05578,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
