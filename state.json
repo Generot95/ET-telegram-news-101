@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/insider-trading-news/tarsus-pharmaceuticals-cmo-sells-over-605000-in-common-stock-93CH-5093914",
-    "AI|https://www.investing.com/news/insider-trading-news/replimune-director-sells-679-million-in-stock-93CH-5093915",
-    "AI|https://www.investing.com/news/economy-news/japans-core-consumer-inflation-jumps-in-november-5093916",
-    "AI|https://www.investing.com/news/economy-news/arkansas-supreme-court-suspends-chief-justice-amid-bar-exam-scandal-5093917",
-    "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-micron-tops-q1-2027-estimates-shares-swing-lower-93CH-5093921",
     "AI|https://www.investing.com/news/company-news/blackberry-q3-fy27-slides-earnings-beat-ebitda-soars-81-93CH-5093905",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/eastern-co-director-john-everets-buys-25877-in-stock-93CH-5093912",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/tarsus-pharmaceuticals-cmo-sells-over-605000-in-common-stock-93CH-5093914",
@@ -5000,7 +4995,12 @@
     "SG Banks|https://www.straitstimes.com/business/us-appeals-court-overturns-us525-million-patent-verdict-against-amazon",
     "Watchlist|17c17f75-aef1-3ced-88d6-bd9a6e5a6d5c",
     "SG Banks|/companies-markets/jpmorgan-sees-sti-dip-entry-point-sets-6200-bull-target-2027",
-    "Watchlist|/companies-markets/jpmorgan-sees-sti-dip-entry-point-sets-6200-bull-target-2027"
+    "Watchlist|/companies-markets/jpmorgan-sees-sti-dip-entry-point-sets-6200-bull-target-2027",
+    "Crypto|08b2fbde-c31d-3218-8e39-707e3cd76ba9",
+    "SG Banks|https://www.straitstimes.com/business/he-gave-up-university-to-save-his-mothers-money-but-got-paid-to-learn-in-the-world-of-start-ups",
+    "SG Banks|https://www.straitstimes.com/business/beware-stock-tips-on-social-media-besides-unqualified-advice-some-may-be-scams",
+    "AI|6274dd36-c6ae-3a4d-aafa-975f0cd97299",
+    "Watchlist|6274dd36-c6ae-3a4d-aafa-975f0cd97299"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797713308.4158907,
+  "last_check": 1797714242.4229472,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
