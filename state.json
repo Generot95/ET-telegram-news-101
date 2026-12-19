@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|92e39e24-007a-39ae-8348-7c41cf70b24f",
-    "AI|2a1ff64d-b097-326a-8f2e-376904d7cfc9",
-    "AI|f18b9660-3b16-371c-bb75-7ae253d97940",
-    "Crypto|3a6cefc5-0c56-3cc5-be42-0a54d7e7e190",
-    "War|https://www.investing.com/news/commodities-news/us-in-early-talks-to-send-oil-to-china-for-refining-energy-secretary-says-5093380",
-    "AI|https://www.investing.com/news/company-news/necb-declares-special-and-quarterly-dividends-of-025-each-93CH-5093378",
     "AI|https://www.investing.com/news/commodities-news/us-in-early-talks-to-send-oil-to-china-for-refining-energy-secretary-says-5093380",
     "AI|https://www.investing.com/news/stock-market-news/meta-plans-enterprise-version-of-muse-ai-assistant-in-first-half-of-2027-the-information-reports-5093381",
     "AI|https://www.investing.com/news/analyst-ratings/needham-raises-fervo-energy-stock-price-target-to-22-on-doe-financing-commitment-93CH-5093382",
@@ -5000,7 +4994,13 @@
     "AI|d51b3cf5-f66e-3230-88c7-8d6ffe39b421",
     "Watchlist|d51b3cf5-f66e-3230-88c7-8d6ffe39b421",
     "AI|7762be55-c2ea-367b-adb6-4788d6ec2b96",
-    "Watchlist|7762be55-c2ea-367b-adb6-4788d6ec2b96"
+    "Watchlist|7762be55-c2ea-367b-adb6-4788d6ec2b96",
+    "AI|d76430a3-6dad-3673-a751-575949f7bc80",
+    "Watchlist|d76430a3-6dad-3673-a751-575949f7bc80",
+    "AI|https://www.investing.com/news/insider-trading-news/authid-director-michael-koehneman-buys-7592-in-stock-93CH-5096207",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/authid-director-michael-koehneman-buys-7592-in-stock-93CH-5096207",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/authid-director-michael-koehneman-buys-7592-in-stock-93CH-5096207",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/authid-director-michael-koehneman-buys-7592-in-stock-93CH-5096207"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797655148.5079844,
+  "last_check": 1797656058.8200617,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-18"
