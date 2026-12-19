@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/insider-trading-news/saba-capital-buys-880271-in-blackrock-tcp-capital-stock-93CH-5093980",
-    "SG Banks|https://www.investing.com/news/stock-market-news/fairmount-biotech-spac-prices-75m-ipo-on-nasdaq-432SI-5093967",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-pro-medicus-stock-surging-today-93CH-5093981",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-reddit-stock-falling-afterhours-today-93CH-5093982",
     "Watchlist|https://www.investing.com/news/stock-market-news/us-democrats-question-spacex-treatment-in-425-bln-broadband-fund--reports-5093968",
     "Watchlist|https://www.investing.com/news/company-news/fairmount-biotech-spac-prices-75m-ipo-on-nasdaq-as-ffm-93CH-5093969",
@@ -5000,7 +4997,10 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/beta-bionics-officer-sells-7015-in-company-stock-93CH-5096645",
     "Watchlist|https://www.investing.com/news/insider-trading-news/tfs-financial-cfo-sells-115218-in-company-stock-93CH-5096646",
     "AI|feb89dbc-a651-30cb-beb8-f30180e2da3b",
-    "Watchlist|feb89dbc-a651-30cb-beb8-f30180e2da3b"
+    "Watchlist|feb89dbc-a651-30cb-beb8-f30180e2da3b",
+    "War|1f8bcc43-059a-3ffa-92c5-39dad795e932",
+    "AI|67a374f8-0c55-3849-9e71-de5380e1f6a9",
+    "Watchlist|67a374f8-0c55-3849-9e71-de5380e1f6a9"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797723438.4997084,
+  "last_check": 1797724350.0156302,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
