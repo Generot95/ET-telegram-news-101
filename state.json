@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/canada-stocks-higher-at-close-of-trade-sptsx-composite-up-084-5093622",
-    "Watchlist|https://www.investing.com/news/economy-news/lutnick-says-chiptracking-requirement-in-the-works-5093632",
-    "Watchlist|https://www.investing.com/news/stock-market-news/mexico-stocks-higher-at-close-of-trade-spbmv-ipc-up-099-5093634",
     "Watchlist|https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-221-5093645",
     "Watchlist|https://www.investing.com/news/insider-trading-news/regeneron-evp-marion-mccourt-sells-577904-in-company-stock-93CH-5093646",
     "Watchlist|https://www.investing.com/news/sec-filings/bausch--lomb-appoints-interim-ceo-under-management-agreement-with-bausch-health-93CH-5093660",
@@ -5000,7 +4997,10 @@
     "SG Banks|https://www.investing.com/news/insider-trading-news/genedx-holdings-cfo-sells-186214-in-common-stock-93CH-5096426",
     "Watchlist|https://www.investing.com/news/company-news/cosnova-targets-108-billion-us-beauty-market-with-walmart-expansion-5096419",
     "Watchlist|https://www.investing.com/news/insider-trading-news/prospect-capital-director-buys-26750-in-common-stock-93CH-5096427",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/genedx-holdings-cfo-sells-186214-in-common-stock-93CH-5096426"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/genedx-holdings-cfo-sells-186214-in-common-stock-93CH-5096426",
+    "AI|9c3e19d6-17b8-308a-886a-a1ef55a20791",
+    "Watchlist|9c3e19d6-17b8-308a-886a-a1ef55a20791",
+    "War|b0dad8a1-77c8-42d7-b5e9-978302360406"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,8 +5091,8 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797677326.64604,
+  "last_check": 1797678242.643092,
   "last_board": "2026-10-27",
   "commands_version": 9,
-  "last_report": "2026-12-18"
+  "last_report": "2026-12-19"
 }
