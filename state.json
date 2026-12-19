@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|https://www.investing.com/news/world-news/trump-fires-deputy-un-envoy-after-reports-of-friction-at-us-mission-5093276",
-    "War|https://www.investing.com/news/world-news/us-records-first-net-migration-loss-in-more-than-70-years-census-bureausays-5093221",
-    "War|https://www.investing.com/news/world-news/venezuelas-maduro-due-in-court-to-argue-for-immunity-from-us-charges-5092133",
-    "War|https://www.investing.com/news/world-news/trumps-board-of-peace-signs-agreement-with-egypt-to-train-new-gaza-police-force-5093289",
-    "AI|https://www.investing.com/news/stock-market-news/lennar-earnings-analysis-questions-answered-and-next-catalysts-93CH-5093411",
-    "AI|https://www.investing.com/news/analyst-ratings/axsome-therapeutics-stock-rating-reiterated-by-mizuho-after-cco-departure-93CH-5093412",
-    "AI|https://www.investing.com/news/stock-market-news/micron-earnings-preview-key-levels-guidance-bar-and-memory-market-signals-93CH-5093414",
     "AI|https://www.investing.com/news/stock-market-news/nike-fiscal-q2-earnings-outlook-low-bar-high-stakes-for-recovery-signals-93CH-5093415",
     "AI|https://www.investing.com/news/company-news/pubmatic-inc-stock-hits-52week-high-at-2350-93CH-5093416",
     "AI|https://www.investing.com/news/company-news/globalstar-stock-hits-52week-high-at-8733-usd-93CH-5093417",
@@ -5000,7 +4993,14 @@
     "SG Banks|https://www.investing.com/news/insider-trading-news/ascent-solar-director-buys-shares-for-3197-93CH-5096263",
     "Watchlist|https://www.investing.com/news/insider-trading-news/ascent-solar-director-buys-shares-for-3197-93CH-5096263",
     "SG Banks|/wealth/wealth-investing/buying-dip-got-harder-wall-streets-favourite-trades-faltered-2026",
-    "Watchlist|/wealth/wealth-investing/buying-dip-got-harder-wall-streets-favourite-trades-faltered-2026"
+    "Watchlist|/wealth/wealth-investing/buying-dip-got-harder-wall-streets-favourite-trades-faltered-2026",
+    "AI|09dedc67-35b4-37a5-9e85-2221f65ec79c",
+    "Watchlist|09dedc67-35b4-37a5-9e85-2221f65ec79c",
+    "AI|24343692-301a-3f21-804b-15d2945c1ff0",
+    "Watchlist|24343692-301a-3f21-804b-15d2945c1ff0",
+    "Crypto|d9cd0774-23e5-36c5-b6fb-c95efe7d7ea4",
+    "Watchlist|9aeafa0d-1d36-34db-86bc-1b4eb171c00c",
+    "AI|9aeafa0d-1d36-34db-86bc-1b4eb171c00c"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797661644.2426062,
+  "last_check": 1797662540.4563904,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-18"
