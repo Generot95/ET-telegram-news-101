@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|a65891a3-f7d8-3349-92f3-8f713697ba16",
-    "War|WP-MKTW-0005395486",
-    "AI|WP-MKTW-0005395486",
-    "Cybersecurity|WP-MKTW-0005395486",
     "AI|https://www.investing.com/news/insider-trading-news/beta-bionics-officer-sells-664550-in-common-stock-93CH-5093790",
     "AI|https://www.investing.com/news/sec-filings/first-mid-bancshares-approves-new-stock-repurchase-program-for-2027-93CH-5093793",
     "AI|https://www.investing.com/news/company-news/minnova-closes-3m-private-placement-for-pl-gold-mine-project-93CH-5093800",
@@ -5000,7 +4996,11 @@
     "AI|254d6992-83bb-3c52-981d-b6646f7c6037",
     "AI|4dd8fb67-0c07-392a-a0b7-a75dfe5cc515",
     "Watchlist|254d6992-83bb-3c52-981d-b6646f7c6037",
-    "Watchlist|4dd8fb67-0c07-392a-a0b7-a75dfe5cc515"
+    "Watchlist|4dd8fb67-0c07-392a-a0b7-a75dfe5cc515",
+    "AI|85ed2746-8f9f-388c-92d5-42a5b4e3800c",
+    "Watchlist|85ed2746-8f9f-388c-92d5-42a5b4e3800c",
+    "AI|f7bb3684-d520-3cd8-8483-aecb1e5c75e8",
+    "Watchlist|f7bb3684-d520-3cd8-8483-aecb1e5c75e8"
   ],
   "topic_error": "",
   "last_digest": "2026-12-19",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797689274.8112786,
+  "last_check": 1797690182.784516,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
