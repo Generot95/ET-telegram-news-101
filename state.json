@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|70340191-a30f-3863-a0d2-b7b68256331c",
-    "Watchlist|70340191-a30f-3863-a0d2-b7b68256331c",
     "Iran|https://www.iranintl.com/en/202612174857",
     "AI|https://www.investing.com/news/insider-trading-news/immunovant-officer-sells-593332-in-company-stock-93CH-5093995",
     "AI|https://www.investing.com/news/company-news/cathie-woods-ark-stock-activity-sees-archer-aviation-buy-93CH-5093997",
@@ -5000,7 +4998,9 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/techs-perfect-storm-isnt-over-why-yorkville-is-still-betting-on-ai-5096660",
     "Watchlist|https://www.investing.com/news/stock-market-news/techs-perfect-storm-isnt-over-why-yorkville-is-still-betting-on-ai-5096660",
     "Crypto|b2b2fcc6-7edb-3c37-b816-27e5b7b1fc1a",
-    "Watchlist|012e4cfb-ecfe-3607-82a1-5dbcb35f29cf"
+    "Watchlist|012e4cfb-ecfe-3607-82a1-5dbcb35f29cf",
+    "AI|2f6f508c-fd10-39cc-b547-f1c6ffe526c8",
+    "Watchlist|2f6f508c-fd10-39cc-b547-f1c6ffe526c8"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797726178.055763,
+  "last_check": 1797727119.8526874,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
