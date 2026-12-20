@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/corcept-therapeutics-director-sells-762003-in-stock-93CH-5094359",
-    "Cybersecurity|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-and-l3harris-sale-93CH-5094360",
-    "Cybersecurity|https://www.investing.com/news/economy-news/bank-of-japan-governor-uedas-comments-at-news-conference-5094348",
     "Cybersecurity|https://www.investing.com/news/economic-indicators/swedens-unemployment-rises-to-79-in-november-93CH-5094363",
     "Cybersecurity|https://www.investing.com/news/economic-indicators/german-consumer-mood-set-to-sour-again-in-january-survey-finds-5094364",
     "Cybersecurity|https://www.investing.com/news/economy-news/french-economic-recovery-on-hold-as-central-bank-downgrades-outlook-5094365",
@@ -5000,7 +4997,10 @@
     "Cybersecurity|acf73564-c100-3d56-96d1-74e195c4debc",
     "Watchlist|acf73564-c100-3d56-96d1-74e195c4debc",
     "AI|d80b7387-a0d1-414d-8aa7-34feffd3a3f8",
-    "Watchlist|d80b7387-a0d1-414d-8aa7-34feffd3a3f8"
+    "Watchlist|d80b7387-a0d1-414d-8aa7-34feffd3a3f8",
+    "War|618806d1-19a0-37f1-814e-f462227e6154",
+    "Watchlist|1a31ddf8-d8f8-3670-823e-87a9444bb75e",
+    "AI|1a31ddf8-d8f8-3670-823e-87a9444bb75e"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797783925.7158291,
+  "last_check": 1797784845.1957,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-20"
