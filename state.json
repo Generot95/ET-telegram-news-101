@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/503-since-may-this-ai-pick-kept-climbing-in-december-is-your-2027-list-ready-5094066",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-aub-stock-rising-today-93CH-5094067",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/crowdstrike-ceo-george-kurtz-sells-466-million-in-company-stock-93CH-5094065",
-    "SG Banks|https://www.investing.com/news/stock-market-news/503-since-may-this-ai-pick-kept-climbing-in-december-is-your-2027-list-ready-5094066",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-aub-stock-rising-today-93CH-5094067",
     "Watchlist|https://www.investing.com/news/insider-trading-news/crowdstrike-ceo-george-kurtz-sells-466-million-in-company-stock-93CH-5094065",
     "Watchlist|https://www.investing.com/news/stock-market-news/503-since-may-this-ai-pick-kept-climbing-in-december-is-your-2027-list-ready-5094066",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-aub-stock-rising-today-93CH-5094067",
@@ -5000,7 +4995,12 @@
     "War|https://www.investing.com/news/world-news/russian-shelling-kills-two-in-ukraines-zaporizhzhia-governor-says-5096578",
     "War|https://www.investing.com/news/world-news/vandals-daub-paint-on-mural-at-ukraines-babyn-yar-site-of-mass-nazi-killings-5096583",
     "War|https://www.investing.com/news/world-news/us-strike-on-alleged-drug-boat-in-caribbean-kills-four-5096765",
-    "War|https://www.investing.com/news/world-news/netanyahu-calls-for-toppling-of-eisenkots-government-as-tel-aviv-protests-again-turn-violent-5096679"
+    "War|https://www.investing.com/news/world-news/netanyahu-calls-for-toppling-of-eisenkots-government-as-tel-aviv-protests-again-turn-violent-5096679",
+    "Crypto|ae44727d-6b5b-3ca2-ae68-577507273bee",
+    "AI|https://www.investing.com/news/stock-market-news/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-5096873",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-5096873",
+    "SG Banks|https://www.investing.com/news/stock-market-news/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-5096873",
+    "Watchlist|https://www.investing.com/news/stock-market-news/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-5096873"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797749552.0753706,
+  "last_check": 1797750467.3622313,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
