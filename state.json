@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/insider-trading-news/nextnav-ceo-mariam-sorond-sells-24120-in-company-stock-93CH-5094191",
-    "AI|https://www.investing.com/news/insider-trading-news/soundhound-ai-officer-james-ming-hom-sells-106972-in-stock-93CH-5094193",
-    "AI|https://www.investing.com/news/insider-trading-news/soundhound-ai-officer-sells-106972-in-class-a-shares-93CH-5094194",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/sembcorpbacked-senoko-plans-19-bln-investment-in-singapore-gas-power-5094183",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/vaxcyte-finance-svp-elvia-cowan-sells-782188-in-company-stock-93CH-5094184",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/palantir-director-alexander-d-moore-sells-287m-in-stock-93CH-5094192",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/nextnav-ceo-mariam-sorond-sells-24120-in-company-stock-93CH-5094191",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/soundhound-ai-officer-james-ming-hom-sells-106972-in-stock-93CH-5094193",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/soundhound-ai-officer-sells-106972-in-class-a-shares-93CH-5094194",
     "SG Banks|https://www.investing.com/news/stock-market-news/sembcorpbacked-senoko-plans-19-bln-investment-in-singapore-gas-power-5094183",
     "SG Banks|https://www.investing.com/news/insider-trading-news/vaxcyte-finance-svp-elvia-cowan-sells-782188-in-company-stock-93CH-5094184",
     "SG Banks|https://www.investing.com/news/insider-trading-news/palantir-director-alexander-d-moore-sells-287m-in-stock-93CH-5094192",
@@ -5000,7 +4991,16 @@
     "AI|https://www.investing.com/news/insider-trading-news/cohen--co-cfo-sells-24772-in-company-stock-93CH-5097002",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/cohen--co-cfo-sells-24772-in-company-stock-93CH-5097002",
     "SG Banks|https://www.investing.com/news/insider-trading-news/cohen--co-cfo-sells-24772-in-company-stock-93CH-5097002",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/cohen--co-cfo-sells-24772-in-company-stock-93CH-5097002"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/cohen--co-cfo-sells-24772-in-company-stock-93CH-5097002",
+    "AI|d3fe7e3f-4ab6-3dc8-9bf3-49d85ca8ec87",
+    "Watchlist|d3fe7e3f-4ab6-3dc8-9bf3-49d85ca8ec87",
+    "AI|6dcc1450-32ac-3e3b-abf7-3ac29886e02a",
+    "Watchlist|0702a52e-ceab-3641-a4b9-415ed068e3b5",
+    "Watchlist|6dcc1450-32ac-3e3b-abf7-3ac29886e02a",
+    "SG Banks|https://www.channelnewsasia.com/business/openai-faces-harsher-demands-lenders-ft-reports-6727936",
+    "War|26ceb0ad-c67a-31fc-96fa-f2e7c2874609",
+    "AI|5a659b8c-5bae-3afb-9766-991226eb7dc3",
+    "Watchlist|5a659b8c-5bae-3afb-9766-991226eb7dc3"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797768001.3260741,
+  "last_check": 1797768911.4904108,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-20"
