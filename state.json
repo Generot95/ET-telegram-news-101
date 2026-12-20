@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/economic-indicators/swedens-unemployment-rises-to-79-in-november-93CH-5094363",
     "Cybersecurity|https://www.investing.com/news/economic-indicators/german-consumer-mood-set-to-sour-again-in-january-survey-finds-5094364",
     "Cybersecurity|https://www.investing.com/news/economy-news/french-economic-recovery-on-hold-as-central-bank-downgrades-outlook-5094365",
     "Cybersecurity|https://www.investing.com/news/economic-indicators/inflationwary-germans-keep-wallets-shut-for-christmas-in-hit-to-retailers-5094366",
@@ -5000,7 +4999,8 @@
     "Watchlist|d80b7387-a0d1-414d-8aa7-34feffd3a3f8",
     "War|618806d1-19a0-37f1-814e-f462227e6154",
     "Watchlist|1a31ddf8-d8f8-3670-823e-87a9444bb75e",
-    "AI|1a31ddf8-d8f8-3670-823e-87a9444bb75e"
+    "AI|1a31ddf8-d8f8-3670-823e-87a9444bb75e",
+    "Crypto|6395972a-b7e3-33a7-9a63-1051695dc03d"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797784845.1957,
+  "last_check": 1797785756.2574077,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-20"
