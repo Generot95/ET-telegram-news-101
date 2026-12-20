@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|/companies-markets/micron-slides-over-6-after-sales-outlook-fails-impress-investors",
-    "Iran|https://www.iranintl.com/en/202612159496",
-    "War|8e9bd219-b8d3-3820-ab99-c0559a39327f",
-    "SG Banks|/companies-markets/banking-finance/banks-scramble-block-credit-card-rate-cap-washington-eyes-crackdown",
-    "AI|ce27fb09-f1e0-30c5-9c2c-e516fc14dbc7",
-    "Watchlist|ce27fb09-f1e0-30c5-9c2c-e516fc14dbc7",
-    "Iran|https://www.iranintl.com/en/202612181737",
-    "SG Banks|/companies-markets/banking-finance/softbanks-son-explored-us1-trillion-buyout-sk-hynix-report",
-    "SG Banks|/companies-markets/telcos-media-tech/anthropic-slides-9-1-shrink-ipo-gain-ai-trade-unravels",
-    "SG Banks|/companies-markets/banking-finance/walking-tightrope-ocbc-ceo-tan-teck-long-balancing-bold-moves-conservative-banking",
-    "SG Banks|/international/trump-hosts-gala-meme-coin-investors-his-token-plunges-record-lows",
-    "SG Banks|/companies-markets/banking-finance/national-australia-bank-speeds-layoff-talks-after-e-mail-blunder",
     "SG Banks|/companies-markets/banking-finance/ocbc-names-ang-eng-siong-global-corporate-banking-head-rejig-wholesale-banking-business",
     "SG Banks|/companies-markets/banking-finance/maybank-q3-profit-4-7-us665-million-robust-fee-income",
     "SG Banks|/international/global/singapore-and-china-expand-renminbi-financing-explore-cross-border-payment-link",
@@ -5000,7 +4988,19 @@
     "SG Banks|https://www.investing.com/news/insider-trading-news/amd-chair-and-ceo-lisa-su-sells-164-million-in-stock-93CH-5096714",
     "Watchlist|https://www.investing.com/news/insider-trading-news/ibex-officer-sells-170400-in-company-shares-93CH-5096713",
     "Watchlist|https://www.investing.com/news/insider-trading-news/amd-chair-and-ceo-lisa-su-sells-164-million-in-stock-93CH-5096714",
-    "SG Banks|/companies-markets/micron-slides-over-6-after-sales-outlook-fails-impress-investors"
+    "SG Banks|/companies-markets/micron-slides-over-6-after-sales-outlook-fails-impress-investors",
+    "SG Banks|/companies-markets/capital-markets-currencies/hong-kongs-ipo-boom-loses-steam-600-deals-waiting",
+    "Watchlist|/companies-markets/capital-markets-currencies/hong-kongs-ipo-boom-loses-steam-600-deals-waiting",
+    "Iran|https://www.iranintl.com/en/202612159496",
+    "Watchlist|/companies-markets/micron-slides-over-6-after-sales-outlook-fails-impress-investors",
+    "SG Banks|/companies-markets/banking-finance/banks-scramble-block-credit-card-rate-cap-washington-eyes-crackdown",
+    "AI|https://www.investing.com/news/stock-market-news/hong-kongs-ipo-boom-stalls-as-more-than-600-companies-await-listings-5096730",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/hong-kongs-ipo-boom-stalls-as-more-than-600-companies-await-listings-5096730",
+    "SG Banks|https://www.investing.com/news/stock-market-news/hong-kongs-ipo-boom-stalls-as-more-than-600-companies-await-listings-5096730",
+    "Watchlist|https://www.investing.com/news/stock-market-news/hong-kongs-ipo-boom-stalls-as-more-than-600-companies-await-listings-5096730",
+    "Iran|https://www.iranintl.com/en/202612181737",
+    "AI|c91f0724-8688-3999-ace1-bb3038702fce",
+    "Watchlist|c91f0724-8688-3999-ace1-bb3038702fce"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797733551.8218699,
+  "last_check": 1797734469.527538,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
