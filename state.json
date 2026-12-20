@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|/international/buffetts-fund-manager-fans-remember-his-personal-touch",
-    "SG Banks|/international/asean/dbs-uob-among-top-10-banks-financing-fossil-fuels-south-east-asia-report",
-    "SG Banks|/companies-markets/banking-finance/us-dollar-firm-fed-hike-bets-yen-161-puts-japan-intervention-focus",
-    "SG Banks|/companies-markets/banking-finance/japans-yen-defence-faces-scrutiny-intervention-bar-rises",
-    "SG Banks|/singapore/azalea-investment-management-hit-cybersecurity-incident-about-87000-users-data-affected",
-    "SG Banks|/international/global/apac-now-home-most-billionaires-globally-leads-push-high-risk-moonshot-investments-ubs",
     "SG Banks|/companies-markets/banking-finance/hkex-takes-first-formal-step-extend-equity-trading-hours",
     "SG Banks|/companies-markets/banking-finance/uob-kay-hian-and-azalea-hit-data-breaches-over-80000-individuals-affected-each",
     "SG Banks|/companies-markets/banking-finance/india-central-bank-surprises-outsized-50-bps-hike-stays-hawkish-inflation-risks-grow",
@@ -5000,7 +4994,13 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/dexcom-officer-michael-jon-brown-sells-132294-in-stock-93CH-5096778",
     "AI|71839fc0-a8c5-36f9-8339-0772365f180c",
     "Crypto|eb6efd34-38be-39d0-900c-b65fa3ca9469",
-    "Watchlist|71839fc0-a8c5-36f9-8339-0772365f180c"
+    "Watchlist|71839fc0-a8c5-36f9-8339-0772365f180c",
+    "AI|https://www.investing.com/news/insider-trading-news/maplebear-chief-accounting-officer-sells-169826-in-stock-93CH-5096789",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/maplebear-chief-accounting-officer-sells-169826-in-stock-93CH-5096789",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/maplebear-chief-accounting-officer-sells-169826-in-stock-93CH-5096789",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/maplebear-chief-accounting-officer-sells-169826-in-stock-93CH-5096789",
+    "SG Banks|/companies-markets/asiaphos-pivots-ai-data-centres-fertiliser-trading-struggles",
+    "Watchlist|/companies-markets/asiaphos-pivots-ai-data-centres-fertiliser-trading-struggles"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797739078.0605206,
+  "last_check": 1797739993.7899692,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
