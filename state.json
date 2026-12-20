@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/relay-therapeutics-officer-sells-249575-in-common-stock-93CH-5094395",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/pagaya-technologies-cfo-sells-over-72000-in-shares-93CH-5094397",
-    "Cybersecurity|https://www.investing.com/news/economic-indicators/hungary-wages-rise-77-in-october-led-by-it-sector-93CH-5094398",
-    "SG Banks|/companies-markets/senoko-invest-s2-5-billion-new-gas-turbines-inks-power-supply-deal-micron",
     "SG Banks|https://www.straitstimes.com/business/indigo-slides-on-report-adani-in-talks-with-co-founder-gangwal-over-airline-venture",
     "SG Banks|https://www.investing.com/news/stock-market-news/qualcomm-confirms-it-is-cutting-jobs-5094386",
     "SG Banks|https://www.investing.com/news/insider-trading-news/pagerduty-director-jennifer-tejada-sells-952573-in-stock-93CH-5094393",
@@ -5000,7 +4996,11 @@
     "Watchlist|0801210d-76a7-3a8a-94a9-92b965cb48d0",
     "Cybersecurity|4f0b3aab-8e32-3bad-95b5-b0a63c160d77",
     "AI|ceb71838-0afd-338f-b633-ece73ee730a7",
-    "Watchlist|ceb71838-0afd-338f-b633-ece73ee730a7"
+    "Watchlist|ceb71838-0afd-338f-b633-ece73ee730a7",
+    "AI|79dbb7f2-f422-3ccc-942c-814698bbfbbb",
+    "Watchlist|79dbb7f2-f422-3ccc-942c-814698bbfbbb",
+    "Crypto|5ecf1c0c-7f32-3470-a3d0-9deb233610b3",
+    "Watchlist|71053f09-73af-3b09-8801-75d8b13e3411"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797789462.5716684,
+  "last_check": 1797790388.2440546,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-20"
