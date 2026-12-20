@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/guidewire-software-ceo-sells-722848-in-common-stock-93CH-5094035",
-    "Cybersecurity|https://www.investing.com/news/economy-news/asian-stocks-riseafter-us-tech-rally-yen-frail-beforeboj-5094036",
-    "SG Banks|https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/guidewire-software-president-sells-516282-in-common-stock-93CH-5094034",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/guidewire-software-ceo-sells-722848-in-common-stock-93CH-5094035",
     "SG Banks|https://www.investing.com/news/economy-news/asian-stocks-riseafter-us-tech-rally-yen-frail-beforeboj-5094036",
     "Watchlist|https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025",
     "Watchlist|https://www.investing.com/news/insider-trading-news/guidewire-software-president-sells-516282-in-common-stock-93CH-5094034",
@@ -5000,7 +4995,12 @@
     "AI|https://www.investing.com/news/insider-trading-news/eastern-director-james-mitarotonda-acquires-35956-in-stock-93CH-5096808",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/eastern-director-james-mitarotonda-acquires-35956-in-stock-93CH-5096808",
     "SG Banks|https://www.investing.com/news/insider-trading-news/eastern-director-james-mitarotonda-acquires-35956-in-stock-93CH-5096808",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/eastern-director-james-mitarotonda-acquires-35956-in-stock-93CH-5096808"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/eastern-director-james-mitarotonda-acquires-35956-in-stock-93CH-5096808",
+    "War|1d060cdc-2e5a-3145-b994-695a36b660e0",
+    "AI|https://www.investing.com/news/company-news/uniuni-delivery-crisis-leaves-over-100000-packages-stranded--bloomberg-5096810",
+    "Cybersecurity|https://www.investing.com/news/company-news/uniuni-delivery-crisis-leaves-over-100000-packages-stranded--bloomberg-5096810",
+    "SG Banks|https://www.investing.com/news/company-news/uniuni-delivery-crisis-leaves-over-100000-packages-stranded--bloomberg-5096810",
+    "Watchlist|https://www.investing.com/news/company-news/uniuni-delivery-crisis-leaves-over-100000-packages-stranded--bloomberg-5096810"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797741841.5587904,
+  "last_check": 1797742765.2127633,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
