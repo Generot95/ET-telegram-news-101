@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|/companies-markets/banking-finance/ocbc-names-ang-eng-siong-global-corporate-banking-head-rejig-wholesale-banking-business",
-    "SG Banks|/companies-markets/banking-finance/maybank-q3-profit-4-7-us665-million-robust-fee-income",
-    "SG Banks|/international/global/singapore-and-china-expand-renminbi-financing-explore-cross-border-payment-link",
-    "SG Banks|/companies-markets/banking-finance/federal-reserve-has-work-do-lower-inflation-williams-says",
-    "SG Banks|/companies-markets/banking-finance/stanchart-probed-top-banker-after-complaints-about-his-conduct",
-    "SG Banks|/companies-markets/banking-finance/muzinich-steers-clear-hot-data-centre-financing-highly-leveraged-pe-deals",
-    "SG Banks|/international/swiss-parliamentary-committee-backs-90-capital-plan-ubs",
-    "SG Banks|/companies-markets/banking-finance/bank-japan-likely-lift-rate-2-mid-2027-ex-board-member-says",
     "SG Banks|/companies-markets/banking-finance/morgan-stanley-eyes-record-asia-year-ai-investment-boom-fuels-financing-dealmaking",
     "SG Banks|/international/asean/indonesia-central-bank-expects-keep-benchmark-rate-6-2027-governor",
     "SG Banks|/companies-markets/maybank-reviews-portfolio-chip-curbs-hit-data-centres",
@@ -5000,7 +4992,15 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/hong-kongs-ipo-boom-stalls-as-more-than-600-companies-await-listings-5096730",
     "Iran|https://www.iranintl.com/en/202612181737",
     "AI|c91f0724-8688-3999-ace1-bb3038702fce",
-    "Watchlist|c91f0724-8688-3999-ace1-bb3038702fce"
+    "Watchlist|c91f0724-8688-3999-ace1-bb3038702fce",
+    "AI|dffe8086-b8ba-32b1-9d8c-f8c742752120",
+    "Watchlist|dffe8086-b8ba-32b1-9d8c-f8c742752120",
+    "AI|527b5ee3-c42c-3bf6-a4e6-036c2351ab21",
+    "AI|https://www.investing.com/news/insider-trading-news/servicetitan-cfo-david-sherry-sells-81368-in-company-stock-93CH-5096740",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/servicetitan-cfo-david-sherry-sells-81368-in-company-stock-93CH-5096740",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/servicetitan-cfo-david-sherry-sells-81368-in-company-stock-93CH-5096740",
+    "Watchlist|527b5ee3-c42c-3bf6-a4e6-036c2351ab21",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/servicetitan-cfo-david-sherry-sells-81368-in-company-stock-93CH-5096740"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797734469.527538,
+  "last_check": 1797735381.949449,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
