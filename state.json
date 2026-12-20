@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|/companies-markets/banking-finance/hkex-takes-first-formal-step-extend-equity-trading-hours",
-    "SG Banks|/companies-markets/banking-finance/uob-kay-hian-and-azalea-hit-data-breaches-over-80000-individuals-affected-each",
-    "SG Banks|/companies-markets/banking-finance/india-central-bank-surprises-outsized-50-bps-hike-stays-hawkish-inflation-risks-grow",
-    "SG Banks|/companies-markets/banking-finance/40-credit-card-reward-points-go-unused-customers-face-redemption-barriers-report",
-    "SG Banks|/companies-markets/banking-finance/crypto-market-value-sinks-below-us2-trillion-ai-quantum-panic",
-    "SG Banks|/companies-markets/banking-finance/standard-chartered-singapores-mobile-service-resumes-online-banking-remains-unavailable",
-    "SG Banks|/companies-markets/banking-finance/ocbc-blocks-ai-agents-muse-transacting-users-behalf-other-banks-discourage-use",
-    "SG Banks|/companies-markets/singapore-banks-face-rising-funding-costs-they-raise-rates-battle-deposits",
-    "SG Banks|/international/global/stanchart-suffers-extended-online-bank-outage-after-cyberattacks",
-    "SG Banks|/companies-markets/banking-finance/bank-singapore-targets-taiwanese-wealth-boom-banker-hires",
-    "SG Banks|/companies-markets/banking-finance/bitcoin-hovers-near-lowest-almost-three-years-hurt-ai-threat-encryption",
-    "SG Banks|/companies-markets/banking-finance/why-even-bitcoin-diehards-are-bailing-crypto",
     "SG Banks|/companies-markets/banking-finance/japan-us-will-coordinate-closely-recent-yen-falls-pm-takaichi-says",
     "SG Banks|/companies-markets/banking-finance/fintech-wise-looks-crowded-middle-east-payments-market-growth",
     "SG Banks|/international/global/us-federal-reserve-bank-canada-kick-year-end-round-rate-hikes",
@@ -5000,7 +4988,19 @@
     "SG Banks|https://www.investing.com/news/insider-trading-news/maplebear-chief-accounting-officer-sells-169826-in-stock-93CH-5096789",
     "Watchlist|https://www.investing.com/news/insider-trading-news/maplebear-chief-accounting-officer-sells-169826-in-stock-93CH-5096789",
     "SG Banks|/companies-markets/asiaphos-pivots-ai-data-centres-fertiliser-trading-struggles",
-    "Watchlist|/companies-markets/asiaphos-pivots-ai-data-centres-fertiliser-trading-struggles"
+    "Watchlist|/companies-markets/asiaphos-pivots-ai-data-centres-fertiliser-trading-struggles",
+    "AI|https://www.investing.com/news/economy-news/australias-home-affairs-department-hit-as-nationwide-cyberattacks-intensify-5096791",
+    "AI|https://www.investing.com/news/insider-trading-news/rbc-bearings-director-edward-stewart-sells-208m-in-stock-93CH-5096795",
+    "AI|https://www.investing.com/news/insider-trading-news/marvell-technology-ceo-matthew-murphy-sells-114m-in-stock-93CH-5096796",
+    "Cybersecurity|https://www.investing.com/news/economy-news/australias-home-affairs-department-hit-as-nationwide-cyberattacks-intensify-5096791",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/rbc-bearings-director-edward-stewart-sells-208m-in-stock-93CH-5096795",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/marvell-technology-ceo-matthew-murphy-sells-114m-in-stock-93CH-5096796",
+    "SG Banks|https://www.investing.com/news/economy-news/australias-home-affairs-department-hit-as-nationwide-cyberattacks-intensify-5096791",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/rbc-bearings-director-edward-stewart-sells-208m-in-stock-93CH-5096795",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/marvell-technology-ceo-matthew-murphy-sells-114m-in-stock-93CH-5096796",
+    "Watchlist|https://www.investing.com/news/economy-news/australias-home-affairs-department-hit-as-nationwide-cyberattacks-intensify-5096791",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/rbc-bearings-director-edward-stewart-sells-208m-in-stock-93CH-5096795",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/marvell-technology-ceo-matthew-murphy-sells-114m-in-stock-93CH-5096796"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797739993.7899692,
+  "last_check": 1797740911.7111166,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
