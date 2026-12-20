@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|https://www.investing.com/news/world-news/exclusiveus-energy-dept-proposes-phasing-out-nuclear-worker-radiation-protection-rule-5093726",
-    "War|https://www.investing.com/news/world-news/cuba-bolsters-defenses-as-us-military-surveillance-intensifies-5093829",
-    "War|https://www.investing.com/news/world-news/court-orders-home-release-for-teen-girl-charged-in-new-york-subway-killing-5093837",
-    "War|https://www.investing.com/news/world-news/former-oklahoma-death-row-inmate-glossipavoids-return-to-prison-5094081",
-    "War|https://www.investing.com/news/world-news/us-says-trump-quote-on-taiwan-attributed-to-him-by-china-is-inaccurate-5093904",
-    "War|https://www.investing.com/news/world-news/us-military-says-strike-killed-three-in-caribbean-5094126",
-    "War|https://www.investing.com/news/world-news/australian-inquiry-into-bondi-beach-mass-shooting-submits-final-report-5093883",
-    "War|https://www.investing.com/news/world-news/south-korea-plans-to-double-hacking-prison-terms-as-data-breaches-surge-5094171",
     "AI|dd91f685-7b99-3202-a12f-8a77f388a9e6",
     "Watchlist|dd91f685-7b99-3202-a12f-8a77f388a9e6",
     "SG Banks|/companies-markets/anthropic-seeks-us17-billion-debt-deal-buy-nvidia-chips",
@@ -5000,7 +4992,15 @@
     "SG Banks|https://www.channelnewsasia.com/business/french-prosecutors-say-eur220-million-estimate-credit-mutuel-arkea-cyber-heist-not-final-6727856",
     "AI|22075657-d014-3aff-8b88-6529de4a63ca",
     "Watchlist|22075657-d014-3aff-8b88-6529de4a63ca",
-    "Watchlist|88b5a48d-cb96-3b99-b491-3c251c4474a0"
+    "Watchlist|88b5a48d-cb96-3b99-b491-3c251c4474a0",
+    "SG Banks|/singapore/light-it-what-does-bts-arirang-world-tour-mean-singapore-economy",
+    "Watchlist|/singapore/light-it-what-does-bts-arirang-world-tour-mean-singapore-economy",
+    "AI|https://www.investing.com/news/insider-trading-news/lakeland-financial-director-buys-519600-in-stock-93CH-5096996",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/lakeland-financial-director-buys-519600-in-stock-93CH-5096996",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/lakeland-financial-director-buys-519600-in-stock-93CH-5096996",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/lakeland-financial-director-buys-519600-in-stock-93CH-5096996",
+    "Cybersecurity|edcace72-20b5-3028-af14-a51b2d2eec8d",
+    "Watchlist|edcace72-20b5-3028-af14-a51b2d2eec8d"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797766165.1859255,
+  "last_check": 1797767079.4392443,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-20"
