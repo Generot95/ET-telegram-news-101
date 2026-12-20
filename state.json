@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|/companies-markets/banking-finance/morgan-stanley-eyes-record-asia-year-ai-investment-boom-fuels-financing-dealmaking",
     "SG Banks|/international/asean/indonesia-central-bank-expects-keep-benchmark-rate-6-2027-governor",
     "SG Banks|/companies-markets/maybank-reviews-portfolio-chip-curbs-hit-data-centres",
     "SG Banks|/companies-markets/banking-finance/south-koreas-central-bank-raises-rates-3-25-upgrades-2027-growth-outlook",
@@ -5000,7 +4999,8 @@
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/servicetitan-cfo-david-sherry-sells-81368-in-company-stock-93CH-5096740",
     "SG Banks|https://www.investing.com/news/insider-trading-news/servicetitan-cfo-david-sherry-sells-81368-in-company-stock-93CH-5096740",
     "Watchlist|527b5ee3-c42c-3bf6-a4e6-036c2351ab21",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/servicetitan-cfo-david-sherry-sells-81368-in-company-stock-93CH-5096740"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/servicetitan-cfo-david-sherry-sells-81368-in-company-stock-93CH-5096740",
+    "Iran|https://www.iranintl.com/en/202612199306"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797735381.949449,
+  "last_check": 1797736305.1034918,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
