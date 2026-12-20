@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-reddit-stock-falling-afterhours-today-93CH-5093982",
-    "Watchlist|https://www.investing.com/news/stock-market-news/us-democrats-question-spacex-treatment-in-425-bln-broadband-fund--reports-5093968",
-    "Watchlist|https://www.investing.com/news/company-news/fairmount-biotech-spac-prices-75m-ipo-on-nasdaq-as-ffm-93CH-5093969",
-    "Watchlist|https://www.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5093970",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/saba-capital-buys-880271-in-blackrock-tcp-capital-stock-93CH-5093980",
-    "Watchlist|https://www.investing.com/news/stock-market-news/fairmount-biotech-spac-prices-75m-ipo-on-nasdaq-432SI-5093967",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-pro-medicus-stock-surging-today-93CH-5093981",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-reddit-stock-falling-afterhours-today-93CH-5093982",
     "SG Banks|/companies-markets/citi-veteran-amol-gupte-retire-after-nearly-40-years-bank",
     "War|d19a91bc-665c-4a5b-84d7-aa1849e38212",
@@ -5000,10 +4993,17 @@
     "Watchlist|feb89dbc-a651-30cb-beb8-f30180e2da3b",
     "War|1f8bcc43-059a-3ffa-92c5-39dad795e932",
     "AI|67a374f8-0c55-3849-9e71-de5380e1f6a9",
-    "Watchlist|67a374f8-0c55-3849-9e71-de5380e1f6a9"
+    "Watchlist|67a374f8-0c55-3849-9e71-de5380e1f6a9",
+    "AI|https://www.investing.com/news/insider-trading-news/sezzle-director-sells-88635-in-common-stock-93CH-5096658",
+    "Crypto|c750c606-8848-3840-9a04-30c25a0f7185",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/sezzle-director-sells-88635-in-common-stock-93CH-5096658",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/sezzle-director-sells-88635-in-common-stock-93CH-5096658",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/sezzle-director-sells-88635-in-common-stock-93CH-5096658",
+    "AI|fcf5d1cc-f777-35c3-b2d0-99ee390838de",
+    "Watchlist|fcf5d1cc-f777-35c3-b2d0-99ee390838de"
   ],
   "topic_error": "",
-  "last_digest": "2026-12-19",
+  "last_digest": "2026-12-20",
   "earnings": {
     "AMD": {
       "ts": 1801602000,
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797724350.0156302,
+  "last_check": 1797725261.923006,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
