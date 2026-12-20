@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.channelnewsasia.com/business/vietjet-settles-lessor-dispute-clearing-way-airbus-boeing-deliveries-sources-say-6725131",
-    "War|bd2b72e9-7071-3850-864d-3f1990e61d42",
-    "AI|48e820db-22d5-38ce-98f3-e818f4b45716",
-    "AI|https://www.investing.com/news/stock-market-news/qualcomm-confirms-it-is-cutting-jobs-5094386",
-    "AI|https://www.investing.com/news/insider-trading-news/pagerduty-director-jennifer-tejada-sells-952573-in-stock-93CH-5094393",
-    "AI|https://www.investing.com/news/insider-trading-news/eric-l-oliver-buys-528312-in-san-juan-basin-royalty-trust-93CH-5094394",
-    "AI|https://www.investing.com/news/insider-trading-news/relay-therapeutics-officer-sells-249575-in-common-stock-93CH-5094395",
-    "AI|https://www.investing.com/news/insider-trading-news/pagaya-technologies-cfo-sells-over-72000-in-shares-93CH-5094397",
-    "AI|https://www.investing.com/news/economic-indicators/hungary-wages-rise-77-in-october-led-by-it-sector-93CH-5094398",
-    "AI|https://www.investing.com/news/stock-market-news/sprott-uranium-trust-in-talks-to-acquire-yellow-cake-in-146b-deal-93CH-5094383",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/qualcomm-confirms-it-is-cutting-jobs-5094386",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/pagerduty-director-jennifer-tejada-sells-952573-in-stock-93CH-5094393",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/eric-l-oliver-buys-528312-in-san-juan-basin-royalty-trust-93CH-5094394",
@@ -5000,7 +4990,17 @@
     "Watchlist|https://www.investing.com/news/company-news/alphabet-purchases-by-grace-meng-reported-in-custodial-accounts-93CH-5097188",
     "AI|6e44b88d-1c12-3820-8d8d-998e8e1cc6af",
     "SG Banks|/companies-markets/telcos-media-tech/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-sources",
-    "Watchlist|/companies-markets/telcos-media-tech/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-sources"
+    "Watchlist|/companies-markets/telcos-media-tech/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-sources",
+    "AI|d71937bd-0bab-3e23-960c-4a690817150d",
+    "AI|a133d944-0e12-3af8-806c-196961ea2174",
+    "Cybersecurity|d71937bd-0bab-3e23-960c-4a690817150d",
+    "Watchlist|d71937bd-0bab-3e23-960c-4a690817150d",
+    "Watchlist|a133d944-0e12-3af8-806c-196961ea2174",
+    "AI|a0a0d860-c9c6-3407-bb18-5c253d3342d8",
+    "Watchlist|a0a0d860-c9c6-3407-bb18-5c253d3342d8",
+    "AI|0801210d-76a7-3a8a-94a9-92b965cb48d0",
+    "Crypto|45570c13-4081-372f-bfc9-62307eaaf00a",
+    "Watchlist|0801210d-76a7-3a8a-94a9-92b965cb48d0"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797787611.2640774,
+  "last_check": 1797788539.3743212,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-20"
