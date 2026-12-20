@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/insider-trading-news/walt-disney-executive-brent-woodford-sells-268440-in-stock-93CH-5094427",
-    "Watchlist|https://www.investing.com/news/economy-news/is-the-ecb-done-hiking-rates-deutsche-bank-sees-rising-hurdle-for-march-move-5094428",
-    "Watchlist|https://www.investing.com/news/economy-news/ecb-rates-are-still-very-moderate-after-hikes-moulin-says-5094376",
-    "War|c17076fb-2c6d-36b3-9d42-b2d4b8048874",
-    "War|https://www.investing.com/news/world-news/japans-biggest-postwar-military-buildup-reaches-factories-and-homes-5094404",
-    "War|https://www.investing.com/news/world-news/ousted-philippine-vp-duterte-says-she-accepts-her-conviction-did-not-lobby-for-votes-5094280",
-    "AI|6eda29c4-58c8-3cef-8079-e032cf97a7b9",
-    "SG Banks|https://www.straitstimes.com/business/qualcomm-confirms-job-cuts-amid-smartphone-chip-slump",
-    "SG Banks|https://www.channelnewsasia.com/business/lutnick-chip-tracking-requirement-6725201",
-    "Watchlist|6eda29c4-58c8-3cef-8079-e032cf97a7b9",
     "AI|https://www.investing.com/news/world-news/ousted-philippine-vp-duterte-says-she-accepts-her-conviction-did-not-lobby-for-votes-5094280",
     "Cybersecurity|https://www.investing.com/news/world-news/ousted-philippine-vp-duterte-says-she-accepts-her-conviction-did-not-lobby-for-votes-5094280",
     "SG Banks|https://www.investing.com/news/world-news/ousted-philippine-vp-duterte-says-she-accepts-her-conviction-did-not-lobby-for-votes-5094280",
@@ -5000,7 +4990,17 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/nvidia-to-help-develop-research-centre-with-israels-sheba-medical-center-5097202",
     "Watchlist|https://www.investing.com/news/insider-trading-news/robert-wolf-buys-45660-of-first-trust-fund-shares-93CH-5097205",
     "Watchlist|https://www.investing.com/news/insider-trading-news/crossamerica-director-justin-gannon-buys-15280-in-stock-93CH-5097206",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/uscb-financial-director-howard-feinglass-buys-8540-in-stock-93CH-5097207"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/uscb-financial-director-howard-feinglass-buys-8540-in-stock-93CH-5097207",
+    "AI|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-l3harris-sale-93CH-5097217",
+    "Cybersecurity|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-l3harris-sale-93CH-5097217",
+    "SG Banks|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-l3harris-sale-93CH-5097217",
+    "Watchlist|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-l3harris-sale-93CH-5097217",
+    "AI|dcc2548a-54e2-3fc6-92b3-57cbe3756b05",
+    "Watchlist|dcc2548a-54e2-3fc6-92b3-57cbe3756b05",
+    "Watchlist|3f890371-bbe8-3ade-8965-d738a0ec72c9",
+    "Watchlist|710478c9-c7de-30de-b711-805d79a5aa9a",
+    "AI|870826b5-e111-3062-bb64-d32df6906ee6",
+    "Watchlist|870826b5-e111-3062-bb64-d32df6906ee6"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797794067.3664038,
+  "last_check": 1797794985.940302,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-20"
