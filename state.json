@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/insider-trading-news/bloom-energy-coo-sells-532310-in-common-stock-93CH-5094151",
-    "AI|https://www.investing.com/news/world-news/australian-inquiry-into-bondi-beach-mass-shooting-submits-final-report-5093883",
-    "Cybersecurity|https://www.investing.com/news/press-releases/pacific-precious-metals-announces-bay-area-coin-collection-appraisal-and-dealer-comparison-guide-5094138",
-    "Cybersecurity|https://www.investing.com/news/economy-news/boj-hikes-interest-rates-by-25-bps-as-expected-in-third-raise-this-year-5094140",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/asia-stocks-rise-tracking-wall-st-rallyboj-raises-rates-to-31yr-high-5094141",
-    "Cybersecurity|https://www.investing.com/news/politics-news/republicans-confront-their-gen-z-problem-at-conservative-youth-summit-5092123",
-    "Cybersecurity|https://www.investing.com/news/commodities-news/shipping-costs-to-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says-5094139",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/limbach-holdings-executive-jay-sharp-sells-267434-in-stock-93CH-5094150",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/bloom-energy-coo-sells-532310-in-common-stock-93CH-5094151",
     "Cybersecurity|https://www.investing.com/news/world-news/australian-inquiry-into-bondi-beach-mass-shooting-submits-final-report-5093883",
     "SG Banks|https://www.investing.com/news/press-releases/pacific-precious-metals-announces-bay-area-coin-collection-appraisal-and-dealer-comparison-guide-5094138",
     "SG Banks|https://www.investing.com/news/economy-news/boj-hikes-interest-rates-by-25-bps-as-expected-in-third-raise-this-year-5094140",
@@ -5000,7 +4991,16 @@
     "Crypto|90495f30-54ef-3a93-8a27-fc4bb3ecc4e7",
     "AI|https://www.investing.com/news/stock-market-news/street-calls-of-the-week-93CH-5095537",
     "Watchlist|8558cf0c-199d-39a3-89e2-f7212f5d5c9d",
-    "AI|8558cf0c-199d-39a3-89e2-f7212f5d5c9d"
+    "AI|8558cf0c-199d-39a3-89e2-f7212f5d5c9d",
+    "AI|https://www.investing.com/news/insider-trading-news/blackrock-muniyield-quality-fund-director-sells-8210-in-stock-93CH-5096961",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/street-calls-of-the-week-93CH-5095537",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/blackrock-muniyield-quality-fund-director-sells-8210-in-stock-93CH-5096961",
+    "SG Banks|https://www.investing.com/news/stock-market-news/street-calls-of-the-week-93CH-5095537",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/blackrock-muniyield-quality-fund-director-sells-8210-in-stock-93CH-5096961",
+    "Watchlist|https://www.investing.com/news/stock-market-news/street-calls-of-the-week-93CH-5095537",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/blackrock-muniyield-quality-fund-director-sells-8210-in-stock-93CH-5096961",
+    "Watchlist|6f55ba72-e77d-3939-b505-9bd1cab5607f",
+    "Crypto|2b5ee958-361c-37c5-8b5f-c2d826c79001"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797761546.5619023,
+  "last_check": 1797762472.3297293,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
