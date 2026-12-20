@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|c5d896ba-6bf5-3102-9696-dd103157685b",
-    "Watchlist|afafa6e9-f277-39b6-bbfa-5683fc7f3295",
-    "War|bbeb90c4-09ca-3cb0-8659-056deab77621",
-    "SG Banks|/companies-markets/senoko-invest-s2-5-billion-new-gas-turbines-sembcorp-inks-power-supply-deal-micron",
-    "Watchlist|/companies-markets/senoko-invest-s2-5-billion-new-gas-turbines-sembcorp-inks-power-supply-deal-micron",
-    "AI|https://www.investing.com/news/stock-market-news/euroapi-soars-on-sanofi-supply-deal-and-lockup-extension-93CH-5094437",
     "AI|https://www.investing.com/news/stock-market-news/european-stocks-rebound-from-threeweek-lows-as-tech-banks-lead-gains-5094439",
     "AI|https://www.investing.com/news/stock-market-news/nexans-shares-gain-after-cutting-rights-issue-size-for-viakable-deal-93CH-5094441",
     "AI|https://www.investing.com/news/economy-news/european-shares-steady-as-investors-digest-ecb-decision-novo-nordisk-gains-5094445",
@@ -5000,7 +4994,13 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/republic-bancorp-ceo-acquires-463-million-in-class-a-shares-93CH-5097229",
     "SG Banks|/companies-markets/dbs-slips-below-s60-singapore-banks-drag-sti-lower",
     "Watchlist|/companies-markets/dbs-slips-below-s60-singapore-banks-drag-sti-lower",
-    "AI|fcb907d4-a153-30c5-813b-304d2d5166a6"
+    "AI|fcb907d4-a153-30c5-813b-304d2d5166a6",
+    "AI|0e9ed9dd-39ca-30b6-8efe-5be02413d5a0",
+    "Watchlist|0e9ed9dd-39ca-30b6-8efe-5be02413d5a0",
+    "AI|https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+    "SG Banks|https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+    "Watchlist|https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797796843.6731641,
+  "last_check": 1797797774.0724657,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-20"
