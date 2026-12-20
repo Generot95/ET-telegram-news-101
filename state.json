@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/company-news/cathie-woods-ark-stock-activity-sees-archer-aviation-buy-93CH-5093997",
-    "Cybersecurity|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-and-l3harris-sale-93CH-5093998",
-    "Cybersecurity|https://www.investing.com/news/economy-news/yen-sags-as-markets-brace-for-boj-hike-dollar-eyes-best-run-since-2023-5093988",
     "SG Banks|https://www.investing.com/news/insider-trading-news/immunovant-officer-sells-593332-in-company-stock-93CH-5093995",
     "SG Banks|https://www.investing.com/news/company-news/cathie-woods-ark-stock-activity-sees-archer-aviation-buy-93CH-5093997",
     "SG Banks|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-and-l3harris-sale-93CH-5093998",
@@ -5000,7 +4997,10 @@
     "AI|adc73a28-1a2b-3a9c-acc8-d446e975aa17",
     "Watchlist|adc73a28-1a2b-3a9c-acc8-d446e975aa17",
     "SG Banks|/companies-markets/capital-markets-currencies/chinas-state-backed-national-team-changes-stock-buying-strategy-citic-securities-analysts",
-    "Watchlist|/companies-markets/capital-markets-currencies/chinas-state-backed-national-team-changes-stock-buying-strategy-citic-securities-analysts"
+    "Watchlist|/companies-markets/capital-markets-currencies/chinas-state-backed-national-team-changes-stock-buying-strategy-citic-securities-analysts",
+    "SG Banks|https://www.straitstimes.com/business/once-shunned-chinese-brands-become-prized-tenants-at-shanghais-luxury-malls",
+    "Crypto|4bd79b78-bf06-38b2-9531-274501485846",
+    "Crypto|600aa10b-96b5-3d05-848c-cce36bf4e262"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797728023.005351,
+  "last_check": 1797728953.597247,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
