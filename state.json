@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/world-news/ousted-philippine-vp-duterte-says-she-accepts-her-conviction-did-not-lobby-for-votes-5094280",
-    "SG Banks|https://www.investing.com/news/world-news/ousted-philippine-vp-duterte-says-she-accepts-her-conviction-did-not-lobby-for-votes-5094280",
-    "Watchlist|https://www.investing.com/news/world-news/ousted-philippine-vp-duterte-says-she-accepts-her-conviction-did-not-lobby-for-votes-5094280",
-    "SG Banks|/companies-markets/dbs-slips-below-s60-singapore-banks-drag-sti-lower",
-    "SG Banks|https://www.channelnewsasia.com/business/japan-yields-retreat-highs-yen-pares-gains-bojs-measured-tone-6724721",
-    "Watchlist|/companies-markets/dbs-slips-below-s60-singapore-banks-drag-sti-lower",
-    "SG Banks|https://www.straitstimes.com/business/as-turbulent-year-draws-to-a-close-ecb-to-hike-rates-again",
-    "AI|afafa6e9-f277-39b6-bbfa-5683fc7f3295",
-    "AI|c5d896ba-6bf5-3102-9696-dd103157685b",
     "Watchlist|c5d896ba-6bf5-3102-9696-dd103157685b",
     "Watchlist|afafa6e9-f277-39b6-bbfa-5683fc7f3295",
     "War|bbeb90c4-09ca-3cb0-8659-056deab77621",
@@ -5000,7 +4991,16 @@
     "Watchlist|710478c9-c7de-30de-b711-805d79a5aa9a",
     "AI|870826b5-e111-3062-bb64-d32df6906ee6",
     "Watchlist|870826b5-e111-3062-bb64-d32df6906ee6",
-    "Crypto|b0dfaa6f-2798-3796-8dd6-9a53aca4707b"
+    "Crypto|b0dfaa6f-2798-3796-8dd6-9a53aca4707b",
+    "AI|42c01f7d-6114-3c79-a182-2a6682758ae2",
+    "Watchlist|42c01f7d-6114-3c79-a182-2a6682758ae2",
+    "AI|https://www.investing.com/news/insider-trading-news/republic-bancorp-ceo-acquires-463-million-in-class-a-shares-93CH-5097229",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/republic-bancorp-ceo-acquires-463-million-in-class-a-shares-93CH-5097229",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/republic-bancorp-ceo-acquires-463-million-in-class-a-shares-93CH-5097229",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/republic-bancorp-ceo-acquires-463-million-in-class-a-shares-93CH-5097229",
+    "SG Banks|/companies-markets/dbs-slips-below-s60-singapore-banks-drag-sti-lower",
+    "Watchlist|/companies-markets/dbs-slips-below-s60-singapore-banks-drag-sti-lower",
+    "AI|fcb907d4-a153-30c5-813b-304d2d5166a6"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797795925.579131,
+  "last_check": 1797796843.6731641,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-20"
