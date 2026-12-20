@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/insider-trading-news/soundhound-ai-cfo-sells-105247-in-common-stock-93CH-5094007",
-    "AI|https://www.investing.com/news/insider-trading-news/japan-post-sells-12m-of-aflac-shares-93CH-5094008",
-    "AI|https://www.investing.com/news/insider-trading-news/snowflake-director-frank-slootman-sells-23m-in-common-stock-93CH-5094021",
-    "AI|https://www.investing.com/news/insider-trading-news/nextnav-officer-sells-17818-in-common-stock-93CH-5094020",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/soundhound-ai-chief-accounting-officer-sells-1533-in-stock-93CH-5094006",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/soundhound-ai-cfo-sells-105247-in-common-stock-93CH-5094007",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/japan-post-sells-12m-of-aflac-shares-93CH-5094008",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/snowflake-director-frank-slootman-sells-23m-in-common-stock-93CH-5094021",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/nextnav-officer-sells-17818-in-common-stock-93CH-5094020",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/soundhound-ai-chief-accounting-officer-sells-1533-in-stock-93CH-5094006",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/soundhound-ai-cfo-sells-105247-in-common-stock-93CH-5094007",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/japan-post-sells-12m-of-aflac-shares-93CH-5094008",
     "SG Banks|https://www.investing.com/news/insider-trading-news/snowflake-director-frank-slootman-sells-23m-in-common-stock-93CH-5094021",
     "SG Banks|https://www.investing.com/news/insider-trading-news/nextnav-officer-sells-17818-in-common-stock-93CH-5094020",
     "Watchlist|https://www.investing.com/news/insider-trading-news/soundhound-ai-chief-accounting-officer-sells-1533-in-stock-93CH-5094006",
@@ -5000,7 +4988,19 @@
     "SG Banks|https://www.straitstimes.com/business/hong-kong-finance-elite-snap-up-luxury-homes-after-deal-boom",
     "Watchlist|9a4b3d3e-af75-3b26-b7dc-3567d94aa03e",
     "SG Banks|/companies-markets/capital-markets-currencies/chinas-state-backed-fund-changes-stock-buying-strategy-citic-securities",
-    "Watchlist|/companies-markets/capital-markets-currencies/chinas-state-backed-fund-changes-stock-buying-strategy-citic-securities"
+    "Watchlist|/companies-markets/capital-markets-currencies/chinas-state-backed-fund-changes-stock-buying-strategy-citic-securities",
+    "Crypto|40f14ed6-ad4c-309b-a018-1e64b06437de",
+    "AI|b8cfa112-a707-3c27-bd47-88c670b78888",
+    "Watchlist|b8cfa112-a707-3c27-bd47-88c670b78888",
+    "War|6a6d4f82-1bef-4606-87c1-c04be2d9477e",
+    "AI|https://www.investing.com/news/insider-trading-news/ceribell-cto-raymond-woo-sells-94264-in-company-stock-93CH-5096705",
+    "AI|https://www.investing.com/news/stock-market-news/wall-street-bets-on-chinese-stock-market-recovery-after-bruising-2026-selloff-5096706",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/ceribell-cto-raymond-woo-sells-94264-in-company-stock-93CH-5096705",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/wall-street-bets-on-chinese-stock-market-recovery-after-bruising-2026-selloff-5096706",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/ceribell-cto-raymond-woo-sells-94264-in-company-stock-93CH-5096705",
+    "SG Banks|https://www.investing.com/news/stock-market-news/wall-street-bets-on-chinese-stock-market-recovery-after-bruising-2026-selloff-5096706",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/ceribell-cto-raymond-woo-sells-94264-in-company-stock-93CH-5096705",
+    "Watchlist|https://www.investing.com/news/stock-market-news/wall-street-bets-on-chinese-stock-market-recovery-after-bruising-2026-selloff-5096706"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797730789.6994345,
+  "last_check": 1797731702.4814212,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
