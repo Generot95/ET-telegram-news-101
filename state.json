@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/insider-trading-news/japan-post-sells-12m-of-aflac-shares-93CH-5094008",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/snowflake-director-frank-slootman-sells-23m-in-common-stock-93CH-5094021",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/nextnav-officer-sells-17818-in-common-stock-93CH-5094020",
-    "AI|bf52b476-c80f-33fd-90b9-e6a7b1ec8c65",
-    "SG Banks|/companies-markets/micron-slides-over-6-after-sales-outlook-fails-impress-investors",
-    "Watchlist|bf52b476-c80f-33fd-90b9-e6a7b1ec8c65",
-    "Watchlist|1d368343-e675-3743-a240-c0694fedbc4e",
-    "Watchlist|7c81c208-14a5-386b-bff9-7391219d9d34",
-    "Watchlist|d7d47a80-bbbb-3fc0-a8d1-314f44c6cf50",
     "Watchlist|/companies-markets/micron-slides-over-6-after-sales-outlook-fails-impress-investors",
     "Iran|https://www.iranintl.com/en/202612159496",
     "War|8e9bd219-b8d3-3820-ab99-c0559a39327f",
@@ -5000,7 +4991,16 @@
     "AI|ceecfff2-c390-3bb0-8378-38cb7eedfee3",
     "AI|88b62350-4bff-3933-9271-b9aa55c47618",
     "Watchlist|ceecfff2-c390-3bb0-8378-38cb7eedfee3",
-    "Watchlist|88b62350-4bff-3933-9271-b9aa55c47618"
+    "Watchlist|88b62350-4bff-3933-9271-b9aa55c47618",
+    "AI|https://www.investing.com/news/insider-trading-news/ibex-officer-sells-170400-in-company-shares-93CH-5096713",
+    "AI|https://www.investing.com/news/insider-trading-news/amd-chair-and-ceo-lisa-su-sells-164-million-in-stock-93CH-5096714",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/ibex-officer-sells-170400-in-company-shares-93CH-5096713",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/amd-chair-and-ceo-lisa-su-sells-164-million-in-stock-93CH-5096714",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/ibex-officer-sells-170400-in-company-shares-93CH-5096713",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/amd-chair-and-ceo-lisa-su-sells-164-million-in-stock-93CH-5096714",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/ibex-officer-sells-170400-in-company-shares-93CH-5096713",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/amd-chair-and-ceo-lisa-su-sells-164-million-in-stock-93CH-5096714",
+    "SG Banks|/companies-markets/micron-slides-over-6-after-sales-outlook-fails-impress-investors"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797732642.8912413,
+  "last_check": 1797733551.8218699,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
