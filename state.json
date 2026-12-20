@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|WP-MKTW-0005395714",
-    "AI|WP-MKTW-0005395714",
-    "Cybersecurity|WP-MKTW-0005395714",
-    "SG Banks|https://www.straitstimes.com/business/nike-faces-uphill-battle-in-china-to-regain-appeal-in-shifting-sportswear-market",
     "SG Banks|https://www.channelnewsasia.com/business/crypto-etfs-could-struggle-inflows-in-2027-encryption-risks-loom-citi-says-6725271",
     "AI|77b1e1d1-bd03-3ff7-89d3-53ad861b4a05",
     "AI|f6bacd8c-bd86-39e8-b82b-850ee8f28f41",
@@ -5000,7 +4996,11 @@
     "SG Banks|https://www.investing.com/news/insider-trading-news/vivmark-residential-director-neithercut-sells-667m-in-stock-93CH-5097285",
     "Watchlist|https://www.investing.com/news/insider-trading-news/pagaya-cfo-sells-8904-in-shares-to-cover-taxes-93CH-5097276",
     "Watchlist|https://www.investing.com/news/insider-trading-news/pagaya-director-tami-rosen-sells-108025-in-company-stock-93CH-5097284",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/vivmark-residential-director-neithercut-sells-667m-in-stock-93CH-5097285"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/vivmark-residential-director-neithercut-sells-667m-in-stock-93CH-5097285",
+    "SG Banks|/companies-markets/citi-appoints-kaustubh-kulkarni-head-asia-south-alex-co-head-asia-banking",
+    "Watchlist|/companies-markets/citi-appoints-kaustubh-kulkarni-head-asia-south-alex-co-head-asia-banking",
+    "SG Banks|/companies-markets/lutnick-faces-fresh-republican-criticism-over-nvidia-chips",
+    "Watchlist|/companies-markets/lutnick-faces-fresh-republican-criticism-over-nvidia-chips"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797806189.083823,
+  "last_check": 1797807120.6049917,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-20"
