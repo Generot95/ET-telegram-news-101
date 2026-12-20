@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/company-news/prelude-therapeutics-prices-35m-public-stock-offering-93CH-5094155",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/bloom-energy-officer-aman-joshi-sells-667765-in-stock-93CH-5094162",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/natera-director-roy-baynes-sells-227-million-in-stock-93CH-5094163",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/natera-cofounder-jonathan-sheena-sells-952143-in-company-stock-93CH-5094164",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/travere-therapeutics-director-ron-squarer-sells-16m-in-stock-93CH-5094165",
@@ -5000,7 +4998,9 @@
     "AI|5ec50d40-ae5c-3ef2-a0e0-0aa4ccc9f39e",
     "AI|0bed8390-fbe7-3aee-8160-6b66d2ac6160",
     "Watchlist|5ec50d40-ae5c-3ef2-a0e0-0aa4ccc9f39e",
-    "Watchlist|0bed8390-fbe7-3aee-8160-6b66d2ac6160"
+    "Watchlist|0bed8390-fbe7-3aee-8160-6b66d2ac6160",
+    "AI|48451b86-bea9-4267-a7e9-7fcb4f70046b",
+    "Watchlist|48451b86-bea9-4267-a7e9-7fcb4f70046b"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,8 +5091,8 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797764309.3113735,
+  "last_check": 1797765224.9487398,
   "last_board": "2026-10-27",
   "commands_version": 9,
-  "last_report": "2026-12-19"
+  "last_report": "2026-12-20"
 }
