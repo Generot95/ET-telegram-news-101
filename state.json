@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/economy-news/investors-react-to-bojs-decision-to-raise-rates-5094114",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/plan-2027-like-a-pro-start-with-the-ai-picks-that-beat-wall-street-in-2026-5094095",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/tango-therapeutics-director-sells-35886-in-common-stock-93CH-5094105",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/bloom-energy-accounting-chief-sells-151m-in-common-stock-93CH-5094106",
@@ -5000,7 +4999,8 @@
     "AI|https://www.investing.com/news/insider-trading-news/tfs-financial-director-buys-231165-in-common-stock-93CH-5096926",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/tfs-financial-director-buys-231165-in-common-stock-93CH-5096926",
     "SG Banks|https://www.investing.com/news/insider-trading-news/tfs-financial-director-buys-231165-in-common-stock-93CH-5096926",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/tfs-financial-director-buys-231165-in-common-stock-93CH-5096926"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/tfs-financial-director-buys-231165-in-common-stock-93CH-5096926",
+    "Watchlist|9f9b0f2f-5b2c-3429-96cb-7b4f97dbe0fa"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797756955.651812,
+  "last_check": 1797757875.1813405,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
