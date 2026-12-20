@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/company-news/prelude-therapeutics-prices-35m-public-stock-offering-93CH-5094155",
-    "AI|https://www.investing.com/news/insider-trading-news/bloom-energy-officer-aman-joshi-sells-667765-in-stock-93CH-5094162",
-    "AI|https://www.investing.com/news/insider-trading-news/natera-director-roy-baynes-sells-227-million-in-stock-93CH-5094163",
-    "AI|https://www.investing.com/news/insider-trading-news/natera-cofounder-jonathan-sheena-sells-952143-in-company-stock-93CH-5094164",
-    "AI|https://www.investing.com/news/insider-trading-news/travere-therapeutics-director-ron-squarer-sells-16m-in-stock-93CH-5094165",
-    "AI|https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170",
-    "AI|https://www.investing.com/news/earnings/leslies-earnings-missed-by-1142-revenue-topped-estimates-5094172",
-    "AI|https://www.investing.com/news/earnings/huckleberryai-earnings-beat-by-794-revenue-fell-short-of-estimates-5094173",
     "Cybersecurity|https://www.investing.com/news/company-news/prelude-therapeutics-prices-35m-public-stock-offering-93CH-5094155",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/bloom-energy-officer-aman-joshi-sells-667765-in-stock-93CH-5094162",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/natera-director-roy-baynes-sells-227-million-in-stock-93CH-5094163",
@@ -5000,7 +4992,15 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/quicklogic-director-gary-h-tauss-sells-14120-in-company-stock-93CH-5096967",
     "Iran|https://www.iranintl.com/en/202612176208",
     "AI|69f19cdb-c604-37a9-ba8c-b731598aca1f",
-    "Watchlist|69f19cdb-c604-37a9-ba8c-b731598aca1f"
+    "Watchlist|69f19cdb-c604-37a9-ba8c-b731598aca1f",
+    "AI|2670c80a-5d18-311a-8c4c-80072c7623b0",
+    "AI|31876e60-8bf4-36e1-a277-edd4aef4d774",
+    "Watchlist|2670c80a-5d18-311a-8c4c-80072c7623b0",
+    "Watchlist|31876e60-8bf4-36e1-a277-edd4aef4d774",
+    "AI|5ec50d40-ae5c-3ef2-a0e0-0aa4ccc9f39e",
+    "AI|0bed8390-fbe7-3aee-8160-6b66d2ac6160",
+    "Watchlist|5ec50d40-ae5c-3ef2-a0e0-0aa4ccc9f39e",
+    "Watchlist|0bed8390-fbe7-3aee-8160-6b66d2ac6160"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797763406.8511548,
+  "last_check": 1797764309.3113735,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
