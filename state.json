@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|/international/asean/indonesia-central-bank-expects-keep-benchmark-rate-6-2027-governor",
-    "SG Banks|/companies-markets/maybank-reviews-portfolio-chip-curbs-hit-data-centres",
-    "SG Banks|/companies-markets/banking-finance/south-koreas-central-bank-raises-rates-3-25-upgrades-2027-growth-outlook",
-    "SG Banks|/companies-markets/mas-green-lights-retail-investor-access-wider-range-complex-funds-excludes-private-market-funds-now",
-    "SG Banks|/companies-markets/banking-finance/dubai-seals-deal-form-us159-billion-islamic-banking-giant",
-    "SG Banks|/companies-markets/hsbc-eyes-asean-stocks-new-eqdp-fund-it-scales-its-singapore-asset-management-business",
-    "SG Banks|/companies-markets/banking-finance/investors-see-rising-risk-softbank-default-pressure-grows-ai-bets",
-    "SG Banks|/companies-markets/banking-finance/stancharts-crypto-unit-zodia-custody-hit-security-breach-some-client-data-exposed",
-    "SG Banks|/companies-markets/banking-finance/us-dollar-rally-takes-pause-thanksgiving",
-    "SG Banks|/companies-markets/banking-finance/bank-england-sees-growing-financial-risks-ai-borrowing-surges",
-    "SG Banks|/companies-markets/banking-finance/ecb-already-had-large-support-rate-hike-october-accounts-show",
-    "SG Banks|/companies-markets/banking-finance/binance-lifts-withdrawal-suspension-after-us6-3-billion-crypto-heist",
     "SG Banks|/companies-markets/banking-finance/european-leaders-dig-budget-disputes-talks-stall",
     "SG Banks|/singapore/ai-here-stay-despite-tech-bifurcation-ocbc-chief-tan-teck-long",
     "SG Banks|/companies-markets/banking-finance/hsbc-reorganises-india-support-roles-impacting-hundreds-jobs",
@@ -5000,7 +4988,19 @@
     "SG Banks|https://www.investing.com/news/insider-trading-news/servicetitan-cfo-david-sherry-sells-81368-in-company-stock-93CH-5096740",
     "Watchlist|527b5ee3-c42c-3bf6-a4e6-036c2351ab21",
     "Watchlist|https://www.investing.com/news/insider-trading-news/servicetitan-cfo-david-sherry-sells-81368-in-company-stock-93CH-5096740",
-    "Iran|https://www.iranintl.com/en/202612199306"
+    "Iran|https://www.iranintl.com/en/202612199306",
+    "AI|https://www.investing.com/news/insider-trading-news/blackstone-mortgage-trust-president-sells-11558-in-stock-93CH-5096749",
+    "AI|https://www.investing.com/news/insider-trading-news/blackstone-mortgage-trust-cfo-sells-8858-in-stock-93CH-5096750",
+    "AI|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-l3harris-stock-sale-93CH-5096752",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/blackstone-mortgage-trust-president-sells-11558-in-stock-93CH-5096749",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/blackstone-mortgage-trust-cfo-sells-8858-in-stock-93CH-5096750",
+    "Cybersecurity|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-l3harris-stock-sale-93CH-5096752",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/blackstone-mortgage-trust-president-sells-11558-in-stock-93CH-5096749",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/blackstone-mortgage-trust-cfo-sells-8858-in-stock-93CH-5096750",
+    "SG Banks|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-l3harris-stock-sale-93CH-5096752",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/blackstone-mortgage-trust-president-sells-11558-in-stock-93CH-5096749",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/blackstone-mortgage-trust-cfo-sells-8858-in-stock-93CH-5096750",
+    "Watchlist|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-l3harris-stock-sale-93CH-5096752"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797736305.1034918,
+  "last_check": 1797737235.4998465,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
