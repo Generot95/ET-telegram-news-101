@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/why-is-cspc-pharmaceutical-stock-climbing-today-93CH-5094265",
-    "AI|https://www.investing.com/news/stock-market-news/china-fines-kuaishou-62-mln-over-food-safety-violations-93CH-5094267",
-    "AI|https://www.investing.com/news/stock-market-news/exclusivehuawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sourcessay-5094266",
-    "AI|https://www.investing.com/news/stock-market-news/jpmorgans-dimon-says-targeting-postquantum-encryption-by-july--reuters-5094268",
-    "AI|https://www.investing.com/news/insider-trading-news/andreas-bechtolsheim-sells-574m-in-arista-networks-stock-93CH-5094278",
-    "AI|https://www.investing.com/news/economy-news/jpmorgan-bofa-to-help-finance-21-billion-japanbacked-us-chip-project-5094279",
-    "AI|https://www.investing.com/news/economy-news/morning-bid-when-87-margins-arent-merry-enough-for-santa-5094281",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-cspc-pharmaceutical-stock-climbing-today-93CH-5094265",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/china-fines-kuaishou-62-mln-over-food-safety-violations-93CH-5094267",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/exclusivehuawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sourcessay-5094266",
@@ -5000,7 +4993,14 @@
     "Watchlist|https://www.investing.com/news/economy-news/us-senate-republicans-cap-judge-approvals-race-with-trumps-appeals-court-nominee-5097096",
     "SG Banks|https://www.channelnewsasia.com/business/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales-6728046",
     "AI|7da6c6c9-9409-30e9-af76-7683ae52f811",
-    "Watchlist|7da6c6c9-9409-30e9-af76-7683ae52f811"
+    "Watchlist|7da6c6c9-9409-30e9-af76-7683ae52f811",
+    "AI|335f02a6-5988-3ac0-9fe6-09b03c51ffc0",
+    "Crypto|52ad0f5d-ebcf-3e58-9c2a-3a89122ae3b7",
+    "Watchlist|335f02a6-5988-3ac0-9fe6-09b03c51ffc0",
+    "AI|4b3240b6-6750-370b-82fa-9cab67ca6032",
+    "Watchlist|4b3240b6-6750-370b-82fa-9cab67ca6032",
+    "AI|0a82d174-62f6-3a6f-95e6-4960c585da9b",
+    "Watchlist|0a82d174-62f6-3a6f-95e6-4960c585da9b"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797776565.567393,
+  "last_check": 1797777481.2775135,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-20"
