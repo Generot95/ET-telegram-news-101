@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/european-stocks-rebound-from-threeweek-lows-as-tech-banks-lead-gains-5094439",
-    "AI|https://www.investing.com/news/stock-market-news/nexans-shares-gain-after-cutting-rights-issue-size-for-viakable-deal-93CH-5094441",
-    "AI|https://www.investing.com/news/economy-news/european-shares-steady-as-investors-digest-ecb-decision-novo-nordisk-gains-5094445",
-    "AI|https://www.investing.com/news/stock-market-news/factboxairlines-strained-by-iranwar-fuel-price-shock-5094442",
-    "AI|https://www.investing.com/news/insider-trading-news/aka-brands-ceo-buys-nearly-50000-in-common-stock-93CH-5094447",
     "AI|https://www.investing.com/news/insider-trading-news/definium-therapeutics-ceo-sells-321514-in-stock-93CH-5094448",
     "AI|https://www.investing.com/news/insider-trading-news/kodiak-sciences-cfo-sells-379m-in-stock-under-trading-plan-93CH-5094449",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/euroapi-soars-on-sanofi-supply-deal-and-lockup-extension-93CH-5094437",
@@ -5000,7 +4995,12 @@
     "AI|https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
     "SG Banks|https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
-    "Watchlist|https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233"
+    "Watchlist|https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+    "SG Banks|/companies-markets/senoko-invest-s2-5-billion-new-gas-turbines-sembcorp-inks-power-supply-deal-micron",
+    "Watchlist|/companies-markets/senoko-invest-s2-5-billion-new-gas-turbines-sembcorp-inks-power-supply-deal-micron",
+    "War|2c729285-ca13-3652-b709-0b5ae4cf5e62",
+    "AI|c01fa474-5ff3-349f-9deb-75dd9e449333",
+    "Watchlist|c01fa474-5ff3-349f-9deb-75dd9e449333"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797797774.0724657,
+  "last_check": 1797798675.921781,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-20"
