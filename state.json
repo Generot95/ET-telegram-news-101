@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|ba3cd705-0e38-370c-94ac-303bca4ada86",
-    "SG Banks|https://www.channelnewsasia.com/business/rayson-hi-tech-hong-kong-ipo-6724586",
-    "SG Banks|https://www.channelnewsasia.com/business/boj-raises-interest-rates-31-year-high-6724681",
-    "AI|f165def1-b20c-3e80-ad8d-39e04f75c6fc",
-    "Watchlist|f165def1-b20c-3e80-ad8d-39e04f75c6fc",
-    "Watchlist|ba3cd705-0e38-370c-94ac-303bca4ada86",
-    "SG Banks|https://www.straitstimes.com/business/asian-stocks-rise-after-us-tech-rally-yen-frail-before-boj",
-    "AI|https://www.investing.com/news/stock-market-news/plan-2027-like-a-pro-start-with-the-ai-picks-that-beat-wall-street-in-2026-5094095",
     "AI|https://www.investing.com/news/insider-trading-news/tango-therapeutics-director-sells-35886-in-common-stock-93CH-5094105",
     "AI|https://www.investing.com/news/insider-trading-news/bloom-energy-accounting-chief-sells-151m-in-common-stock-93CH-5094106",
     "AI|https://www.investing.com/news/insider-trading-news/bloom-energy-officer-shawn-soderberg-sells-532452-in-stock-93CH-5094108",
@@ -5000,7 +4992,15 @@
     "SG Banks|https://www.investing.com/news/insider-trading-news/cloudastructure-founder-sells-1185-in-common-stock-93CH-5096905",
     "Watchlist|https://www.investing.com/news/insider-trading-news/cloudastructure-founder-sells-1185-in-common-stock-93CH-5096905",
     "AI|1ec5ea9f-bb7e-346d-82ad-1696fea3224f",
-    "Watchlist|1ec5ea9f-bb7e-346d-82ad-1696fea3224f"
+    "Watchlist|1ec5ea9f-bb7e-346d-82ad-1696fea3224f",
+    "AI|https://www.investing.com/news/insider-trading-news/flyte-aviation-ceo-sells-480-in-common-stock-93CH-5096913",
+    "AI|https://www.investing.com/news/economy-news/russia-reports-fresh-attack-on-crimea-bridge-ahead-of-holiday-ceasefire-5096914",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/flyte-aviation-ceo-sells-480-in-common-stock-93CH-5096913",
+    "Cybersecurity|https://www.investing.com/news/economy-news/russia-reports-fresh-attack-on-crimea-bridge-ahead-of-holiday-ceasefire-5096914",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/flyte-aviation-ceo-sells-480-in-common-stock-93CH-5096913",
+    "SG Banks|https://www.investing.com/news/economy-news/russia-reports-fresh-attack-on-crimea-bridge-ahead-of-holiday-ceasefire-5096914",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/flyte-aviation-ceo-sells-480-in-common-stock-93CH-5096913",
+    "Watchlist|https://www.investing.com/news/economy-news/russia-reports-fresh-attack-on-crimea-bridge-ahead-of-holiday-ceasefire-5096914"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797755132.130199,
+  "last_check": 1797756044.564267,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
