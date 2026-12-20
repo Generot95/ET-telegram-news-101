@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/world-news/ousted-philippine-vp-duterte-says-she-accepts-her-conviction-did-not-lobby-for-votes-5094280",
     "Cybersecurity|https://www.investing.com/news/world-news/ousted-philippine-vp-duterte-says-she-accepts-her-conviction-did-not-lobby-for-votes-5094280",
     "SG Banks|https://www.investing.com/news/world-news/ousted-philippine-vp-duterte-says-she-accepts-her-conviction-did-not-lobby-for-votes-5094280",
     "Watchlist|https://www.investing.com/news/world-news/ousted-philippine-vp-duterte-says-she-accepts-her-conviction-did-not-lobby-for-votes-5094280",
@@ -5000,7 +4999,8 @@
     "Watchlist|3f890371-bbe8-3ade-8965-d738a0ec72c9",
     "Watchlist|710478c9-c7de-30de-b711-805d79a5aa9a",
     "AI|870826b5-e111-3062-bb64-d32df6906ee6",
-    "Watchlist|870826b5-e111-3062-bb64-d32df6906ee6"
+    "Watchlist|870826b5-e111-3062-bb64-d32df6906ee6",
+    "Crypto|b0dfaa6f-2798-3796-8dd6-9a53aca4707b"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797794985.940302,
+  "last_check": 1797795925.579131,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-20"
