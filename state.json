@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|30642978-edee-326b-a2c4-89e3d88ea907",
-    "Watchlist|30642978-edee-326b-a2c4-89e3d88ea907",
-    "SG Banks|/international/asean/asean-bets-network-networks-ease-cross-border-payment-friction-2027",
-    "Watchlist|/international/asean/asean-bets-network-networks-ease-cross-border-payment-friction-2027",
-    "War|c9a95e8d-1c69-3414-8177-d8aa86b0e347",
-    "SG Banks|https://www.channelnewsasia.com/business/elon-musk-says-spacex-and-he-will-donate-incremental-shares-monthly-6724626",
-    "Crypto|74f12a91-e3f1-33c6-a3f8-2a05d7c36347",
     "AI|1b949182-de83-3953-93b4-33d329b74c37",
     "Watchlist|1b949182-de83-3953-93b4-33d329b74c37",
     "Crypto|135121b2-0519-307b-aaba-f1fbe8205379",
@@ -5000,7 +4993,14 @@
     "Watchlist|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-buys-l3harris-stock-sale-93CH-5096888",
     "AI|f3d9eee9-3cca-37f2-8a59-f081e5b11153",
     "SG Banks|4d53cc14-2a29-37b8-b122-78fb1333603d",
-    "Watchlist|f3d9eee9-3cca-37f2-8a59-f081e5b11153"
+    "Watchlist|f3d9eee9-3cca-37f2-8a59-f081e5b11153",
+    "Cybersecurity|b53b3da6-e465-3de7-a6f6-2fb26b6c2d7d",
+    "AI|https://www.investing.com/news/stock-market-news/us-senate-defeats-mufarrige-to-serve-on-federal-trade-commission-5096893",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/us-senate-defeats-mufarrige-to-serve-on-federal-trade-commission-5096893",
+    "SG Banks|https://www.investing.com/news/stock-market-news/us-senate-defeats-mufarrige-to-serve-on-federal-trade-commission-5096893",
+    "Watchlist|https://www.investing.com/news/stock-market-news/us-senate-defeats-mufarrige-to-serve-on-federal-trade-commission-5096893",
+    "SG Banks|/international/asean/asean-bets-network-networks-ease-cross-border-payment-friction-2027",
+    "Watchlist|/international/asean/asean-bets-network-networks-ease-cross-border-payment-friction-2027"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797751401.7566705,
+  "last_check": 1797752343.8455956,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
