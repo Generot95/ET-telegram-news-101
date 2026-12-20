@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.straitstimes.com/business/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say",
-    "AI|https://www.investing.com/news/stock-market-news/australian-court-orders-telstra-super-to-pay-35-million-over-late-complaint-handling-5094327",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-samsung-electronics-stock-sliding-today-93CH-5094328",
-    "AI|https://www.investing.com/news/insider-trading-news/crescent-energy-director-marcus-rowland-buys-89000-in-stock-93CH-5094337",
-    "AI|https://www.investing.com/news/insider-trading-news/cytokinetics-ceo-sells-over-503000-in-common-stock-93CH-5094338",
-    "AI|https://www.investing.com/news/stock-market-news/nikes-china-problem-which-local-rivals-stand-to-benefit-93CH-5094339",
     "AI|https://www.investing.com/news/stock-market-news/lindt--sprungli-proposes-new-board-member-for-agm-2027-93CH-5094342",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/australian-court-orders-telstra-super-to-pay-35-million-over-late-complaint-handling-5094327",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-samsung-electronics-stock-sliding-today-93CH-5094328",
@@ -5000,78 +4994,84 @@
     "AI|913b39fb-2602-3e03-8ae1-a100481469be",
     "Watchlist|b70d58f1-521f-3e08-bd1f-8eb8e9ed542a",
     "Watchlist|913b39fb-2602-3e03-8ae1-a100481469be",
-    "AI|7214da93-467f-3991-9ec0-7f862f475838"
+    "AI|7214da93-467f-3991-9ec0-7f862f475838",
+    "Watchlist|7214da93-467f-3991-9ec0-7f862f475838",
+    "Watchlist|7895c70a-3a98-3ad7-b4d3-d7c3f9526fc2",
+    "AI|6c7e5061-c1ee-3cd6-afd4-b22e4cf691d6",
+    "Watchlist|6c7e5061-c1ee-3cd6-afd4-b22e4cf691d6",
+    "AI|3e3d016d-5877-305f-b52b-ec4fc5280824",
+    "Watchlist|3e3d016d-5877-305f-b52b-ec4fc5280824"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
   "earnings": {
     "AMD": {
       "ts": 1801602000,
-      "fetched": 1797694883.2917516
+      "fetched": 1797781293.9130712
     },
     "NVDA": {
       "ts": 1803502800,
-      "fetched": 1797694883.2917516
+      "fetched": 1797781293.9130712
     },
     "CRWD": {
       "ts": 1803994200,
-      "fetched": 1797694883.2917516
+      "fetched": 1797781293.9130712
     },
     "MSFT": {
       "ts": 1801083600,
-      "fetched": 1797694883.2917516
+      "fetched": 1797781293.9130712
     },
     "INTU": {
       "ts": 1803589200,
-      "fetched": 1797694883.2917516
+      "fetched": 1797781293.9130712
     },
     "BRK-B": {
       "ts": 1803895200,
-      "fetched": 1797694883.2917516
+      "fetched": 1797781293.9130712
     },
     "AMZN": {
       "ts": 1801774800,
-      "fetched": 1797694883.2917516
+      "fetched": 1797781293.9130712
     },
     "GOOG": {
       "ts": 1801688400,
-      "fetched": 1797694883.2917516
+      "fetched": 1797781293.9130712
     },
     "ZTS": {
       "ts": 1802352600,
-      "fetched": 1797694883.2917516
+      "fetched": 1797781293.9130712
     },
     "LIN": {
       "ts": 1801747800,
-      "fetched": 1797694883.2917516
+      "fetched": 1797781293.9130712
     },
     "VLO": {
       "ts": 1801143000,
-      "fetched": 1797694883.2917516
+      "fetched": 1797781293.9130712
     },
     "D05.SI": {
       "ts": 1802685600,
-      "fetched": 1797694883.2917516
+      "fetched": 1797781293.9130712
     },
     "O39.SI": {
       "ts": 1803636000,
-      "fetched": 1797694883.2917516
+      "fetched": 1797781293.9130712
     },
     "U11.SI": {
       "ts": 1803463200,
-      "fetched": 1797694883.2917516
+      "fetched": 1797781293.9130712
     },
     "A17U.SI": {
       "ts": 1801562400,
-      "fetched": 1797694883.2917516
+      "fetched": 1797781293.9130712
     },
     "HMN.SI": {
       "ts": 1801130400,
-      "fetched": 1797694883.2917516
+      "fetched": 1797781293.9130712
     },
     "JYEU.SI": {
       "ts": null,
-      "fetched": 1797694883.2917516
+      "fetched": 1797781293.9130712
     }
   },
   "earnings_notified": [
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797781181.172469,
+  "last_check": 1797782092.402428,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-20"
