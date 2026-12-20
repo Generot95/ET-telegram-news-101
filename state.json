@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/elon-musk-says-spacex-and-he-will-donate-incremental-shares-monthly-5094080",
-    "Watchlist|https://www.investing.com/news/stock-market-news/truist-names-six-energy-stocks-to-buy-for-2027-as-oil-volatility-persists-5094082",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/cypherpunk-technologies-director-sells-949895-in-stock-93CH-5094092",
-    "Watchlist|https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-45k-set-for-weekly-losses-as-crypto-appetite-remains-dull-5094094",
-    "Watchlist|b580d751-056a-32c7-ac8c-2ec2ab2388d3",
-    "AI|a413c122-02ce-3119-bdfd-d7d85bcba42b",
-    "Watchlist|a413c122-02ce-3119-bdfd-d7d85bcba42b",
     "AI|ba3cd705-0e38-370c-94ac-303bca4ada86",
     "SG Banks|https://www.channelnewsasia.com/business/rayson-hi-tech-hong-kong-ipo-6724586",
     "SG Banks|https://www.channelnewsasia.com/business/boj-raises-interest-rates-31-year-high-6724681",
@@ -5000,7 +4993,14 @@
     "Cybersecurity|https://www.investing.com/news/cryptocurrency-news/citi-weighs-bitcoins-fouryear-cycle-historical-pattern-or-predictive-tool-5096897",
     "SG Banks|https://www.investing.com/news/cryptocurrency-news/citi-weighs-bitcoins-fouryear-cycle-historical-pattern-or-predictive-tool-5096897",
     "Watchlist|https://www.investing.com/news/cryptocurrency-news/citi-weighs-bitcoins-fouryear-cycle-historical-pattern-or-predictive-tool-5096897",
-    "Crypto|https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-45k-set-for-weekly-losses-as-crypto-appetite-remains-dull-5094094"
+    "Crypto|https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-45k-set-for-weekly-losses-as-crypto-appetite-remains-dull-5094094",
+    "Crypto|b0acda6c-d30e-33db-829f-e5c0f06f8e99",
+    "AI|https://www.investing.com/news/insider-trading-news/cloudastructure-founder-sells-1185-in-common-stock-93CH-5096905",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/cloudastructure-founder-sells-1185-in-common-stock-93CH-5096905",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/cloudastructure-founder-sells-1185-in-common-stock-93CH-5096905",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/cloudastructure-founder-sells-1185-in-common-stock-93CH-5096905",
+    "AI|1ec5ea9f-bb7e-346d-82ad-1696fea3224f",
+    "Watchlist|1ec5ea9f-bb7e-346d-82ad-1696fea3224f"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797754179.2816064,
+  "last_check": 1797755132.130199,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
