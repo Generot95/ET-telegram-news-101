@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.channelnewsasia.com/business/bank-japan-governor-uedas-comments-news-conference-6725111",
-    "AI|https://www.investing.com/news/insider-trading-news/corcept-therapeutics-director-sells-762003-in-stock-93CH-5094359",
-    "AI|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-and-l3harris-sale-93CH-5094360",
-    "AI|https://www.investing.com/news/economy-news/bank-of-japan-governor-uedas-comments-at-news-conference-5094348",
-    "AI|https://www.investing.com/news/economic-indicators/swedens-unemployment-rises-to-79-in-november-93CH-5094363",
-    "AI|https://www.investing.com/news/economic-indicators/german-consumer-mood-set-to-sour-again-in-january-survey-finds-5094364",
-    "AI|https://www.investing.com/news/economy-news/french-economic-recovery-on-hold-as-central-bank-downgrades-outlook-5094365",
-    "AI|https://www.investing.com/news/economic-indicators/inflationwary-germans-keep-wallets-shut-for-christmas-in-hit-to-retailers-5094366",
-    "AI|https://www.investing.com/news/stock-market-news/vietjet-settles-lessor-dispute-clearing-way-for-airbus-boeing-deliveries-sources-say-5094367",
-    "AI|https://www.investing.com/news/economic-indicators/german-producer-prices-rise-85-in-november-above-forecast-93CH-5094368",
-    "AI|https://www.investing.com/news/stock-market-news/docmorris-to-cover-rising-medicine-copayments-for-patients-in-2027-93CH-5094343",
-    "AI|https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-114-5094357",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/corcept-therapeutics-director-sells-762003-in-stock-93CH-5094359",
     "Cybersecurity|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-and-l3harris-sale-93CH-5094360",
     "Cybersecurity|https://www.investing.com/news/economy-news/bank-of-japan-governor-uedas-comments-at-news-conference-5094348",
@@ -5000,7 +4988,19 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-2125-2026-5097170",
     "Crypto|b3f6345c-630d-373a-89bd-5d4b933ab431",
     "AI|5054db77-22dc-33c5-968c-f278524d5f2d",
-    "Watchlist|5054db77-22dc-33c5-968c-f278524d5f2d"
+    "Watchlist|5054db77-22dc-33c5-968c-f278524d5f2d",
+    "War|a5d98058-063b-39e6-bcef-90bb0c3552b3",
+    "AI|957b99c5-48a7-3b21-b2b8-708566306026",
+    "AI|8cbcd1d8-aa79-3b89-8686-4adaeb5f9fb7",
+    "Watchlist|957b99c5-48a7-3b21-b2b8-708566306026",
+    "Watchlist|8cbcd1d8-aa79-3b89-8686-4adaeb5f9fb7",
+    "AI|01f94420-c1b9-31e3-97a1-29f88e208373",
+    "Watchlist|01f94420-c1b9-31e3-97a1-29f88e208373",
+    "Crypto|9346682f-35f6-3a5a-a5f7-2c794bd0bdd0",
+    "Cybersecurity|acf73564-c100-3d56-96d1-74e195c4debc",
+    "Watchlist|acf73564-c100-3d56-96d1-74e195c4debc",
+    "AI|d80b7387-a0d1-414d-8aa7-34feffd3a3f8",
+    "Watchlist|d80b7387-a0d1-414d-8aa7-34feffd3a3f8"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797783011.4006069,
+  "last_check": 1797783925.7158291,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-20"
