@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Iran|https://www.iranintl.com/en/202612183009",
-    "AI|a79887b3-7c98-3948-b2c6-823ad377dd85",
-    "Watchlist|a79887b3-7c98-3948-b2c6-823ad377dd85",
-    "AI|https://www.investing.com/news/stock-market-news/analysischina-stocks-lose-their-lustre-as-ai-euphoria-gives-way-to-hard-reality-5094454",
-    "AI|https://www.investing.com/news/stock-market-news/analysisnike-faces-uphill-battle-in-china-to-regain-appeal-in-shifting-sportswear-market-5094455",
-    "AI|https://www.investing.com/news/stock-market-news/ford-recalls-more-than-343100-mustangs-in-the-us-over-airbag-deployment-issue-nhtsa-says-5094456",
-    "AI|https://www.investing.com/news/stock-market-news/xp-power-shares-drop-7-after-59m-comet-lawsuit-settlement-93CH-5094457",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-euroapi-stock-surging-today-93CH-5094466",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-nexans-stock-rallying-today-93CH-5094469",
-    "AI|https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-open-higher-as-boe-holds-rates-retail-sales-beat-5094453",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/analysischina-stocks-lose-their-lustre-as-ai-euphoria-gives-way-to-hard-reality-5094454",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/analysisnike-faces-uphill-battle-in-china-to-regain-appeal-in-shifting-sportswear-market-5094455",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/ford-recalls-more-than-343100-mustangs-in-the-us-over-airbag-deployment-issue-nhtsa-says-5094456",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/novo-nordisk-wins-fda-approval-for-nextgeneration-obesity-shot-glemway-5093835",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/xp-power-shares-drop-7-after-59m-comet-lawsuit-settlement-93CH-5094457",
@@ -5000,7 +4988,19 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/spacex-postpones-starship-test-flight-over-launchpad-issue-5097251",
     "Watchlist|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-and-l3harris-sale-93CH-5097250",
     "Watchlist|https://www.investing.com/news/stock-market-news/spacex-postpones-starship-test-flight-over-launchpad-issue-5097251",
-    "Crypto|6536a28e-c414-36ef-99c9-214a488c89a1"
+    "Crypto|6536a28e-c414-36ef-99c9-214a488c89a1",
+    "AI|77f44396-a3c4-3617-a9b0-c54b9aedf12a",
+    "Watchlist|77f44396-a3c4-3617-a9b0-c54b9aedf12a",
+    "Watchlist|775534b4-6d86-34fd-9aa4-206e019921a2",
+    "Iran|https://www.iranintl.com/en/202612183009",
+    "AI|8621d85f-ef53-3900-b989-d01ddbc517d8",
+    "AI|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5097254",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5097254",
+    "SG Banks|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5097254",
+    "Watchlist|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5097254",
+    "Watchlist|8621d85f-ef53-3900-b989-d01ddbc517d8",
+    "Cybersecurity|143cb7ae-1a23-3868-b7ed-76d8d6dc20ef",
+    "SG Banks|https://www.straitstimes.com/singapore/jobs/askst-jobs-can-i-decline-an-exit-interview-with-hr"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797801590.3795953,
+  "last_check": 1797802505.8137622,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-20"
