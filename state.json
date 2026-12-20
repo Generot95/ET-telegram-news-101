@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/sembcorpbacked-senoko-plans-19-bln-investment-in-singapore-gas-power-5094183",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/vaxcyte-finance-svp-elvia-cowan-sells-782188-in-company-stock-93CH-5094184",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/palantir-director-alexander-d-moore-sells-287m-in-stock-93CH-5094192",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/nextnav-ceo-mariam-sorond-sells-24120-in-company-stock-93CH-5094191",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/soundhound-ai-officer-james-ming-hom-sells-106972-in-stock-93CH-5094193",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/soundhound-ai-officer-sells-106972-in-class-a-shares-93CH-5094194",
-    "Watchlist|https://www.investing.com/news/stock-market-news/sembcorpbacked-senoko-plans-19-bln-investment-in-singapore-gas-power-5094183",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/vaxcyte-finance-svp-elvia-cowan-sells-782188-in-company-stock-93CH-5094184",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/palantir-director-alexander-d-moore-sells-287m-in-stock-93CH-5094192",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/nextnav-ceo-mariam-sorond-sells-24120-in-company-stock-93CH-5094191",
     "Watchlist|https://www.investing.com/news/insider-trading-news/soundhound-ai-officer-james-ming-hom-sells-106972-in-stock-93CH-5094193",
     "Watchlist|https://www.investing.com/news/insider-trading-news/soundhound-ai-officer-sells-106972-in-class-a-shares-93CH-5094194",
     "AI|fe457f09-0350-3316-b6d4-5646c67ef26b",
@@ -5000,7 +4990,17 @@
     "SG Banks|https://www.channelnewsasia.com/business/openai-faces-harsher-demands-lenders-ft-reports-6727936",
     "War|26ceb0ad-c67a-31fc-96fa-f2e7c2874609",
     "AI|5a659b8c-5bae-3afb-9766-991226eb7dc3",
-    "Watchlist|5a659b8c-5bae-3afb-9766-991226eb7dc3"
+    "Watchlist|5a659b8c-5bae-3afb-9766-991226eb7dc3",
+    "AI|https://www.investing.com/news/insider-trading-news/alexandria-real-estate-cocoo-sells-509727-in-common-stock-93CH-5097010",
+    "AI|https://www.investing.com/news/stock-market-news/openai-faces-harsher-demands-from-lenders-ft-reports-5097012",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/alexandria-real-estate-cocoo-sells-509727-in-common-stock-93CH-5097010",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/openai-faces-harsher-demands-from-lenders-ft-reports-5097012",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/alexandria-real-estate-cocoo-sells-509727-in-common-stock-93CH-5097010",
+    "SG Banks|https://www.investing.com/news/stock-market-news/openai-faces-harsher-demands-from-lenders-ft-reports-5097012",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/alexandria-real-estate-cocoo-sells-509727-in-common-stock-93CH-5097010",
+    "Watchlist|https://www.investing.com/news/stock-market-news/openai-faces-harsher-demands-from-lenders-ft-reports-5097012",
+    "Crypto|694766cf-62be-3e17-aff9-d1ed1f2f673e",
+    "SG Banks|https://www.channelnewsasia.com/business/cyberattack-disrupts-libyan-state-websites-6727971"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797768911.4904108,
+  "last_check": 1797769844.884167,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-20"
