@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.channelnewsasia.com/business/exclusive-dimon-told-bank-ceos-jpmorgan-targeting-july-post-quantum-encryption-6724946",
-    "Iran|https://www.iranintl.com/en/202612144805",
-    "War|6d764e69-8e04-38f0-b8da-13012b89c3dd",
-    "AI|d3831ddb-18f5-3bb1-9945-190cf0e2633a",
-    "Watchlist|d3831ddb-18f5-3bb1-9945-190cf0e2633a",
-    "AI|https://www.investing.com/news/insider-trading-news/snowflake-executive-sells-843694-in-company-stock-93CH-5094220",
-    "AI|https://www.investing.com/news/insider-trading-news/freshworks-officer-ryan-manning-sells-364785-in-stock-93CH-5094222",
-    "AI|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-buys-l3harris-stock-sale-93CH-5094223",
-    "AI|https://www.investing.com/news/stock-market-news/ubs-names-top-european-insurance-stocks-to-buy-5094227",
-    "AI|https://www.investing.com/news/economy-news/colombia-central-bank-seen-torn-between-rate-hold-or-hike-at-final-meeting-of-year-reuters-poll-5094229",
     "AI|https://www.investing.com/news/economy-news/exclusivedimon-told-bank-ceos-jpmorgan-is-targeting-july-for-postquantum-encryption-5094228",
     "AI|https://www.investing.com/news/insider-trading-news/oric-pharmaceuticals-cfo-sells-144030-in-common-stock-93CH-5094231",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/snowflake-executive-sells-843694-in-company-stock-93CH-5094220",
@@ -5000,7 +4990,17 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/cargurus-president-sells-326100-in-company-shares-93CH-5097019",
     "Watchlist|https://www.investing.com/news/insider-trading-news/hims--hers-coo-sells-124895-in-company-shares-93CH-5097027",
     "Watchlist|https://www.investing.com/news/insider-trading-news/live-oak-bancshares-ceo-sells-562356-in-common-stock-93CH-5097028",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/docgo-director-james-travers-buys-28500-in-common-stock-93CH-5097029"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/docgo-director-james-travers-buys-28500-in-common-stock-93CH-5097029",
+    "AI|629fba29-4dd5-3c0e-ac8f-5edbf5b40a50",
+    "Watchlist|629fba29-4dd5-3c0e-ac8f-5edbf5b40a50",
+    "AI|https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-129-5097034",
+    "AI|https://www.investing.com/news/insider-trading-news/universal-electronics-director-sells-172375-in-stock-93CH-5097042",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-129-5097034",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/universal-electronics-director-sells-172375-in-stock-93CH-5097042",
+    "SG Banks|https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-129-5097034",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/universal-electronics-director-sells-172375-in-stock-93CH-5097042",
+    "Watchlist|https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-129-5097034",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/universal-electronics-director-sells-172375-in-stock-93CH-5097042"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797770773.5406818,
+  "last_check": 1797771706.0596309,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-20"
