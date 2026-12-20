@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/insider-trading-news/crowdstrike-ceo-george-kurtz-sells-466-million-in-company-stock-93CH-5094065",
-    "Watchlist|https://www.investing.com/news/stock-market-news/503-since-may-this-ai-pick-kept-climbing-in-december-is-your-2027-list-ready-5094066",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-aub-stock-rising-today-93CH-5094067",
-    "War|1b4f328b-db6d-32d9-9632-32f5f66df211",
-    "AI|c178a2ef-0d2e-3c00-b4a3-a62653688f8b",
-    "AI|dd729e63-1cd5-3be9-92e8-6896e8bc62c2",
-    "SG Banks|4d53cc14-2a29-37b8-b122-78fb1333603d",
-    "Watchlist|c178a2ef-0d2e-3c00-b4a3-a62653688f8b",
-    "Watchlist|dd729e63-1cd5-3be9-92e8-6896e8bc62c2",
-    "AI|3d9208cd-fc5b-3df0-8c02-44a2ee99668a",
-    "Crypto|3d9208cd-fc5b-3df0-8c02-44a2ee99668a",
     "AI|30642978-edee-326b-a2c4-89e3d88ea907",
     "Watchlist|30642978-edee-326b-a2c4-89e3d88ea907",
     "SG Banks|/international/asean/asean-bets-network-networks-ease-cross-border-payment-friction-2027",
@@ -5000,7 +4989,18 @@
     "AI|https://www.investing.com/news/stock-market-news/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-5096873",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-5096873",
     "SG Banks|https://www.investing.com/news/stock-market-news/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-5096873",
-    "Watchlist|https://www.investing.com/news/stock-market-news/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-5096873"
+    "Watchlist|https://www.investing.com/news/stock-market-news/senate-confirms-trumps-cfpb-choice-johnson-and-other-nominees-5096873",
+    "AI|https://www.investing.com/news/economy-news/us-senate-confirms-trumps-cfpb-pick-as-major-workforce-cuts-loom-5096887",
+    "AI|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-buys-l3harris-stock-sale-93CH-5096888",
+    "Cybersecurity|https://www.investing.com/news/economy-news/us-senate-confirms-trumps-cfpb-pick-as-major-workforce-cuts-loom-5096887",
+    "Cybersecurity|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-buys-l3harris-stock-sale-93CH-5096888",
+    "SG Banks|https://www.investing.com/news/economy-news/us-senate-confirms-trumps-cfpb-pick-as-major-workforce-cuts-loom-5096887",
+    "SG Banks|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-buys-l3harris-stock-sale-93CH-5096888",
+    "Watchlist|https://www.investing.com/news/economy-news/us-senate-confirms-trumps-cfpb-pick-as-major-workforce-cuts-loom-5096887",
+    "Watchlist|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-buys-l3harris-stock-sale-93CH-5096888",
+    "AI|f3d9eee9-3cca-37f2-8a59-f081e5b11153",
+    "SG Banks|4d53cc14-2a29-37b8-b122-78fb1333603d",
+    "Watchlist|f3d9eee9-3cca-37f2-8a59-f081e5b11153"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797750467.3622313,
+  "last_check": 1797751401.7566705,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
