@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/ford-recalls-more-than-343100-mustangs-in-the-us-over-airbag-deployment-issue-nhtsa-says-5094456",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/novo-nordisk-wins-fda-approval-for-nextgeneration-obesity-shot-glemway-5093835",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/xp-power-shares-drop-7-after-59m-comet-lawsuit-settlement-93CH-5094457",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-euroapi-stock-surging-today-93CH-5094466",
@@ -5000,7 +4999,8 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5097254",
     "Watchlist|8621d85f-ef53-3900-b989-d01ddbc517d8",
     "Cybersecurity|143cb7ae-1a23-3868-b7ed-76d8d6dc20ef",
-    "SG Banks|https://www.straitstimes.com/singapore/jobs/askst-jobs-can-i-decline-an-exit-interview-with-hr"
+    "SG Banks|https://www.straitstimes.com/singapore/jobs/askst-jobs-can-i-decline-an-exit-interview-with-hr",
+    "SG Banks|https://www.channelnewsasia.com/business/spacex-postpones-starship-test-flight-over-launchpad-glitch-6728371"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797802505.8137622,
+  "last_check": 1797803434.2031207,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-20"
