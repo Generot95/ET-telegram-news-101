@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-reddit-stock-falling-afterhours-today-93CH-5093982",
-    "SG Banks|/companies-markets/citi-veteran-amol-gupte-retire-after-nearly-40-years-bank",
-    "War|d19a91bc-665c-4a5b-84d7-aa1849e38212",
-    "SG Banks|https://www.channelnewsasia.com/business/yen-sags-markets-brace-boj-hike-dollar-eyes-best-run-2023-6724466",
-    "SG Banks|/companies-markets/sembcorp-invest-s2-5b-new-gas-turbines-inks-power-supply-deal-micron",
-    "Watchlist|/companies-markets/sembcorp-invest-s2-5b-new-gas-turbines-inks-power-supply-deal-micron",
-    "SG Banks|/companies-markets/sembcorp-invest-s2-5-billion-new-gas-turbines-inks-power-supply-deal-micron",
-    "Watchlist|/companies-markets/sembcorp-invest-s2-5-billion-new-gas-turbines-inks-power-supply-deal-micron",
-    "Crypto|cb572f05-03cf-3733-adba-69ff339b2de7",
     "AI|70340191-a30f-3863-a0d2-b7b68256331c",
     "Watchlist|70340191-a30f-3863-a0d2-b7b68256331c",
     "Iran|https://www.iranintl.com/en/202612174857",
@@ -5000,7 +4991,16 @@
     "SG Banks|https://www.investing.com/news/insider-trading-news/sezzle-director-sells-88635-in-common-stock-93CH-5096658",
     "Watchlist|https://www.investing.com/news/insider-trading-news/sezzle-director-sells-88635-in-common-stock-93CH-5096658",
     "AI|fcf5d1cc-f777-35c3-b2d0-99ee390838de",
-    "Watchlist|fcf5d1cc-f777-35c3-b2d0-99ee390838de"
+    "Watchlist|fcf5d1cc-f777-35c3-b2d0-99ee390838de",
+    "AI|3ff7deef-2463-383a-a364-a203ddb5605e",
+    "Watchlist|3ff7deef-2463-383a-a364-a203ddb5605e",
+    "SG Banks|/companies-markets/citi-veteran-amol-gupte-retire-after-nearly-40-years-bank",
+    "AI|https://www.investing.com/news/stock-market-news/techs-perfect-storm-isnt-over-why-yorkville-is-still-betting-on-ai-5096660",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/techs-perfect-storm-isnt-over-why-yorkville-is-still-betting-on-ai-5096660",
+    "SG Banks|https://www.investing.com/news/stock-market-news/techs-perfect-storm-isnt-over-why-yorkville-is-still-betting-on-ai-5096660",
+    "Watchlist|https://www.investing.com/news/stock-market-news/techs-perfect-storm-isnt-over-why-yorkville-is-still-betting-on-ai-5096660",
+    "Crypto|b2b2fcc6-7edb-3c37-b816-27e5b7b1fc1a",
+    "Watchlist|012e4cfb-ecfe-3607-82a1-5dbcb35f29cf"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797725261.923006,
+  "last_check": 1797726178.055763,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
