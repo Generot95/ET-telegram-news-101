@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/commodities-news/oil-steady-after-twoday-rally-as-iran-tanker-attacks-threaten-supply-5094053",
-    "SG Banks|https://www.investing.com/news/earnings/blackberry-earnings-beat-by-004-revenue-topped-estimates-5094055",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/affirm-director-noel-bertram-watson-sells-229329-in-company-stock-93CH-5094064",
-    "Watchlist|https://www.investing.com/news/stock-market-news/reddit-shares-slip-as-google-deal-enters-final-120day-period-renewal-unclear-5094039",
-    "Watchlist|https://www.investing.com/news/commodities-news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium-5094046",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/rh-chairman-and-ceo-gary-friedman-sells-256m-in-stock-93CH-5094050",
     "Watchlist|https://www.investing.com/news/stock-market-news/reddits-google-risk-explained-as-data-deal-enters-final-120day-stage-93CH-5094051",
     "Watchlist|https://www.investing.com/news/commodities-news/oil-steady-after-twoday-rally-as-iran-tanker-attacks-threaten-supply-5094053",
     "Watchlist|https://www.investing.com/news/earnings/blackberry-earnings-beat-by-004-revenue-topped-estimates-5094055",
@@ -5000,7 +4994,13 @@
     "SG Banks|https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-above-46k-as-etf-outflows-and-bearish-2027-forecasts-weigh-5096846",
     "Watchlist|https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-above-46k-as-etf-outflows-and-bearish-2027-forecasts-weigh-5096846",
     "AI|996cb0fc-8ba4-3c0b-a30f-8c82ea280920",
-    "Watchlist|996cb0fc-8ba4-3c0b-a30f-8c82ea280920"
+    "Watchlist|996cb0fc-8ba4-3c0b-a30f-8c82ea280920",
+    "AI|4f7730d8-fb75-3367-9081-e0dfa838898a",
+    "Watchlist|4f7730d8-fb75-3367-9081-e0dfa838898a",
+    "Crypto|b960bffd-aa01-38ba-98ef-cf79eb8444af",
+    "AI|4c3da69b-960e-3bcd-a9b1-619788664f87",
+    "Watchlist|756d8910-4433-3416-84f2-ea94aec34af4",
+    "AI|756d8910-4433-3416-84f2-ea94aec34af4"
   ],
   "topic_error": "",
   "last_digest": "2026-12-20",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797747710.8734057,
+  "last_check": 1797748632.8395615,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-19"
