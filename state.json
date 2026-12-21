@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/leidos-stock-price-target-raised-to-145-by-bofa-on-earnings-beat-93CH-5094696",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/carmax-stock-price-target-raised-to-70-by-bofa-on-strong-quarterly-results-93CH-5094699",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/applovin-stock-price-target-raised-to-455-by-bofa-on-criteo-deal-93CH-5094698",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/micron-stock-price-target-cut-to-1000-by-morgan-stanley-on-mixed-demand-93CH-5094702",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/general-mills-stock-price-target-cut-to-34-by-bofa-on-inflation-sales-decline-93CH-5094701",
     "Cybersecurity|https://www.investing.com/news/analyst-ratings/bofa-raises-micron-stock-price-target-to-1100-on-aidriven-hbm-growth-93CH-5094700",
     "Cybersecurity|https://www.investing.com/news/economic-indicators/russias-central-bank-holds-rate-at-14-as-inflation-tops-target-93CH-5094703",
     "Cybersecurity|https://www.investing.com/news/economy-news/ecb-policymakers-put-further-rate-hike-on-the-table-5094708",
@@ -5000,7 +4995,12 @@
     "AI|https://www.investing.com/news/stock-market-news/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president-5097447",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president-5097447",
     "SG Banks|https://www.investing.com/news/stock-market-news/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president-5097447",
-    "Watchlist|https://www.investing.com/news/stock-market-news/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president-5097447"
+    "Watchlist|https://www.investing.com/news/stock-market-news/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president-5097447",
+    "War|WP-MKTW-0005396702",
+    "AI|WP-MKTW-0005396702",
+    "Cybersecurity|WP-MKTW-0005396702",
+    "AI|e5dd89a1-8a41-35d3-947d-7b90abaf4eb7",
+    "Watchlist|e5dd89a1-8a41-35d3-947d-7b90abaf4eb7"
   ],
   "topic_error": "",
   "last_digest": "2026-12-21",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797826152.8737721,
+  "last_check": 1797827081.2100222,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-20"
