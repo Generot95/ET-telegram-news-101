@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/micron-palo-alto-among-market-cap-stock-movers-on-friday-93CH-5095310",
-    "AI|https://www.investing.com/news/stock-market-news/mtu-aero-engines-weighs-rival-bid-for-melrose-industries-bloomberg-reports-5095312",
-    "AI|https://www.investing.com/news/company-news/surgery-partners-stock-hits-52week-high-at-2723-usd-93CH-5095313",
-    "Crypto|38783594-ac67-33c5-abce-52bbd0e7f9a7",
-    "Cybersecurity|https://www.investing.com/news/company-news/vericel-stock-hits-52week-high-at-6384-usd-93CH-5095316",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/vail-resorts-shareholders-elect-directors-and-approve-incentive-plan-amendment-93CH-5095317",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/exclusive-ncr-voyix-ceo-outlines-growth-ambitions-as-transformation-takes-hold-5095323",
     "Cybersecurity|https://www.investing.com/news/company-news/chefs-warehouse-stock-reaches-alltime-high-at-11851-usd-93CH-5095325",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-036-5095326",
     "Cybersecurity|https://www.investing.com/news/company-news/tenable-holdings-stock-hits-52week-high-at-5845-usd-93CH-5095327",
@@ -5000,7 +4993,14 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/first-trust-fund-officer-buys-45660-in-common-shares-93CH-5098160",
     "Watchlist|https://www.investing.com/news/sec-filings/dauch-corp-announces-plan-to-delist-shares-from-london-stock-exchange-93CH-5098177",
     "SG Banks|/companies-markets/banking-finance/hsbc-write-down-us8-5-billion-equity-change-bocom-accounting",
-    "War|cd817728-5290-379d-a476-73914b7c6301"
+    "War|cd817728-5290-379d-a476-73914b7c6301",
+    "AI|3573807a-3893-3505-860d-4543a0154f72",
+    "Watchlist|fb5bbf8f-0685-30ad-94ba-2236501db933",
+    "Watchlist|3573807a-3893-3505-860d-4543a0154f72",
+    "War|c68998b0-632e-3c66-a19a-e8067da70825",
+    "Crypto|36fcf6ca-6cbb-3859-b53f-4e56c3b2cc03",
+    "SG Banks|/companies-markets/hyflux-asia-pulp-paper-what-megaspeeds-appointed-investigator-nicky-tan-worked-singapore",
+    "Watchlist|/companies-markets/hyflux-asia-pulp-paper-what-megaspeeds-appointed-investigator-nicky-tan-worked-singapore"
   ],
   "topic_error": "",
   "last_digest": "2026-12-21",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797858468.5315857,
+  "last_check": 1797859394.1219428,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-21"
