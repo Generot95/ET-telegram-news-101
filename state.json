@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-marvell-technology-stock-sliding-today-93CH-5094658",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-sk-hynix-stock-sliding-today-93CH-5094659",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-advanced-micro-devices-stock-sliding-today-93CH-5094661",
     "Watchlist|2dca79b5-2cb4-3853-9017-fb9950ba91c6",
     "Watchlist|e1a6136b-3516-36e7-be56-ec99c9e6e3dd",
@@ -5000,7 +4998,9 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/eagle-bancorp-officer-sells-348543-in-company-stock-93CH-5097430",
     "Watchlist|https://www.investing.com/news/insider-trading-news/deere-executive-sells-150153-in-company-stock-93CH-5097431",
     "Watchlist|https://www.investing.com/news/stock-market-news/vanguard-australia-names-renae-smith-as-new-md-for-asiapacific-93CH-5097432",
-    "Crypto|81378304-013d-3df1-ae7e-3090c740ac68"
+    "Crypto|81378304-013d-3df1-ae7e-3090c740ac68",
+    "Crypto|3fc9e026-40cf-3d58-b67b-99bb634ff164",
+    "SG Banks|https://www.channelnewsasia.com/business/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding-6728571"
   ],
   "topic_error": "",
   "last_digest": "2026-12-21",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797822489.9131837,
+  "last_check": 1797823396.508519,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-20"
