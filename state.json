@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/analyst-ratings/btig-initiates-vita-coco-stock-with-buy-rating-on-growth-outlook-93CH-5094595",
     "SG Banks|https://www.investing.com/news/analyst-ratings/carmax-stock-price-target-raised-to-61-by-truist-on-earnings-beat-93CH-5094596",
     "SG Banks|https://www.investing.com/news/analyst-ratings/nvidia-stock-rating-reiterated-by-raymond-james-amid-china-chip-probe-93CH-5094597",
     "SG Banks|https://www.investing.com/news/analyst-ratings/suja-life-stock-initiated-at-buy-by-btig-with-13-price-target-93CH-5094598",
@@ -5000,7 +4999,8 @@
     "SG Banks|https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375",
     "SG Banks|https://www.investing.com/news/insider-trading-news/odyssey-marine-ceo-mark-justh-buys-124773-in-stock-93CH-5097380",
     "Watchlist|https://www.investing.com/news/commodities-news/gold-edges-higher-as-traders-await-us-inflation-data-assess-dollar-strength-5097375",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/odyssey-marine-ceo-mark-justh-buys-124773-in-stock-93CH-5097380"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/odyssey-marine-ceo-mark-justh-buys-124773-in-stock-93CH-5097380",
+    "SG Banks|https://www.channelnewsasia.com/singapore/ai-chips-us-rules-josephine-teo-6725176"
   ],
   "topic_error": "",
   "last_digest": "2026-12-21",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797815082.522452,
+  "last_check": 1797816025.2543783,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-20"
