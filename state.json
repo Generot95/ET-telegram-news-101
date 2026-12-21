@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/insider-trading-news/adaptive-biotechnologies-cfo-sells-174-million-in-stock-93CH-5096086",
-    "AI|https://www.investing.com/news/insider-trading-news/grindr-director-sells-87-million-in-company-stock-93CH-5096087",
-    "Crypto|https://www.investing.com/news/cryptocurrency-news/ethereum-climbs-10-in-bullish-trade-5096075",
-    "Cybersecurity|https://www.investing.com/news/cryptocurrency-news/ethereum-climbs-10-in-bullish-trade-5096075",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/agilon-health-president-benjamin-shaker-sells-119m-in-stock-93CH-5096085",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/adaptive-biotechnologies-cfo-sells-174-million-in-stock-93CH-5096086",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/grindr-director-sells-87-million-in-company-stock-93CH-5096087",
-    "SG Banks|https://www.investing.com/news/cryptocurrency-news/ethereum-climbs-10-in-bullish-trade-5096075",
-    "SG Banks|https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/agilon-health-president-benjamin-shaker-sells-119m-in-stock-93CH-5096085",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/adaptive-biotechnologies-cfo-sells-174-million-in-stock-93CH-5096086",
     "SG Banks|https://www.investing.com/news/insider-trading-news/grindr-director-sells-87-million-in-company-stock-93CH-5096087",
     "Watchlist|https://www.investing.com/news/cryptocurrency-news/ethereum-climbs-10-in-bullish-trade-5096075",
     "Watchlist|https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077",
@@ -5000,7 +4988,19 @@
     "AI|e8f92278-09a2-3df4-9c47-7e300375a761",
     "Watchlist|dff00df9-2c26-3c20-ae42-59cbbdb10a5f",
     "Watchlist|f7fba3a2-1476-36c4-9abc-b4d82e198806",
-    "Watchlist|e8f92278-09a2-3df4-9c47-7e300375a761"
+    "Watchlist|e8f92278-09a2-3df4-9c47-7e300375a761",
+    "AI|4e208f67-1d7e-4dde-ad77-ff7967c3342a",
+    "Watchlist|4e208f67-1d7e-4dde-ad77-ff7967c3342a",
+    "War|18c0ff3b-69ba-4213-a6ee-9eb20d9aca17",
+    "Crypto|https://www.investing.com/news/cryptocurrency-news/ethereum-climbs-10-in-bullish-trade-5096075",
+    "War|abc64eff-b2db-30cc-a5b3-f6eab32f48c7",
+    "AI|56a4eb30-2e1c-32a3-a421-783e6bcefc7a",
+    "Watchlist|56a4eb30-2e1c-32a3-a421-783e6bcefc7a",
+    "SG Banks|https://www.channelnewsasia.com/business/us-senator-warren-urges-doj-scrutiny-nvidias-13-billion-hugging-face-acquisition-6730741",
+    "SG Banks|https://www.channelnewsasia.com/business/erie-indemnity-says-unauthorized-party-stole-insurance-policy-claims-data-6730736",
+    "Watchlist|af2cfd65-c95c-3cdd-8ddc-04654660a6e1",
+    "AI|af2cfd65-c95c-3cdd-8ddc-04654660a6e1",
+    "Cybersecurity|af2cfd65-c95c-3cdd-8ddc-04654660a6e1"
   ],
   "topic_error": "",
   "last_digest": "2026-12-21",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797889788.1038501,
+  "last_check": 1797890721.7682145,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-21"
