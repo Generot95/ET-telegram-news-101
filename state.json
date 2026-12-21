@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/analyst-ratings/general-mills-stock-price-target-cut-to-34-by-bofa-on-inflation-sales-decline-93CH-5094701",
-    "AI|https://www.investing.com/news/analyst-ratings/bofa-raises-micron-stock-price-target-to-1100-on-aidriven-hbm-growth-93CH-5094700",
-    "AI|https://www.investing.com/news/economic-indicators/russias-central-bank-holds-rate-at-14-as-inflation-tops-target-93CH-5094703",
-    "AI|https://www.investing.com/news/economy-news/ecb-policymakers-put-further-rate-hike-on-the-table-5094708",
-    "AI|https://www.investing.com/news/economy-news/bank-of-englands-mann-favours-early-rate-hikes-to-see-off-inflation-risks-5094662",
-    "AI|https://www.investing.com/news/stock-market-news/meta-legal-challenge-against-uk-media-regulator-fails-5094663",
-    "AI|https://www.investing.com/news/company-news/b2brokers-b2copy-records-170-million-copied-trades-in-2026-expands-copying-across-mt4-mt5-ctrader-and-b2trader-5094670",
-    "AI|https://www.investing.com/news/company-news/b2binpay-grows-client-turnover-50-and-paying-merchant-base-65-in-2026-launches-first-noncustodial-defi-app-5094669",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/bofa-securities-price-target-lowered-on-xpo-stock-to-227-on-softer-volume-outlook-93CH-5094697",
     "Cybersecurity|https://www.investing.com/news/analyst-ratings/leidos-stock-price-target-raised-to-145-by-bofa-on-earnings-beat-93CH-5094696",
     "Cybersecurity|https://www.investing.com/news/analyst-ratings/carmax-stock-price-target-raised-to-70-by-bofa-on-strong-quarterly-results-93CH-5094699",
     "Cybersecurity|https://www.investing.com/news/analyst-ratings/applovin-stock-price-target-raised-to-455-by-bofa-on-criteo-deal-93CH-5094698",
@@ -5000,7 +4991,16 @@
     "Watchlist|bb7fb1bc-a5e8-38f4-9a11-b3727c592763",
     "Watchlist|/companies-markets/capital-markets-currencies/sti-gains-0-4-amid-broader-rise-asia-markets",
     "War|de7a280f-caea-33f6-85fe-70dafa5df046",
-    "Iran|https://www.iranintl.com/en/202612191780"
+    "Iran|https://www.iranintl.com/en/202612191780",
+    "SG Banks|https://www.channelnewsasia.com/business/south-korea-says-central-bank-move-will-not-undermine-boks-creditworthiness-or-independence-6728931",
+    "SG Banks|https://www.straitstimes.com/business/investors-bet-billions-on-singapore-malls-even-as-landlords-rethink-their-appeal-to-shoppers",
+    "SG Banks|https://www.channelnewsasia.com/world/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding-6728571",
+    "Crypto|ea422380-0767-3133-b164-328b4a910810",
+    "SG Banks|https://www.channelnewsasia.com/world/openai-rogue-ai-agents-pursue-own-goals-group-wedding-6728571",
+    "AI|https://www.investing.com/news/stock-market-news/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president-5097447",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president-5097447",
+    "SG Banks|https://www.investing.com/news/stock-market-news/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president-5097447",
+    "Watchlist|https://www.investing.com/news/stock-market-news/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president-5097447"
   ],
   "topic_error": "",
   "last_digest": "2026-12-21",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797825250.3468583,
+  "last_check": 1797826152.8737721,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-20"
