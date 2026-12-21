@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/insider-trading-news/phenixfin-ceo-david-lorber-buys-197k-in-company-stock-93CH-5095965",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/sec-scraps-decadesold-stock-trading-rule-in-major-market-overhaul-5095940",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/wintrust-financial-director-peter-d-crist-to-resign-from-board-at-end-of-year-93CH-5095941",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/sba-communications-chairman-jeffrey-stoops-sells-908m-in-stock-93CH-5095951",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/neuronetics-director-avinash-amin-resigns-from-board-with-immediate-effect-93CH-5095952",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/wintrust-financial-extends-receivables-agreement-through-2027-93CH-5095954",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/v2x-appoints-ernst--young-as-new-auditor-replacing-rsm-us-93CH-5095955",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/okta-cfo-brett-tighe-sells-118m-in-company-stock-93CH-5095964",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/via-transportation-ceo-sells-22m-in-stock-for-taxes-93CH-5095963",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/phenixfin-ceo-david-lorber-buys-197k-in-company-stock-93CH-5095965",
     "SG Banks|https://www.investing.com/news/stock-market-news/sec-scraps-decadesold-stock-trading-rule-in-major-market-overhaul-5095940",
     "SG Banks|https://www.investing.com/news/sec-filings/wintrust-financial-director-peter-d-crist-to-resign-from-board-at-end-of-year-93CH-5095941",
@@ -5000,7 +4991,16 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/wells-fargo-names-its-top-picks-in-transportation-for-2027-5098812",
     "SG Banks|/international/cyberattack-wave-rocks-faith-uks-ps1-7-trillion-wealth-firms",
     "SG Banks|/companies-markets/capital-markets-currencies/us-stocks-close-higher-third-day-micron-weighs-chip-rally",
-    "Watchlist|/companies-markets/capital-markets-currencies/us-stocks-close-higher-third-day-micron-weighs-chip-rally"
+    "Watchlist|/companies-markets/capital-markets-currencies/us-stocks-close-higher-third-day-micron-weighs-chip-rally",
+    "AI|252fe277-e001-39b0-9b73-673ec0e3d303",
+    "Watchlist|252fe277-e001-39b0-9b73-673ec0e3d303",
+    "AI|https://www.investing.com/news/stock-market-news/anthropic-latest-launch-hits-autodesk-synopsys-shares-monday-5098818",
+    "Crypto|4e824105-c320-374c-89fb-a3846cb40ab6",
+    "AI|5a163987-3090-38c5-8a40-bc332343f670",
+    "Watchlist|5a163987-3090-38c5-8a40-bc332343f670",
+    "Crypto|2b2fbf40-158a-4e9d-b639-a43c5786d6f0",
+    "AI|e22de729-96a8-3548-a243-b920805e7269",
+    "Watchlist|e22de729-96a8-3548-a243-b920805e7269"
   ],
   "topic_error": "",
   "last_digest": "2026-12-21",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797886107.5072262,
+  "last_check": 1797887025.2099614,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-21"
