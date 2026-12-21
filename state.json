@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/bofa-raises-micron-stock-price-target-to-1100-on-aidriven-hbm-growth-93CH-5094700",
-    "Cybersecurity|https://www.investing.com/news/economic-indicators/russias-central-bank-holds-rate-at-14-as-inflation-tops-target-93CH-5094703",
-    "Cybersecurity|https://www.investing.com/news/economy-news/ecb-policymakers-put-further-rate-hike-on-the-table-5094708",
-    "Cybersecurity|https://www.investing.com/news/economy-news/bank-of-englands-mann-favours-early-rate-hikes-to-see-off-inflation-risks-5094662",
-    "Cybersecurity|https://www.investing.com/news/company-news/b2brokers-b2copy-records-170-million-copied-trades-in-2026-expands-copying-across-mt4-mt5-ctrader-and-b2trader-5094670",
-    "Cybersecurity|https://www.investing.com/news/company-news/b2binpay-grows-client-turnover-50-and-paying-merchant-base-65-in-2026-launches-first-noncustodial-defi-app-5094669",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/bofa-securities-price-target-lowered-on-xpo-stock-to-227-on-softer-volume-outlook-93CH-5094697",
     "SG Banks|https://www.investing.com/news/analyst-ratings/leidos-stock-price-target-raised-to-145-by-bofa-on-earnings-beat-93CH-5094696",
     "SG Banks|https://www.investing.com/news/analyst-ratings/carmax-stock-price-target-raised-to-70-by-bofa-on-strong-quarterly-results-93CH-5094699",
     "SG Banks|https://www.investing.com/news/analyst-ratings/applovin-stock-price-target-raised-to-455-by-bofa-on-criteo-deal-93CH-5094698",
@@ -5000,7 +4993,14 @@
     "AI|WP-MKTW-0005396702",
     "Cybersecurity|WP-MKTW-0005396702",
     "AI|e5dd89a1-8a41-35d3-947d-7b90abaf4eb7",
-    "Watchlist|e5dd89a1-8a41-35d3-947d-7b90abaf4eb7"
+    "Watchlist|e5dd89a1-8a41-35d3-947d-7b90abaf4eb7",
+    "AI|https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-46000-as-etf-outflows-security-fears-weigh-5097449",
+    "Crypto|https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-46000-as-etf-outflows-security-fears-weigh-5097449",
+    "Cybersecurity|https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-46000-as-etf-outflows-security-fears-weigh-5097449",
+    "SG Banks|https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-46000-as-etf-outflows-security-fears-weigh-5097449",
+    "Watchlist|https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-46000-as-etf-outflows-security-fears-weigh-5097449",
+    "AI|62064beb-6591-3fbd-a189-d8f75a44ba7d",
+    "Watchlist|62064beb-6591-3fbd-a189-d8f75a44ba7d"
   ],
   "topic_error": "",
   "last_digest": "2026-12-21",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797827081.2100222,
+  "last_check": 1797828021.7852626,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-20"
