@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Iran|https://www.iranintl.com/en/202612189206",
-    "War|0cb148f6-7cae-310a-8cbe-8be3ee4c9abe",
-    "War|https://www.investing.com/news/commodities-news/european-gas-prices-on-pace-for-weekly-fall-amid-signs-of-improving-imports-5094654",
-    "AI|2dca79b5-2cb4-3853-9017-fb9950ba91c6",
-    "AI|e1a6136b-3516-36e7-be56-ec99c9e6e3dd",
-    "AI|https://www.investing.com/news/stock-market-news/india-stocks-higher-at-close-of-trade-nifty-50-up-057-5094645",
-    "AI|https://www.investing.com/news/insider-trading-news/beta-bionics-chief-commercial-officer-sells-6252-in-company-stock-93CH-5094653",
-    "AI|https://www.investing.com/news/economy-news/most-major-central-banks-hiked-in-unison-this-year-but-2027-looks-different-5094640",
-    "AI|https://www.investing.com/news/commodities-news/european-gas-prices-on-pace-for-weekly-fall-amid-signs-of-improving-imports-5094654",
     "AI|https://www.investing.com/news/analyst-ratings/micron-stock-price-target-held-at-1750-by-susquehanna-on-eps-visibility-93CH-5094656",
     "AI|https://www.investing.com/news/stock-market-news/why-is-intel-stock-sliding-today-93CH-5094657",
     "AI|https://www.investing.com/news/stock-market-news/why-is-marvell-technology-stock-sliding-today-93CH-5094658",
@@ -5000,7 +4991,16 @@
     "SG Banks|https://www.straitstimes.com/business/singapore-employment-rises-in-q3-as-retrenchment-climbs-and-job-vacancies-for-pmets-and-fresh-grads",
     "Watchlist|/international/malaysias-exports-grow-record-pace-november-tech-boom",
     "SG Banks|/companies-markets/capital-markets-currencies/dbs-sees-sti-hitting-5550-end-2027",
-    "Watchlist|/companies-markets/capital-markets-currencies/dbs-sees-sti-hitting-5550-end-2027"
+    "Watchlist|/companies-markets/capital-markets-currencies/dbs-sees-sti-hitting-5550-end-2027",
+    "AI|1104e700-c9ff-3a7b-aeda-6f55e4ac0f21",
+    "SG Banks|/singapore/singapore-appoints-veteran-liquidator-nicky-tan-lead-probe-megaspeed-three-other-firms",
+    "Watchlist|1104e700-c9ff-3a7b-aeda-6f55e4ac0f21",
+    "Watchlist|/singapore/singapore-appoints-veteran-liquidator-nicky-tan-lead-probe-megaspeed-three-other-firms",
+    "Iran|https://www.iranintl.com/en/202612189206",
+    "Iran|https://www.iranintl.com/en/202612212278",
+    "Cybersecurity|371ee072-547e-33e6-89ce-abec5a4ac7b0",
+    "AI|4b5a9c7d-842e-3700-a9ff-cd3a79bfe8ff",
+    "Watchlist|4b5a9c7d-842e-3700-a9ff-cd3a79bfe8ff"
   ],
   "topic_error": "",
   "last_digest": "2026-12-21",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797820645.535387,
+  "last_check": 1797821573.9998195,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-20"
