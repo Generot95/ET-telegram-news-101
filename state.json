@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/sec-filings/kulr-technology-group-announces-executive-departure-and-annual-meeting-results-93CH-5095858",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/fs-credit-opportunities-ceo-buys-729119-in-common-stock-93CH-5095867",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/soar-ai-changes-independent-auditor-reengages-elliott-davis-for-2026-audit-93CH-5095868",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/yhn-acquisition-i-to-redeem-public-shares-and-proceed-with-nasdaq-delisting-93CH-5095872",
-    "Cybersecurity|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-stock-purchases-in-custody-accounts-93CH-5095873",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/nrx-pharmaceuticals-elects-dennis-mcbride-as-director-and-ratifies-auditors-93CH-5095874",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/carlyle-group-sets-new-compensation-terms-for-ceo-harvey-schwartz-and-launches-executive-incentive-pool-93CH-5095875",
-    "SG Banks|https://www.investing.com/news/sec-filings/oxford-square-capital-to-redeem-10-million-of-550-notes-due-2028-in-january-93CH-5095857",
     "SG Banks|https://www.investing.com/news/sec-filings/kulr-technology-group-announces-executive-departure-and-annual-meeting-results-93CH-5095858",
     "SG Banks|https://www.investing.com/news/insider-trading-news/fs-credit-opportunities-ceo-buys-729119-in-common-stock-93CH-5095867",
     "SG Banks|https://www.investing.com/news/sec-filings/soar-ai-changes-independent-auditor-reengages-elliott-davis-for-2026-audit-93CH-5095868",
@@ -5000,7 +4992,15 @@
     "AI|a50602f0-4bc1-36ca-a599-098847190ff3",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/anthropic-shares-sink-on-first-day-in-nasdaq-100-5098606",
     "SG Banks|https://www.investing.com/news/stock-market-news/anthropic-shares-sink-on-first-day-in-nasdaq-100-5098606",
-    "Watchlist|https://www.investing.com/news/stock-market-news/anthropic-shares-sink-on-first-day-in-nasdaq-100-5098606"
+    "Watchlist|https://www.investing.com/news/stock-market-news/anthropic-shares-sink-on-first-day-in-nasdaq-100-5098606",
+    "Watchlist|a50602f0-4bc1-36ca-a599-098847190ff3",
+    "Watchlist|6697a2a4-9444-3570-9832-3e044d039a60",
+    "War|6be39ca3-e4e2-3285-a85a-eb78a8337faa",
+    "AI|7086a3db-4854-3b68-939a-3947f9b47459",
+    "Watchlist|7086a3db-4854-3b68-939a-3947f9b47459",
+    "War|WP-MKTW-0005375436",
+    "AI|WP-MKTW-0005375436",
+    "Cybersecurity|WP-MKTW-0005375436"
   ],
   "topic_error": "",
   "last_digest": "2026-12-21",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797882437.0107477,
+  "last_check": 1797883358.593572,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-21"
