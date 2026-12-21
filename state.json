@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|f8adc974-eb57-34b7-828b-781f0e5ca1cf",
-    "Watchlist|f8adc974-eb57-34b7-828b-781f0e5ca1cf",
-    "Watchlist|36b34fb6-32fe-3597-8f25-16588e947bac",
-    "Watchlist|4e0475ee-ba9f-32d6-89bd-eda9f80038df",
-    "AI|6750360d-725c-3641-ae47-0d97143abbad",
-    "AI|36b34fb6-32fe-3597-8f25-16588e947bac",
     "AI|https://www.investing.com/news/stock-market-news/stocks-flash-contrarian-buy-signal-with-91-of-markets-oversold-bofas-hartnett-5094930",
     "AI|https://www.investing.com/news/company-news/clear-blue-technologies-reports-warrant-exercises-and-private-placement-update-93CH-5094945",
     "AI|https://www.investing.com/news/sec-filings/ast-spacemobile-chief-accounting-officer-maya-bernal-resigns-successor-search-begins-93CH-5094946",
@@ -5000,7 +4994,13 @@
     "Watchlist|9e73a9fa-a747-3530-afd6-82f61a4d43b5",
     "Watchlist|/companies-markets/singapore-robot-maker-lionsbot-raises-us84-4-million-germanys-freudenberg-physical-ai-push",
     "AI|8aa8306c-3f69-326a-aafb-5aa351ba3ecc",
-    "Watchlist|8aa8306c-3f69-326a-aafb-5aa351ba3ecc"
+    "Watchlist|8aa8306c-3f69-326a-aafb-5aa351ba3ecc",
+    "Crypto|be687f98-b8ae-3807-8042-f5d68f3002dc",
+    "SG Banks|https://www.straitstimes.com/business/bank-of-japan-to-raise-rates-to-2-in-2027-then-pause-ex-central-bank-policymaker-says",
+    "SG Banks|https://www.straitstimes.com/business/malaysian-stocks-ringgit-hit-over-1-year-lows-as-key-bloc-withdraws-support",
+    "SG Banks|https://www.channelnewsasia.com/business/vietnams-evn-raise-investment-65-56-billion-in-2027-power-demand-surges-6729326",
+    "Watchlist|37ecbcf7-f935-34a0-b75d-296354dcccc7",
+    "AI|37ecbcf7-f935-34a0-b75d-296354dcccc7"
   ],
   "topic_error": "",
   "last_digest": "2026-12-21",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797841855.4526014,
+  "last_check": 1797842769.7493281,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-20"
