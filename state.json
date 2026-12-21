@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/analyst-ratings/jefferies-initiates-ametek-stock-with-buy-rating-on-record-backlog-93CH-5094627",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/blue-owl-capital-stock-kept-at-outperform-by-mizuho-on-dislocation-opportunity-93CH-5094628",
     "Watchlist|https://www.investing.com/news/company-news/skistar-q1-2027-slides-revenue-climbs-9-bookings-top-80-capacity-93CH-5094629",
     "Watchlist|https://www.investing.com/news/economy-news/eurozone-bond-yields-on-track-for-weekly-climb-as-traders-parse-ecb-rate-path-5094630",
     "War|https://www.investing.com/news/world-news/china-clears-memorial-to-mass-killing-victims-as-government-scrambles-to-respond-3718914",
@@ -5000,7 +4998,9 @@
     "Watchlist|https://www.investing.com/news/economy-news/drone-attack-affects-two-tankers-off-iraq-as-shipping-risks-mount-5097407",
     "Watchlist|https://www.investing.com/news/stock-market-news/australia-forecasts-25-drop-in-iron-ore-export-value-to-50-billion-by-2031-5097410",
     "Watchlist|https://www.investing.com/news/insider-trading-news/daxor-cfo-robert-j-michel-buys-8100-in-common-stock-93CH-5097411",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/grove-collaborative-director-buys-49775-in-stock-93CH-5097412"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/grove-collaborative-director-buys-49775-in-stock-93CH-5097412",
+    "AI|efec6922-0a03-34d6-88bb-0bbc000dca55",
+    "Watchlist|efec6922-0a03-34d6-88bb-0bbc000dca55"
   ],
   "topic_error": "",
   "last_digest": "2026-12-21",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797818786.6151521,
+  "last_check": 1797819721.274097,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-20"
