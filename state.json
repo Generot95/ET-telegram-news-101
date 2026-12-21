@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|d78cc022-151a-3add-84d8-c182ab638536",
-    "Watchlist|d78cc022-151a-3add-84d8-c182ab638536",
-    "AI|dda92fd1-497a-3f0d-81de-27c73933712d",
-    "Crypto|526ebba4-0af4-312a-b98b-2417c192178d",
-    "Watchlist|dda92fd1-497a-3f0d-81de-27c73933712d",
-    "SG Banks|9d08abf7-c7dd-3235-a5a5-92e9729eadcc",
     "SG Banks|/companies-markets/energy-commodities/oil-prices-extend-gains-middle-east-tanker-attacks-fan-supply-concerns",
     "AI|6114bedf-7ba8-4462-9948-7aeaea2acbbd",
     "Watchlist|6114bedf-7ba8-4462-9948-7aeaea2acbbd",
@@ -5000,7 +4994,13 @@
     "Watchlist|https://www.investing.com/news/economy-news/five-things-to-watch-in-markets-in-the-week-ahead-5097737",
     "Watchlist|https://www.investing.com/news/analyst-ratings/eikon-therapeutics-stock-initiated-at-outperform-by-bmo-capital-on-blockbuster-drug-potential-93CH-5097742",
     "Watchlist|https://www.investing.com/news/forex-news/sterling-today-pound-edges-up-as-dollar-eases-into-holiday-week-5097738",
-    "Watchlist|https://www.investing.com/news/stock-market-news/explainerhow-a-new-us-bill-aims-to-limit-chip-access-for-chinas-ai-giants-5097739"
+    "Watchlist|https://www.investing.com/news/stock-market-news/explainerhow-a-new-us-bill-aims-to-limit-chip-access-for-chinas-ai-giants-5097739",
+    "Crypto|b2ef2a16-4967-38c0-be15-d3043b885d0b",
+    "AI|9dd0e27a-ef3d-3ec0-b1ab-5a5b7b496268",
+    "Watchlist|9dd0e27a-ef3d-3ec0-b1ab-5a5b7b496268",
+    "AI|0c1f8bc7-3289-33a7-a70a-f1278346b4c9",
+    "SG Banks|https://www.channelnewsasia.com/business/anthropic-poised-fall-first-day-in-nasdaq-100-index-driven-support-put-test-6729646",
+    "Watchlist|0c1f8bc7-3289-33a7-a70a-f1278346b4c9"
   ],
   "topic_error": "",
   "last_digest": "2026-12-21",
@@ -5091,8 +5091,8 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797850155.611014,
+  "last_check": 1797851074.5957706,
   "last_board": "2026-10-27",
   "commands_version": 9,
-  "last_report": "2026-12-20"
+  "last_report": "2026-12-21"
 }
