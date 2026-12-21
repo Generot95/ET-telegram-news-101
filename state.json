@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-buys-and-l3harris-stock-sale-93CH-5096228",
     "SG Banks|https://www.channelnewsasia.com/business/faa-officials-push-ai-take-some-air-traffic-control-duties-nyt-reports-6726741",
     "War|fcebc893-5041-319b-aca5-a20c49d9f887",
     "AI|c6ba19f2-0d40-3807-bdb2-f192e908b256",
@@ -5000,7 +4999,8 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/mackenzie-realty-capital-ceo-robert-dixon-buys-13893-in-stock-93CH-5099136",
     "Watchlist|https://www.investing.com/news/sec-filings/boxlight-appoints-greg-wiggins-as-president-and-chief-strategy-officer-93CH-5099138",
     "Watchlist|https://www.investing.com/news/company-news/anthropic-stock-purchase-by-john-james-disclosed-93CH-5099140",
-    "Iran|https://www.iranintl.com/en/202612188561"
+    "Iran|https://www.iranintl.com/en/202612188561",
+    "Cybersecurity|fd6d21d3-117c-311c-bd4c-b4e0211968a2"
   ],
   "topic_error": "",
   "last_digest": "2026-12-21",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797894434.2114036,
+  "last_check": 1797895359.0759277,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-21"
