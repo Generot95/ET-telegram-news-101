@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/analyst-ratings/leidos-stock-price-target-raised-to-145-by-bofa-on-earnings-beat-93CH-5094696",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/carmax-stock-price-target-raised-to-70-by-bofa-on-strong-quarterly-results-93CH-5094699",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/applovin-stock-price-target-raised-to-455-by-bofa-on-criteo-deal-93CH-5094698",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/micron-stock-price-target-cut-to-1000-by-morgan-stanley-on-mixed-demand-93CH-5094702",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/general-mills-stock-price-target-cut-to-34-by-bofa-on-inflation-sales-decline-93CH-5094701",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/bofa-raises-micron-stock-price-target-to-1100-on-aidriven-hbm-growth-93CH-5094700",
-    "SG Banks|https://www.investing.com/news/economic-indicators/russias-central-bank-holds-rate-at-14-as-inflation-tops-target-93CH-5094703",
-    "SG Banks|https://www.investing.com/news/economy-news/ecb-policymakers-put-further-rate-hike-on-the-table-5094708",
-    "SG Banks|https://www.investing.com/news/economy-news/bank-of-englands-mann-favours-early-rate-hikes-to-see-off-inflation-risks-5094662",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/bofa-securities-price-target-lowered-on-xpo-stock-to-227-on-softer-volume-outlook-93CH-5094697",
     "Watchlist|https://www.investing.com/news/analyst-ratings/leidos-stock-price-target-raised-to-145-by-bofa-on-earnings-beat-93CH-5094696",
     "Watchlist|https://www.investing.com/news/analyst-ratings/carmax-stock-price-target-raised-to-70-by-bofa-on-strong-quarterly-results-93CH-5094699",
     "Watchlist|https://www.investing.com/news/analyst-ratings/applovin-stock-price-target-raised-to-455-by-bofa-on-criteo-deal-93CH-5094698",
@@ -5000,7 +4990,17 @@
     "SG Banks|https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-46000-as-etf-outflows-security-fears-weigh-5097449",
     "Watchlist|https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-46000-as-etf-outflows-security-fears-weigh-5097449",
     "AI|62064beb-6591-3fbd-a189-d8f75a44ba7d",
-    "Watchlist|62064beb-6591-3fbd-a189-d8f75a44ba7d"
+    "Watchlist|62064beb-6591-3fbd-a189-d8f75a44ba7d",
+    "SG Banks|/companies-markets/energy-commodities/gold-rises-softer-greenback-ahead-key-us-inflation-data",
+    "Watchlist|/companies-markets/energy-commodities/gold-rises-softer-greenback-ahead-key-us-inflation-data",
+    "AI|50c09f67-9e3e-3937-8f1e-aa14d1792210",
+    "AI|d8656c3f-56be-3c52-a7a3-c65868311c65",
+    "Watchlist|50c09f67-9e3e-3937-8f1e-aa14d1792210",
+    "Watchlist|d8656c3f-56be-3c52-a7a3-c65868311c65",
+    "Crypto|37f74d8a-10bf-37f5-af31-fe782905ca64",
+    "Watchlist|bfbcf74b-d687-3f7c-939a-611ebbd7860d",
+    "Crypto|db422222-2533-3dd0-ad69-2666dc66691d",
+    "SG Banks|https://www.channelnewsasia.com/business/south-koreas-kakao-pay-partners-coinbase-won-backed-stablecoin-initiative-6729001"
   ],
   "topic_error": "",
   "last_digest": "2026-12-21",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797828021.7852626,
+  "last_check": 1797828926.5930824,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-20"
