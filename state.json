@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/company-news/amylyx-files-nda-for-avexitide-to-treat-postbariatric-hypoglycemia-93CH-5094874",
-    "Cybersecurity|https://www.investing.com/news/company-news/pacific-booker-minerals-changes-name-to-libra-copper-corporation-93CH-5094877",
-    "Cybersecurity|WP-MKTW-0005395219",
     "SG Banks|https://www.investing.com/news/company-news/cytosorbents-regains-nasdaq-compliance-after-equity-raise-93CH-5094876",
     "SG Banks|https://www.investing.com/news/company-news/amg-names-jeffrey-parker-as-cfo-succeeding-dava-ritchea-93CH-5094878",
     "SG Banks|https://www.investing.com/news/company-news/signet-jewelers-cfo-to-depart-in-march-2027-guidance-reaffirmed-93CH-5094879",
@@ -5000,7 +4997,10 @@
     "Crypto|296721c2-4d3c-31f3-84cb-6d99c4e93206",
     "SG Banks|WP-MKTW-0003805099",
     "SG Banks|WP-MKTW-0003805097",
-    "Watchlist|91084d5f-1cb0-391d-8769-4fbcfbb5f15c"
+    "Watchlist|91084d5f-1cb0-391d-8769-4fbcfbb5f15c",
+    "SG Banks|/companies-markets/who-are-singapore-based-firms-being-probed-megaspeed-over-illicit-semiconductor-shipments",
+    "Watchlist|/companies-markets/who-are-singapore-based-firms-being-probed-megaspeed-over-illicit-semiconductor-shipments",
+    "SG Banks|https://www.channelnewsasia.com/business/philippine-central-bank-governor-sees-2027-recovery-rate-pause-hinges-inflation-6729236"
   ],
   "topic_error": "",
   "last_digest": "2026-12-21",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797838174.3135378,
+  "last_check": 1797839085.3112633,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-20"
