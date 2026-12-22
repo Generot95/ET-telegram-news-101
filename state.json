@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/investment-ideas/bumble-stock-delivers-68-return-after-investingpro-fair-value-call-93CH-5096444",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/kewaunee-scientific-ceo-sells-69084-in-company-stock-93CH-5096433",
-    "Cybersecurity|https://www.investing.com/news/economy-news/taiwan-to-investigate-usblacklisted-firms-over-alleged-ai-chip-smuggling-5096435",
-    "Cybersecurity|https://www.investing.com/news/investment-ideas/robinhood-stock-fell-54--investingpros-fair-value-saw-it-coming-93CH-5096438",
-    "Cybersecurity|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-and-l3harris-sale-93CH-5096439",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/balloons-with-cigarettes-hit-ryanair-plane-at-kaunas-airport-5096443",
-    "Cybersecurity|https://www.investing.com/news/investment-ideas/bumble-stock-delivers-68-return-after-investingpro-fair-value-call-93CH-5096444",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/kewaunee-scientific-ceo-sells-69084-in-company-stock-93CH-5096433",
-    "SG Banks|https://www.investing.com/news/economy-news/taiwan-to-investigate-usblacklisted-firms-over-alleged-ai-chip-smuggling-5096435",
-    "SG Banks|https://www.investing.com/news/investment-ideas/robinhood-stock-fell-54--investingpros-fair-value-saw-it-coming-93CH-5096438",
     "SG Banks|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-and-l3harris-sale-93CH-5096439",
     "SG Banks|https://www.investing.com/news/stock-market-news/balloons-with-cigarettes-hit-ryanair-plane-at-kaunas-airport-5096443",
     "SG Banks|https://www.investing.com/news/investment-ideas/bumble-stock-delivers-68-return-after-investingpro-fair-value-call-93CH-5096444",
@@ -5000,7 +4990,17 @@
     "Watchlist|fb2fd31f-f5bb-331e-9345-20e003840d84",
     "Watchlist|0c7df52e-97d8-3ae0-92a7-1649d7c72a67",
     "SG Banks|/companies-markets/geo-energy-sells-6-7-stake-indo-infrastructure-unit-resinvest",
-    "Watchlist|/companies-markets/geo-energy-sells-6-7-stake-indo-infrastructure-unit-resinvest"
+    "Watchlist|/companies-markets/geo-energy-sells-6-7-stake-indo-infrastructure-unit-resinvest",
+    "SG Banks|https://www.straitstimes.com/business/how-major-currencies-fared-against-the-singdollar-in-2026-and-what-lies-ahead",
+    "AI|https://www.investing.com/news/insider-trading-news/ati-director-sells-505518-in-company-stock-93CH-5099320",
+    "AI|https://www.investing.com/news/insider-trading-news/ooma-ceo-eric-stang-sells-298-million-in-company-stock-93CH-5099321",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/ati-director-sells-505518-in-company-stock-93CH-5099320",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/ooma-ceo-eric-stang-sells-298-million-in-company-stock-93CH-5099321",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/ati-director-sells-505518-in-company-stock-93CH-5099320",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/ooma-ceo-eric-stang-sells-298-million-in-company-stock-93CH-5099321",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/ati-director-sells-505518-in-company-stock-93CH-5099320",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/ooma-ceo-eric-stang-sells-298-million-in-company-stock-93CH-5099321",
+    "War|e4bf05d9-ff12-3552-9559-d0966bd9a651"
   ],
   "topic_error": "",
   "last_digest": "2026-12-22",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797904589.0390348,
+  "last_check": 1797905523.1899066,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-21"
