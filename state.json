@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/world-news/mexican-waterways-choked-with-waste-from-booming-tequila-industry-5096460",
-    "Watchlist|https://www.investing.com/news/world-news/un-security-council-backs-phased-unifil-exit-from-lebanon-5095451",
-    "War|ab9c1f22-4bbb-37d4-934c-c1a457a4a8d0",
-    "War|4d441f00-4b51-311f-8481-afea23668165",
-    "AI|2a03a06e-79cc-3f07-8647-0c5ca77912ef",
     "Cybersecurity|2a03a06e-79cc-3f07-8647-0c5ca77912ef",
     "Watchlist|2a03a06e-79cc-3f07-8647-0c5ca77912ef",
     "AI|1d72b60c-d9eb-357d-af82-1c85cda65b1f",
@@ -5000,7 +4995,12 @@
     "SG Banks|https://www.investing.com/news/economy-news/australias-central-bank-says-policy-needs-to-stay-restrictive-for-a-time-5099466",
     "Watchlist|https://www.investing.com/news/insider-trading-news/concentra-officer-sells-272659-in-common-stock-93CH-5099463",
     "Watchlist|https://www.investing.com/news/stock-market-news/china-fines-fintech-firm-tansun-over-nvidia-chip-purchase-disclosure-5099464",
-    "Watchlist|https://www.investing.com/news/economy-news/australias-central-bank-says-policy-needs-to-stay-restrictive-for-a-time-5099466"
+    "Watchlist|https://www.investing.com/news/economy-news/australias-central-bank-says-policy-needs-to-stay-restrictive-for-a-time-5099466",
+    "Watchlist|5487f757-9a70-3900-898f-eb57f6a71e30",
+    "AI|5487f757-9a70-3900-898f-eb57f6a71e30",
+    "AI|aa6870aa-d0e0-3021-bc22-26bd7ecc66cb",
+    "Watchlist|aa6870aa-d0e0-3021-bc22-26bd7ecc66cb",
+    "SG Banks|https://www.channelnewsasia.com/east-asia/chinas-securities-regulator-vows-step-up-efforts-against-ai-risks-state-media-says-6731186"
   ],
   "topic_error": "",
   "last_digest": "2026-12-22",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797914765.5423238,
+  "last_check": 1797915686.0197036,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-21"
