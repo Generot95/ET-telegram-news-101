@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Crypto|c750c606-8848-3840-9a04-30c25a0f7185",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/sezzle-director-sells-88635-in-common-stock-93CH-5096658",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/sezzle-director-sells-88635-in-common-stock-93CH-5096658",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/sezzle-director-sells-88635-in-common-stock-93CH-5096658",
-    "AI|fcf5d1cc-f777-35c3-b2d0-99ee390838de",
-    "Watchlist|fcf5d1cc-f777-35c3-b2d0-99ee390838de",
-    "AI|3ff7deef-2463-383a-a364-a203ddb5605e",
     "Watchlist|3ff7deef-2463-383a-a364-a203ddb5605e",
     "SG Banks|/companies-markets/citi-veteran-amol-gupte-retire-after-nearly-40-years-bank",
     "AI|https://www.investing.com/news/stock-market-news/techs-perfect-storm-isnt-over-why-yorkville-is-still-betting-on-ai-5096660",
@@ -5000,7 +4993,14 @@
     "SG Banks|/companies-markets/banking-finance/ageing-populations-could-push-75-sovereign-borrowers-junk-territory-sp-warns",
     "SG Banks|https://www.channelnewsasia.com/business/britain-public-finances-risk-huge-hit-ai-rollout-think-tank-warns-6731586",
     "Watchlist|/companies-markets/banking-finance/ageing-populations-could-push-75-sovereign-borrowers-junk-territory-sp-warns",
-    "AI|12e913b1-b99e-320e-977f-2f4b23e76528"
+    "AI|12e913b1-b99e-320e-977f-2f4b23e76528",
+    "Watchlist|12e913b1-b99e-320e-977f-2f4b23e76528",
+    "SG Banks|https://www.channelnewsasia.com/business/oil-prices-little-changed-rising-supply-in-middle-east-offsets-shipping-risks-6730986",
+    "Watchlist|8a9848d1-0a0c-3f64-8bd4-d4f045ec4884",
+    "SG Banks|/international/intel-wins-major-china-ai-chip-commitments-nvidia-falters",
+    "Watchlist|/international/intel-wins-major-china-ai-chip-commitments-nvidia-falters",
+    "AI|76a98d41-7912-3358-bdab-0532fe7562fc",
+    "Watchlist|76a98d41-7912-3358-bdab-0532fe7562fc"
   ],
   "topic_error": "",
   "last_digest": "2026-12-22",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797924945.1887681,
+  "last_check": 1797925849.6739044,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-21"
