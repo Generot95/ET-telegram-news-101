@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|1a3a1d76-9e1c-3284-bf3a-507716812542",
-    "Crypto|ee4c139a-314c-3bf5-b78d-7cc9458b20aa",
-    "AI|71cd7817-8587-3e48-bfdb-d5615181073e",
-    "Watchlist|71cd7817-8587-3e48-bfdb-d5615181073e",
-    "AI|https://www.investing.com/news/stock-market-news/bouygues-iliads-free-orange-sign-deal-to-buy-sfr-for-2035-bln-5096453",
-    "AI|https://www.investing.com/news/stock-market-news/french-cities-ramp-updefences-on-concern-new-unrest-could-disrupt-christmas-shopping-5096454",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/bouygues-iliads-free-orange-sign-deal-to-buy-sfr-for-2035-bln-5096453",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/french-cities-ramp-updefences-on-concern-new-unrest-could-disrupt-christmas-shopping-5096454",
     "SG Banks|https://www.investing.com/news/stock-market-news/bouygues-iliads-free-orange-sign-deal-to-buy-sfr-for-2035-bln-5096453",
     "SG Banks|https://www.investing.com/news/stock-market-news/french-cities-ramp-updefences-on-concern-new-unrest-could-disrupt-christmas-shopping-5096454",
     "Watchlist|https://www.investing.com/news/stock-market-news/bouygues-iliads-free-orange-sign-deal-to-buy-sfr-for-2035-bln-5096453",
@@ -5000,7 +4992,15 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/natera-director-jonathan-sheena-sells-480052-in-stock-93CH-5099333",
     "Watchlist|https://www.investing.com/news/insider-trading-news/dorman-products-director-steven-l-berman-sells-365708-in-stock-93CH-5099334",
     "Watchlist|https://www.investing.com/news/economy-news/south-korea-upgrades-2027-growth-outlook-as-ai-chip-demand-surges-5099335",
-    "Watchlist|https://www.investing.com/news/stock-market-news/543-and-counting-our-ais-best-2026-pick-isnt-sold-yet-10-doubles-already-are-5099336"
+    "Watchlist|https://www.investing.com/news/stock-market-news/543-and-counting-our-ais-best-2026-pick-isnt-sold-yet-10-doubles-already-are-5099336",
+    "Iran|https://www.iranintl.com/en/202612161598",
+    "Iran|https://www.iranintl.com/en/202612198441",
+    "SG Banks|8d2f333c-5153-312b-afa8-ece92f09c923",
+    "AI|2cf6ec1e-a30f-3f22-9c16-9772cc72f91d",
+    "Watchlist|2cf6ec1e-a30f-3f22-9c16-9772cc72f91d",
+    "SG Banks|https://www.channelnewsasia.com/commentary/singapore-cyberattack-ai-data-breach-measures-pandemic-6730431",
+    "SG Banks|/companies-markets/barings-bank-hyflux-who-nicky-tan-singapore-inspector-probing-megaspeed-nvidia-saga",
+    "Watchlist|/companies-markets/barings-bank-hyflux-who-nicky-tan-singapore-inspector-probing-megaspeed-nvidia-saga"
   ],
   "topic_error": "",
   "last_digest": "2026-12-22",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797906452.8996766,
+  "last_check": 1797907391.6622906,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-21"
