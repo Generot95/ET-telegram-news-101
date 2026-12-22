@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|8309d15a-ef29-398b-afa9-b53accb19f6d",
-    "Watchlist|8309d15a-ef29-398b-afa9-b53accb19f6d",
-    "Watchlist|85fc9ef1-b018-3882-a20b-04cfb54ca323",
-    "AI|b1d97ee9-19b6-3b74-b1fc-a85ca0072e51",
-    "Watchlist|b1d97ee9-19b6-3b74-b1fc-a85ca0072e51",
-    "AI|dc9dc2e5-646c-3c7e-9c75-df4ce2c87359",
-    "Watchlist|dc9dc2e5-646c-3c7e-9c75-df4ce2c87359",
-    "AI|https://www.investing.com/news/company-news/trane-technologies-to-buy-baltimore-aircoil-for-675b-93CH-5098102",
-    "AI|https://www.investing.com/news/company-news/cambria-gold-names-nick-stoneberger-as-coo-93CH-5098103",
-    "AI|https://www.investing.com/news/company-news/big-gold-signs-loi-to-acquire-newfoundland-gold-property-93CH-5098104",
     "AI|https://www.investing.com/news/stock-market-news/morgan-stanley-names-preferred-european-steel-plays-as-january-resets-promise-marg-5098107",
     "AI|https://www.investing.com/news/stock-market-news/bmy-vs-mrk-bristolmyers-edges-out-merck-on-value-and-income-93CH-5098108",
     "AI|https://www.investing.com/news/stock-market-news/utility-stocks-nee-so-and-duk-valuation-risks-and-income-appeal-93CH-5098110",
@@ -5000,7 +4990,17 @@
     "War|643da29f-cec2-35b9-b0eb-89aa39ad9eb7",
     "AI|073c1cdf-127b-3430-b979-ad9c98b8f357",
     "SG Banks|https://www.channelnewsasia.com/business/openai-mandates-safety-cases-inference-research-after-hugging-face-incident-6732771",
-    "Watchlist|073c1cdf-127b-3430-b979-ad9c98b8f357"
+    "Watchlist|073c1cdf-127b-3430-b979-ad9c98b8f357",
+    "War|1a86c150-46c4-4cbe-ad08-96d85607aac7",
+    "AI|0980894c-30a8-37b3-81dc-410979ed6b7d",
+    "Cybersecurity|84685142-cd5b-3e30-9b4c-0b81dbe977fe",
+    "Watchlist|0980894c-30a8-37b3-81dc-410979ed6b7d",
+    "Watchlist|e25e0fb4-a936-3e7f-be1c-109e2728cd85",
+    "AI|e3e3fe0c-aab5-3983-b741-3c59eb383607",
+    "Watchlist|e3e3fe0c-aab5-3983-b741-3c59eb383607",
+    "War|WP-MKTW-0005397681",
+    "AI|WP-MKTW-0005397681",
+    "Cybersecurity|WP-MKTW-0005397681"
   ],
   "topic_error": "",
   "last_digest": "2026-12-22",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797970258.4127066,
+  "last_check": 1797971182.8507538,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-22"
