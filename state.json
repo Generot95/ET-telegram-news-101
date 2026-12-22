@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-l3harris-stock-sale-93CH-5096752",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/blackstone-mortgage-trust-president-sells-11558-in-stock-93CH-5096749",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/blackstone-mortgage-trust-cfo-sells-8858-in-stock-93CH-5096750",
-    "Watchlist|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-l3harris-stock-sale-93CH-5096752",
-    "War|8d5d6ac1-3243-3622-948e-1a3701db2af4",
-    "AI|https://www.investing.com/news/stock-market-news/spacex-is-rewriting-the-rules-of-the-space-industry-which-stocks-could-benefit-5096755",
-    "AI|https://www.investing.com/news/insider-trading-news/dorman-products-director-steven-berman-sells-365707-in-stock-93CH-5096762",
     "AI|https://www.investing.com/news/insider-trading-news/blend-labs-officer-sells-3600-in-class-a-stock-93CH-5096763",
     "AI|https://www.investing.com/news/insider-trading-news/cogent-communications-officer-sells-28361-in-stock-93CH-5096764",
     "AI|https://www.investing.com/news/insider-trading-news/dexcom-officer-michael-jon-brown-sells-132294-in-stock-93CH-5096778",
@@ -5000,7 +4993,14 @@
     "Watchlist|/companies-markets/micron-slides-over-6-after-sales-outlook-fails-impress-investors",
     "Watchlist|/companies-markets/capital-markets-currencies/hong-kongs-ipo-boom-loses-steam-600-deals-waiting",
     "Iran|https://www.iranintl.com/en/202612199306",
-    "SG Banks|https://www.straitstimes.com/business/askst-why-is-singapore-a-booking-and-billing-hub-for-global-companies-like-nvidia"
+    "SG Banks|https://www.straitstimes.com/business/askst-why-is-singapore-a-booking-and-billing-hub-for-global-companies-like-nvidia",
+    "AI|c87c95ad-f763-3d1b-bb15-5fa321e543d9",
+    "Watchlist|c87c95ad-f763-3d1b-bb15-5fa321e543d9",
+    "Crypto|37825c51-cfa5-3e56-aab6-e6408db6d337",
+    "SG Banks|https://www.channelnewsasia.com/business/hk-regulator-exchange-probe-unauthorised-trades-13-brokers-6731286",
+    "SG Banks|https://www.channelnewsasia.com/business/exclusive-whatsapp-hit-india-antitrust-scrutiny-over-its-blocking-rival-ai-agents-6731711",
+    "AI|dff460df-dfa2-315a-a776-35c03d2374dc",
+    "Watchlist|dff460df-dfa2-315a-a776-35c03d2374dc"
   ],
   "topic_error": "",
   "last_digest": "2026-12-22",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797928633.392479,
+  "last_check": 1797929558.3341148,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-21"
