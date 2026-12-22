@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|fc7c7982-67d1-3ab6-aca0-693dcb912a55",
-    "Watchlist|5ac47ded-b0f9-36fc-9404-88a5af651ca5",
     "Iran|https://www.iranintl.com/en/202612196668",
     "War|https://www.investing.com/news/world-news/three-people-rescued-after-us-strike-on-suspected-drug-boat-wsj-reports-5096557",
     "AI|https://www.investing.com/news/world-news/three-people-rescued-after-us-strike-on-suspected-drug-boat-wsj-reports-5096557",
@@ -5000,7 +4998,9 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/nike-ends-lifetime-deal-with-nba-star-kevin-durant-93CH-5099523",
     "Watchlist|7b70b617-0224-3c51-a6f6-c024dfadef52",
     "Watchlist|https://www.investing.com/news/economy-news/morning-bid-congress-turns-up-the-heat-on-the-ai-trade-5099519",
-    "Watchlist|https://www.investing.com/news/stock-market-news/nike-ends-lifetime-deal-with-nba-star-kevin-durant-93CH-5099523"
+    "Watchlist|https://www.investing.com/news/stock-market-news/nike-ends-lifetime-deal-with-nba-star-kevin-durant-93CH-5099523",
+    "Watchlist|893745df-45d8-3c6f-bd1b-89b6524ac31d",
+    "SG Banks|https://www.straitstimes.com/business/inflation-ai-and-debt-will-test-central-bankers-mettle-in-2027"
   ],
   "topic_error": "",
   "last_digest": "2026-12-22",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797918479.3875375,
+  "last_check": 1797919406.3374538,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-21"
