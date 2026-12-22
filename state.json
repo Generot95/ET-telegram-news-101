@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/insider-trading-news/watermark-utilities-vp-michelle-mortensen-sells-36k-in-stock-93CH-5096401",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/pinterest-director-gokul-rajaram-sells-21000-in-stock-93CH-5096402",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/colony-bankcorp-director-matthew-d-reed-buys-2257-in-stock-93CH-5096403",
-    "Iran|https://www.iranintl.com/en/202612170633",
-    "AI|40c18260-c6ea-3bf7-8d8b-439b9d912637",
-    "Cybersecurity|34d501a9-c1f0-3e51-960b-836d27b6d7d6",
-    "Watchlist|40c18260-c6ea-3bf7-8d8b-439b9d912637",
-    "Crypto|9dcc918a-3be1-3044-843b-57f8d117abc3",
-    "Cybersecurity|7615803b-8110-3aa4-9368-866e882e966f",
     "Watchlist|7615803b-8110-3aa4-9368-866e882e966f",
     "Watchlist|f7deec44-3882-3135-9591-934d4e3537cf",
     "AI|https://www.investing.com/news/insider-trading-news/korro-bio-executive-oliver-dolan-sells-17585-in-common-stock-93CH-5096417",
@@ -5000,7 +4991,16 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/sony-pulls-bid-for-japanese-lens-maker-tamron-5099270",
     "Watchlist|https://www.investing.com/news/company-news/cathie-woods-ark-sells-amazon-stock-buys-archer-aviation-93CH-5099279",
     "Watchlist|https://www.investing.com/news/insider-trading-news/dcvc-funds-sell-503-million-in-agility-robotics-stock-93CH-5099280",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/agora-ceo-bin-zhao-buys-148600-in-company-stock-93CH-5099281"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/agora-ceo-bin-zhao-buys-148600-in-company-stock-93CH-5099281",
+    "Iran|https://www.iranintl.com/en/202612198797",
+    "AI|a022655c-4b1b-3cee-8fc9-96599e98fce3",
+    "AI|86405da7-be57-327c-a21f-42fac8bfe617",
+    "Cybersecurity|e6edb53f-955d-320a-9a1a-ea37bdf433c8",
+    "Iran|https://www.iranintl.com/en/202612170633",
+    "Iran|https://www.iranintl.com/en/202612227969",
+    "War|c1631887-87a3-3b27-9253-09aa4098794a",
+    "SG Banks|https://www.channelnewsasia.com/business/asian-shares-drift-us-chip-curb-sours-ai-mood-6730996",
+    "SG Banks|https://www.channelnewsasia.com/business/south-korea-sees-stronger-economic-growth-next-year-aims-target-inequality-6731001"
   ],
   "topic_error": "",
   "last_digest": "2026-12-22",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797902758.4660273,
+  "last_check": 1797903680.811949,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-21"
