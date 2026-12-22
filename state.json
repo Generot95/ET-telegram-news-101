@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/veraxa-biotech-stock-rises-on-jj-tcell-engager-deal-5098423",
-    "AI|https://www.investing.com/news/stock-market-news/delta-shares-rise-as-berkshire-spends-308-million-to-lift-stake-above-10-5098424",
-    "AI|https://www.investing.com/news/stock-market-news/neonc-technologies-stock-rises-after-fda-confirms-accelerated-approval-path-5098425",
-    "AI|https://www.investing.com/news/stock-market-news/mizuho-sees-attractive-entry-point-to-buy-this-major-oil-stock-5098434",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-ast-spacemobile-stock-surging-23-today-93CH-5098460",
-    "AI|https://www.investing.com/news/stock-market-news/wall-st-opens-higher-as-megacaps-boost-yearend-rally-hopes-5098478",
-    "Watchlist|86f34864-d14a-49c9-8bef-4eff55aa3084",
-    "Watchlist|19d6614b-709c-363a-908f-a492d30f1510",
-    "AI|861b2759-6efc-3167-9c6d-191ea16472e8",
-    "AI|https://www.investing.com/news/company-news/lightpath-wins-98m-infrared-camera-order-for-border-towers-93CH-5098484",
     "AI|https://www.investing.com/news/company-news/fda-clears-ge-healthcare-carestation-850-anesthesia-system-93CH-5098483",
     "AI|https://www.investing.com/news/company-news/gladstone-investment-sells-mason-west-to-stonebridge-partners-93CH-5098482",
     "AI|https://www.investing.com/news/company-news/bahia-metals-closes-c127m-private-placement-with-brazilian-firm-93CH-5098485",
@@ -5000,7 +4990,17 @@
     "Watchlist|https://www.investing.com/news/sec-filings/realpha-tech-issues-shares-to-former-prevu-stockholders-as-merger-payment-93CH-5101326",
     "Watchlist|https://www.investing.com/news/sec-filings/ernexa-therapeutics-appoints-david-polinsky-as-chair-of-audit-committee-93CH-5101337",
     "SG Banks|/companies-markets/energy-commodities/update-9-oil-prices-more-3-escalating-middle-east-attacks",
-    "Watchlist|/companies-markets/energy-commodities/update-9-oil-prices-more-3-escalating-middle-east-attacks"
+    "Watchlist|/companies-markets/energy-commodities/update-9-oil-prices-more-3-escalating-middle-east-attacks",
+    "War|a05f6212-0335-31bd-9c1a-c911bda1af89",
+    "Watchlist|e14e2d6c-d408-39e2-a9b9-5366ae422ceb",
+    "Watchlist|6b2ad7d2-463f-336c-b39a-3d49dd6d2501",
+    "War|699145b8-bc91-3f59-9f51-63780229064f",
+    "Cybersecurity|04634953-9240-3b50-8440-27a538e00a52",
+    "AI|a5809e0a-b0d0-3b9f-9dcf-0a0546f2088c",
+    "Watchlist|a5809e0a-b0d0-3b9f-9dcf-0a0546f2088c",
+    "Crypto|0d437d2c-385b-3f41-969c-41b12631630a",
+    "AI|2137b8b2-15e3-3029-af48-9748213b326b",
+    "Watchlist|2137b8b2-15e3-3029-af48-9748213b326b"
   ],
   "topic_error": "",
   "last_digest": "2026-12-22",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797978551.8326747,
+  "last_check": 1797979485.816772,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-22"
