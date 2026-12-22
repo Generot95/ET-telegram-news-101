@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|710ab4a6-2d68-3e66-b9d1-92a7230e670f",
     "Watchlist|8df86ce9-712a-3ff7-98ca-0b1e9492423e",
     "Watchlist|710ab4a6-2d68-3e66-b9d1-92a7230e670f",
     "AI|186bac92-1c58-32e0-b719-2ec3057d6034",
@@ -5000,7 +4999,8 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/arrowhead-pharmaceuticals-director-sells-148582-in-stock-93CH-5099391",
     "Watchlist|https://www.investing.com/news/insider-trading-news/arrowhead-director-mauro-ferrari-sells-144978-in-stock-93CH-5099392",
     "Watchlist|https://www.investing.com/news/stock-market-news/musk-spacex-begin-distributing-shares-to-millions-of-children-in-us-5098970",
-    "Watchlist|https://www.investing.com/news/stock-market-news/asia-semiconductor-stocks-slide-on-fresh-us-curbs-targeting-chip-exports-5099394"
+    "Watchlist|https://www.investing.com/news/stock-market-news/asia-semiconductor-stocks-slide-on-fresh-us-curbs-targeting-chip-exports-5099394",
+    "Watchlist|0d1e8eb6-c247-3816-a583-3990402a65a8"
   ],
   "topic_error": "",
   "last_digest": "2026-12-22",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797910143.5346756,
+  "last_check": 1797911080.7652926,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-21"
