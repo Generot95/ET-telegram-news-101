@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/insider-trading-news/draftkings-director-jocelyn-moore-sells-89270-in-stock-93CH-5096685",
-    "Watchlist|https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-l3harris-sale-93CH-5096687",
-    "SG Banks|https://www.straitstimes.com/business/hong-kong-finance-elite-snap-up-luxury-homes-after-deal-boom",
-    "Watchlist|9a4b3d3e-af75-3b26-b7dc-3567d94aa03e",
-    "SG Banks|/companies-markets/capital-markets-currencies/chinas-state-backed-fund-changes-stock-buying-strategy-citic-securities",
-    "Watchlist|/companies-markets/capital-markets-currencies/chinas-state-backed-fund-changes-stock-buying-strategy-citic-securities",
-    "Crypto|40f14ed6-ad4c-309b-a018-1e64b06437de",
-    "AI|b8cfa112-a707-3c27-bd47-88c670b78888",
     "Watchlist|b8cfa112-a707-3c27-bd47-88c670b78888",
     "War|6a6d4f82-1bef-4606-87c1-c04be2d9477e",
     "AI|https://www.investing.com/news/insider-trading-news/ceribell-cto-raymond-woo-sells-94264-in-company-stock-93CH-5096705",
@@ -5000,7 +4992,15 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/sse-sells-50-of-berwick-bank-b-wind-farm-to-cip-93CH-5099630",
     "Iran|https://www.iranintl.com/en/202612174857",
     "AI|a9b70500-75e2-389e-aea6-fb8e315788f1",
-    "Watchlist|a9b70500-75e2-389e-aea6-fb8e315788f1"
+    "Watchlist|a9b70500-75e2-389e-aea6-fb8e315788f1",
+    "AI|https://www.investing.com/news/stock-market-news/jefferies-identifies-key-opportunities-and-risks-for-hardlines-retailers-in-2027-5099622",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/jefferies-identifies-key-opportunities-and-risks-for-hardlines-retailers-in-2027-5099622",
+    "SG Banks|https://www.investing.com/news/stock-market-news/jefferies-identifies-key-opportunities-and-risks-for-hardlines-retailers-in-2027-5099622",
+    "Watchlist|https://www.investing.com/news/stock-market-news/jefferies-identifies-key-opportunities-and-risks-for-hardlines-retailers-in-2027-5099622",
+    "SG Banks|/companies-markets/geo-energy-sells-6-7-stake-indonesia-infrastructure-unit-resinvest",
+    "Watchlist|/companies-markets/geo-energy-sells-6-7-stake-indonesia-infrastructure-unit-resinvest",
+    "SG Banks|/companies-markets/capital-markets-currencies/chinas-state-backed-fund-changes-stock-buying-strategy-citic-securities",
+    "Watchlist|/companies-markets/capital-markets-currencies/chinas-state-backed-fund-changes-stock-buying-strategy-citic-securities"
   ],
   "topic_error": "",
   "last_digest": "2026-12-22",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797926791.7559915,
+  "last_check": 1797927704.0106952,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-21"
