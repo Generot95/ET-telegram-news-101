@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.channelnewsasia.com/business/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming-6730406",
-    "Watchlist|a824f5ef-508a-3bc1-bf25-ff8bd85347a8",
-    "Watchlist|df233b79-e883-3f7b-847b-2f78f9752713",
-    "AI|2ba7b509-e371-4d21-b444-086d4e8c05c9",
-    "Watchlist|2ba7b509-e371-4d21-b444-086d4e8c05c9",
-    "AI|5fef79d9-2e38-3534-b042-87fbc9a8a4f3",
-    "Watchlist|5fef79d9-2e38-3534-b042-87fbc9a8a4f3",
-    "Watchlist|9c749674-c704-3544-a320-ac266a61ab43",
     "Crypto|3b604720-9b01-3239-b64d-ef4041e21239",
     "Crypto|6d579f09-d78c-38aa-a638-21dc44ec488f",
     "AI|91794f1f-4648-3019-89ca-d6e28d9f7cba",
@@ -5000,7 +4992,15 @@
     "SG Banks|https://www.investing.com/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21month-high-ahead-of-us-inflation-5101948",
     "Watchlist|https://www.investing.com/news/stock-market-news/trump-appoints-jarrod-agen-as-white-house-communications-director-5100947",
     "Watchlist|https://www.investing.com/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21month-high-ahead-of-us-inflation-5101948",
-    "Watchlist|41de9b70-dc1e-3bbc-b47e-a0b6386d1b5f"
+    "Watchlist|41de9b70-dc1e-3bbc-b47e-a0b6386d1b5f",
+    "Crypto|43abbf44-7d1e-3237-a4f8-84a8c4907d37",
+    "Watchlist|aae10ce3-332f-31c3-9b35-82873aa07d47",
+    "War|2263a81c-ed0d-3a9d-952d-e8f9b6ea1fe2",
+    "AI|https://www.investing.com/news/stock-market-news/189-in-3-months-114-in-5-the-stocks-our-ai-sold-for-a-profit-in-2026-5101949",
+    "Crypto|10dff906-3ca2-3fcc-bdda-bee4d836aaed",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/189-in-3-months-114-in-5-the-stocks-our-ai-sold-for-a-profit-in-2026-5101949",
+    "SG Banks|https://www.investing.com/news/stock-market-news/189-in-3-months-114-in-5-the-stocks-our-ai-sold-for-a-profit-in-2026-5101949",
+    "Watchlist|https://www.investing.com/news/stock-market-news/189-in-3-months-114-in-5-the-stocks-our-ai-sold-for-a-profit-in-2026-5101949"
   ],
   "topic_error": "",
   "last_digest": "2026-12-23",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798001595.8540106,
+  "last_check": 1798002508.020185,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-22"
