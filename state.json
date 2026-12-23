@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Crypto|a916da82-57ee-46da-a792-0497ca87e36f",
-    "Watchlist|285a0225-7b97-37d8-86c6-848ac065494b",
-    "War|WP-MKTW-0005396823",
-    "AI|WP-MKTW-0005396823",
     "Cybersecurity|WP-MKTW-0005396823",
     "Watchlist|26f1b741-71d2-34cf-b37e-64cf9c7e82cf",
     "Watchlist|1201f29a-f5c5-33f0-b2d6-7c8081ba5ace",
@@ -5000,7 +4996,11 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/richard-ressler-buys-255m-in-creative-media-stock-93CH-5101937",
     "Watchlist|https://www.investing.com/news/insider-trading-news/creative-media--community-trust-director-acquires-255m-in-stock-93CH-5101938",
     "Watchlist|https://www.investing.com/news/insider-trading-news/avraham-shemesh-acquires-255m-in-creative-media-stock-93CH-5101939",
-    "Watchlist|https://www.investing.com/news/stock-market-news/australias-perpetual-faces-kkr-lawsuit-over-scrapped-a22-billion-deal-5101829"
+    "Watchlist|https://www.investing.com/news/stock-market-news/australias-perpetual-faces-kkr-lawsuit-over-scrapped-a22-billion-deal-5101829",
+    "SG Banks|https://www.channelnewsasia.com/business/thai-fintech-startup-finnomena-drops-more-5-market-debut-6733266",
+    "SG Banks|e52fbe4b-9918-3419-b914-548994566bb6",
+    "Watchlist|e52fbe4b-9918-3419-b914-548994566bb6",
+    "AI|3b31739f-2e7f-3e3c-a398-fb0357dd7514"
   ],
   "topic_error": "",
   "last_digest": "2026-12-23",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797996976.0436487,
+  "last_check": 1797997906.6098905,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-22"
