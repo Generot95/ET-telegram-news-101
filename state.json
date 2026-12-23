@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Crypto|3b604720-9b01-3239-b64d-ef4041e21239",
-    "Crypto|6d579f09-d78c-38aa-a638-21dc44ec488f",
-    "AI|91794f1f-4648-3019-89ca-d6e28d9f7cba",
-    "Watchlist|91794f1f-4648-3019-89ca-d6e28d9f7cba",
-    "Cybersecurity|fb0516dc-0540-3e02-ad3c-3f1d73ac3032",
-    "AI|73aaec87-c90c-36f4-b298-4bf4da2cdecf",
     "Watchlist|73aaec87-c90c-36f4-b298-4bf4da2cdecf",
     "War|WP-MKTW-0005397035",
     "War|WP-MKTW-0005397222",
@@ -5000,7 +4994,13 @@
     "Crypto|10dff906-3ca2-3fcc-bdda-bee4d836aaed",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/189-in-3-months-114-in-5-the-stocks-our-ai-sold-for-a-profit-in-2026-5101949",
     "SG Banks|https://www.investing.com/news/stock-market-news/189-in-3-months-114-in-5-the-stocks-our-ai-sold-for-a-profit-in-2026-5101949",
-    "Watchlist|https://www.investing.com/news/stock-market-news/189-in-3-months-114-in-5-the-stocks-our-ai-sold-for-a-profit-in-2026-5101949"
+    "Watchlist|https://www.investing.com/news/stock-market-news/189-in-3-months-114-in-5-the-stocks-our-ai-sold-for-a-profit-in-2026-5101949",
+    "SG Banks|/companies-markets/offshore-and-marine-firm-bloomfoss-eyes-catalist-listing",
+    "Watchlist|/companies-markets/offshore-and-marine-firm-bloomfoss-eyes-catalist-listing",
+    "AI|06f2500c-f050-324c-80a7-73a0764c4e02",
+    "Watchlist|06f2500c-f050-324c-80a7-73a0764c4e02",
+    "SG Banks|https://www.channelnewsasia.com/business/japans-new-government-debt-next-fiscal-year-will-total-244-billion-6733496",
+    "War|fe586249-4abb-3a53-ae12-326387c97e5a"
   ],
   "topic_error": "",
   "last_digest": "2026-12-23",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798002508.020185,
+  "last_check": 1798003435.0190027,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-22"
