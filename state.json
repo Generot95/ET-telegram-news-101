@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|ddc2580e-46a8-386a-b501-45bf0015b94d",
-    "Watchlist|https://www.investing.com/news/company-news/aomc-unit-wraps-six-offshore-research-programs-in-cook-islands-93CH-5099047",
-    "Watchlist|https://www.investing.com/news/sec-filings/community-financial-system-extends-ceo-contract-amends-executive-severance-plan-and-authorizes-new-stock-repurchase-program-93CH-5099048",
-    "Watchlist|https://www.investing.com/news/stock-market-news/congress-passes-sweeping-ai-chip-and-tool-export-curbs-sending-bill-to-trump-5099049",
-    "Watchlist|https://www.investing.com/news/sec-filings/capital-city-bank-group-grants-cfo-100000-longterm-incentive-award-93CH-5099055",
-    "Watchlist|https://www.investing.com/news/stock-market-news/un-security-council-recommends-insider-for-caretaker-leader-after-deadlock-5099046",
-    "Watchlist|https://www.investing.com/news/company-news/mineral-road-closes-final-placement-tranche-raises-312m-total-93CH-5099060",
-    "Watchlist|https://www.investing.com/news/sec-filings/green-dot-shareholders-elect-directors-and-approve-proposals-at-annual-meeting-93CH-5099067",
-    "Watchlist|https://www.investing.com/news/economy-news/bank-of-japans-ratehike-push-faces-political-test-in-2027-5099032",
     "Iran|https://www.iranintl.com/en/202612161552",
     "Cybersecurity|e7b2bf13-08f7-3a81-800a-a1db5f61c121",
     "Cybersecurity|3a47e07d-802b-3e34-8221-fc1ba633a505",
@@ -5000,7 +4991,16 @@
     "Watchlist|ff851edb-1072-3bc3-89d7-5c926b373dab",
     "Watchlist|c06ae8d6-ab73-3774-aa93-6767021c1276",
     "Watchlist|0fe9fb8c-4449-3756-8727-120c34290700",
-    "Watchlist|6add9602-cc56-3d52-96b3-ba8b6b022d65"
+    "Watchlist|6add9602-cc56-3d52-96b3-ba8b6b022d65",
+    "SG Banks|/companies-markets/three-companies-lodge-preliminary-documents-catalist-ipos",
+    "Watchlist|/companies-markets/three-companies-lodge-preliminary-documents-catalist-ipos",
+    "AI|edb51b4b-b938-3620-a062-4652866815c1",
+    "AI|413e60e9-7777-318b-ac98-40ab16f44c92",
+    "Watchlist|edb51b4b-b938-3620-a062-4652866815c1",
+    "Watchlist|413e60e9-7777-318b-ac98-40ab16f44c92",
+    "War|a00dbb7c-f2cf-3fe8-9fc2-020d8a3c70e8",
+    "SG Banks|https://www.channelnewsasia.com/east-asia/china-fines-two-japanese-firms-over-gallium-exports-6734076",
+    "War|046611a9-453e-3d0b-8458-94597daeb5e6"
   ],
   "topic_error": "",
   "last_digest": "2026-12-23",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798025565.2949643,
+  "last_check": 1798026469.3852599,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-23"
