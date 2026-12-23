@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|7acee19c-eb7a-4b91-bcd3-0bc958b837e5",
-    "AI|86868486-a09b-3a42-b4ca-934289bbdc47",
     "Cybersecurity|be833626-5587-30ba-b154-477ff39be1ce",
     "Watchlist|86868486-a09b-3a42-b4ca-934289bbdc47",
     "Watchlist|be833626-5587-30ba-b154-477ff39be1ce",
@@ -5000,10 +4998,12 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-5101530",
     "SG Banks|cd22d4b1-681e-328e-9c90-aad80654d5f8",
     "SG Banks|/companies-markets/capital-markets-currencies/wall-street-opens-higher-chips-boost",
-    "Watchlist|/companies-markets/capital-markets-currencies/wall-street-opens-higher-chips-boost"
+    "Watchlist|/companies-markets/capital-markets-currencies/wall-street-opens-higher-chips-boost",
+    "Watchlist|392713ba-1c62-327d-a91c-36138ab0bb0d",
+    "AI|20ae2dc6-bde4-370e-bb3a-ea13f1c3d032"
   ],
   "topic_error": "",
-  "last_digest": "2026-12-22",
+  "last_digest": "2026-12-23",
   "earnings": {
     "AMD": {
       "ts": 1801602000,
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797983179.696254,
+  "last_check": 1797984105.0424192,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-22"
