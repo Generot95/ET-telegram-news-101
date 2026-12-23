@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|WP-MKTW-0005390468",
-    "Cybersecurity|WP-MKTW-0005390468",
-    "AI|https://www.investing.com/news/insider-trading-news/arrow-financial-director-kristine-d-duffy-buys-7114-in-stock-93CH-5098691",
-    "AI|https://www.investing.com/news/company-news/veterans-stand-act-clears-congress-opening-the-door-to-wider-rewalk-adoption-for-lifeward-nasdaq-lfwd-5098696",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/arrow-financial-director-kristine-d-duffy-buys-7114-in-stock-93CH-5098691",
-    "Cybersecurity|https://www.investing.com/news/company-news/veterans-stand-act-clears-congress-opening-the-door-to-wider-rewalk-adoption-for-lifeward-nasdaq-lfwd-5098696",
     "SG Banks|https://www.investing.com/news/insider-trading-news/arrow-financial-director-kristine-d-duffy-buys-7114-in-stock-93CH-5098691",
     "SG Banks|https://www.investing.com/news/company-news/veterans-stand-act-clears-congress-opening-the-door-to-wider-rewalk-adoption-for-lifeward-nasdaq-lfwd-5098696",
     "Watchlist|https://www.investing.com/news/insider-trading-news/arrow-financial-director-kristine-d-duffy-buys-7114-in-stock-93CH-5098691",
@@ -5000,7 +4994,13 @@
     "SG Banks|/companies-markets/instarems-exit-more-consolidation-ahead-consumer-payments-fintechs-singapore",
     "Watchlist|/companies-markets/instarems-exit-more-consolidation-ahead-consumer-payments-fintechs-singapore",
     "AI|98d76ab8-550d-3ac0-a1e2-36cb12539b6c",
-    "Watchlist|98d76ab8-550d-3ac0-a1e2-36cb12539b6c"
+    "Watchlist|98d76ab8-550d-3ac0-a1e2-36cb12539b6c",
+    "AI|https://www.investing.com/news/stock-market-news/toyota-to-produce-10-million-vehicles-in-2027-plans-japan-plant-overhaul-5101947",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/toyota-to-produce-10-million-vehicles-in-2027-plans-japan-plant-overhaul-5101947",
+    "SG Banks|https://www.investing.com/news/stock-market-news/toyota-to-produce-10-million-vehicles-in-2027-plans-japan-plant-overhaul-5101947",
+    "Watchlist|https://www.investing.com/news/stock-market-news/toyota-to-produce-10-million-vehicles-in-2027-plans-japan-plant-overhaul-5101947",
+    "AI|12f64b6b-1b17-34ca-9cff-8f4682ea263b",
+    "Watchlist|12f64b6b-1b17-34ca-9cff-8f4682ea263b"
   ],
   "topic_error": "",
   "last_digest": "2026-12-23",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797999744.7871776,
+  "last_check": 1798000666.9344845,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-22"
