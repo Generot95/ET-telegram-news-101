@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|481c0a10-3963-3b88-83ed-d7ecc825a429",
-    "Watchlist|e29734db-0e53-3272-988b-b372a8bb9df6",
-    "Watchlist|844e8c28-bb89-3728-a24e-f626250f13aa",
-    "War|WP-MKTW-0005390468",
     "AI|WP-MKTW-0005390468",
     "Cybersecurity|WP-MKTW-0005390468",
     "AI|https://www.investing.com/news/insider-trading-news/arrow-financial-director-kristine-d-duffy-buys-7114-in-stock-93CH-5098691",
@@ -5000,7 +4996,11 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/california-proposes-25-million-penalty-on-waymo-over-transporting-minors-5101945",
     "Watchlist|https://www.investing.com/news/stock-market-news/brookfield-to-sell-australian-rail-business-to-state-for-2-billion-5101943",
     "Watchlist|https://www.investing.com/news/stock-market-news/hong-kong-democracy-activist-jimmy-lai-hospitalized-ft-reports-93CH-5101946",
-    "Watchlist|https://www.investing.com/news/stock-market-news/california-proposes-25-million-penalty-on-waymo-over-transporting-minors-5101945"
+    "Watchlist|https://www.investing.com/news/stock-market-news/california-proposes-25-million-penalty-on-waymo-over-transporting-minors-5101945",
+    "SG Banks|/companies-markets/instarems-exit-more-consolidation-ahead-consumer-payments-fintechs-singapore",
+    "Watchlist|/companies-markets/instarems-exit-more-consolidation-ahead-consumer-payments-fintechs-singapore",
+    "AI|98d76ab8-550d-3ac0-a1e2-36cb12539b6c",
+    "Watchlist|98d76ab8-550d-3ac0-a1e2-36cb12539b6c"
   ],
   "topic_error": "",
   "last_digest": "2026-12-23",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797998829.3526387,
+  "last_check": 1797999744.7871776,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-22"
