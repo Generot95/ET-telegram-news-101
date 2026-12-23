@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/insider-trading-news/arrow-financial-director-kristine-d-duffy-buys-7114-in-stock-93CH-5098691",
-    "SG Banks|https://www.investing.com/news/company-news/veterans-stand-act-clears-congress-opening-the-door-to-wider-rewalk-adoption-for-lifeward-nasdaq-lfwd-5098696",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/arrow-financial-director-kristine-d-duffy-buys-7114-in-stock-93CH-5098691",
-    "Watchlist|https://www.investing.com/news/company-news/veterans-stand-act-clears-congress-opening-the-door-to-wider-rewalk-adoption-for-lifeward-nasdaq-lfwd-5098696",
-    "AI|c244ec13-b138-3bc4-b6e9-ee5e4fc7b0b0",
-    "Watchlist|c244ec13-b138-3bc4-b6e9-ee5e4fc7b0b0",
-    "SG Banks|/companies-markets/20-years-and-counting-how-singapores-quantedge-bucks-industry-norms-build-us8-2-billion-hedge-fund",
-    "Watchlist|41de9b70-dc1e-3bbc-b47e-a0b6386d1b5f",
-    "AI|df233b79-e883-3f7b-847b-2f78f9752713",
-    "AI|a824f5ef-508a-3bc1-bf25-ff8bd85347a8",
     "SG Banks|https://www.channelnewsasia.com/business/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming-6730406",
     "Watchlist|a824f5ef-508a-3bc1-bf25-ff8bd85347a8",
     "Watchlist|df233b79-e883-3f7b-847b-2f78f9752713",
@@ -5000,7 +4990,17 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/toyota-to-produce-10-million-vehicles-in-2027-plans-japan-plant-overhaul-5101947",
     "Watchlist|https://www.investing.com/news/stock-market-news/toyota-to-produce-10-million-vehicles-in-2027-plans-japan-plant-overhaul-5101947",
     "AI|12f64b6b-1b17-34ca-9cff-8f4682ea263b",
-    "Watchlist|12f64b6b-1b17-34ca-9cff-8f4682ea263b"
+    "Watchlist|12f64b6b-1b17-34ca-9cff-8f4682ea263b",
+    "Crypto|a6e48621-4872-3c51-80c2-5167457eeb6a",
+    "AI|https://www.investing.com/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21month-high-ahead-of-us-inflation-5101948",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/trump-appoints-jarrod-agen-as-white-house-communications-director-5100947",
+    "Cybersecurity|https://www.investing.com/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21month-high-ahead-of-us-inflation-5101948",
+    "SG Banks|https://www.straitstimes.com/business/where-to-invest-10000-in-2027-as-singapore-bank-shares-retreat",
+    "SG Banks|https://www.investing.com/news/stock-market-news/trump-appoints-jarrod-agen-as-white-house-communications-director-5100947",
+    "SG Banks|https://www.investing.com/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21month-high-ahead-of-us-inflation-5101948",
+    "Watchlist|https://www.investing.com/news/stock-market-news/trump-appoints-jarrod-agen-as-white-house-communications-director-5100947",
+    "Watchlist|https://www.investing.com/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21month-high-ahead-of-us-inflation-5101948",
+    "Watchlist|41de9b70-dc1e-3bbc-b47e-a0b6386d1b5f"
   ],
   "topic_error": "",
   "last_digest": "2026-12-23",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798000666.9344845,
+  "last_check": 1798001595.8540106,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-22"
