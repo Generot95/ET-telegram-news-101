@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|3d5a912d-1d64-358d-9b6b-ad306b0f3935",
-    "Crypto|3d5a912d-1d64-358d-9b6b-ad306b0f3935",
-    "Crypto|4e2014f8-fdbb-33ff-9f10-0848359a11c3",
-    "Crypto|e8b3f1e2-c0aa-3753-bba2-aabd01c434af",
-    "Watchlist|3d5a912d-1d64-358d-9b6b-ad306b0f3935",
-    "Watchlist|617abfde-67c4-33d1-8f3c-7d6733f30c13",
-    "AI|3b4c8d69-c5b9-3475-a909-39d83e05a714",
-    "AI|cb78b542-6fd5-3447-8614-85584630a4eb",
     "Watchlist|3b4c8d69-c5b9-3475-a909-39d83e05a714",
     "Watchlist|cb78b542-6fd5-3447-8614-85584630a4eb",
     "War|https://www.investing.com/news/world-news/china-clears-memorial-to-mass-killing-victims-as-government-scrambles-to-respond-3718914",
@@ -5000,7 +4992,15 @@
     "Watchlist|9364a9c7-6e6d-3c1b-ab1c-2251e2a388f8",
     "Watchlist|/companies-markets/telcos-media-tech/instarem-shutter-consumer-business-amaze-card-programme-end-jan-2027",
     "Watchlist|/companies-markets/dimon-says-jpmorgan-targeting-july-post-quantum-encryption",
-    "Watchlist|/companies-markets/reits-property/us-pension-fund-raises-singapore-bet-s500-million-shophouse-deal"
+    "Watchlist|/companies-markets/reits-property/us-pension-fund-raises-singapore-bet-s500-million-shophouse-deal",
+    "SG Banks|https://www.channelnewsasia.com/business/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors-6735011",
+    "Crypto|ed36067d-03ae-3ec9-915b-ae2bd0213077",
+    "AI|94bf6c6b-b24a-32ce-95d3-cb9b7ff13bca",
+    "Watchlist|94bf6c6b-b24a-32ce-95d3-cb9b7ff13bca",
+    "AI|fbf1344d-e74d-3b91-b710-65659f1b51f1",
+    "SG Banks|/companies-markets/wealthy-families-are-going-multi-hub-what-will-give-singapore-edge",
+    "Watchlist|/companies-markets/wealthy-families-are-going-multi-hub-what-will-give-singapore-edge",
+    "Watchlist|fbf1344d-e74d-3b91-b710-65659f1b51f1"
   ],
   "topic_error": "",
   "last_digest": "2026-12-23",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798066151.8306458,
+  "last_check": 1798067091.4474883,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-23"
