@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-071-5098678",
-    "Watchlist|https://www.investing.com/news/stock-market-news/uk-stocks-higher-at-close-of-trade-investingcom-united-kingdom-100-up-067-5098679",
-    "Watchlist|https://www.investing.com/news/stock-market-news/us-shale-deals-to-top-100-billion-in-1218-months-as-ai-and-lng-spur-bets-5098681",
-    "Watchlist|https://www.investing.com/news/company-news/ani-pharmaceuticals-closes-egetis-tender-offer-at-92-acceptance-93CH-5098688",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/curis-stock-rating-cut-to-neutral-by-hc-wainwright-on-nasdaq-delisting-strategic-review-93CH-5098690",
-    "War|784b0822-2d39-3a2f-a675-fa7ba6eb59dc",
-    "AI|50c353b3-b416-324e-beea-47c38ad98f23",
     "AI|be73331e-82f3-3995-96b6-c8cc1cd0dbcd",
     "Crypto|09448594-986f-3c87-9170-6e368762dbf2",
     "Watchlist|28f5d789-c831-3c9e-8380-9ede78678b8d",
@@ -5000,7 +4993,14 @@
     "SG Banks|/companies-markets/banking-finance/boon-teck-boardroom-dbs-chairman-peter-seah-bids-goodbye-banking",
     "Watchlist|/companies-markets/banking-finance/boon-teck-boardroom-dbs-chairman-peter-seah-bids-goodbye-banking",
     "SG Banks|/singapore/boon-teck-boardroom-dbs-chairman-peter-seah-bids-goodbye-banking",
-    "Watchlist|/singapore/boon-teck-boardroom-dbs-chairman-peter-seah-bids-goodbye-banking"
+    "Watchlist|/singapore/boon-teck-boardroom-dbs-chairman-peter-seah-bids-goodbye-banking",
+    "AI|f48a4b0a-05fd-3132-9696-2a2830ab8351",
+    "SG Banks|https://www.straitstimes.com/business/companies-markets/koh-brothers-eco-engineering-unit-settles-construction-dispute-with-11-7m-payout",
+    "Watchlist|f48a4b0a-05fd-3132-9696-2a2830ab8351",
+    "SG Banks|/companies-markets/instarems-exit-more-consolidation-ahead-consumer-payments-fintechs",
+    "Watchlist|/companies-markets/instarems-exit-more-consolidation-ahead-consumer-payments-fintechs",
+    "Crypto|3e601ee6-d561-3c69-8d30-d4f8b9b4d406",
+    "AI|ec42e731-5cab-34ee-92f5-2d917ce8ddc8"
   ],
   "topic_error": "",
   "last_digest": "2026-12-23",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797995154.7821748,
+  "last_check": 1797996067.1511166,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-22"
