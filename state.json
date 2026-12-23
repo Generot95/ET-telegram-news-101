@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/gap-layoffs-store-closures-to-affect-at-least-215-jobs-filings-show-5098710",
-    "Watchlist|https://www.investing.com/news/stock-market-news/boeing-says-ge-engine-fix-is-critical-for-777x-approval-as-testing-hits-75-5098713",
     "SG Banks|https://www.channelnewsasia.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-6730481",
     "AI|d92f7275-9232-355d-951e-5a6837030ec0",
     "AI|1e99e11a-db2f-3ea6-bdb2-f1b09c7dc799",
@@ -5000,7 +4998,9 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-341-5101961",
     "Watchlist|https://www.investing.com/news/economic-indicators/uk-regional-house-price-gap-at-narrowest-since-2011-93CH-5101960",
     "Watchlist|https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-341-5101961",
-    "Cybersecurity|f6929d85-8dac-3fc7-831c-bfab65c9b0bc"
+    "Cybersecurity|f6929d85-8dac-3fc7-831c-bfab65c9b0bc",
+    "War|b6c005c8-0397-3810-bca5-0b74cc0be3ac",
+    "Crypto|c9279e20-b2df-3719-becd-cb56b6a4c796"
   ],
   "topic_error": "",
   "last_digest": "2026-12-23",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798006174.6098602,
+  "last_check": 1798007129.8806226,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-22"
