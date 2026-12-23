@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|c2fdb654-e743-35c8-8042-e61710803386",
-    "War|b016b77c-14a5-3987-acfd-36145736f6dc",
-    "AI|062c7aa4-4941-3e6b-bd8d-44ce03fded67",
-    "Watchlist|062c7aa4-4941-3e6b-bd8d-44ce03fded67",
-    "AI|https://www.investing.com/news/company-news/fda-accepts-merckmoderna-melanoma-therapy-application-for-review-93CH-5100011",
-    "AI|https://www.investing.com/news/stock-market-news/santa-rally-on-hold-us-equity-bears-refuse-to-back-down-5100014",
-    "AI|https://www.investing.com/news/stock-market-news/do-new-us-chip-export-controls-create-a-buy-setup-or-more-risk-93CH-5100016",
-    "AI|https://www.investing.com/news/sec-filings/brookfield-renewable-partners-reorganizes-new-shares-to-begin-nyse-and-tsx-trading-93CH-5100017",
-    "AI|https://www.investing.com/news/analyst-ratings/lifeward-stock-buy-rating-maintained-by-hc-wainwright-on-numotion-deal-93CH-5100018",
-    "AI|https://www.investing.com/news/analyst-ratings/autolus-stock-price-target-maintained-at-10-by-hc-wainwright-on-revenue-beat-93CH-5100019",
     "AI|https://www.investing.com/news/analyst-ratings/hc-wainwright-reiterates-emergent-biosolutions-stock-buy-on-saudi-approval-93CH-5100021",
     "AI|https://www.investing.com/news/analyst-ratings/evaxion-biotech-stock-buy-rating-reiterated-on-new-msd-research-deal-93CH-5100020",
     "AI|https://www.investing.com/news/analyst-ratings/hc-wainwright-initiates-general-fusion-stock-with-buy-10-target-93CH-5100022",
@@ -5000,7 +4990,17 @@
     "Watchlist|https://www.investing.com/news/company-news/nvidia-stock-trades-reported-by-lucia-mcbath-93CH-5102762",
     "Watchlist|https://www.investing.com/news/stock-market-news/chiles-mining-regulator-extends-anglo-americans-copper-mine-shutdown-5102763",
     "Watchlist|https://www.investing.com/news/economy-news/canadas-economy-rebounds-in-october-as-oil-and-manufacturing-offset-trade-lull-5102764",
-    "Watchlist|4d9cc003-a3db-34ee-9ac5-9e9d378b63b8"
+    "Watchlist|4d9cc003-a3db-34ee-9ac5-9e9d378b63b8",
+    "AI|1be3a6c2-923f-36b8-8ba9-9351d54fa652",
+    "Watchlist|1be3a6c2-923f-36b8-8ba9-9351d54fa652",
+    "AI|0e6d5721-92fc-31ba-b03f-2a9d7b31295c",
+    "AI|7a38e109-a982-463b-9141-db35e798db81",
+    "AI|da94db78-a030-3efd-bca2-0b748aeaf6fd",
+    "Cybersecurity|09206d57-8c86-3feb-ac8c-01a6a4770d04",
+    "Watchlist|da94db78-a030-3efd-bca2-0b748aeaf6fd",
+    "Watchlist|0e6d5721-92fc-31ba-b03f-2a9d7b31295c",
+    "Watchlist|7a38e109-a982-463b-9141-db35e798db81",
+    "Watchlist|63a67416-41fb-3256-8d39-22f71f2e8e94"
   ],
   "topic_error": "",
   "last_digest": "2026-12-23",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798054145.5077064,
+  "last_check": 1798055069.7940876,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-23"
