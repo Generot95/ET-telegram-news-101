@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Crypto|67b91605-ae7b-39bb-bdae-606bd863c1d6",
-    "Watchlist|dac56efc-bfd0-3033-9e8b-09a03362a72c",
-    "War|20831441-597d-3eb2-bf1a-54216a0df58f",
-    "Crypto|b3baf612-b952-36cb-ad16-722395093dfb",
-    "Watchlist|c33fc52e-45f7-36fd-9159-511ad3299db4",
-    "AI|c33fc52e-45f7-36fd-9159-511ad3299db4",
     "AI|716f4318-0f76-323a-8e26-b709b70f813c",
     "Watchlist|716f4318-0f76-323a-8e26-b709b70f813c",
     "War|4adb6ac5-241c-3a99-a804-f6b83d332a1a",
@@ -5000,7 +4994,13 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/saba-capital-buys-17m-in-bny-mellon-strategic-municipals-93CH-5101792",
     "Watchlist|https://www.investing.com/news/insider-trading-news/chargepoint-general-counsel-sells-46729-in-stock-93CH-5101794",
     "Watchlist|https://www.investing.com/news/insider-trading-news/chargepoint-officer-sells-60357-in-stock-to-cover-taxes-93CH-5101795",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/upwork-chief-accounting-officer-sells-9089-in-stock-93CH-5101796"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/upwork-chief-accounting-officer-sells-9089-in-stock-93CH-5101796",
+    "War|dd4abbc3-cd80-374b-a12b-7acf1b0ce2b8",
+    "AI|94fc1340-b196-301c-9367-25830c1f3535",
+    "Watchlist|55c0c6ae-5bc2-3132-b27d-388b8a2e4a3d",
+    "Cybersecurity|55c0c6ae-5bc2-3132-b27d-388b8a2e4a3d",
+    "SG Banks|https://www.channelnewsasia.com/business/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-6733076",
+    "War|05536d0a-1069-3e37-b0fb-be713feab402"
   ],
   "topic_error": "",
   "last_digest": "2026-12-23",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1797990552.2210548,
+  "last_check": 1797991456.843329,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-22"
