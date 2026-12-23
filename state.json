@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|1834229f-2e9f-398d-9a29-497713443333",
-    "Watchlist|81d2d628-da02-30e7-81b6-f70f7e4b3929",
-    "Watchlist|a8b3e5d7-8028-3737-8d14-f71d2c37abd3",
-    "Crypto|de6c3add-6894-39c4-b478-901f8d9aef22",
-    "Iran|https://www.iranintl.com/en/202612176928",
-    "AI|https://www.investing.com/news/stock-market-news/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse-5098714",
-    "AI|https://www.investing.com/news/economy-news/ny-fed-survey-finds-wage-needed-to-accept-new-job-at-record-high-5098719",
-    "AI|https://www.investing.com/news/stock-market-news/boeing-sees-ge-engine-issue-fix-as-key-to-777x-certification-5098720",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse-5098714",
-    "Cybersecurity|https://www.investing.com/news/economy-news/ny-fed-survey-finds-wage-needed-to-accept-new-job-at-record-high-5098719",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/boeing-sees-ge-engine-issue-fix-as-key-to-777x-certification-5098720",
     "SG Banks|https://www.investing.com/news/stock-market-news/anthropic-revises-claude-constitution-to-curb-ai-agent-misuse-5098714",
     "SG Banks|https://www.investing.com/news/economy-news/ny-fed-survey-finds-wage-needed-to-accept-new-job-at-record-high-5098719",
@@ -5000,7 +4990,17 @@
     "War|2cd52544-b52f-3210-94bb-c9e1e1f0a7d0",
     "SG Banks|https://www.channelnewsasia.com/business/japan-raises-fy2027-growth-outlook-banking-food-tax-cut-investment-push-6733616",
     "Cybersecurity|cefdcae0-b712-3aa3-874a-41df00018ff4",
-    "Watchlist|01961a70-3daf-31cd-8cb5-115de23762bc"
+    "Watchlist|01961a70-3daf-31cd-8cb5-115de23762bc",
+    "AI|https://www.investing.com/news/economy-news/japan-raises-fy2027-growth-outlook-banking-on-food-tax-cut-investment-push-5101970",
+    "AI|https://www.investing.com/news/stock-market-news/tencent-alibaba-gain-on-reports-of-potential-22-bln-intel-ai-chip-deal-5101971",
+    "Cybersecurity|https://www.investing.com/news/economy-news/japan-raises-fy2027-growth-outlook-banking-on-food-tax-cut-investment-push-5101970",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/tencent-alibaba-gain-on-reports-of-potential-22-bln-intel-ai-chip-deal-5101971",
+    "SG Banks|https://www.investing.com/news/economy-news/japan-raises-fy2027-growth-outlook-banking-on-food-tax-cut-investment-push-5101970",
+    "SG Banks|https://www.investing.com/news/stock-market-news/tencent-alibaba-gain-on-reports-of-potential-22-bln-intel-ai-chip-deal-5101971",
+    "Watchlist|https://www.investing.com/news/economy-news/japan-raises-fy2027-growth-outlook-banking-on-food-tax-cut-investment-push-5101970",
+    "Watchlist|https://www.investing.com/news/stock-market-news/tencent-alibaba-gain-on-reports-of-potential-22-bln-intel-ai-chip-deal-5101971",
+    "Iran|https://www.iranintl.com/en/202612176928",
+    "Crypto|5f7d91d8-6b94-38c4-add6-ac2af97249f2"
   ],
   "topic_error": "",
   "last_digest": "2026-12-23",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798008027.3989038,
+  "last_check": 1798008966.7576084,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-22"
