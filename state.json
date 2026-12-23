@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/company-news/smartkems-merger-target-completes-pit-study-hires-plant-designer-93CH-5100065",
-    "Cybersecurity|https://www.investing.com/news/company-news/conquest-resources-completes-belfastteck-mag-property-sale-to-inventus-93CH-5100083",
-    "SG Banks|https://www.investing.com/news/company-news/iamgold-to-acquire-999-stake-in-nuvau-via-c436m-placement-93CH-5100084",
-    "SG Banks|https://www.investing.com/news/sec-filings/scholar-rock-signs-sublease-for-new-cambridge-headquarters-93CH-5100085",
-    "SG Banks|https://www.investing.com/news/stock-market-news/5-tech-stocks-flash-momentum-warnings-despite-strong-1year-gains-93CH-5100086",
-    "SG Banks|https://www.investing.com/news/transcripts/earnings-call-transcript-travelplus-posts-strong-h1-2027-growth-shares-slip-93CH-5100087",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/keysight-technologies-svp-sells-333000-in-common-stock-93CH-5100096",
-    "SG Banks|https://www.investing.com/news/economy-news/bank-of-england-says-iranowned-persia-international-bank-seeks-administration-5100099",
-    "SG Banks|https://www.investing.com/news/company-news/endava-completes-audit-probe-plans-credit-facility-amendment-93CH-5100100",
-    "SG Banks|https://www.investing.com/news/company-news/travelplus-q2--h1-fy27-slides-growth-accelerates-margins-expand-93CH-5100101",
     "SG Banks|https://www.investing.com/news/stock-market-news/european-chip-stocks-slide-after-us-house-passes-sweeping-exportcontrol-bill-5099703",
     "Watchlist|https://www.investing.com/news/company-news/iamgold-to-acquire-999-stake-in-nuvau-via-c436m-placement-93CH-5100084",
     "Watchlist|https://www.investing.com/news/sec-filings/scholar-rock-signs-sublease-for-new-cambridge-headquarters-93CH-5100085",
@@ -5000,7 +4990,17 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/tesla-delivers-first-cybercab-to-private-buyer-5102820",
     "AI|d9e16960-b3b8-3873-acfc-9d995160cc08",
     "Crypto|85c415db-68df-3c1a-b604-f5bed4b47f62",
-    "Watchlist|d9e16960-b3b8-3873-acfc-9d995160cc08"
+    "Watchlist|d9e16960-b3b8-3873-acfc-9d995160cc08",
+    "AI|aaa37451-1769-3e3a-bc85-fd83608c546e",
+    "Watchlist|aaa37451-1769-3e3a-bc85-fd83608c546e",
+    "AI|5813f2a5-3b8e-367f-a59c-b97dcb2fa5f5",
+    "War|49adc03a-6f47-332c-9822-dffd4041b27b",
+    "Watchlist|e5e36a85-9faf-3bbb-91da-ff9a79d59998",
+    "War|3ad31294-eb1f-3dc6-8d09-ff45893b49bb",
+    "AI|e5e36a85-9faf-3bbb-91da-ff9a79d59998",
+    "AI|a26e6765-9202-31eb-b2d6-fca270cad9fc",
+    "SG Banks|https://www.channelnewsasia.com/business/warnings-cyber-disruptions-spur-demand-small-bills-canadian-atms-6734116",
+    "Watchlist|a26e6765-9202-31eb-b2d6-fca270cad9fc"
   ],
   "topic_error": "",
   "last_digest": "2026-12-23",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798057855.8890648,
+  "last_check": 1798058770.9697742,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-23"
