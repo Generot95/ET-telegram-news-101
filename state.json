@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|d598f257-391f-3a91-8fbf-f38fd8b962c1",
-    "Watchlist|d598f257-391f-3a91-8fbf-f38fd8b962c1",
-    "AI|5444c30d-8e87-3f2f-b75a-d0ef787a2c2f",
     "Watchlist|5444c30d-8e87-3f2f-b75a-d0ef787a2c2f",
     "AI|https://www.investing.com/news/stock-market-news/amd-roblox-among-market-cap-stock-movers-on-monday-93CH-5098741",
     "AI|https://www.investing.com/news/company-news/pacific-booker-minerals-to-rename-as-libra-copper-ticker-changes-to-lcc-93CH-5098742",
@@ -5000,7 +4997,10 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/skanska-wins-around-sek-490-mln-wastewater-contract-in-malmo-93CH-5102011",
     "Watchlist|https://www.investing.com/news/analyst-ratings/palvella-therapeutics-stock-reaffirmed-strong-buy-by-raymond-james-on-dsap-trial-start-93CH-5102012",
     "Watchlist|https://www.investing.com/news/analyst-ratings/barclays-initiates-innovage-stock-coverage-with-equalweight-rating-93CH-5102014",
-    "Watchlist|https://www.investing.com/news/economic-indicators/sweden-ppi-rises-27-in-november-up-135-yearonyear-93CH-5102015"
+    "Watchlist|https://www.investing.com/news/economic-indicators/sweden-ppi-rises-27-in-november-up-135-yearonyear-93CH-5102015",
+    "SG Banks|https://www.channelnewsasia.com/business/thai-central-bank-keeps-key-interest-rate-unchanged-6733701",
+    "SG Banks|https://www.channelnewsasia.com/business/german-minister-urges-tiktok-open-european-ownership-talks-6733771",
+    "SG Banks|https://www.channelnewsasia.com/business/japan-eyes-record-938-billion-budget-limits-borrowing-strong-tax-revenue-6733496"
   ],
   "topic_error": "",
   "last_digest": "2026-12-23",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798010807.0523453,
+  "last_check": 1798011736.194621,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-22"
