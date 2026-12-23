@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/forex-news/sterling-today-pound-edges-up-before-us-inflation-data-shrugs-off-gdp-revision-5099843",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/exclusiveitaly-widens-vat-crackdown-to-spotify-tiktok-and-google-5099841",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/stellantis-raises-cash-with-228-million-sale-of-argentina-copper-stake-to-rio-tinto-5099839",
-    "SG Banks|c54d365f-5955-31f3-ab78-b391edcf9928",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/pagaya-technologies-director-tami-rosen-sells-131800-in-stock-93CH-5099838",
-    "SG Banks|https://www.investing.com/news/stock-market-news/sp-500-nasdaq-futures-slip-as-chip-exportcontrol-bill-rekindles-ai-jitters-5099842",
-    "SG Banks|https://www.investing.com/news/forex-news/sterling-today-pound-edges-up-before-us-inflation-data-shrugs-off-gdp-revision-5099843",
-    "SG Banks|https://www.investing.com/news/stock-market-news/exclusiveitaly-widens-vat-crackdown-to-spotify-tiktok-and-google-5099841",
-    "SG Banks|https://www.investing.com/news/stock-market-news/stellantis-raises-cash-with-228-million-sale-of-argentina-copper-stake-to-rio-tinto-5099839",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/pagaya-technologies-director-tami-rosen-sells-131800-in-stock-93CH-5099838",
-    "Watchlist|https://www.investing.com/news/stock-market-news/sp-500-nasdaq-futures-slip-as-chip-exportcontrol-bill-rekindles-ai-jitters-5099842",
-    "Watchlist|https://www.investing.com/news/forex-news/sterling-today-pound-edges-up-before-us-inflation-data-shrugs-off-gdp-revision-5099843",
     "Watchlist|https://www.investing.com/news/stock-market-news/exclusiveitaly-widens-vat-crackdown-to-spotify-tiktok-and-google-5099841",
     "Watchlist|https://www.investing.com/news/stock-market-news/stellantis-raises-cash-with-228-million-sale-of-argentina-copper-stake-to-rio-tinto-5099839",
     "Cybersecurity|af1e223c-d13d-32e2-a01c-4fc4ba2c4580",
@@ -5000,7 +4988,19 @@
     "Watchlist|ca19d9dd-d10e-3747-8a11-03673c2cb576",
     "AI|20fb32ba-66b3-352a-a5ae-eee7c7ee2ac0",
     "AI|df90b418-bedc-3786-9374-63a666bb9675",
-    "Watchlist|df90b418-bedc-3786-9374-63a666bb9675"
+    "Watchlist|df90b418-bedc-3786-9374-63a666bb9675",
+    "War|0def66c2-1741-3469-bdf0-4d50faad044c",
+    "Watchlist|b7b1c8b3-f9d9-304d-ac51-ebd247f97965",
+    "Watchlist|d10c77fa-c971-395a-929a-54181be6b103",
+    "AI|fc75c87a-fbc0-3306-9ad9-68682f38c955",
+    "AI|b7b1c8b3-f9d9-304d-ac51-ebd247f97965",
+    "AI|d10c77fa-c971-395a-929a-54181be6b103",
+    "Watchlist|fc75c87a-fbc0-3306-9ad9-68682f38c955",
+    "War|WP-MKTW-0005394093",
+    "AI|WP-MKTW-0005394093",
+    "Cybersecurity|WP-MKTW-0005394093",
+    "AI|2a36d8e8-d41f-3539-ba7e-95e66b469fb7",
+    "Watchlist|2a36d8e8-d41f-3539-ba7e-95e66b469fb7"
   ],
   "topic_error": "",
   "last_digest": "2026-12-23",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798047693.709524,
+  "last_check": 1798048614.0385647,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-23"
