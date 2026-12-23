@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|/companies-markets/capital-markets-currencies/us-stocks-sp-500-nasdaq-open-subdued-micron-results-halt-ai-rally",
-    "AI|96526e07-7dc1-365a-aeda-58f1cc7e258e",
-    "Crypto|95fa1f81-08a2-3292-9bf3-954220cec3ec",
-    "Watchlist|96526e07-7dc1-365a-aeda-58f1cc7e258e",
-    "Cybersecurity|3f6a86fe-6512-350c-a2b1-04ab18ba82e7",
     "Watchlist|3f6a86fe-6512-350c-a2b1-04ab18ba82e7",
     "Crypto|7456867e-a2e7-3b1f-83d6-6800268f381e",
     "AI|a31a69d0-e953-324e-8045-ad10c776f268",
@@ -5000,7 +4995,12 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/up-62-since-april-target-hikes-send-this-aipicked-health-stock-to-a-new-record-5102029",
     "Watchlist|https://www.investing.com/news/stock-market-news/alstom-shares-jump-after-107-mln-brazil-metro-contract-5102033",
     "Watchlist|https://www.investing.com/news/economic-indicators/spain-gdp-grows-07-in-q3-up-27-yearonyear-93CH-5102034",
-    "Watchlist|https://www.investing.com/news/stock-market-news/prosus-shares-rise-after-tencent-jumps-on-report-of-intel-ai-chip-commitments-5102035"
+    "Watchlist|https://www.investing.com/news/stock-market-news/prosus-shares-rise-after-tencent-jumps-on-report-of-intel-ai-chip-commitments-5102035",
+    "SG Banks|/companies-markets/capital-markets-currencies/us-stocks-sp-500-nasdaq-open-subdued-micron-results-halt-ai-rally",
+    "Watchlist|/companies-markets/capital-markets-currencies/us-stocks-sp-500-nasdaq-open-subdued-micron-results-halt-ai-rally",
+    "AI|46c24dab-3b4b-3cf0-81c4-29c1d38f4a99",
+    "SG Banks|/singapore/most-coe-premiums-fall-cat-b-prices-down-30-s90001",
+    "Watchlist|/singapore/most-coe-premiums-fall-cat-b-prices-down-30-s90001"
   ],
   "topic_error": "",
   "last_digest": "2026-12-23",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798015410.7193415,
+  "last_check": 1798016329.2872818,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-22"
