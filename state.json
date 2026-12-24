@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|8c0e5ec0-6b29-398b-88ec-1aa84de99f59",
-    "AI|cfe91d74-c825-3c1c-8f87-99832c7852ec",
-    "Watchlist|cfe91d74-c825-3c1c-8f87-99832c7852ec",
-    "AI|9a9392f1-faad-3a0d-aa1c-f075a98dec57",
-    "AI|b604b771-db29-3124-9fee-b2f8ff8631fc",
     "AI|d406fed0-6138-3e38-b240-d20f6008adcc",
     "Watchlist|9a9392f1-faad-3a0d-aa1c-f075a98dec57",
     "Watchlist|b604b771-db29-3124-9fee-b2f8ff8631fc",
@@ -5000,7 +4995,12 @@
     "Watchlist|WP-MKTW-0003853114",
     "Watchlist|WP-MKTW-0003853112",
     "Watchlist|WP-MKTW-0004179843",
-    "Watchlist|WP-MKTW-0004255367"
+    "Watchlist|WP-MKTW-0004255367",
+    "Watchlist|53e6a61d-f6e9-32b0-8ac9-031d10b572ea",
+    "AI|https://www.investing.com/news/stock-market-news/honda-has-approached-nissan-on-ties-including-capital-tieup-nhk-reports-5103664",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/honda-has-approached-nissan-on-ties-including-capital-tieup-nhk-reports-5103664",
+    "SG Banks|https://www.investing.com/news/stock-market-news/honda-has-approached-nissan-on-ties-including-capital-tieup-nhk-reports-5103664",
+    "Watchlist|https://www.investing.com/news/stock-market-news/honda-has-approached-nissan-on-ties-including-capital-tieup-nhk-reports-5103664"
   ],
   "topic_error": "",
   "last_digest": "2026-12-24",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798091105.4978113,
+  "last_check": 1798092031.1434712,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-23"
