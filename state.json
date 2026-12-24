@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/economy-news/analysisdollar-may-wrongfoot-bears-again-in-2027-investors-say-5101965",
-    "AI|https://www.investing.com/news/commodities-news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-5101838",
-    "Cybersecurity|https://www.investing.com/news/economic-indicators/global-investors-grow-more-bullish-on-china-fret-tech-disruptions-teneo-survey-shows-5101966",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/baird-initiates-avalyn-pharma-stock-with-outperform-75-target-93CH-5101967",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-declines-on-ai-chip-export-curbs-5101634",
-    "Cybersecurity|https://www.investing.com/news/economy-news/analysisdollar-may-wrongfoot-bears-again-in-2027-investors-say-5101965",
-    "Cybersecurity|https://www.investing.com/news/commodities-news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-5101838",
-    "SG Banks|https://www.investing.com/news/economic-indicators/global-investors-grow-more-bullish-on-china-fret-tech-disruptions-teneo-survey-shows-5101966",
     "SG Banks|https://www.investing.com/news/analyst-ratings/baird-initiates-avalyn-pharma-stock-with-outperform-75-target-93CH-5101967",
     "SG Banks|https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-declines-on-ai-chip-export-curbs-5101634",
     "SG Banks|https://www.investing.com/news/economy-news/analysisdollar-may-wrongfoot-bears-again-in-2027-investors-say-5101965",
@@ -5000,7 +4992,15 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/citi-raises-celsius-price-target-to-48-sees-brand-recovery-and-alani-nu-growth-5104042",
     "Watchlist|https://www.investing.com/news/stock-market-news/citi-raises-celsius-price-target-to-48-sees-brand-recovery-and-alani-nu-growth-5104042",
     "AI|92268f8b-ee20-3697-8e0b-fc2f1187288e",
-    "Watchlist|92268f8b-ee20-3697-8e0b-fc2f1187288e"
+    "Watchlist|92268f8b-ee20-3697-8e0b-fc2f1187288e",
+    "War|dceb2301-a661-4fbb-9871-9f290b3fa3b4",
+    "Crypto|1864ff23-e2cf-384a-ac3c-89de05498d1d",
+    "Crypto|978caad2-5a42-3213-bf8f-cd8a284d7c94",
+    "SG Banks|https://www.channelnewsasia.com/business/us-student-loan-firm-navient-investigates-alleged-theft-11-million-records-6736576",
+    "AI|8f94dabb-05bd-3e45-877d-52e2ece5dfbf",
+    "AI|e022b50b-e846-3e94-9915-c058c6237d83",
+    "Watchlist|e022b50b-e846-3e94-9915-c058c6237d83",
+    "Watchlist|8f94dabb-05bd-3e45-877d-52e2ece5dfbf"
   ],
   "topic_error": "",
   "last_digest": "2026-12-24",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798152058.6230452,
+  "last_check": 1798152977.379149,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
