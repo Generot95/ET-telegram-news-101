@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/california-proposes-25-million-penalty-on-waymo-over-transporting-minors-5101945",
-    "SG Banks|/companies-markets/instarems-exit-more-consolidation-ahead-consumer-payments-fintechs-singapore",
-    "Watchlist|/companies-markets/instarems-exit-more-consolidation-ahead-consumer-payments-fintechs-singapore",
-    "AI|98d76ab8-550d-3ac0-a1e2-36cb12539b6c",
-    "Watchlist|98d76ab8-550d-3ac0-a1e2-36cb12539b6c",
-    "AI|https://www.investing.com/news/stock-market-news/toyota-to-produce-10-million-vehicles-in-2027-plans-japan-plant-overhaul-5101947",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/toyota-to-produce-10-million-vehicles-in-2027-plans-japan-plant-overhaul-5101947",
-    "SG Banks|https://www.investing.com/news/stock-market-news/toyota-to-produce-10-million-vehicles-in-2027-plans-japan-plant-overhaul-5101947",
     "Watchlist|https://www.investing.com/news/stock-market-news/toyota-to-produce-10-million-vehicles-in-2027-plans-japan-plant-overhaul-5101947",
     "AI|12f64b6b-1b17-34ca-9cff-8f4682ea263b",
     "Watchlist|12f64b6b-1b17-34ca-9cff-8f4682ea263b",
@@ -5000,7 +4992,15 @@
     "SG Banks|https://www.straitstimes.com/business/companies-markets/kuok-khoon-hongs-son-kuok-meng-yuan-named-wilmars-deputy-chief-operating-officer",
     "Watchlist|853b4fe0-41f2-322f-b71a-d4e5909808a6",
     "Watchlist|e52fbe4b-9918-3419-b914-548994566bb6",
-    "Watchlist|/companies-markets/consumer-healthcare/hm-exit-nex-more-halving-its-singapore-store-count-2020"
+    "Watchlist|/companies-markets/consumer-healthcare/hm-exit-nex-more-halving-its-singapore-store-count-2020",
+    "War|34526e5d-7a07-3b9f-9553-7990f19dae42",
+    "Crypto|5f58f4af-595f-3eca-b938-cf9c92c7adaa",
+    "SG Banks|/companies-markets/instarems-exit-more-consolidation-ahead-consumer-payments-fintechs-singapore",
+    "Watchlist|/companies-markets/instarems-exit-more-consolidation-ahead-consumer-payments-fintechs-singapore",
+    "War|a5471530-acf3-4136-92e7-2f9fa6e6135c",
+    "War|65c9d47a-108a-34d4-9a22-1fe7d0c18ada",
+    "AI|c611dc42-59c6-3110-866c-438a95e23dd7",
+    "Watchlist|c611dc42-59c6-3110-866c-438a95e23dd7"
   ],
   "topic_error": "",
   "last_digest": "2026-12-24",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798140993.567899,
+  "last_check": 1798141902.0294166,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
