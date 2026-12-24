@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|43dcf20c-423c-3e91-8589-3f01922bd1be",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/cftc-challenges-california-bid-to-halt-kalshi-sports-contracts-5100631",
-    "Cybersecurity|https://www.investing.com/news/company-news/photronics-inc-stock-hits-52week-low-at-1868-usd-93CH-5100632",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/overnight-trading-volumes-cool-as-big-exchanges-enter-rqd-clearing-ceo-says-5100633",
     "Cybersecurity|https://www.investing.com/news/transcripts/earnings-call-transcript-paychex-tops-q2-2027-estimates-shares-rise-33-93CH-5100639",
     "Cybersecurity|WP-MKTW-0005397781",
@@ -5000,7 +4997,10 @@
     "Watchlist|https://www.investing.com/news/economy-news/japan-defends-bold-pivot-to-drones-as-navy-shrinks-5103640",
     "Watchlist|https://www.investing.com/news/insider-trading-news/dianthus-therapeutics-ceo-sells-203-million-in-stock-93CH-5103641",
     "Watchlist|https://www.investing.com/news/stock-market-news/asia-stocks-gain-as-uschina-trade-truce-extension-lifts-sentiment-5103642",
-    "SG Banks|https://www.channelnewsasia.com/business/toyota-and-nissan-in-talks-engine-cooperation-source-says-6733901"
+    "SG Banks|https://www.channelnewsasia.com/business/toyota-and-nissan-in-talks-engine-cooperation-source-says-6733901",
+    "AI|04c63cf6-2778-3cb2-9a1d-1ba7472bd592",
+    "Watchlist|04c63cf6-2778-3cb2-9a1d-1ba7472bd592",
+    "SG Banks|https://www.channelnewsasia.com/east-asia/china-says-us-violated-wto-obligations-6735276"
   ],
   "topic_error": "",
   "last_digest": "2026-12-24",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798081880.3950555,
+  "last_check": 1798082801.3545794,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-23"
