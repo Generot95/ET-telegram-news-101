@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/sp-cuts-nvidia-credit-rating-slaps-negative-outlook-amid-governance-concerns-5100715",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-space-exploration-technologies-stock-sliding-today-93CH-5100717",
-    "Watchlist|https://www.investing.com/news/stock-market-news/court-limits-texas-lawsuit-over-tylenols-alleged-autism-risk-5100718",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/clene-stock-price-target-cut-by-hc-wainwright-on-als-drug-review-update-93CH-5100720",
     "Watchlist|https://www.investing.com/news/stock-market-news/gm-taps-google-cloud-and-gemini-for-nextgeneration-onstar-ai-assistant-5100722",
     "AI|0dcdfc65-9770-392a-ab00-df38ab493ac1",
     "Cybersecurity|0dcdfc65-9770-392a-ab00-df38ab493ac1",
@@ -5000,7 +4996,11 @@
     "AI|https://www.investing.com/news/stock-market-news/european-shares-gain-on-uschina-trade-truce-optimism-lower-oil-5103704",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/european-shares-gain-on-uschina-trade-truce-optimism-lower-oil-5103704",
     "SG Banks|https://www.investing.com/news/stock-market-news/european-shares-gain-on-uschina-trade-truce-optimism-lower-oil-5103704",
-    "Watchlist|https://www.investing.com/news/stock-market-news/european-shares-gain-on-uschina-trade-truce-optimism-lower-oil-5103704"
+    "Watchlist|https://www.investing.com/news/stock-market-news/european-shares-gain-on-uschina-trade-truce-optimism-lower-oil-5103704",
+    "SG Banks|https://www.channelnewsasia.com/business/vietnam-warns-power-shortages-in-2027-demand-surges-6735896",
+    "SG Banks|https://www.channelnewsasia.com/business/goldman-sachs-take-control-south-koreas-tmap-mobility-in-449-million-deal-6735891",
+    "AI|1c010389-8922-36fa-bc87-11beaad16c99",
+    "Watchlist|1c010389-8922-36fa-bc87-11beaad16c99"
   ],
   "topic_error": "",
   "last_digest": "2026-12-24",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798102211.8284173,
+  "last_check": 1798103148.1146233,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-23"
