@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|29d12d8c-503c-32b1-af5e-9fa56c6e2aba",
-    "Watchlist|20a262f9-6141-3639-9afe-228fab2ed9a7",
-    "Watchlist|f51b26b1-f2b0-3f20-9e3d-8869552099e9",
-    "War|https://www.investing.com/news/commodities-news/brazils-top-corn-ethanol-producers-burned-wood-from-the-amazon-rainforest-5097706",
     "AI|1cd3486b-94cd-31d5-97e9-d8bcacf70fcf",
     "AI|https://www.investing.com/news/stock-market-news/why-is-chubb-stock-climbing-today-93CH-5100709",
     "AI|https://www.investing.com/news/analyst-ratings/boral-capital-raises-clene-stock-price-target-to-15-on-fda-priority-review-93CH-5100710",
@@ -5000,7 +4996,11 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-japan-tobacco-stock-gaining-today-93CH-5103692",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-honda-motor-stock-falling-today-93CH-5103693",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-nissan-motor-stock-surging-today-93CH-5103694",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-js-link-stock-dropping-today-93CH-5103695"
+    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-js-link-stock-dropping-today-93CH-5103695",
+    "Iran|https://www.iranintl.com/en/202612188163",
+    "AI|04f2edce-a776-3936-b8b4-5898d3935a3a",
+    "Watchlist|04f2edce-a776-3936-b8b4-5898d3935a3a",
+    "SG Banks|https://www.channelnewsasia.com/business/imperial-brands-supports-38-billion-takeover-bid-altria-japan-tobacco-6735721"
   ],
   "topic_error": "",
   "last_digest": "2026-12-24",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798098523.5669272,
+  "last_check": 1798099440.1542919,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-23"
