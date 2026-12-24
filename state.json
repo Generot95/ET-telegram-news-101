@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/company-news/paychex-q2-fy2027-slides-peo-surge-drives-beat-guidance-raised-93CH-5100648",
-    "SG Banks|https://www.investing.com/news/company-news/blue-bird-stock-hits-52week-low-at-3634-usd-93CH-5100652",
-    "SG Banks|https://www.investing.com/news/stock-market-news/denmark-stocks-higher-at-close-of-trade-omx-copenhagen-20-up-106-5100653",
-    "SG Banks|https://www.investing.com/news/stock-market-news/poland-stocks-higher-at-close-of-trade-wig30-up-007-5100654",
-    "Watchlist|https://www.investing.com/news/stock-market-news/wendys-buys-163-bankrupt-franchisee-stores-to-bolster-daves-way-plan-5100644",
-    "Watchlist|https://www.investing.com/news/cryptocurrency-news/bybit-pay-introduces-crypto-bill-payments-in-selected-latam-markets-5100645",
-    "Watchlist|https://www.investing.com/news/company-news/paychex-q2-fy2027-slides-peo-surge-drives-beat-guidance-raised-93CH-5100648",
-    "Watchlist|https://www.investing.com/news/company-news/blue-bird-stock-hits-52week-low-at-3634-usd-93CH-5100652",
-    "Watchlist|https://www.investing.com/news/stock-market-news/denmark-stocks-higher-at-close-of-trade-omx-copenhagen-20-up-106-5100653",
-    "Watchlist|https://www.investing.com/news/stock-market-news/poland-stocks-higher-at-close-of-trade-wig30-up-007-5100654",
-    "War|fd5f701d-254e-4757-94f1-69d0d2c14322",
     "AI|483683fa-1af3-3b82-ae58-17ea91ce408d",
     "AI|d62b43b9-2dc9-3d32-b580-7772ef307562",
     "Watchlist|483683fa-1af3-3b82-ae58-17ea91ce408d",
@@ -5000,7 +4989,18 @@
     "Cybersecurity|36e73d02-9c4d-3b36-a31e-80842a086be0",
     "SG Banks|/companies-markets/megaspeed-be-charged-criminal-proceeds",
     "Watchlist|36e73d02-9c4d-3b36-a31e-80842a086be0",
-    "Watchlist|/companies-markets/megaspeed-be-charged-criminal-proceeds"
+    "Watchlist|/companies-markets/megaspeed-be-charged-criminal-proceeds",
+    "SG Banks|/companies-markets/singapore-charge-megaspeed-under-law-corruption-and-serious-crimes",
+    "SG Banks|https://www.straitstimes.com/business/beyond-mega-sales-trust-speed-and-content-to-drive-singapores-retail-market-in-2027",
+    "Watchlist|/companies-markets/singapore-charge-megaspeed-under-law-corruption-and-serious-crimes",
+    "SG Banks|/companies-markets/sgx-listed-etfs-book-inflows-s11-2-billion-surging-past-2025s-total-aum-hits-s18-7-billion",
+    "Watchlist|/companies-markets/sgx-listed-etfs-book-inflows-s11-2-billion-surging-past-2025s-total-aum-hits-s18-7-billion",
+    "AI|https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658",
+    "Cybersecurity|https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658",
+    "SG Banks|https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658",
+    "Watchlist|https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658",
+    "AI|b080dd39-f0c8-3953-80c0-fb3a22fe6227",
+    "Watchlist|b080dd39-f0c8-3953-80c0-fb3a22fe6227"
   ],
   "topic_error": "",
   "last_digest": "2026-12-24",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798088324.7811172,
+  "last_check": 1798089261.625387,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-23"
