@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|c2fc9739-7b8e-33a9-a18c-8a3e4ca3ef48",
-    "Watchlist|eced063b-617f-3485-9ec8-fee28b85707a",
-    "Watchlist|/international/indias-rbi-discusses-liquidity-strain-ahead-heavy-bulk-deposit-maturities-bankers-say",
-    "AI|c8fa18c0-3c1c-3868-8c43-be3bfbac3033",
-    "AI|87cc3c1e-6515-33f4-97d3-f68d92330a6d",
-    "AI|28ef2058-5ecc-3750-a358-175384a4e2ce",
-    "Crypto|eec44228-fe45-3870-b4c6-21a94aa5ef7c",
-    "Watchlist|c8fa18c0-3c1c-3868-8c43-be3bfbac3033",
     "Watchlist|87cc3c1e-6515-33f4-97d3-f68d92330a6d",
     "Watchlist|28ef2058-5ecc-3750-a358-175384a4e2ce",
     "Watchlist|1bad3419-a161-33c0-80ac-496f0e2d6407",
@@ -5000,7 +4992,15 @@
     "Watchlist|/companies-markets/banking-finance/bank-japans-ueda-highlights-ai-key-factor-affecting-rate-hike-schedule",
     "AI|aaea2b21-1d3a-33b3-b274-526a8cce4c11",
     "Watchlist|aaea2b21-1d3a-33b3-b274-526a8cce4c11",
-    "Cybersecurity|fc2d953d-8bed-36b1-a6ad-421f977ae459"
+    "Cybersecurity|fc2d953d-8bed-36b1-a6ad-421f977ae459",
+    "SG Banks|/international/indias-rbi-discusses-liquidity-strain-ahead-heavy-bulk-deposit-maturities-bankers-say",
+    "SG Banks|https://www.channelnewsasia.com/business/imperial-brands-minded-back-38-billion-takeover-offer-altria-japan-tobacco-6735721",
+    "AI|7d4255a9-224a-34cf-a083-39f03b14c7d7",
+    "Watchlist|7d4255a9-224a-34cf-a083-39f03b14c7d7",
+    "Watchlist|/international/indias-rbi-discusses-liquidity-strain-ahead-heavy-bulk-deposit-maturities-bankers-say",
+    "Iran|https://www.iranintl.com/en/202612247531",
+    "Crypto|93a63f44-2925-377b-87cd-618d5118c15e",
+    "SG Banks|https://www.channelnewsasia.com/business/renesas-and-robotics-startup-atom-agree-develop-humanoid-robot-chips-6735766"
   ],
   "topic_error": "",
   "last_digest": "2026-12-24",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798096696.775872,
+  "last_check": 1798097605.7420537,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-23"
