@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|06f2500c-f050-324c-80a7-73a0764c4e02",
-    "SG Banks|https://www.channelnewsasia.com/business/japans-new-government-debt-next-fiscal-year-will-total-244-billion-6733496",
-    "War|fe586249-4abb-3a53-ae12-326387c97e5a",
-    "AI|d6e37105-1c2c-391d-99ee-b72ed5daad7e",
-    "AI|https://www.investing.com/news/economy-news/japan-unveils-record-1517-trillion-yen-budget-for-fiscal-2027-5101951",
-    "AI|https://www.investing.com/news/stock-market-news/asia-rare-earth-stocks-jump-as-china-retaliation-fears-grow-over-us-chip-curbs-5101952",
     "AI|https://www.investing.com/news/stock-market-news/europe-bets-on-factory-knowhow-in-ai-robot-race-against-us-china-5101953",
     "Cybersecurity|https://www.investing.com/news/economy-news/japan-unveils-record-1517-trillion-yen-budget-for-fiscal-2027-5101951",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/asia-rare-earth-stocks-jump-as-china-retaliation-fears-grow-over-us-chip-curbs-5101952",
@@ -5000,7 +4994,13 @@
     "War|WP-MKTW-0005396663",
     "AI|WP-MKTW-0005396663",
     "Cybersecurity|WP-MKTW-0005396663",
-    "Crypto|531728bb-739c-4a03-a4a7-ebfd246ff9ce"
+    "Crypto|531728bb-739c-4a03-a4a7-ebfd246ff9ce",
+    "Crypto|a7bb01af-482e-3d7a-a166-85f4311f652e",
+    "War|f045fab8-c8c0-3cdf-8600-2f7cda2a300b",
+    "AI|1cfb94cc-5463-3d80-841d-f8d6cc898c6e",
+    "Crypto|5321c5fc-5cfb-3951-9ee4-a07a0cf71b97",
+    "Watchlist|1cfb94cc-5463-3d80-841d-f8d6cc898c6e",
+    "War|0084c92b-4024-4dd4-b256-7d8ef7415832"
   ],
   "topic_error": "",
   "last_digest": "2026-12-24",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798144667.3063002,
+  "last_check": 1798145587.084695,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
