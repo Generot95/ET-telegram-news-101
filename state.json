@@ -1,27 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/insider-trading-news/wex-chief-accounting-officer-sells-86562-in-company-stock-93CH-5101483",
-    "AI|https://www.investing.com/news/insider-trading-news/arlo-technologies-cfo-sells-180265-in-common-stock-93CH-5101482",
-    "AI|https://www.investing.com/news/company-news/big-gold-plans-500000-private-placement-via-shares-93CH-5101484",
-    "AI|https://www.investing.com/news/sec-filings/univest-financial-adopts-executive-retirement-plan-and-expands-share-repurchase-program-93CH-5101485",
-    "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-kb-home-misses-q4-2026-estimates-shares-slip-after-hours-93CH-5101493",
-    "AI|https://www.investing.com/news/sec-filings/cerence-repurchases-10-million-of-convertible-notes-at-925-of-face-value-93CH-5101494",
-    "AI|https://www.investing.com/news/stock-market-news/analysisnew-us-chip-bill-threatens-to-widen-tech-war-pain-to-suppliers-allies-5101451",
-    "AI|https://www.investing.com/news/stock-market-news/factboxmajor-chipgear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china-5101454",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/royalty-pharma-evp-marshall-urist-sells-167m-in-stock-93CH-5101480",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/wex-chief-accounting-officer-sells-86562-in-company-stock-93CH-5101483",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/arlo-technologies-cfo-sells-180265-in-common-stock-93CH-5101482",
-    "Cybersecurity|https://www.investing.com/news/company-news/big-gold-plans-500000-private-placement-via-shares-93CH-5101484",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/univest-financial-adopts-executive-retirement-plan-and-expands-share-repurchase-program-93CH-5101485",
-    "Cybersecurity|https://www.investing.com/news/transcripts/earnings-call-transcript-kb-home-misses-q4-2026-estimates-shares-slip-after-hours-93CH-5101493",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/cerence-repurchases-10-million-of-convertible-notes-at-925-of-face-value-93CH-5101494",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/royalty-pharma-evp-marshall-urist-sells-167m-in-stock-93CH-5101480",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/wex-chief-accounting-officer-sells-86562-in-company-stock-93CH-5101483",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/arlo-technologies-cfo-sells-180265-in-common-stock-93CH-5101482",
-    "SG Banks|https://www.investing.com/news/company-news/big-gold-plans-500000-private-placement-via-shares-93CH-5101484",
-    "SG Banks|https://www.investing.com/news/sec-filings/univest-financial-adopts-executive-retirement-plan-and-expands-share-repurchase-program-93CH-5101485",
-    "SG Banks|https://www.investing.com/news/transcripts/earnings-call-transcript-kb-home-misses-q4-2026-estimates-shares-slip-after-hours-93CH-5101493",
     "SG Banks|https://www.investing.com/news/sec-filings/cerence-repurchases-10-million-of-convertible-notes-at-925-of-face-value-93CH-5101494",
     "Watchlist|https://www.investing.com/news/insider-trading-news/royalty-pharma-evp-marshall-urist-sells-167m-in-stock-93CH-5101480",
     "Watchlist|https://www.investing.com/news/insider-trading-news/wex-chief-accounting-officer-sells-86562-in-company-stock-93CH-5101483",
@@ -5000,78 +4979,99 @@
     "Watchlist|/companies-markets/banking-finance/gic-backed-bandhan-financial-services-eyes-2027-ipo-after-shelving-stake-sale-plans-sources",
     "SG Banks|https://www.channelnewsasia.com/world/meta-ordered-halt-sales-smart-glasses-in-netherlands-6736061",
     "Watchlist|eba41a8d-77ab-38fe-8822-df9a72c93b8c",
-    "AI|eba41a8d-77ab-38fe-8822-df9a72c93b8c"
+    "AI|eba41a8d-77ab-38fe-8822-df9a72c93b8c",
+    "AI|bef18aef-5e20-3bdb-89f4-5a9c6255d157",
+    "AI|9e1cbc13-45d6-3aa9-b96d-f981a8243362",
+    "Watchlist|bef18aef-5e20-3bdb-89f4-5a9c6255d157",
+    "Watchlist|9e1cbc13-45d6-3aa9-b96d-f981a8243362",
+    "AI|8403ddf8-12b9-374d-9a5a-deabe44fd7db",
+    "Watchlist|8403ddf8-12b9-374d-9a5a-deabe44fd7db",
+    "War|WP-MKTW-0005396076",
+    "AI|171a08ab-0084-3017-b3d4-1ec8d44da3bd",
+    "AI|WP-MKTW-0005396076",
+    "Cybersecurity|WP-MKTW-0005396076",
+    "Watchlist|171a08ab-0084-3017-b3d4-1ec8d44da3bd",
+    "Crypto|f04a954c-9f93-3d8f-a6ba-fa64e7e95c16",
+    "War|f1cbc178-5c0c-3217-9b2d-a3ee655bd94d",
+    "War|dab27fd4-4add-492a-9154-914b04b3e275",
+    "Cybersecurity|cfe3dd29-492c-3dce-b4d3-64c5f87d1275",
+    "Watchlist|cfe3dd29-492c-3dce-b4d3-64c5f87d1275",
+    "War|55946932-949b-3d51-baa7-8c2154cd5815",
+    "Watchlist|d3660535-c089-3d1e-833f-bf6143aa6c85",
+    "AI|19473963-839a-3eb0-b93d-6b98715083f1",
+    "AI|d3660535-c089-3d1e-833f-bf6143aa6c85",
+    "Watchlist|19473963-839a-3eb0-b93d-6b98715083f1"
   ],
   "topic_error": "",
   "last_digest": "2026-12-24",
   "earnings": {
     "AMD": {
       "ts": 1801602000,
-      "fetched": 1798040507.3902314
+      "fetched": 1798126935.6878088
     },
     "NVDA": {
       "ts": 1803502800,
-      "fetched": 1798040507.3902314
+      "fetched": 1798126935.6878088
     },
     "CRWD": {
       "ts": 1803994200,
-      "fetched": 1798040507.3902314
+      "fetched": 1798126935.6878088
     },
     "MSFT": {
       "ts": 1801083600,
-      "fetched": 1798040507.3902314
+      "fetched": 1798126935.6878088
     },
     "INTU": {
       "ts": 1803589200,
-      "fetched": 1798040507.3902314
+      "fetched": 1798126935.6878088
     },
     "BRK-B": {
       "ts": 1803895200,
-      "fetched": 1798040507.3902314
+      "fetched": 1798126935.6878088
     },
     "AMZN": {
       "ts": 1801774800,
-      "fetched": 1798040507.3902314
+      "fetched": 1798126935.6878088
     },
     "GOOG": {
       "ts": 1801688400,
-      "fetched": 1798040507.3902314
+      "fetched": 1798126935.6878088
     },
     "ZTS": {
       "ts": 1802352600,
-      "fetched": 1798040507.3902314
+      "fetched": 1798126935.6878088
     },
     "LIN": {
       "ts": 1801747800,
-      "fetched": 1798040507.3902314
+      "fetched": 1798126935.6878088
     },
     "VLO": {
       "ts": 1801143000,
-      "fetched": 1798040507.3902314
+      "fetched": 1798126935.6878088
     },
     "D05.SI": {
       "ts": 1802685600,
-      "fetched": 1798040507.3902314
+      "fetched": 1798126935.6878088
     },
     "O39.SI": {
       "ts": 1803636000,
-      "fetched": 1798040507.3902314
+      "fetched": 1798126935.6878088
     },
     "U11.SI": {
       "ts": 1803463200,
-      "fetched": 1798040507.3902314
+      "fetched": 1798126935.6878088
     },
     "A17U.SI": {
       "ts": 1801562400,
-      "fetched": 1798040507.3902314
+      "fetched": 1798126935.6878088
     },
     "HMN.SI": {
       "ts": 1801130400,
-      "fetched": 1798040507.3902314
+      "fetched": 1798126935.6878088
     },
     "JYEU.SI": {
       "ts": null,
-      "fetched": 1798040507.3902314
+      "fetched": 1798126935.6878088
     }
   },
   "earnings_notified": [
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798126198.613719,
+  "last_check": 1798127125.017171,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
