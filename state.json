@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|1cd3486b-94cd-31d5-97e9-d8bcacf70fcf",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-chubb-stock-climbing-today-93CH-5100709",
-    "AI|https://www.investing.com/news/analyst-ratings/boral-capital-raises-clene-stock-price-target-to-15-on-fda-priority-review-93CH-5100710",
-    "AI|https://www.investing.com/news/insider-trading-news/first-merchants-director-michael-j-fisher-buys-15014-in-stock-93CH-5100713",
-    "AI|https://www.investing.com/news/insider-trading-news/japan-post-sells-124-million-in-aflac-stock-93CH-5100714",
-    "AI|https://www.investing.com/news/stock-market-news/sp-cuts-nvidia-credit-rating-slaps-negative-outlook-amid-governance-concerns-5100715",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-space-exploration-technologies-stock-sliding-today-93CH-5100717",
-    "AI|https://www.investing.com/news/stock-market-news/court-limits-texas-lawsuit-over-tylenols-alleged-autism-risk-5100718",
-    "AI|https://www.investing.com/news/analyst-ratings/clene-stock-price-target-cut-by-hc-wainwright-on-als-drug-review-update-93CH-5100720",
-    "AI|https://www.investing.com/news/stock-market-news/gm-taps-google-cloud-and-gemini-for-nextgeneration-onstar-ai-assistant-5100722",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-micron-technology-stock-sliding-today-93CH-5100702",
     "AI|https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-084-5100703",
     "AI|https://www.investing.com/news/stock-market-news/uk-stocks-higher-at-close-of-trade-investingcom-united-kingdom-100-up-045-5100704",
     "AI|https://www.investing.com/news/stock-market-news/why-is-oracle-stock-sliding-today-93CH-5100705",
@@ -5000,7 +4989,18 @@
     "Iran|https://www.iranintl.com/en/202612188163",
     "AI|04f2edce-a776-3936-b8b4-5898d3935a3a",
     "Watchlist|04f2edce-a776-3936-b8b4-5898d3935a3a",
-    "SG Banks|https://www.channelnewsasia.com/business/imperial-brands-supports-38-billion-takeover-bid-altria-japan-tobacco-6735721"
+    "SG Banks|https://www.channelnewsasia.com/business/imperial-brands-supports-38-billion-takeover-bid-altria-japan-tobacco-6735721",
+    "AI|https://www.investing.com/news/stock-market-news/seemingly-impossible-william-blair-bullish-on-spacex-after-starship-milestone-5103697",
+    "AI|https://www.investing.com/news/transcripts/earnings-call-transcript-ajax-engineering-shares-rise-on-virya-deal-in-q3-2027-93CH-5103698",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/seemingly-impossible-william-blair-bullish-on-spacex-after-starship-milestone-5103697",
+    "Cybersecurity|https://www.investing.com/news/transcripts/earnings-call-transcript-ajax-engineering-shares-rise-on-virya-deal-in-q3-2027-93CH-5103698",
+    "SG Banks|https://www.investing.com/news/stock-market-news/seemingly-impossible-william-blair-bullish-on-spacex-after-starship-milestone-5103697",
+    "SG Banks|https://www.investing.com/news/transcripts/earnings-call-transcript-ajax-engineering-shares-rise-on-virya-deal-in-q3-2027-93CH-5103698",
+    "Watchlist|https://www.investing.com/news/stock-market-news/seemingly-impossible-william-blair-bullish-on-spacex-after-starship-milestone-5103697",
+    "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-ajax-engineering-shares-rise-on-virya-deal-in-q3-2027-93CH-5103698",
+    "SG Banks|https://www.straitstimes.com/business/sgx-listed-etfs-book-inflows-of-11-2b-surging-past-2025s-total-as-aum-hits-18-7b",
+    "SG Banks|/companies-markets/1-1-million-affected-unauthorised-access-nhg-health-customer-management-system",
+    "Watchlist|/companies-markets/1-1-million-affected-unauthorised-access-nhg-health-customer-management-system"
   ],
   "topic_error": "",
   "last_digest": "2026-12-24",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798099440.1542919,
+  "last_check": 1798100356.1551437,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-23"
