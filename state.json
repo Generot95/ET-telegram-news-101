@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/economy-news/japan-unveils-record-1517-trillion-yen-budget-for-fiscal-2027-5101951",
-    "SG Banks|https://www.investing.com/news/stock-market-news/asia-rare-earth-stocks-jump-as-china-retaliation-fears-grow-over-us-chip-curbs-5101952",
-    "SG Banks|https://www.investing.com/news/stock-market-news/europe-bets-on-factory-knowhow-in-ai-robot-race-against-us-china-5101953",
-    "Watchlist|d6e37105-1c2c-391d-99ee-b72ed5daad7e",
     "Watchlist|https://www.investing.com/news/economy-news/japan-unveils-record-1517-trillion-yen-budget-for-fiscal-2027-5101951",
     "Watchlist|https://www.investing.com/news/stock-market-news/asia-rare-earth-stocks-jump-as-china-retaliation-fears-grow-over-us-chip-curbs-5101952",
     "Watchlist|https://www.investing.com/news/stock-market-news/europe-bets-on-factory-knowhow-in-ai-robot-race-against-us-china-5101953",
@@ -5000,7 +4996,11 @@
     "AI|a04e3711-bbbc-31ef-80c9-c7d9ee5865b4",
     "Crypto|9e303900-6276-3251-9da1-f5974e4a78ff",
     "Watchlist|a04e3711-bbbc-31ef-80c9-c7d9ee5865b4",
-    "SG Banks|https://www.straitstimes.com/business/invest/4-tips-to-shop-and-still-be-eco-friendly"
+    "SG Banks|https://www.straitstimes.com/business/invest/4-tips-to-shop-and-still-be-eco-friendly",
+    "War|4733942c-df08-3d7a-a98a-277eac3eb918",
+    "AI|edce9aed-78e6-3d97-9779-06b2200543eb",
+    "Watchlist|edce9aed-78e6-3d97-9779-06b2200543eb",
+    "AI|909f5859-b3aa-3f27-a064-b448345058eb"
   ],
   "topic_error": "",
   "last_digest": "2026-12-24",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798146498.166551,
+  "last_check": 1798147426.2713451,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
