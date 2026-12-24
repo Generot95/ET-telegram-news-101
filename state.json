@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/analyst-ratings/baird-initiates-avalyn-pharma-stock-with-outperform-75-target-93CH-5101967",
-    "SG Banks|https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-declines-on-ai-chip-export-curbs-5101634",
-    "SG Banks|https://www.investing.com/news/economy-news/analysisdollar-may-wrongfoot-bears-again-in-2027-investors-say-5101965",
-    "SG Banks|https://www.investing.com/news/commodities-news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-5101838",
-    "Watchlist|https://www.investing.com/news/economic-indicators/global-investors-grow-more-bullish-on-china-fret-tech-disruptions-teneo-survey-shows-5101966",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/baird-initiates-avalyn-pharma-stock-with-outperform-75-target-93CH-5101967",
-    "Watchlist|https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-declines-on-ai-chip-export-curbs-5101634",
-    "Watchlist|https://www.investing.com/news/economy-news/analysisdollar-may-wrongfoot-bears-again-in-2027-investors-say-5101965",
-    "Watchlist|https://www.investing.com/news/commodities-news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-5101838",
     "War|2cd52544-b52f-3210-94bb-c9e1e1f0a7d0",
     "SG Banks|https://www.channelnewsasia.com/business/japan-raises-fy2027-growth-outlook-banking-food-tax-cut-investment-push-6733616",
     "Cybersecurity|cefdcae0-b712-3aa3-874a-41df00018ff4",
@@ -5000,7 +4991,16 @@
     "AI|8f94dabb-05bd-3e45-877d-52e2ece5dfbf",
     "AI|e022b50b-e846-3e94-9915-c058c6237d83",
     "Watchlist|e022b50b-e846-3e94-9915-c058c6237d83",
-    "Watchlist|8f94dabb-05bd-3e45-877d-52e2ece5dfbf"
+    "Watchlist|8f94dabb-05bd-3e45-877d-52e2ece5dfbf",
+    "AI|c205029b-74f9-3ffc-ae0a-ccb8903f386e",
+    "AI|9fb3029b-dd8f-3939-9b5b-28334dc3728e",
+    "Watchlist|9fb3029b-dd8f-3939-9b5b-28334dc3728e",
+    "Watchlist|c205029b-74f9-3ffc-ae0a-ccb8903f386e",
+    "SG Banks|/international/cost-flying-asia-pacific-stay-high-airlines-struggle-preserve-margins",
+    "SG Banks|/companies-markets/longevity-businesses-are-selling-promise-longer-healthier-lives-can-they-themselves-survive",
+    "Watchlist|/international/cost-flying-asia-pacific-stay-high-airlines-struggle-preserve-margins",
+    "Watchlist|/companies-markets/longevity-businesses-are-selling-promise-longer-healthier-lives-can-they-themselves-survive",
+    "Crypto|cf55cb93-e446-324a-9ce1-7bed3abc5045"
   ],
   "topic_error": "",
   "last_digest": "2026-12-24",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798152977.379149,
+  "last_check": 1798153914.795937,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
