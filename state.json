@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/toyota-to-produce-10-million-vehicles-in-2027-plans-japan-plant-overhaul-5101947",
-    "AI|12f64b6b-1b17-34ca-9cff-8f4682ea263b",
-    "Watchlist|12f64b6b-1b17-34ca-9cff-8f4682ea263b",
-    "Crypto|a6e48621-4872-3c51-80c2-5167457eeb6a",
-    "AI|https://www.investing.com/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21month-high-ahead-of-us-inflation-5101948",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/trump-appoints-jarrod-agen-as-white-house-communications-director-5100947",
     "Cybersecurity|https://www.investing.com/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21month-high-ahead-of-us-inflation-5101948",
     "SG Banks|https://www.straitstimes.com/business/where-to-invest-10000-in-2027-as-singapore-bank-shares-retreat",
@@ -5000,7 +4995,12 @@
     "War|a5471530-acf3-4136-92e7-2f9fa6e6135c",
     "War|65c9d47a-108a-34d4-9a22-1fe7d0c18ada",
     "AI|c611dc42-59c6-3110-866c-438a95e23dd7",
-    "Watchlist|c611dc42-59c6-3110-866c-438a95e23dd7"
+    "Watchlist|c611dc42-59c6-3110-866c-438a95e23dd7",
+    "SG Banks|https://www.channelnewsasia.com/business/us-state-attorneys-general-urge-regulators-reject-daves-bank-charter-bid-6736471",
+    "AI|7ff3cc43-f6ed-3489-b2d3-ea66b80cd18a",
+    "Watchlist|7ff3cc43-f6ed-3489-b2d3-ea66b80cd18a",
+    "Watchlist|a9c5ea24-3745-307d-971e-fce1147d0e08",
+    "Crypto|d870c290-d96e-4f63-b251-d25bbba9fe05"
   ],
   "topic_error": "",
   "last_digest": "2026-12-24",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798141902.0294166,
+  "last_check": 1798142830.2298381,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
