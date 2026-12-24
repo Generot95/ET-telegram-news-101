@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/economy-news/morning-bid-the-good-the-bad-and-the-ai-5101958",
-    "Cybersecurity|https://www.investing.com/news/economic-indicators/singapore-cpi-rises-23-in-november-on-cars-and-airfares-93CH-5101959",
-    "SG Banks|https://www.investing.com/news/economic-indicators/singapore-inflation-rises-more-than-expected-as-core-price-pressures-accelerate-5101954",
     "SG Banks|https://www.investing.com/news/economy-news/dollar-steadies-near-21month-high-as-us-inflation-test-looms-5101801",
     "SG Banks|https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-088-5101955",
     "SG Banks|https://www.investing.com/news/stock-market-news/toyota-targets-10-million-vehicles-in-global-production-for-2027-5101956",
@@ -5000,7 +4997,10 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/mexico-stocks-higher-at-close-of-trade-spbmv-ipc-up-007-5104036",
     "Watchlist|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-down-035-5104034",
     "Watchlist|https://www.investing.com/news/stock-market-news/colombia-stocks-higher-at-close-of-trade-colcap-up-102-5104035",
-    "Watchlist|https://www.investing.com/news/stock-market-news/mexico-stocks-higher-at-close-of-trade-spbmv-ipc-up-007-5104036"
+    "Watchlist|https://www.investing.com/news/stock-market-news/mexico-stocks-higher-at-close-of-trade-spbmv-ipc-up-007-5104036",
+    "Crypto|c2125814-ee09-377d-be77-ebd4d2d26024",
+    "SG Banks|https://www.channelnewsasia.com/business/wall-street-ends-higher-christmas-eve-trade-optimism-megacap-gains-6736541",
+    "Iran|https://www.iranintl.com/en/202612244290"
   ],
   "topic_error": "",
   "last_digest": "2026-12-24",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798148356.4365299,
+  "last_check": 1798149287.268465,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
