@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/tencent-alibaba-gain-on-reports-of-potential-22-bln-intel-ai-chip-deal-5101971",
-    "SG Banks|https://www.investing.com/news/economy-news/japan-raises-fy2027-growth-outlook-banking-on-food-tax-cut-investment-push-5101970",
-    "SG Banks|https://www.investing.com/news/stock-market-news/tencent-alibaba-gain-on-reports-of-potential-22-bln-intel-ai-chip-deal-5101971",
-    "Watchlist|https://www.investing.com/news/economy-news/japan-raises-fy2027-growth-outlook-banking-on-food-tax-cut-investment-push-5101970",
-    "Watchlist|https://www.investing.com/news/stock-market-news/tencent-alibaba-gain-on-reports-of-potential-22-bln-intel-ai-chip-deal-5101971",
-    "Iran|https://www.iranintl.com/en/202612176928",
     "Crypto|5f7d91d8-6b94-38c4-add6-ac2af97249f2",
     "AI|https://www.investing.com/news/forex-news/australias-perpetual-faces-kkr-court-action-over-scrapped-a218-billion-deal-5101973",
     "AI|https://www.investing.com/news/stock-market-news/bravida-wins-sek-18b-atnorth-data-center-deal-in-sweden-93CH-5101993",
@@ -5000,7 +4994,13 @@
     "War|cc6c19fc-5843-3625-a8fa-962304c504dc",
     "Cybersecurity|578824a8-c43d-35c4-b330-9526fb3ae7cb",
     "AI|0dac3d6c-0d4d-39e2-bcb9-32bad9fe00ae",
-    "Watchlist|0dac3d6c-0d4d-39e2-bcb9-32bad9fe00ae"
+    "Watchlist|0dac3d6c-0d4d-39e2-bcb9-32bad9fe00ae",
+    "Watchlist|94570ce7-c733-3881-b1fb-408eecd24caa",
+    "SG Banks|https://www.channelnewsasia.com/business/core-inflation-in-japans-capital-accelerates-cements-case-more-boj-hikes-6736606",
+    "AI|https://www.investing.com/news/economy-news/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes-5104047",
+    "Cybersecurity|https://www.investing.com/news/economy-news/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes-5104047",
+    "SG Banks|https://www.investing.com/news/economy-news/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes-5104047",
+    "Watchlist|https://www.investing.com/news/economy-news/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes-5104047"
   ],
   "topic_error": "",
   "last_digest": "2026-12-24",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798155782.4000688,
+  "last_check": 1798156705.717377,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
