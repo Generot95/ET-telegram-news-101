@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/economic-indicators/singapore-inflation-rises-more-than-expected-as-core-price-pressures-accelerate-5101954",
-    "Watchlist|https://www.investing.com/news/economy-news/dollar-steadies-near-21month-high-as-us-inflation-test-looms-5101801",
-    "Watchlist|https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-088-5101955",
-    "Watchlist|https://www.investing.com/news/stock-market-news/toyota-targets-10-million-vehicles-in-global-production-for-2027-5101956",
-    "Watchlist|https://www.investing.com/news/economy-news/european-robot-startups-bet-on-factory-knowhow-to-rival-us-china--report-93CH-5101957",
-    "Watchlist|https://www.investing.com/news/economy-news/morning-bid-the-good-the-bad-and-the-ai-5101958",
-    "Watchlist|https://www.investing.com/news/economic-indicators/singapore-cpi-rises-23-in-november-on-cars-and-airfares-93CH-5101959",
-    "Crypto|1047988c-3ef6-3b08-b607-da38506f9662",
-    "AI|5bde416c-55be-37c1-a161-e9389150abad",
-    "Watchlist|5bde416c-55be-37c1-a161-e9389150abad",
-    "SG Banks|https://www.channelnewsasia.com/business/thai-startup-finnomena-slips-after-debut-in-countrys-biggest-ipo-2026-6733266",
     "SG Banks|https://www.straitstimes.com/business/japans-new-government-debt-for-next-fiscal-year-will-total-318b-in-line-with-takaichis-pledge",
     "AI|https://www.investing.com/news/economic-indicators/uk-regional-house-price-gap-at-narrowest-since-2011-93CH-5101960",
     "AI|https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-341-5101961",
@@ -5000,7 +4989,18 @@
     "AI|https://www.investing.com/news/stock-market-news/explainerheres-whats-in-the-china-chip-curbs-bill-trump-will-sign-5104039",
     "Crypto|4a920662-409c-3662-aae5-5163e29a9d15",
     "AI|ab064d96-c538-37ea-9511-0a713add5e6c",
-    "Watchlist|ab064d96-c538-37ea-9511-0a713add5e6c"
+    "Watchlist|ab064d96-c538-37ea-9511-0a713add5e6c",
+    "AI|https://www.investing.com/news/company-news/western-gold-closes-first-tranche-raises-cad156m-93CH-5104041",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/explainerheres-whats-in-the-china-chip-curbs-bill-trump-will-sign-5104039",
+    "Cybersecurity|https://www.investing.com/news/company-news/western-gold-closes-first-tranche-raises-cad156m-93CH-5104041",
+    "SG Banks|https://www.investing.com/news/stock-market-news/explainerheres-whats-in-the-china-chip-curbs-bill-trump-will-sign-5104039",
+    "SG Banks|https://www.investing.com/news/company-news/western-gold-closes-first-tranche-raises-cad156m-93CH-5104041",
+    "Watchlist|https://www.investing.com/news/stock-market-news/explainerheres-whats-in-the-china-chip-curbs-bill-trump-will-sign-5104039",
+    "Watchlist|https://www.investing.com/news/company-news/western-gold-closes-first-tranche-raises-cad156m-93CH-5104041",
+    "AI|414cb033-a8ea-39ae-85d5-6394ee119492",
+    "AI|8e926a52-0ecc-361e-8584-b4142543cb31",
+    "Watchlist|414cb033-a8ea-39ae-85d5-6394ee119492",
+    "Watchlist|8e926a52-0ecc-361e-8584-b4142543cb31"
   ],
   "topic_error": "",
   "last_digest": "2026-12-24",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798150207.3384607,
+  "last_check": 1798151160.2925947,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
