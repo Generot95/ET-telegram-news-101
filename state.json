@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Iran|https://www.iranintl.com/en/202612188837",
-    "AI|8211763d-b1c9-44a2-ac6b-14fafafbadf4",
-    "Watchlist|8211763d-b1c9-44a2-ac6b-14fafafbadf4",
-    "AI|796e926d-814a-3e13-998b-8bfc47dabe46",
-    "Cybersecurity|dd2894b0-0926-3895-a6e4-95a9fbd91c7a",
-    "Watchlist|796e926d-814a-3e13-998b-8bfc47dabe46",
-    "AI|b9190b52-7c44-3e55-9753-723f509d2da4",
     "Watchlist|6c79a187-28a6-3264-b039-a4955e340e2c",
     "Watchlist|b9190b52-7c44-3e55-9753-723f509d2da4",
     "Watchlist|bef4c73e-b805-3f22-932f-a7622c2b2f7f",
@@ -5000,7 +4993,14 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/rimini-street-officer-nancy-lyskawa-sells-74143-in-company-stock-93CH-5103604",
     "Watchlist|https://www.investing.com/news/commodities-news/oil-holds-losses-as-traders-weigh-middle-east-risks-against-resilient-supply-5103605",
     "AI|f03374b5-74e7-3798-8ce2-2ef0753e802d",
-    "Watchlist|f03374b5-74e7-3798-8ce2-2ef0753e802d"
+    "Watchlist|f03374b5-74e7-3798-8ce2-2ef0753e802d",
+    "War|4ae1f2a8-11b2-3aa9-8146-8c1ab1abb717",
+    "Iran|https://www.iranintl.com/en/202612188837",
+    "SG Banks|https://www.channelnewsasia.com/world/australia-government-services-down-holiday-cyberattack-fears-6735031",
+    "SG Banks|/companies-markets/battered-bitcoin-braces-us9-billion-christmas-options-expiry",
+    "Watchlist|/companies-markets/battered-bitcoin-braces-us9-billion-christmas-options-expiry",
+    "AI|a28a56f8-e168-30de-bd6e-9549479b075d",
+    "Watchlist|a28a56f8-e168-30de-bd6e-9549479b075d"
   ],
   "topic_error": "",
   "last_digest": "2026-12-24",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798078209.6689901,
+  "last_check": 1798079119.5283704,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-23"
