@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|a6b2634a-f259-3798-b83a-ff717fdd8902",
-    "AI|71509724-e2e0-3db4-bb35-342a42d336c4",
-    "AI|3d909ae1-de19-3625-8705-fc6b1f96927b",
     "Watchlist|a6b2634a-f259-3798-b83a-ff717fdd8902",
     "Watchlist|3d909ae1-de19-3625-8705-fc6b1f96927b",
     "Watchlist|0e398bb0-f1f5-31fc-b9f5-97ea6e037782",
@@ -5000,7 +4997,10 @@
     "SG Banks|/singapore/us3-8-million-cryptocurrency-stolen-victim-recovered-singapore-police",
     "Watchlist|/singapore/us3-8-million-cryptocurrency-stolen-victim-recovered-singapore-police",
     "AI|bbd64c74-bf25-38d3-b53e-4637489a73bf",
-    "Watchlist|bbd64c74-bf25-38d3-b53e-4637489a73bf"
+    "Watchlist|bbd64c74-bf25-38d3-b53e-4637489a73bf",
+    "SG Banks|https://www.channelnewsasia.com/business/oil-falls-trump-comments-ruling-out-immediate-iran-action-6735236",
+    "SG Banks|https://www.channelnewsasia.com/business/openai-employee-action-experimental-ai-agents-6735291",
+    "SG Banks|https://www.channelnewsasia.com/business/boj-chief-highlights-ai-key-factor-affecting-rate-hike-pace-timing-6735471"
   ],
   "topic_error": "",
   "last_digest": "2026-12-24",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798084638.5705092,
+  "last_check": 1798085564.6796231,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-23"
