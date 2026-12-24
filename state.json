@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/europe-bets-on-factory-knowhow-in-ai-robot-race-against-us-china-5101953",
-    "Cybersecurity|https://www.investing.com/news/economy-news/japan-unveils-record-1517-trillion-yen-budget-for-fiscal-2027-5101951",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/asia-rare-earth-stocks-jump-as-china-retaliation-fears-grow-over-us-chip-curbs-5101952",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/europe-bets-on-factory-knowhow-in-ai-robot-race-against-us-china-5101953",
     "SG Banks|https://www.investing.com/news/economy-news/japan-unveils-record-1517-trillion-yen-budget-for-fiscal-2027-5101951",
     "SG Banks|https://www.investing.com/news/stock-market-news/asia-rare-earth-stocks-jump-as-china-retaliation-fears-grow-over-us-chip-curbs-5101952",
     "SG Banks|https://www.investing.com/news/stock-market-news/europe-bets-on-factory-knowhow-in-ai-robot-race-against-us-china-5101953",
@@ -5000,7 +4996,11 @@
     "AI|1cfb94cc-5463-3d80-841d-f8d6cc898c6e",
     "Crypto|5321c5fc-5cfb-3951-9ee4-a07a0cf71b97",
     "Watchlist|1cfb94cc-5463-3d80-841d-f8d6cc898c6e",
-    "War|0084c92b-4024-4dd4-b256-7d8ef7415832"
+    "War|0084c92b-4024-4dd4-b256-7d8ef7415832",
+    "AI|a04e3711-bbbc-31ef-80c9-c7d9ee5865b4",
+    "Crypto|9e303900-6276-3251-9da1-f5974e4a78ff",
+    "Watchlist|a04e3711-bbbc-31ef-80c9-c7d9ee5865b4",
+    "SG Banks|https://www.straitstimes.com/business/invest/4-tips-to-shop-and-still-be-eco-friendly"
   ],
   "topic_error": "",
   "last_digest": "2026-12-24",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798145587.084695,
+  "last_check": 1798146498.166551,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
