@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/overnight-trading-volumes-cool-as-big-exchanges-enter-rqd-clearing-ceo-says-5100633",
-    "Cybersecurity|https://www.investing.com/news/transcripts/earnings-call-transcript-paychex-tops-q2-2027-estimates-shares-rise-33-93CH-5100639",
-    "Cybersecurity|WP-MKTW-0005397781",
-    "SG Banks|https://www.investing.com/news/stock-market-news/cftc-challenges-california-bid-to-halt-kalshi-sports-contracts-5100631",
-    "SG Banks|https://www.investing.com/news/company-news/photronics-inc-stock-hits-52week-low-at-1868-usd-93CH-5100632",
     "SG Banks|https://www.investing.com/news/stock-market-news/overnight-trading-volumes-cool-as-big-exchanges-enter-rqd-clearing-ceo-says-5100633",
     "SG Banks|https://www.investing.com/news/transcripts/earnings-call-transcript-paychex-tops-q2-2027-estimates-shares-rise-33-93CH-5100639",
     "Watchlist|d18ef7bc-5aff-36f3-ad27-84fbb68b35d8",
@@ -5000,7 +4995,12 @@
     "SG Banks|https://www.channelnewsasia.com/business/toyota-and-nissan-in-talks-engine-cooperation-source-says-6733901",
     "AI|04c63cf6-2778-3cb2-9a1d-1ba7472bd592",
     "Watchlist|04c63cf6-2778-3cb2-9a1d-1ba7472bd592",
-    "SG Banks|https://www.channelnewsasia.com/east-asia/china-says-us-violated-wto-obligations-6735276"
+    "SG Banks|https://www.channelnewsasia.com/east-asia/china-says-us-violated-wto-obligations-6735276",
+    "SG Banks|/companies-markets/banking-finance/japan-moving-new-phase-digital-finance-boj-executive-says",
+    "Watchlist|/companies-markets/banking-finance/japan-moving-new-phase-digital-finance-boj-executive-says",
+    "SG Banks|/international/south-korean-court-upholds-sk-group-chairmans-divorce-settlement-ex-wife-get-us706-million",
+    "Watchlist|/international/south-korean-court-upholds-sk-group-chairmans-divorce-settlement-ex-wife-get-us706-million",
+    "SG Banks|https://www.straitstimes.com/business/vogue-singapore-publisher-faces-enforcement-action-over-cpf-arrears-for-27-staff"
   ],
   "topic_error": "",
   "last_digest": "2026-12-24",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798082801.3545794,
+  "last_check": 1798083720.4981036,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-23"
