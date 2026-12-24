@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-intel-stock-sliding-today-93CH-5100680",
-    "SG Banks|https://www.investing.com/news/stock-market-news/finland-stocks-higher-at-close-of-trade-omx-helsinki-25-up-040-5100681",
-    "SG Banks|https://www.investing.com/news/stock-market-news/sweden-stocks-higher-at-close-of-trade-omx-stockholm-30-up-048-5100685",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-western-digital-stock-sliding-today-93CH-5100686",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-seagate-technology-stock-sliding-today-93CH-5100689",
-    "Watchlist|d2b43fe6-62bd-350e-919b-9f7c623d59f4",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-sandisk-stock-sliding-today-93CH-5100676",
-    "Watchlist|https://www.investing.com/news/stock-market-news/jensen-huang-says-nvidia-has-an-emergency-succession-plan-but-no-heir-apparent-5100677",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-anthropic-stock-sliding-today-93CH-5100678",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-intel-stock-sliding-today-93CH-5100680",
     "Watchlist|https://www.investing.com/news/stock-market-news/finland-stocks-higher-at-close-of-trade-omx-helsinki-25-up-040-5100681",
     "Watchlist|https://www.investing.com/news/stock-market-news/sweden-stocks-higher-at-close-of-trade-omx-stockholm-30-up-048-5100685",
@@ -5000,7 +4991,16 @@
     "SG Banks|/companies-markets/singapore-charge-megaspeed-under-corruption-drug-trafficking-and-other-serious-crimes-act",
     "Watchlist|/companies-markets/singapore-charge-megaspeed-under-corruption-drug-trafficking-and-other-serious-crimes-act",
     "SG Banks|/companies-markets/singapore-charge-megaspeed-criminal-proceeds-offences-dec-28",
-    "Watchlist|/companies-markets/singapore-charge-megaspeed-criminal-proceeds-offences-dec-28"
+    "Watchlist|/companies-markets/singapore-charge-megaspeed-criminal-proceeds-offences-dec-28",
+    "AI|https://www.investing.com/news/stock-market-news/ubs-sees-38-median-upside-across-33-european-energytransition-stocks-5103672",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/ubs-sees-38-median-upside-across-33-european-energytransition-stocks-5103672",
+    "SG Banks|https://www.investing.com/news/stock-market-news/ubs-sees-38-median-upside-across-33-european-energytransition-stocks-5103672",
+    "Watchlist|https://www.investing.com/news/stock-market-news/ubs-sees-38-median-upside-across-33-european-energytransition-stocks-5103672",
+    "Crypto|0e255008-54a2-3a83-8dc3-aa816ebc540d",
+    "Iran|https://www.iranintl.com/en/202612241562",
+    "AI|79987be0-30a6-3680-8ef6-a35584015adc",
+    "SG Banks|https://www.channelnewsasia.com/business/vietjet-branded-australian-airline-receives-first-boeing-jet-targets-2027-launch-6735711",
+    "Watchlist|79987be0-30a6-3680-8ef6-a35584015adc"
   ],
   "topic_error": "",
   "last_digest": "2026-12-24",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798094828.6000729,
+  "last_check": 1798095758.5323904,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-23"
