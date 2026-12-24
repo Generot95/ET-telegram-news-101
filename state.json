@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-intel-stock-sliding-today-93CH-5100680",
-    "Watchlist|https://www.investing.com/news/stock-market-news/finland-stocks-higher-at-close-of-trade-omx-helsinki-25-up-040-5100681",
-    "Watchlist|https://www.investing.com/news/stock-market-news/sweden-stocks-higher-at-close-of-trade-omx-stockholm-30-up-048-5100685",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-western-digital-stock-sliding-today-93CH-5100686",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-seagate-technology-stock-sliding-today-93CH-5100689",
-    "AI|c2fc9739-7b8e-33a9-a18c-8a3e4ca3ef48",
-    "AI|eced063b-617f-3485-9ec8-fee28b85707a",
-    "Crypto|0647cf77-1bb0-3443-81e4-652be5df6785",
-    "SG Banks|/international/asean/bankers-who-rode-south-east-asia-data-centre-boom-brace-sharp-slowdown",
-    "SG Banks|/international/indias-rbi-discusses-liquidity-strain-ahead-heavy-bulk-deposit-maturities-bankers-say",
     "Watchlist|c2fc9739-7b8e-33a9-a18c-8a3e4ca3ef48",
     "Watchlist|eced063b-617f-3485-9ec8-fee28b85707a",
     "Watchlist|/international/indias-rbi-discusses-liquidity-strain-ahead-heavy-bulk-deposit-maturities-bankers-say",
@@ -5000,7 +4990,17 @@
     "Iran|https://www.iranintl.com/en/202612241562",
     "AI|79987be0-30a6-3680-8ef6-a35584015adc",
     "SG Banks|https://www.channelnewsasia.com/business/vietjet-branded-australian-airline-receives-first-boeing-jet-targets-2027-launch-6735711",
-    "Watchlist|79987be0-30a6-3680-8ef6-a35584015adc"
+    "Watchlist|79987be0-30a6-3680-8ef6-a35584015adc",
+    "AI|https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-077-5103677",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-077-5103677",
+    "SG Banks|https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-077-5103677",
+    "Watchlist|https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-077-5103677",
+    "SG Banks|https://www.channelnewsasia.com/business/imperial-brands-consider-38-billion-takeover-offer-altria-japan-tobacco-6735721",
+    "SG Banks|/companies-markets/banking-finance/bank-japans-ueda-highlights-ai-key-factor-affecting-rate-hike-schedule",
+    "Watchlist|/companies-markets/banking-finance/bank-japans-ueda-highlights-ai-key-factor-affecting-rate-hike-schedule",
+    "AI|aaea2b21-1d3a-33b3-b274-526a8cce4c11",
+    "Watchlist|aaea2b21-1d3a-33b3-b274-526a8cce4c11",
+    "Cybersecurity|fc2d953d-8bed-36b1-a6ad-421f977ae459"
   ],
   "topic_error": "",
   "last_digest": "2026-12-24",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798095758.5323904,
+  "last_check": 1798096696.775872,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-23"
