@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/analyst-ratings/cullinan-oncology-stock-price-target-cut-to-31-by-btig-on-safety-data-93CH-5100600",
-    "AI|https://www.investing.com/news/company-news/first-internet-bancorp-names-michael-langellier-to-board-of-directors-93CH-5100601",
-    "AI|https://www.investing.com/news/company-news/mexico-antitrust-body-approves-volarisviva-airline-merger-93CH-5100602",
-    "AI|https://www.investing.com/news/stock-market-news/exclusivestates-must-act-right-now-to-protect-icc-from-us-sanctions-top-court-official-says-5100608",
-    "AI|https://www.investing.com/news/sec-filings/collective-acquisition-receives-nasdaq-notice-for-minimum-holders-deficiency-93CH-5100609",
-    "AI|https://www.investing.com/news/economy-news/argentine-court-convicts-members-of-maradonas-medical-team-in-homicide-trial-5100610",
     "AI|https://www.investing.com/news/stock-market-news/faa-to-convene-meeting-to-cut-flights-at-san-diego-airport-citing-congestion-5100593",
     "AI|https://www.investing.com/news/stock-market-news/nvidia-ceo-huang-details-compliance-overhaul-to-rebuild-trust-curb-export-leaks-5100560",
     "AI|https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-152-5100590",
@@ -5000,7 +4994,13 @@
     "SG Banks|/companies-markets/energy-commodities/gold-holds-steady-markets-await-inflation-data-fed-rate-clues",
     "SG Banks|WP-MKTW-0003509216",
     "SG Banks|WP-MKTW-0003509284",
-    "Watchlist|/companies-markets/energy-commodities/gold-holds-steady-markets-await-inflation-data-fed-rate-clues"
+    "Watchlist|/companies-markets/energy-commodities/gold-holds-steady-markets-await-inflation-data-fed-rate-clues",
+    "AI|3a8d2920-e6b5-3711-8808-3ac61fa2c253",
+    "SG Banks|/companies-markets/uae-exits-trump-linked-crypto-stake-ahead-democrat-takeover",
+    "Watchlist|3a8d2920-e6b5-3711-8808-3ac61fa2c253",
+    "Watchlist|/companies-markets/uae-exits-trump-linked-crypto-stake-ahead-democrat-takeover",
+    "SG Banks|https://www.straitstimes.com/business/sk-hynix-says-it-will-invest-us10-billion-in-ai-semiconductors",
+    "Watchlist|957d539d-9d79-3a63-8b7f-dd967a42d505"
   ],
   "topic_error": "",
   "last_digest": "2026-12-24",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798074466.81237,
+  "last_check": 1798075405.8098583,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-23"
