@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/analyst-ratings/thor-industries-stock-rating-reiterated-hold-by-stonex-on-strategy-update-93CH-5100522",
-    "SG Banks|https://www.investing.com/news/stock-market-news/chile-files-criminal-complaint-against-anglo-american-for-environmental-damage-5100525",
-    "SG Banks|https://www.investing.com/news/commodities-news/several-tankers-hit-off-iraq-and-uae-in-latest-gulf-escalation-5100526",
-    "SG Banks|https://www.investing.com/news/stock-market-news/sp-500-nasdaq-open-lower-as-chip-exportcontrol-bill-hits-ai-trade-5100527",
-    "Watchlist|https://www.investing.com/news/stock-market-news/widepoint-stock-surges-on-31b-dhs-contract-award-5100516",
     "Watchlist|https://www.investing.com/news/stock-market-news/jensen-huang-is-all-in-but-has-nvidia-stock-already-peaked-5100517",
     "Watchlist|https://www.investing.com/news/company-news/glaukos-stock-hits-alltime-high-at-2770-usd-93CH-5100519",
     "Watchlist|https://www.investing.com/news/transcripts/earnings-call-transcript-gatekeeper-systems-q4-2026-revenue-misses-as-stock-falls-13-93CH-5100518",
@@ -5000,10 +4995,15 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/portland-general-electric-officer-sells-14332-in-common-stock-93CH-5103343",
     "Watchlist|https://www.investing.com/news/insider-trading-news/asana-general-counsel-katie-colendich-sells-161158-in-company-stock-93CH-5103344",
     "Watchlist|https://www.investing.com/news/company-news/strategx-closes-288m-private-placement-for-nunavut-exploration-93CH-5103345",
-    "Watchlist|https://www.investing.com/news/stock-market-news/germanys-north-rhinewestphalia-discussed-defence-investments-with-lockheed-rafael-5103291"
+    "Watchlist|https://www.investing.com/news/stock-market-news/germanys-north-rhinewestphalia-discussed-defence-investments-with-lockheed-rafael-5103291",
+    "AI|578b9902-f9b2-3690-a490-c093655055e3",
+    "Watchlist|578b9902-f9b2-3690-a490-c093655055e3",
+    "Crypto|cc338304-7b47-34db-8e34-4b3e07eccebf",
+    "SG Banks|/companies-markets/arnault-family-offer-426-euros-share-remaining-christian-dior-stake",
+    "Watchlist|/companies-markets/arnault-family-offer-426-euros-share-remaining-christian-dior-stake"
   ],
   "topic_error": "",
-  "last_digest": "2026-12-23",
+  "last_digest": "2026-12-24",
   "earnings": {
     "AMD": {
       "ts": 1801602000,
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798069847.6079326,
+  "last_check": 1798070787.5978842,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-23"
