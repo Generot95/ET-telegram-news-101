@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/189-in-3-months-114-in-5-the-stocks-our-ai-sold-for-a-profit-in-2026-5101949",
-    "SG Banks|/companies-markets/offshore-and-marine-firm-bloomfoss-eyes-catalist-listing",
-    "Watchlist|/companies-markets/offshore-and-marine-firm-bloomfoss-eyes-catalist-listing",
-    "AI|06f2500c-f050-324c-80a7-73a0764c4e02",
     "Watchlist|06f2500c-f050-324c-80a7-73a0764c4e02",
     "SG Banks|https://www.channelnewsasia.com/business/japans-new-government-debt-next-fiscal-year-will-total-244-billion-6733496",
     "War|fe586249-4abb-3a53-ae12-326387c97e5a",
@@ -5000,7 +4996,11 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/us-state-attorneys-general-urge-regulators-to-reject-daves-bank-charter-bid-5104028",
     "Watchlist|https://www.investing.com/news/stock-market-news/us-state-attorneys-general-urge-regulators-to-reject-daves-bank-charter-bid-5104028",
     "Crypto|d8d16065-8ba2-3631-910a-57a9722867be",
-    "Watchlist|db46ec15-7cf0-30af-9ef6-ab7032015c48"
+    "Watchlist|db46ec15-7cf0-30af-9ef6-ab7032015c48",
+    "War|WP-MKTW-0005396663",
+    "AI|WP-MKTW-0005396663",
+    "Cybersecurity|WP-MKTW-0005396663",
+    "Crypto|531728bb-739c-4a03-a4a7-ebfd246ff9ce"
   ],
   "topic_error": "",
   "last_digest": "2026-12-24",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798143748.8362865,
+  "last_check": 1798144667.3063002,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
