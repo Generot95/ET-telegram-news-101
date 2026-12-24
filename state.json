@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-western-digital-stock-sliding-today-93CH-5100686",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-seagate-technology-stock-sliding-today-93CH-5100689",
-    "Cybersecurity|https://www.investing.com/news/company-news/immunome-stock-hits-52week-low-at-1349-usd-93CH-5100669",
-    "Cybersecurity|https://www.investing.com/news/company-news/chubb-to-buy-assa-seguros-for-12b-to-grow-in-c-america-93CH-5100673",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-sandisk-stock-sliding-today-93CH-5100676",
-    "SG Banks|https://www.investing.com/news/stock-market-news/jensen-huang-says-nvidia-has-an-emergency-succession-plan-but-no-heir-apparent-5100677",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-anthropic-stock-sliding-today-93CH-5100678",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-intel-stock-sliding-today-93CH-5100680",
     "SG Banks|https://www.investing.com/news/stock-market-news/finland-stocks-higher-at-close-of-trade-omx-helsinki-25-up-040-5100681",
     "SG Banks|https://www.investing.com/news/stock-market-news/sweden-stocks-higher-at-close-of-trade-omx-stockholm-30-up-048-5100685",
@@ -5000,7 +4993,14 @@
     "SG Banks|https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-47600-as-quantumsecurity-push-expands-to-banks-5103668",
     "Watchlist|https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-47600-as-quantumsecurity-push-expands-to-banks-5103668",
     "AI|7282caa8-912c-3131-a317-d4864a351f13",
-    "Watchlist|7282caa8-912c-3131-a317-d4864a351f13"
+    "Watchlist|7282caa8-912c-3131-a317-d4864a351f13",
+    "AI|07ae2fdc-5601-3c8d-9a6d-97b17bd1b24a",
+    "Watchlist|07ae2fdc-5601-3c8d-9a6d-97b17bd1b24a",
+    "Watchlist|65dc6def-1035-3970-8b3f-6ebd84a9c8d7",
+    "SG Banks|/companies-markets/singapore-charge-megaspeed-under-corruption-drug-trafficking-and-other-serious-crimes-act",
+    "Watchlist|/companies-markets/singapore-charge-megaspeed-under-corruption-drug-trafficking-and-other-serious-crimes-act",
+    "SG Banks|/companies-markets/singapore-charge-megaspeed-criminal-proceeds-offences-dec-28",
+    "Watchlist|/companies-markets/singapore-charge-megaspeed-criminal-proceeds-offences-dec-28"
   ],
   "topic_error": "",
   "last_digest": "2026-12-24",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798093909.027579,
+  "last_check": 1798094828.6000729,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-23"
