@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|a7939de4-c5a9-32e8-a5b5-294034111368",
-    "AI|https://www.investing.com/news/insider-trading-news/solid-power-director-steven-goldberg-sells-115552-in-stock-93CH-5101919",
-    "AI|https://www.investing.com/news/stock-market-news/xpeng-opens-level-4-robotaxi-service-to-public-in-guangzhou-5101921",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/solid-power-director-steven-goldberg-sells-115552-in-stock-93CH-5101919",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/xpeng-opens-level-4-robotaxi-service-to-public-in-guangzhou-5101921",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/solid-power-director-steven-goldberg-sells-115552-in-stock-93CH-5101919",
     "SG Banks|https://www.investing.com/news/stock-market-news/xpeng-opens-level-4-robotaxi-service-to-public-in-guangzhou-5101921",
     "Watchlist|https://www.investing.com/news/insider-trading-news/solid-power-director-steven-goldberg-sells-115552-in-stock-93CH-5101919",
     "Watchlist|https://www.investing.com/news/stock-market-news/xpeng-opens-level-4-robotaxi-service-to-public-in-guangzhou-5101921",
@@ -5000,7 +4994,13 @@
     "SG Banks|https://www.investing.com/news/company-news/canstar-resources-closes-c523625-flowthrough-share-offering-93CH-5104015",
     "Watchlist|https://www.investing.com/news/stock-market-news/libyas-khalifa-haftar-hands-command-over-divided-countrys-east-to-his-son-5104012",
     "Watchlist|https://www.investing.com/news/company-news/canstar-resources-closes-c523625-flowthrough-share-offering-93CH-5104015",
-    "Watchlist|bf2201c1-5078-38a7-a022-b069f622eea5"
+    "Watchlist|bf2201c1-5078-38a7-a022-b069f622eea5",
+    "War|c101d6ee-1ae5-34c3-afcf-c3d8d51ae721",
+    "AI|1965acfe-4651-3d6e-adba-2fbc2c845835",
+    "Watchlist|1965acfe-4651-3d6e-adba-2fbc2c845835",
+    "AI|04bc8b59-2039-3c49-9005-bfec9a42ae46",
+    "Crypto|5b4d40ae-32d7-43c6-881c-d5b7819b3372",
+    "Watchlist|04bc8b59-2039-3c49-9005-bfec9a42ae46"
   ],
   "topic_error": "",
   "last_digest": "2026-12-24",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798138192.947757,
+  "last_check": 1798139132.4791524,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
