@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/mvb-financial-stock-gets-buy-rating-28-target-from-stonex-on-recovery-outlook-93CH-5102009",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/skanska-wins-around-sek-490-mln-wastewater-contract-in-malmo-93CH-5102011",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/palvella-therapeutics-stock-reaffirmed-strong-buy-by-raymond-james-on-dsap-trial-start-93CH-5102012",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/barclays-initiates-innovage-stock-coverage-with-equalweight-rating-93CH-5102014",
     "Cybersecurity|https://www.investing.com/news/economic-indicators/sweden-ppi-rises-27-in-november-up-135-yearonyear-93CH-5102015",
     "SG Banks|https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-132-5102005",
     "SG Banks|https://www.investing.com/news/stock-market-news/harbour-energy-sells-indonesia-assets-to-posco-for-120-mln-93CH-5102006",
@@ -5000,7 +4996,11 @@
     "AI|173a8451-ede4-3fc4-a31d-f0f4b999bca8",
     "Watchlist|173a8451-ede4-3fc4-a31d-f0f4b999bca8",
     "Cybersecurity|df3996ed-1c97-3812-b966-a1a8ddd91c56",
-    "Watchlist|df3996ed-1c97-3812-b966-a1a8ddd91c56"
+    "Watchlist|df3996ed-1c97-3812-b966-a1a8ddd91c56",
+    "AI|https://www.investing.com/news/stock-market-news/nikkei-falls-as-chipmaking-shares-track-us-declines-china-stocks-retreat-5104059",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/nikkei-falls-as-chipmaking-shares-track-us-declines-china-stocks-retreat-5104059",
+    "SG Banks|https://www.investing.com/news/stock-market-news/nikkei-falls-as-chipmaking-shares-track-us-declines-china-stocks-retreat-5104059",
+    "Watchlist|https://www.investing.com/news/stock-market-news/nikkei-falls-as-chipmaking-shares-track-us-declines-china-stocks-retreat-5104059"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798169642.077093,
+  "last_check": 1798170536.7042265,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
