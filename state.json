@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|WP-MKTW-0005398367",
-    "AI|62d1afca-5511-4c0d-82a1-bdd938c86e05",
-    "AI|f65abc83-86f6-4c92-94c3-df40d0465ab3",
-    "Watchlist|62d1afca-5511-4c0d-82a1-bdd938c86e05",
-    "Watchlist|f65abc83-86f6-4c92-94c3-df40d0465ab3",
-    "AI|d0ed07a8-fff2-3142-8629-02e6e6d7d63b",
-    "War|4c0ce5f3-b56a-3912-b995-e3d88c6ee767",
-    "Watchlist|d0ed07a8-fff2-3142-8629-02e6e6d7d63b",
-    "War|84aff03a-e067-300c-afc9-af04e0bb3920",
-    "AI|https://www.investing.com/news/economy-news/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus-5102071",
-    "AI|https://www.investing.com/news/investment-ideas/solaris-resources-fell-52-after-investingpros-overvalued-warning-93CH-5102087",
     "AI|https://www.investing.com/news/company-news/roboai-unit-wins-first-international-auto-supply-deal-93CH-5102090",
     "AI|https://www.investing.com/news/company-news/medicinova-als-drug-trial-misses-primary-endpoint-in-phase-study-93CH-5102091",
     "AI|https://www.investing.com/news/company-news/solidion-technology-completes-expion-energy-battery-unit-acquisition-93CH-5102093",
@@ -5000,7 +4989,18 @@
     "Crypto|aea8b0de-e68c-375d-99b5-38d21aeacb26",
     "Watchlist|4e031707-38b7-302d-96ad-94dd1757e36a",
     "Iran|https://www.iranintl.com/en/202612236026",
-    "War|5b957b96-5204-30d2-98df-3f9ced33f5e2"
+    "War|5b957b96-5204-30d2-98df-3f9ced33f5e2",
+    "War|3778c485-f3f6-3700-9348-7fcb584acb3d",
+    "Cybersecurity|54211d2a-4202-3264-94c1-2d0f7d4c4f20",
+    "Watchlist|5bdd463b-e482-3eb3-9372-28a16bba1b55",
+    "AI|5bdd463b-e482-3eb3-9372-28a16bba1b55",
+    "AI|ae399cca-b7f5-3c1c-8bc1-b151d9c7063f",
+    "Crypto|ba34081c-c8eb-3f2f-b9bf-67f6c9af4134",
+    "AI|3ff41eb6-47f9-3d88-8350-b042778e0131",
+    "AI|dd69ab8e-3c2f-3181-b0af-6c55f4771ba8",
+    "Watchlist|3ff41eb6-47f9-3d88-8350-b042778e0131",
+    "AI|e3bd0bc5-c029-33e2-901a-0f27ec616baa",
+    "Watchlist|e3bd0bc5-c029-33e2-901a-0f27ec616baa"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798209274.960912,
+  "last_check": 1798210192.1636002,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
