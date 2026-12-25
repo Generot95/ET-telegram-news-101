@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|ff851edb-1072-3bc3-89d7-5c926b373dab",
-    "Watchlist|c06ae8d6-ab73-3774-aa93-6767021c1276",
-    "Watchlist|0fe9fb8c-4449-3756-8727-120c34290700",
-    "Watchlist|6add9602-cc56-3d52-96b3-ba8b6b022d65",
-    "SG Banks|/companies-markets/three-companies-lodge-preliminary-documents-catalist-ipos",
-    "Watchlist|/companies-markets/three-companies-lodge-preliminary-documents-catalist-ipos",
     "AI|edb51b4b-b938-3620-a062-4652866815c1",
     "AI|413e60e9-7777-318b-ac98-40ab16f44c92",
     "Watchlist|edb51b4b-b938-3620-a062-4652866815c1",
@@ -5000,7 +4994,13 @@
     "Crypto|373615da-560d-35f1-a062-971a44db8c61",
     "Crypto|34a7205c-38b7-33c2-8849-c8aa2c917b4d",
     "Cybersecurity|204b56ec-c50b-34e2-a9f4-7479caaf6aca",
-    "Watchlist|204b56ec-c50b-34e2-a9f4-7479caaf6aca"
+    "Watchlist|204b56ec-c50b-34e2-a9f4-7479caaf6aca",
+    "AI|65c4f74d-2728-366b-973f-54256c112963",
+    "Watchlist|65c4f74d-2728-366b-973f-54256c112963",
+    "AI|14616dc0-2598-3f75-9ede-2640410ae5c8",
+    "AI|67ebd2a0-aebe-329f-8c92-b9e21b187440",
+    "Watchlist|14616dc0-2598-3f75-9ede-2640410ae5c8",
+    "Watchlist|67ebd2a0-aebe-329f-8c92-b9e21b187440"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798228653.157008,
+  "last_check": 1798229576.440898,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
