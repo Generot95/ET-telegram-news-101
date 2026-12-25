@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Crypto|5f7d91d8-6b94-38c4-add6-ac2af97249f2",
-    "AI|https://www.investing.com/news/forex-news/australias-perpetual-faces-kkr-court-action-over-scrapped-a218-billion-deal-5101973",
-    "AI|https://www.investing.com/news/stock-market-news/bravida-wins-sek-18b-atnorth-data-center-deal-in-sweden-93CH-5101993",
-    "AI|https://www.investing.com/news/analyst-ratings/intertek-stock-rating-cut-to-neutral-by-ubs-on-eqt-acquisition-progress-93CH-5101994",
-    "AI|https://www.investing.com/news/analyst-ratings/stephens-upgrades-trex-stock-rating-to-overweight-on-strong-decking-demand-93CH-5101995",
     "AI|https://www.investing.com/news/stock-market-news/philippine-congress-approves-vicente-sotto-as-vice-president-5101998",
     "AI|https://www.investing.com/news/stock-market-news/munters-sells-foodtech-unit-speria-to-big-dutchman-for-27-bln-93CH-5101999",
     "AI|https://www.investing.com/news/analyst-ratings/finwise-bancorp-stock-gets-buy-rating-18-target-from-stonex-93CH-5102000",
@@ -5000,7 +4995,12 @@
     "AI|https://www.investing.com/news/economy-news/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes-5104047",
     "Cybersecurity|https://www.investing.com/news/economy-news/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes-5104047",
     "SG Banks|https://www.investing.com/news/economy-news/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes-5104047",
-    "Watchlist|https://www.investing.com/news/economy-news/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes-5104047"
+    "Watchlist|https://www.investing.com/news/economy-news/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes-5104047",
+    "Watchlist|62e77659-1551-3004-b3eb-a3e45973c0ad",
+    "Crypto|0edcd801-cc22-3de8-9e56-c9a83b5599cd",
+    "Crypto|f7743027-4e95-3e58-9e31-af25456f56ed",
+    "SG Banks|https://www.straitstimes.com/business/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes",
+    "Crypto|0ef05098-66a4-3d03-b0e3-474428aac749"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798157622.9665263,
+  "last_check": 1798158548.4463253,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
