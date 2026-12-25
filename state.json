@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/analyst-ratings/walt-disney-stock-price-target-raised-to-145-by-guggenheim-on-model-update-93CH-5102170",
-    "Watchlist|https://www.investing.com/news/stock-market-news/hub-group-down-10-in-after-hours-as-raymond-james-flags-accounting-uncertainty-5102178",
-    "SG Banks|/companies-markets/consumer-healthcare/nike-limit-hiring-travel-cost-cutting-push-sales-plunge",
-    "Watchlist|/companies-markets/consumer-healthcare/nike-limit-hiring-travel-cost-cutting-push-sales-plunge",
     "Watchlist|efd244f7-3a0f-3845-8377-493c6be829ef",
     "War|WP-MKTW-0005398355",
     "AI|efd244f7-3a0f-3845-8377-493c6be829ef",
@@ -5000,7 +4996,11 @@
     "AI|d1ed574c-4403-3f99-9d71-19d618d733b7",
     "AI|a40638d5-e953-3922-b960-d034389ec155",
     "Watchlist|d1ed574c-4403-3f99-9d71-19d618d733b7",
-    "Watchlist|a40638d5-e953-3922-b960-d034389ec155"
+    "Watchlist|a40638d5-e953-3922-b960-d034389ec155",
+    "AI|3fd425ca-4b83-3b48-824c-7099d5e7131a",
+    "Watchlist|3fd425ca-4b83-3b48-824c-7099d5e7131a",
+    "AI|f32d384f-6ecb-3a19-86e4-cd4cc97a48d7",
+    "Watchlist|f32d384f-6ecb-3a19-86e4-cd4cc97a48d7"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798238791.21389,
+  "last_check": 1798239707.068727,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
