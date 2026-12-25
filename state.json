@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/company-news/atco-emera-and-canadian-utilities-set-shareholder-votes-for-january-93CH-5102092",
-    "Watchlist|https://www.investing.com/news/company-news/me-therapeutics-to-present-car-therapy-data-at-sitc-2027-93CH-5102094",
-    "Watchlist|https://www.investing.com/news/company-news/cyberoo-h1-2026-slides-cybersecurity-revenue-jumps-29-net-loss-hits-93CH-5102095",
-    "AI|253ba39c-a648-37f8-92cb-65b6a94723bb",
     "SG Banks|efc49ad0-c831-3e20-afa4-6fd592ae9a0f",
     "Watchlist|253ba39c-a648-37f8-92cb-65b6a94723bb",
     "War|5644742a-10a7-30bf-bbe2-0ca456a8d067",
@@ -5000,78 +4996,82 @@
     "AI|https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-019-5104101",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-019-5104101",
     "SG Banks|https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-019-5104101",
-    "Watchlist|https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-019-5104101"
+    "Watchlist|https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-019-5104101",
+    "Watchlist|32c8bdb6-f1a5-3c66-bc14-3a31f2d8108b",
+    "Watchlist|38b53ae2-b928-372f-bf9a-e5e44534d1cf",
+    "AI|54009f78-8c6b-383f-b0d2-8f8366516671",
+    "Watchlist|54009f78-8c6b-383f-b0d2-8f8366516671"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
   "earnings": {
     "AMD": {
       "ts": 1801602000,
-      "fetched": 1798126935.6878088
+      "fetched": 1798213346.5748317
     },
     "NVDA": {
       "ts": 1803502800,
-      "fetched": 1798126935.6878088
+      "fetched": 1798213346.5748317
     },
     "CRWD": {
       "ts": 1803994200,
-      "fetched": 1798126935.6878088
+      "fetched": 1798213346.5748317
     },
     "MSFT": {
       "ts": 1801083600,
-      "fetched": 1798126935.6878088
+      "fetched": 1798213346.5748317
     },
     "INTU": {
       "ts": 1803589200,
-      "fetched": 1798126935.6878088
+      "fetched": 1798213346.5748317
     },
     "BRK-B": {
       "ts": 1803895200,
-      "fetched": 1798126935.6878088
+      "fetched": 1798213346.5748317
     },
     "AMZN": {
       "ts": 1801774800,
-      "fetched": 1798126935.6878088
+      "fetched": 1798213346.5748317
     },
     "GOOG": {
       "ts": 1801688400,
-      "fetched": 1798126935.6878088
+      "fetched": 1798213346.5748317
     },
     "ZTS": {
       "ts": 1802352600,
-      "fetched": 1798126935.6878088
+      "fetched": 1798213346.5748317
     },
     "LIN": {
       "ts": 1801747800,
-      "fetched": 1798126935.6878088
+      "fetched": 1798213346.5748317
     },
     "VLO": {
       "ts": 1801143000,
-      "fetched": 1798126935.6878088
+      "fetched": 1798213346.5748317
     },
     "D05.SI": {
       "ts": 1802685600,
-      "fetched": 1798126935.6878088
+      "fetched": 1798213346.5748317
     },
     "O39.SI": {
       "ts": 1803636000,
-      "fetched": 1798126935.6878088
+      "fetched": 1798213346.5748317
     },
     "U11.SI": {
       "ts": 1803463200,
-      "fetched": 1798126935.6878088
+      "fetched": 1798213346.5748317
     },
     "A17U.SI": {
       "ts": 1801562400,
-      "fetched": 1798126935.6878088
+      "fetched": 1798213346.5748317
     },
     "HMN.SI": {
       "ts": 1801130400,
-      "fetched": 1798126935.6878088
+      "fetched": 1798213346.5748317
     },
     "JYEU.SI": {
       "ts": null,
-      "fetched": 1798126935.6878088
+      "fetched": 1798213346.5748317
     }
   },
   "earnings_notified": [
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798212981.160258,
+  "last_check": 1798213895.0029054,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
