@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|/companies-markets/energy-commodities/oil-prices-fall-after-trump-says-no-immediate-plan-iran",
-    "Watchlist|/companies-markets/energy-commodities/oil-prices-fall-after-trump-says-no-immediate-plan-iran",
-    "War|8056c2ea-466b-3527-8401-df58dd1109dc",
     "AI|https://www.investing.com/news/stock-market-news/solar-foods-signs-us-supply-deal-for-solein-protein-ingredient-93CH-5102021",
     "AI|https://www.investing.com/news/economic-indicators/hungary-posts-458m-current-account-surplus-in-q3-2026-93CH-5102023",
     "AI|https://www.investing.com/news/stock-market-news/jefferies-reiterates-anthropic-as-top-pick-after-opus-56-launch-5102020",
@@ -5000,7 +4997,10 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-toyo-engineering-stock-surging-today-93CH-5104065",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-japan-tobacco-stock-rising-today-93CH-5104064",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-toyo-engineering-stock-surging-today-93CH-5104065",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-japan-tobacco-stock-rising-today-93CH-5104064"
+    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-japan-tobacco-stock-rising-today-93CH-5104064",
+    "SG Banks|https://www.channelnewsasia.com/business/eqt-backed-ai-services-firm-straive-files-ipo-in-india-6736781",
+    "SG Banks|/companies-markets/energy-commodities/oil-prices-fall-after-trump-says-no-immediate-plan-iran",
+    "Watchlist|/companies-markets/energy-commodities/oil-prices-fall-after-trump-says-no-immediate-plan-iran"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798176997.2504275,
+  "last_check": 1798177915.8873355,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
