@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/insider-trading-news/greenwich-lifesciences-ceo-acquires-nearly-1m-in-stock-93CH-5102161",
-    "AI|https://www.investing.com/news/economy-news/european-us-bond-yields-edge-higher-ahead-of-key-inflation-data-5102162",
-    "AI|https://www.investing.com/news/sec-filings/amass-brands-shareholders-approve-reverse-stock-split-and-incentive-plan-changes-93CH-5102164",
-    "AI|https://www.investing.com/news/stock-market-news/bofa-sees-cybersecurity-growth-opportunity-in-aidriven-threat-escalation-5102166",
-    "AI|https://www.investing.com/news/stock-market-news/erste-upgrades-broadcom-spacex-and-inditex-sees-positive-2027-for-stocks-5102168",
-    "AI|https://www.investing.com/news/analyst-ratings/walt-disney-stock-price-target-raised-to-145-by-guggenheim-on-model-update-93CH-5102170",
-    "AI|https://www.investing.com/news/stock-market-news/hub-group-down-10-in-after-hours-as-raymond-james-flags-accounting-uncertainty-5102178",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/sable-offshore-amends-credit-agreements-adds-new-loan-tranche-with-15-interest-93CH-5102157",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/greenwich-lifesciences-ceo-acquires-nearly-1m-in-stock-93CH-5102161",
     "Cybersecurity|https://www.investing.com/news/economy-news/european-us-bond-yields-edge-higher-ahead-of-key-inflation-data-5102162",
     "Cybersecurity|https://www.investing.com/news/sec-filings/amass-brands-shareholders-approve-reverse-stock-split-and-incentive-plan-changes-93CH-5102164",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/bofa-sees-cybersecurity-growth-opportunity-in-aidriven-threat-escalation-5102166",
@@ -5000,7 +4991,16 @@
     "AI|589a817a-dbd7-346b-b404-83c6f2c092ae",
     "Watchlist|589a817a-dbd7-346b-b404-83c6f2c092ae",
     "AI|78d88b79-1757-3124-bb74-00d391ff043a",
-    "Watchlist|78d88b79-1757-3124-bb74-00d391ff043a"
+    "Watchlist|78d88b79-1757-3124-bb74-00d391ff043a",
+    "AI|6d4a3b92-5cd0-34f0-87c5-29fed5d50bd4",
+    "Watchlist|6d4a3b92-5cd0-34f0-87c5-29fed5d50bd4",
+    "Cybersecurity|a98a2452-9685-3ac6-a8b9-ab59355eaaa9",
+    "War|50c9cf04-9575-3213-bf56-f5dc65ca3229",
+    "War|https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
+    "AI|https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
+    "Cybersecurity|https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
+    "SG Banks|https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
+    "Watchlist|https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798231420.55432,
+  "last_check": 1798232328.3639615,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
