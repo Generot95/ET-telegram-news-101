@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/european-shares-rise-on-strength-in-banks-defence-stocks-5102030",
     "SG Banks|https://www.investing.com/news/stock-market-news/us-fcc-clears-sale-of-telecom-italias-subsea-unit-5102031",
     "SG Banks|https://www.investing.com/news/stock-market-news/toyota-recalls-over-146000-hybrid-vehicles-in-us-over-possible-engine-stallnhtsa-says-5102032",
     "Watchlist|https://www.investing.com/news/economy-news/india-court-sets-aside-order-for-franklin-templeton-to-refund-5-billion-rupees-to-investors-5102025",
@@ -5000,7 +4999,8 @@
     "Crypto|e7df7f17-1a64-37e5-b6e4-9df14e0e44c8",
     "Cybersecurity|https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072",
     "SG Banks|https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072",
-    "Watchlist|https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072"
+    "Watchlist|https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072",
+    "Iran|https://www.iranintl.com/en/202612258424"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798188073.016998,
+  "last_check": 1798188984.619602,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
