@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|b3fcafff-5aa5-3e65-af1c-e4dffcbcc482",
-    "Watchlist|45c5ac57-b716-3782-bbe7-37d1b5957470",
-    "War|WP-MKTW-0005398370",
-    "AI|WP-MKTW-0005398370",
-    "Cybersecurity|WP-MKTW-0005398370",
-    "Iran|https://www.iranintl.com/en/202612236026",
-    "Crypto|7efd53c1-2f9d-3a74-95b6-1e8664d0264b",
-    "War|WP-MKTW-0005398367",
-    "AI|WP-MKTW-0005398367",
     "Cybersecurity|WP-MKTW-0005398367",
     "AI|62d1afca-5511-4c0d-82a1-bdd938c86e05",
     "AI|f65abc83-86f6-4c92-94c3-df40d0465ab3",
@@ -5000,7 +4991,16 @@
     "Watchlist|ba7bfa17-0c07-36a6-ac34-d7a1c74b516a",
     "Watchlist|11f681a3-61fd-32f1-9d4b-63f4e6161f76",
     "War|88a80dce-6c56-30c5-94b0-fb65d324b69d",
-    "SG Banks|https://www.straitstimes.com/business/honda-weighs-acquiring-small-stake-in-nissan"
+    "SG Banks|https://www.straitstimes.com/business/honda-weighs-acquiring-small-stake-in-nissan",
+    "Crypto|29dcb446-b27f-351b-9122-bec992c571ef",
+    "War|5691d57a-1741-3c46-a999-565831e876ff",
+    "AI|df22899b-51fc-3b8e-ad86-e7ed62b61324",
+    "Watchlist|df22899b-51fc-3b8e-ad86-e7ed62b61324",
+    "AI|4e031707-38b7-302d-96ad-94dd1757e36a",
+    "Crypto|aea8b0de-e68c-375d-99b5-38d21aeacb26",
+    "Watchlist|4e031707-38b7-302d-96ad-94dd1757e36a",
+    "Iran|https://www.iranintl.com/en/202612236026",
+    "War|5b957b96-5204-30d2-98df-3f9ced33f5e2"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798208355.8865566,
+  "last_check": 1798209274.960912,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
