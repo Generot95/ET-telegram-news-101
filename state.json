@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/analyst-ratings/erste-group-upgrades-broadcom-stock-rating-on-ai-revenue-surge-93CH-5102140",
-    "AI|https://www.investing.com/news/analyst-ratings/erste-group-downgrades-ebay-stock-rating-on-restructuring-and-gamestop-deal-risk-93CH-5102142",
-    "AI|https://www.investing.com/news/sec-filings/concord-acquisition-corp-ii-extends-deadline-for-business-combination-to-2027-93CH-5102153",
-    "AI|https://www.investing.com/news/company-news/aura-minerals-secures-coppergold-rights-in-brazils-carajas-93CH-5102154",
-    "AI|https://www.investing.com/news/stock-market-news/kering-drops-to-10year-low-as-investors-lose-patience-with-gucci-turnaround-5102100",
-    "AI|https://www.investing.com/news/stock-market-news/tomtom-launches-15-mln-share-buyback-program-shares-jump-5-93CH-5102115",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-tomtom-stock-surging-today-93CH-5102132",
     "Cybersecurity|https://www.investing.com/news/sec-filings/blueport-acquisition-shareholders-to-vote-on-singauto-business-combination-and-abu-dhabi-asset-sale-93CH-5102134",
     "Cybersecurity|https://www.investing.com/news/sec-filings/news-corp-updates-on-ongoing-1-billion-stock-repurchase-program-93CH-5102139",
     "Cybersecurity|https://www.investing.com/news/analyst-ratings/spacex-stock-rating-upgraded-by-erste-group-on-ai-and-starlink-growth-93CH-5102141",
@@ -5000,7 +4993,14 @@
     "AI|https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107",
     "SG Banks|https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107",
-    "Watchlist|https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107"
+    "Watchlist|https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107",
+    "AI|https://www.investing.com/news/press-releases/bo-international-strengthens-essential-oil-production-portfolio-for-international-businesses-5104108",
+    "Cybersecurity|https://www.investing.com/news/press-releases/bo-international-strengthens-essential-oil-production-portfolio-for-international-businesses-5104108",
+    "SG Banks|https://www.investing.com/news/press-releases/bo-international-strengthens-essential-oil-production-portfolio-for-international-businesses-5104108",
+    "Watchlist|https://www.investing.com/news/press-releases/bo-international-strengthens-essential-oil-production-portfolio-for-international-businesses-5104108",
+    "AI|390c97db-1240-3710-8ba3-6409b3cf81bb",
+    "Crypto|a912aaa0-acd4-3ea4-9811-9bb445e0ad58",
+    "Watchlist|390c97db-1240-3710-8ba3-6409b3cf81bb"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798218513.7493374,
+  "last_check": 1798219436.136484,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
