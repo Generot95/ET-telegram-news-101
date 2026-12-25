@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/philippine-congress-approves-vicente-sotto-as-vice-president-5101998",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/munters-sells-foodtech-unit-speria-to-big-dutchman-for-27-bln-93CH-5101999",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/finwise-bancorp-stock-gets-buy-rating-18-target-from-stonex-93CH-5102000",
     "SG Banks|https://www.investing.com/news/forex-news/australias-perpetual-faces-kkr-court-action-over-scrapped-a218-billion-deal-5101973",
     "SG Banks|https://www.investing.com/news/stock-market-news/bravida-wins-sek-18b-atnorth-data-center-deal-in-sweden-93CH-5101993",
     "SG Banks|https://www.investing.com/news/analyst-ratings/intertek-stock-rating-cut-to-neutral-by-ubs-on-eqt-acquisition-progress-93CH-5101994",
@@ -5000,7 +4997,10 @@
     "SG Banks|https://www.investing.com/news/economy-news/japans-cabinet-approves-record-budget-raising-sustainability-questions-5104052",
     "Watchlist|https://www.investing.com/news/economy-news/japans-cabinet-approves-record-budget-raising-sustainability-questions-5104052",
     "Crypto|e7ab0e71-cce3-3163-92cc-e3f1dd3d3be9",
-    "SG Banks|https://www.channelnewsasia.com/business/core-inflation-in-japans-capital-hits-1-12-year-high-cements-case-more-boj-hikes-6736606"
+    "SG Banks|https://www.channelnewsasia.com/business/core-inflation-in-japans-capital-hits-1-12-year-high-cements-case-more-boj-hikes-6736606",
+    "SG Banks|https://www.channelnewsasia.com/business/goldman-sachs-alternatives-take-control-south-koreas-tmap-mobility-in-449-million-deal-6735891",
+    "SG Banks|https://www.channelnewsasia.com/business/astronauts-conduct-6-hour-spacewalk-in-bid-repair-critical-space-station-cooling-system-6736661",
+    "Watchlist|76bad217-84c3-3e06-80ff-80ce033c01c9"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798160408.2676117,
+  "last_check": 1798161339.7496414,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
