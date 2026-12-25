@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/freenet-raises-2026-guidance-after-telefonica-deal-5102016",
-    "SG Banks|https://www.investing.com/news/stock-market-news/thailands-central-bank-holds-rate-at-1-amid-uneven-recovery-93CH-5102017",
-    "SG Banks|https://www.investing.com/news/economy-news/japan-eyes-record-938-billion-budget-limits-borrowing-on-strong-tax-revenue-5102019",
-    "Watchlist|https://www.investing.com/news/stock-market-news/freenet-raises-2026-guidance-after-telefonica-deal-5102016",
     "Watchlist|https://www.investing.com/news/stock-market-news/thailands-central-bank-holds-rate-at-1-amid-uneven-recovery-93CH-5102017",
     "Watchlist|https://www.investing.com/news/economy-news/japan-eyes-record-938-billion-budget-limits-borrowing-on-strong-tax-revenue-5102019",
     "AI|a9e642d6-43c9-33fc-899d-7a9a727d02c5",
@@ -5000,7 +4996,11 @@
     "Crypto|f9c35b8d-1977-3263-9078-9947fd45f9bb",
     "AI|b551fcc2-4db8-3da8-9c7c-8465aafc6638",
     "Crypto|b551fcc2-4db8-3da8-9c7c-8465aafc6638",
-    "Watchlist|b551fcc2-4db8-3da8-9c7c-8465aafc6638"
+    "Watchlist|b551fcc2-4db8-3da8-9c7c-8465aafc6638",
+    "AI|https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063",
+    "SG Banks|https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063",
+    "Watchlist|https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798175143.946185,
+  "last_check": 1798176073.9848862,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
