@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|386ee224-4150-3931-bc6a-607890d0e587",
-    "Watchlist|386ee224-4150-3931-bc6a-607890d0e587",
-    "AI|f0c71529-994d-30e3-acf9-744071d18fb4",
-    "Watchlist|f0c71529-994d-30e3-acf9-744071d18fb4",
-    "War|https://www.investing.com/news/commodities-news/israel-open-to-syria-dialogue-israeli-pm-says-after-meeting-trump-5102007",
-    "AI|https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-132-5102005",
     "AI|https://www.investing.com/news/stock-market-news/harbour-energy-sells-indonesia-assets-to-posco-for-120-mln-93CH-5102006",
     "AI|https://www.investing.com/news/commodities-news/israel-open-to-syria-dialogue-israeli-pm-says-after-meeting-trump-5102007",
     "AI|https://www.investing.com/news/analyst-ratings/piper-sandler-initiates-talawar-tx-stock-with-overweight-on-bispecific-drug-potential-93CH-5102008",
@@ -5000,7 +4994,13 @@
     "AI|f593761f-72f6-3fd0-91fb-48ac16768d1f",
     "Watchlist|f593761f-72f6-3fd0-91fb-48ac16768d1f",
     "Watchlist|8a793a49-2257-3507-ac55-bb3bd0780c64",
-    "AI|8a793a49-2257-3507-ac55-bb3bd0780c64"
+    "AI|8a793a49-2257-3507-ac55-bb3bd0780c64",
+    "Iran|https://www.iranintl.com/en/202612183002",
+    "AI|https://www.investing.com/news/economy-news/japan-agrees-record-10-billion-in-us-troop-hosting-payment-5104056",
+    "Cybersecurity|https://www.investing.com/news/economy-news/japan-agrees-record-10-billion-in-us-troop-hosting-payment-5104056",
+    "SG Banks|https://www.investing.com/news/economy-news/japan-agrees-record-10-billion-in-us-troop-hosting-payment-5104056",
+    "Watchlist|https://www.investing.com/news/economy-news/japan-agrees-record-10-billion-in-us-troop-hosting-payment-5104056",
+    "War|e3d4b754-cebf-3e19-a7f0-c603c1a5b088"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798165019.631945,
+  "last_check": 1798165913.9169564,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
