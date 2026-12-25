@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|5c6128dc-35f3-3d88-9e52-abcf20843366",
-    "AI|bcce1030-acde-39dd-be4c-3a7974be0c47",
-    "Watchlist|5c6128dc-35f3-3d88-9e52-abcf20843366",
-    "Watchlist|bcce1030-acde-39dd-be4c-3a7974be0c47",
-    "War|3fdf3962-5506-3424-a241-b862f7a5f722",
-    "AI|3fdf3962-5506-3424-a241-b862f7a5f722",
-    "Watchlist|3fdf3962-5506-3424-a241-b862f7a5f722",
     "AI|https://www.investing.com/news/economy-news/entity-backed-by-uaes-zayed-al-nahyan-divests-stake-in-trumpbacked-crypto-venture-wsj-reports-5102063",
     "AI|https://www.investing.com/news/economy-news/texas-scores-legal-win-in-suit-over-tiktoks-parental-controls-5101453",
     "AI|https://www.investing.com/news/stock-market-news/india-stocks-mixed-at-close-of-trade-nifty-50-down-002-5102065",
@@ -5000,7 +4993,14 @@
     "Watchlist|144d206f-b424-336b-b482-4407d9dfd225",
     "Watchlist|d2498673-2ee0-39cc-b2d9-dfad848cf5a5",
     "AI|c7520d45-642b-341e-b14d-174177cdd9a0",
-    "Watchlist|c7520d45-642b-341e-b14d-174177cdd9a0"
+    "Watchlist|c7520d45-642b-341e-b14d-174177cdd9a0",
+    "AI|ac753303-3e14-352c-9b46-e1402ce4779a",
+    "Watchlist|ac753303-3e14-352c-9b46-e1402ce4779a",
+    "Watchlist|667f3fcf-e63b-324c-8edb-1d057044ccdf",
+    "Crypto|c006dfda-380a-38e3-b302-7d85f3aa8411",
+    "AI|6ce29c77-cac1-320a-a050-58191239dff1",
+    "Watchlist|6ce29c77-cac1-320a-a050-58191239dff1",
+    "Crypto|01217ac8-c955-30b3-b3e2-d013ac99e25f"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798204657.9903016,
+  "last_check": 1798205580.393855,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
