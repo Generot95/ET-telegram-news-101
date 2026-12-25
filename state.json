@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/economic-indicators/hungary-posts-458m-current-account-surplus-in-q3-2026-93CH-5102023",
-    "Watchlist|https://www.investing.com/news/stock-market-news/jefferies-reiterates-anthropic-as-top-pick-after-opus-56-launch-5102020",
-    "Watchlist|https://www.investing.com/news/company-news/uxin-gets-nasdaq-noncompliance-notice-over-minimum-bid-price-93CH-5102024",
-    "Iran|https://www.iranintl.com/en/202612211687",
-    "AI|94a2cc68-eec0-3582-8ac8-31598d4b55b6",
-    "Watchlist|944d81bd-2447-3ff9-a407-5ef20b52a9d1",
-    "Watchlist|94a2cc68-eec0-3582-8ac8-31598d4b55b6",
-    "Crypto|721e90bf-0446-39d6-996a-59ea7779774c",
     "AI|https://www.investing.com/news/economy-news/india-court-sets-aside-order-for-franklin-templeton-to-refund-5-billion-rupees-to-investors-5102025",
     "AI|https://www.investing.com/news/company-news/moodys-affirms-credit-ratings-of-freedom-holdings-insurance-subsidiaries-with-stable-outlooks-5102026",
     "AI|https://www.investing.com/news/stock-market-news/jefferies-warns-of-growing-uschina-friction-in-2027-flags-key-investment-risks-5102027",
@@ -5000,7 +4992,15 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/china-plans-higher-fiscal-spending-in-2027-to-support-economic-growth-93CH-5104069",
     "Watchlist|https://www.investing.com/news/stock-market-news/china-plans-higher-fiscal-spending-in-2027-to-support-economic-growth-93CH-5104069",
     "AI|019e7d89-8966-313c-9507-9d94fb4ce430",
-    "Watchlist|019e7d89-8966-313c-9507-9d94fb4ce430"
+    "Watchlist|019e7d89-8966-313c-9507-9d94fb4ce430",
+    "AI|https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-059-5104070",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-059-5104070",
+    "SG Banks|https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-059-5104070",
+    "Watchlist|https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-059-5104070",
+    "Iran|https://www.iranintl.com/en/202612211687",
+    "AI|76c6af31-f8e8-3813-8520-660319262f56",
+    "Watchlist|76c6af31-f8e8-3813-8520-660319262f56",
+    "AI|0f6ef2a8-c4b0-3460-a484-f2e6f9cd5205"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798182556.5179448,
+  "last_check": 1798183475.0785873,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
