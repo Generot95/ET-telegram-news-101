@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|35bdc641-6bfc-3853-88e9-60878c8fa315",
-    "AI|592c2b3b-987d-3430-87c5-4487271ea785",
-    "AI|ec957efb-2ad8-3c24-98f5-1c9c6cd4faa5",
-    "Watchlist|592c2b3b-987d-3430-87c5-4487271ea785",
-    "Watchlist|ec957efb-2ad8-3c24-98f5-1c9c6cd4faa5",
-    "Watchlist|993113be-4ddd-3c39-8b85-05e6befffc15",
-    "SG Banks|/companies-markets/capital-markets-currencies/european-shares-gain-investors-digest-ecb-rate-decision",
-    "SG Banks|/companies-markets/energy-commodities/oil-set-weekly-gain-middle-east-tanker-attacks",
-    "Crypto|c7a422ec-e201-38fe-b511-ccd29478f390",
-    "Watchlist|/companies-markets/capital-markets-currencies/european-shares-gain-investors-digest-ecb-rate-decision",
-    "Watchlist|/companies-markets/energy-commodities/oil-set-weekly-gain-middle-east-tanker-attacks",
     "AI|5c6128dc-35f3-3d88-9e52-abcf20843366",
     "AI|bcce1030-acde-39dd-be4c-3a7974be0c47",
     "Watchlist|5c6128dc-35f3-3d88-9e52-abcf20843366",
@@ -5000,7 +4989,18 @@
     "SG Banks|/companies-markets/singapore-competition-watchdog-grants-conditional-approval-sutl-buy-marina-keppel-bay",
     "SG Banks|/companies-markets/consumer-healthcare/coffee-shop-operator-kimly-receives-sgx-nod-transfer-mainboard",
     "Watchlist|/companies-markets/singapore-competition-watchdog-grants-conditional-approval-sutl-buy-marina-keppel-bay",
-    "Watchlist|/companies-markets/consumer-healthcare/coffee-shop-operator-kimly-receives-sgx-nod-transfer-mainboard"
+    "Watchlist|/companies-markets/consumer-healthcare/coffee-shop-operator-kimly-receives-sgx-nod-transfer-mainboard",
+    "AI|29619ea7-5a4f-3082-8458-0a0970cb5437",
+    "AI|109d4ceb-f242-3c1b-abe1-5c17268b189e",
+    "Watchlist|109d4ceb-f242-3c1b-abe1-5c17268b189e",
+    "Watchlist|29619ea7-5a4f-3082-8458-0a0970cb5437",
+    "Iran|https://www.iranintl.com/en/202612255901",
+    "AI|144d206f-b424-336b-b482-4407d9dfd225",
+    "AI|d2498673-2ee0-39cc-b2d9-dfad848cf5a5",
+    "Watchlist|144d206f-b424-336b-b482-4407d9dfd225",
+    "Watchlist|d2498673-2ee0-39cc-b2d9-dfad848cf5a5",
+    "AI|c7520d45-642b-341e-b14d-174177cdd9a0",
+    "Watchlist|c7520d45-642b-341e-b14d-174177cdd9a0"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798203730.0162585,
+  "last_check": 1798204657.9903016,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
