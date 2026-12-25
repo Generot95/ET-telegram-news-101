@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/bravida-wins-sek-18b-atnorth-data-center-deal-in-sweden-93CH-5101993",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/intertek-stock-rating-cut-to-neutral-by-ubs-on-eqt-acquisition-progress-93CH-5101994",
     "Watchlist|https://www.investing.com/news/analyst-ratings/stephens-upgrades-trex-stock-rating-to-overweight-on-strong-decking-demand-93CH-5101995",
     "Watchlist|https://www.investing.com/news/stock-market-news/philippine-congress-approves-vicente-sotto-as-vice-president-5101998",
     "Watchlist|https://www.investing.com/news/stock-market-news/munters-sells-foodtech-unit-speria-to-big-dutchman-for-27-bln-93CH-5101999",
@@ -5000,7 +4998,9 @@
     "SG Banks|https://www.investing.com/news/economic-indicators/tokyo-cpi-inflation-hits-18mth-high-in-dec-after-boj-hikes-rates-5104054",
     "SG Banks|https://www.investing.com/news/economy-news/trump-says-he-imposed-100-tariff-on-anthracite-coal-imports-5104055",
     "Watchlist|https://www.investing.com/news/economic-indicators/tokyo-cpi-inflation-hits-18mth-high-in-dec-after-boj-hikes-rates-5104054",
-    "Watchlist|https://www.investing.com/news/economy-news/trump-says-he-imposed-100-tariff-on-anthracite-coal-imports-5104055"
+    "Watchlist|https://www.investing.com/news/economy-news/trump-says-he-imposed-100-tariff-on-anthracite-coal-imports-5104055",
+    "War|b8715abd-f49a-3c91-9f5f-b0173ccbbd1f",
+    "SG Banks|https://www.straitstimes.com/business/negotiating-higher-pay-scrutinising-work-benefits-and-what-nvidias-scandal-means-for-investors"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798163165.9247355,
+  "last_check": 1798164080.4729795,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
