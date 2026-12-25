@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/company-news/roboai-unit-wins-first-international-auto-supply-deal-93CH-5102090",
-    "AI|https://www.investing.com/news/company-news/medicinova-als-drug-trial-misses-primary-endpoint-in-phase-study-93CH-5102091",
-    "AI|https://www.investing.com/news/company-news/solidion-technology-completes-expion-energy-battery-unit-acquisition-93CH-5102093",
-    "AI|https://www.investing.com/news/company-news/atco-emera-and-canadian-utilities-set-shareholder-votes-for-january-93CH-5102092",
-    "AI|https://www.investing.com/news/company-news/me-therapeutics-to-present-car-therapy-data-at-sitc-2027-93CH-5102094",
-    "AI|https://www.investing.com/news/company-news/cyberoo-h1-2026-slides-cybersecurity-revenue-jumps-29-net-loss-hits-93CH-5102095",
-    "AI|https://www.investing.com/news/stock-market-news/belgiums-december-2026-inflation-rises-to-515-93CH-5102069",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/factboxmajor-chipgear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china-5101454",
-    "Cybersecurity|https://www.investing.com/news/economy-news/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus-5102071",
     "Cybersecurity|https://www.investing.com/news/investment-ideas/solaris-resources-fell-52-after-investingpros-overvalued-warning-93CH-5102087",
     "Cybersecurity|https://www.investing.com/news/company-news/roboai-unit-wins-first-international-auto-supply-deal-93CH-5102090",
     "Cybersecurity|https://www.investing.com/news/company-news/medicinova-als-drug-trial-misses-primary-endpoint-in-phase-study-93CH-5102091",
@@ -5000,7 +4991,16 @@
     "AI|dd69ab8e-3c2f-3181-b0af-6c55f4771ba8",
     "Watchlist|3ff41eb6-47f9-3d88-8350-b042778e0131",
     "AI|e3bd0bc5-c029-33e2-901a-0f27ec616baa",
-    "Watchlist|e3bd0bc5-c029-33e2-901a-0f27ec616baa"
+    "Watchlist|e3bd0bc5-c029-33e2-901a-0f27ec616baa",
+    "War|0962cb00-f42c-3c40-9e14-5aaca66a35f5",
+    "War|e698a16a-3ba6-3bb7-ae2d-55814e5704ee",
+    "AI|0962cb00-f42c-3c40-9e14-5aaca66a35f5",
+    "Watchlist|0962cb00-f42c-3c40-9e14-5aaca66a35f5",
+    "AI|e95971a6-cff5-3ffb-9063-698ce8407389",
+    "AI|7ff108fc-e929-3a3d-a8cd-4c1dbf533031",
+    "Watchlist|7ff108fc-e929-3a3d-a8cd-4c1dbf533031",
+    "Watchlist|e95971a6-cff5-3ffb-9063-698ce8407389",
+    "AI|35a68c6c-39bd-3c08-9d7a-1f417ac70f8a"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798210192.1636002,
+  "last_check": 1798211118.5752757,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
