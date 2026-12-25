@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/analyst-ratings/stephens-upgrades-trex-stock-rating-to-overweight-on-strong-decking-demand-93CH-5101995",
-    "Watchlist|https://www.investing.com/news/stock-market-news/philippine-congress-approves-vicente-sotto-as-vice-president-5101998",
-    "Watchlist|https://www.investing.com/news/stock-market-news/munters-sells-foodtech-unit-speria-to-big-dutchman-for-27-bln-93CH-5101999",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/finwise-bancorp-stock-gets-buy-rating-18-target-from-stonex-93CH-5102000",
-    "Iran|https://www.iranintl.com/en/202612183002",
     "AI|386ee224-4150-3931-bc6a-607890d0e587",
     "Watchlist|386ee224-4150-3931-bc6a-607890d0e587",
     "AI|f0c71529-994d-30e3-acf9-744071d18fb4",
@@ -5000,7 +4995,12 @@
     "Watchlist|https://www.investing.com/news/economic-indicators/tokyo-cpi-inflation-hits-18mth-high-in-dec-after-boj-hikes-rates-5104054",
     "Watchlist|https://www.investing.com/news/economy-news/trump-says-he-imposed-100-tariff-on-anthracite-coal-imports-5104055",
     "War|b8715abd-f49a-3c91-9f5f-b0173ccbbd1f",
-    "SG Banks|https://www.straitstimes.com/business/negotiating-higher-pay-scrutinising-work-benefits-and-what-nvidias-scandal-means-for-investors"
+    "SG Banks|https://www.straitstimes.com/business/negotiating-higher-pay-scrutinising-work-benefits-and-what-nvidias-scandal-means-for-investors",
+    "War|547a4fb1-c128-3d66-ab41-dc15daf66389",
+    "AI|f593761f-72f6-3fd0-91fb-48ac16768d1f",
+    "Watchlist|f593761f-72f6-3fd0-91fb-48ac16768d1f",
+    "Watchlist|8a793a49-2257-3507-ac55-bb3bd0780c64",
+    "AI|8a793a49-2257-3507-ac55-bb3bd0780c64"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798164080.4729795,
+  "last_check": 1798165019.631945,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
