@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|3ab0df68-cbc0-3e95-bed9-2bff098d8f62",
-    "Watchlist|3ab0df68-cbc0-3e95-bed9-2bff098d8f62",
-    "Watchlist|b5c238a3-cab2-3ec0-aa6c-33b7f377b4d4",
-    "War|3ab0df68-cbc0-3e95-bed9-2bff098d8f62",
-    "AI|b5c238a3-cab2-3ec0-aa6c-33b7f377b4d4",
-    "War|71ce4ef9-7cfc-3c22-933c-0df162b33a54",
-    "Crypto|e3571d61-934f-3310-a786-c2f47777e5cf",
-    "AI|e2d4b844-aafb-3282-a519-f56154b3aee9",
     "AI|https://www.investing.com/news/stock-market-news/why-is-tomtom-stock-surging-today-93CH-5102132",
     "AI|https://www.investing.com/news/sec-filings/blueport-acquisition-shareholders-to-vote-on-singauto-business-combination-and-abu-dhabi-asset-sale-93CH-5102134",
     "AI|https://www.investing.com/news/sec-filings/news-corp-updates-on-ongoing-1-billion-stock-repurchase-program-93CH-5102139",
@@ -5000,7 +4992,15 @@
     "Cybersecurity|https://www.investing.com/news/economy-news/projectile-strikes-tanker-off-saudi-arabias-al-jubail-ukmto-says-5104104",
     "SG Banks|https://www.investing.com/news/economy-news/projectile-strikes-tanker-off-saudi-arabias-al-jubail-ukmto-says-5104104",
     "Watchlist|e7a63277-6b77-3420-9abd-687402faaa73",
-    "Watchlist|https://www.investing.com/news/economy-news/projectile-strikes-tanker-off-saudi-arabias-al-jubail-ukmto-says-5104104"
+    "Watchlist|https://www.investing.com/news/economy-news/projectile-strikes-tanker-off-saudi-arabias-al-jubail-ukmto-says-5104104",
+    "Crypto|1f95af8a-f1e9-3a87-a35a-aaa1c8c11674",
+    "AI|9e22a9d4-5ac4-3f0d-9448-ad4c0ef52bcb",
+    "Watchlist|9e22a9d4-5ac4-3f0d-9448-ad4c0ef52bcb",
+    "SG Banks|https://www.channelnewsasia.com/business/hackers-stole-payment-data-in-cyber-incident-italys-nexi-company-blog-says-6737161",
+    "AI|a3c4759c-d6be-3ffc-bfa5-14d3e1469cca",
+    "Watchlist|cb078b18-e63e-3ccf-80b4-fbd7a9921515",
+    "AI|cb078b18-e63e-3ccf-80b4-fbd7a9921515",
+    "Crypto|e059260d-5b51-3ac8-9c13-fa873f426c39"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798216660.7619262,
+  "last_check": 1798217585.5464349,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
