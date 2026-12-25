@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/sec-filings/sable-offshore-amends-credit-agreements-adds-new-loan-tranche-with-15-interest-93CH-5102157",
     "Watchlist|https://www.investing.com/news/insider-trading-news/greenwich-lifesciences-ceo-acquires-nearly-1m-in-stock-93CH-5102161",
     "Watchlist|https://www.investing.com/news/economy-news/european-us-bond-yields-edge-higher-ahead-of-key-inflation-data-5102162",
     "Watchlist|https://www.investing.com/news/sec-filings/amass-brands-shareholders-approve-reverse-stock-split-and-incentive-plan-changes-93CH-5102164",
@@ -5000,7 +4999,8 @@
     "War|https://www.investing.com/news/world-news/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire-5102051",
     "Iran|https://www.iranintl.com/en/202612259333",
     "AI|287dcbd0-5b3d-3804-9429-df2937e686cf",
-    "Watchlist|f677fa9a-6f09-3970-b151-67256f248c05"
+    "Watchlist|f677fa9a-6f09-3970-b151-67256f248c05",
+    "AI|7c7a2354-2ebe-315e-8110-0a61d22283ae"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798236946.6769028,
+  "last_check": 1798237861.582119,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
