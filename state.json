@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/sec-filings/news-corp-updates-on-ongoing-1-billion-stock-repurchase-program-93CH-5102139",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/spacex-stock-rating-upgraded-by-erste-group-on-ai-and-starlink-growth-93CH-5102141",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/erste-group-upgrades-broadcom-stock-rating-on-ai-revenue-surge-93CH-5102140",
     "Watchlist|https://www.investing.com/news/analyst-ratings/erste-group-downgrades-ebay-stock-rating-on-restructuring-and-gamestop-deal-risk-93CH-5102142",
     "Watchlist|https://www.investing.com/news/sec-filings/concord-acquisition-corp-ii-extends-deadline-for-business-combination-to-2027-93CH-5102153",
     "Watchlist|https://www.investing.com/news/company-news/aura-minerals-secures-coppergold-rights-in-brazils-carajas-93CH-5102154",
@@ -5000,7 +4997,10 @@
     "AI|3f51a49c-c8e5-348c-907d-3ac42f5a5472",
     "AI|c81d54d5-04c9-33b8-a93c-97111f8b311c",
     "Watchlist|3f51a49c-c8e5-348c-907d-3ac42f5a5472",
-    "Watchlist|c81d54d5-04c9-33b8-a93c-97111f8b311c"
+    "Watchlist|c81d54d5-04c9-33b8-a93c-97111f8b311c",
+    "Crypto|6798b5e8-8e68-377f-9b29-63918d3e862f",
+    "AI|150d4d28-a62f-3f09-8d0d-f991b3b3fcc7",
+    "Watchlist|150d4d28-a62f-3f09-8d0d-f991b3b3fcc7"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798223119.4396682,
+  "last_check": 1798224064.173273,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
