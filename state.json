@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/investment-ideas/solaris-resources-fell-52-after-investingpros-overvalued-warning-93CH-5102087",
-    "Cybersecurity|https://www.investing.com/news/company-news/roboai-unit-wins-first-international-auto-supply-deal-93CH-5102090",
-    "Cybersecurity|https://www.investing.com/news/company-news/medicinova-als-drug-trial-misses-primary-endpoint-in-phase-study-93CH-5102091",
-    "Cybersecurity|https://www.investing.com/news/company-news/solidion-technology-completes-expion-energy-battery-unit-acquisition-93CH-5102093",
-    "Cybersecurity|https://www.investing.com/news/company-news/atco-emera-and-canadian-utilities-set-shareholder-votes-for-january-93CH-5102092",
-    "Cybersecurity|https://www.investing.com/news/company-news/me-therapeutics-to-present-car-therapy-data-at-sitc-2027-93CH-5102094",
-    "Cybersecurity|https://www.investing.com/news/company-news/cyberoo-h1-2026-slides-cybersecurity-revenue-jumps-29-net-loss-hits-93CH-5102095",
-    "SG Banks|https://www.investing.com/news/stock-market-news/factboxmajor-chipgear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china-5101454",
-    "SG Banks|https://www.investing.com/news/economy-news/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus-5102071",
-    "SG Banks|https://www.investing.com/news/investment-ideas/solaris-resources-fell-52-after-investingpros-overvalued-warning-93CH-5102087",
-    "SG Banks|https://www.investing.com/news/company-news/roboai-unit-wins-first-international-auto-supply-deal-93CH-5102090",
-    "SG Banks|https://www.investing.com/news/company-news/medicinova-als-drug-trial-misses-primary-endpoint-in-phase-study-93CH-5102091",
     "SG Banks|https://www.investing.com/news/company-news/solidion-technology-completes-expion-energy-battery-unit-acquisition-93CH-5102093",
     "SG Banks|https://www.investing.com/news/company-news/atco-emera-and-canadian-utilities-set-shareholder-votes-for-january-93CH-5102092",
     "SG Banks|https://www.investing.com/news/company-news/me-therapeutics-to-present-car-therapy-data-at-sitc-2027-93CH-5102094",
@@ -5000,7 +4988,19 @@
     "AI|7ff108fc-e929-3a3d-a8cd-4c1dbf533031",
     "Watchlist|7ff108fc-e929-3a3d-a8cd-4c1dbf533031",
     "Watchlist|e95971a6-cff5-3ffb-9063-698ce8407389",
-    "AI|35a68c6c-39bd-3c08-9d7a-1f417ac70f8a"
+    "AI|35a68c6c-39bd-3c08-9d7a-1f417ac70f8a",
+    "War|5492e104-dce3-3ba1-bd02-22456fa5aab4",
+    "War|f435214f-4961-3625-a0a1-8e0724689bd1",
+    "AI|1ff5afc4-13fc-39f2-af62-86bca0d2eb14",
+    "Watchlist|1ff5afc4-13fc-39f2-af62-86bca0d2eb14",
+    "AI|93ac6044-aa90-3859-b3e8-ed25b0849707",
+    "Watchlist|93ac6044-aa90-3859-b3e8-ed25b0849707",
+    "AI|https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-035-5104099",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-035-5104099",
+    "SG Banks|https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-035-5104099",
+    "Watchlist|https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-035-5104099",
+    "War|2c0e1b9c-4f1a-39d0-8140-2f01db90c5cb",
+    "War|78a6c36d-05d4-31ce-a843-efe8c677fb91"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798211118.5752757,
+  "last_check": 1798212064.7435431,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
