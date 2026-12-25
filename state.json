@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/india-stocks-mixed-at-close-of-trade-nifty-50-down-002-5102065",
-    "SG Banks|https://www.investing.com/news/stock-market-news/raymond-james-sees-improving-european-airline-pricing-environment-favours-this-st-5102067",
-    "Watchlist|https://www.investing.com/news/economy-news/entity-backed-by-uaes-zayed-al-nahyan-divests-stake-in-trumpbacked-crypto-venture-wsj-reports-5102063",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-kb-home-stock-sliding-today-93CH-5102064",
-    "Watchlist|https://www.investing.com/news/economy-news/texas-scores-legal-win-in-suit-over-tiktoks-parental-controls-5101453",
-    "Watchlist|https://www.investing.com/news/stock-market-news/india-stocks-mixed-at-close-of-trade-nifty-50-down-002-5102065",
-    "Watchlist|https://www.investing.com/news/stock-market-news/raymond-james-sees-improving-european-airline-pricing-environment-favours-this-st-5102067",
-    "AI|45c5ac57-b716-3782-bbe7-37d1b5957470",
     "Watchlist|b3fcafff-5aa5-3e65-af1c-e4dffcbcc482",
     "Watchlist|45c5ac57-b716-3782-bbe7-37d1b5957470",
     "War|WP-MKTW-0005398370",
@@ -5000,7 +4992,15 @@
     "Iran|https://www.iranintl.com/en/202612255046",
     "Iran|https://www.iranintl.com/en/202612250566",
     "AI|60b0c755-36a2-4bff-ac73-89228a11e71f",
-    "Watchlist|60b0c755-36a2-4bff-ac73-89228a11e71f"
+    "Watchlist|60b0c755-36a2-4bff-ac73-89228a11e71f",
+    "AI|2310313e-4756-3416-9291-276144673d4c",
+    "AI|5ed3f4ff-dc29-30cd-83bb-07617501d1e2",
+    "Watchlist|2310313e-4756-3416-9291-276144673d4c",
+    "AI|11f681a3-61fd-32f1-9d4b-63f4e6161f76",
+    "Watchlist|ba7bfa17-0c07-36a6-ac34-d7a1c74b516a",
+    "Watchlist|11f681a3-61fd-32f1-9d4b-63f4e6161f76",
+    "War|88a80dce-6c56-30c5-94b0-fb65d324b69d",
+    "SG Banks|https://www.straitstimes.com/business/honda-weighs-acquiring-small-stake-in-nissan"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798207432.1004705,
+  "last_check": 1798208355.8865566,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
