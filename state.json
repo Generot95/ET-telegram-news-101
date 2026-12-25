@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Crypto|0ae0ce2c-e5cd-3405-abe6-c2f559bff61d",
-    "Watchlist|09cf33c2-870b-3597-9253-e25335ffdc08",
-    "Watchlist|bf0262ea-f3c4-33b2-9e4c-9e4f72e23e48",
-    "War|0ae0ce2c-e5cd-3405-abe6-c2f559bff61d",
-    "SG Banks|/companies-markets/koh-brothers-eco-engineering-close-5-7-higher-following-settlement-jv-partner",
-    "Watchlist|/companies-markets/koh-brothers-eco-engineering-close-5-7-higher-following-settlement-jv-partner",
-    "SG Banks|/companies-markets/seatrium-supplier-bloomfoss-eyes-catalist-listing",
-    "Watchlist|/companies-markets/seatrium-supplier-bloomfoss-eyes-catalist-listing",
-    "AI|https://www.investing.com/news/stock-market-news/indonesia-stocks-higher-at-close-of-trade-idx-composite-index-up-005-5102059",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/indonesia-stocks-higher-at-close-of-trade-idx-composite-index-up-005-5102059",
-    "SG Banks|https://www.investing.com/news/stock-market-news/indonesia-stocks-higher-at-close-of-trade-idx-composite-index-up-005-5102059",
-    "Watchlist|5aa074c8-5df5-30bb-b52a-b595ea0c0377",
     "Watchlist|https://www.investing.com/news/stock-market-news/indonesia-stocks-higher-at-close-of-trade-idx-composite-index-up-005-5102059",
     "AI|5aa074c8-5df5-30bb-b52a-b595ea0c0377",
     "AI|47cee045-7c7f-3b00-800f-854df0e817d8",
@@ -5000,7 +4988,19 @@
     "Watchlist|https://www.investing.com/news/economy-news/chinas-central-bank-vows-to-maintain-financial-market-stability-5104084",
     "Crypto|bedf26fd-51fc-3fcf-9b40-dad15aa393d5",
     "Crypto|11aa2f0c-73d9-3d80-b51e-51b0cc889eaf",
-    "War|49057b77-fd52-3039-b4b5-1b8b74a9f92f"
+    "War|49057b77-fd52-3039-b4b5-1b8b74a9f92f",
+    "Crypto|7f3b945b-0831-3c6f-961b-f3e9a5c5b9ca",
+    "Crypto|266fa181-0919-384e-8f27-e25a7851a257",
+    "Watchlist|a148a064-386b-3207-a350-1b4cc8055726",
+    "AI|a2fb3c1b-1726-3539-ab76-bb5907e53905",
+    "AI|9a8fde8d-1597-3faa-8abe-994de498cb58",
+    "Watchlist|a2fb3c1b-1726-3539-ab76-bb5907e53905",
+    "Watchlist|9a8fde8d-1597-3faa-8abe-994de498cb58",
+    "SG Banks|/companies-markets/koh-brothers-eco-engineering-close-5-7-higher-following-settlement-jv-partner",
+    "SG Banks|/companies-markets/seatrium-supplier-bloomfoss-eyes-catalist-listing",
+    "Watchlist|/companies-markets/koh-brothers-eco-engineering-close-5-7-higher-following-settlement-jv-partner",
+    "Watchlist|/companies-markets/seatrium-supplier-bloomfoss-eyes-catalist-listing",
+    "Watchlist|87eca0c9-d5ae-303c-9aec-c1e00c38a5b1"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798199122.3877442,
+  "last_check": 1798200037.7576573,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
