@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/thailands-central-bank-holds-rate-at-1-amid-uneven-recovery-93CH-5102017",
-    "Watchlist|https://www.investing.com/news/economy-news/japan-eyes-record-938-billion-budget-limits-borrowing-on-strong-tax-revenue-5102019",
-    "AI|a9e642d6-43c9-33fc-899d-7a9a727d02c5",
-    "Watchlist|a9e642d6-43c9-33fc-899d-7a9a727d02c5",
-    "AI|d0181619-e246-3b12-854c-14f203a338c7",
-    "Watchlist|d0181619-e246-3b12-854c-14f203a338c7",
-    "AI|e8ec69f5-555a-357e-a165-0021d9b8da44",
-    "Crypto|a371c182-f30e-3322-a14b-ae2396735415",
-    "Watchlist|e8ec69f5-555a-357e-a165-0021d9b8da44",
     "SG Banks|/companies-markets/energy-commodities/oil-prices-fall-after-trump-says-no-immediate-plan-iran",
     "Watchlist|/companies-markets/energy-commodities/oil-prices-fall-after-trump-says-no-immediate-plan-iran",
     "War|8056c2ea-466b-3527-8401-df58dd1109dc",
@@ -5000,7 +4991,16 @@
     "AI|https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063",
     "SG Banks|https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063",
-    "Watchlist|https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063"
+    "Watchlist|https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063",
+    "War|38607066-1490-3e79-aebb-af2af3d34a25",
+    "AI|https://www.investing.com/news/stock-market-news/why-is-toyo-engineering-stock-surging-today-93CH-5104065",
+    "AI|https://www.investing.com/news/stock-market-news/why-is-japan-tobacco-stock-rising-today-93CH-5104064",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-toyo-engineering-stock-surging-today-93CH-5104065",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-japan-tobacco-stock-rising-today-93CH-5104064",
+    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-toyo-engineering-stock-surging-today-93CH-5104065",
+    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-japan-tobacco-stock-rising-today-93CH-5104064",
+    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-toyo-engineering-stock-surging-today-93CH-5104065",
+    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-japan-tobacco-stock-rising-today-93CH-5104064"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798176073.9848862,
+  "last_check": 1798176997.2504275,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
