@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/economy-news/india-court-sets-aside-order-for-franklin-templeton-to-refund-5-billion-rupees-to-investors-5102025",
     "Cybersecurity|https://www.investing.com/news/company-news/moodys-affirms-credit-ratings-of-freedom-holdings-insurance-subsidiaries-with-stable-outlooks-5102026",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/jefferies-warns-of-growing-uschina-friction-in-2027-flags-key-investment-risks-5102027",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-rise-ahead-of-key-us-inflation-data-5102028",
@@ -5000,7 +4999,8 @@
     "SG Banks|https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
     "Watchlist|https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
     "Iran|https://www.iranintl.com/en/202612253646",
-    "Crypto|a5ae810c-37c8-34b7-9a15-436e1973a7e9"
+    "Crypto|a5ae810c-37c8-34b7-9a15-436e1973a7e9",
+    "Crypto|1b7dc775-bdda-3b13-b58b-d80f98310e0a"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798185299.9131615,
+  "last_check": 1798186245.3524852,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
