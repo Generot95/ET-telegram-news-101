@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|efd244f7-3a0f-3845-8377-493c6be829ef",
-    "AI|WP-MKTW-0005398355",
-    "Cybersecurity|WP-MKTW-0005398355",
-    "AI|be1d86a5-6d39-3bd1-b47a-14cae3bceccf",
-    "Watchlist|be1d86a5-6d39-3bd1-b47a-14cae3bceccf",
     "AI|774274f4-a5c6-31da-bc22-19174f9ac770",
     "Watchlist|774274f4-a5c6-31da-bc22-19174f9ac770",
     "Crypto|ef509ccc-9f67-3a56-8eab-ac49547a48e4",
@@ -5000,7 +4995,12 @@
     "AI|f32d384f-6ecb-3a19-86e4-cd4cc97a48d7",
     "Watchlist|f32d384f-6ecb-3a19-86e4-cd4cc97a48d7",
     "Crypto|2a682197-9293-3e03-b115-d21c21d1bc48",
-    "Cybersecurity|48c3261b-65f3-3900-aca9-e87a60c267cc"
+    "Cybersecurity|48c3261b-65f3-3900-aca9-e87a60c267cc",
+    "AI|https://www.investing.com/news/economy-news/russia-strikes-kyiv-within-hours-of-christmas-ceasefire-end-5104122",
+    "Cybersecurity|https://www.investing.com/news/economy-news/russia-strikes-kyiv-within-hours-of-christmas-ceasefire-end-5104122",
+    "SG Banks|https://www.investing.com/news/economy-news/russia-strikes-kyiv-within-hours-of-christmas-ceasefire-end-5104122",
+    "Watchlist|https://www.investing.com/news/economy-news/russia-strikes-kyiv-within-hours-of-christmas-ceasefire-end-5104122",
+    "AI|0be8e121-2b55-334c-9ba3-8f5b406c154b"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798240623.273691,
+  "last_check": 1798241554.7417178,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
