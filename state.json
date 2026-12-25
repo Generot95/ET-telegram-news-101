@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/indonesia-stocks-higher-at-close-of-trade-idx-composite-index-up-005-5102059",
-    "AI|5aa074c8-5df5-30bb-b52a-b595ea0c0377",
-    "AI|47cee045-7c7f-3b00-800f-854df0e817d8",
     "Watchlist|47cee045-7c7f-3b00-800f-854df0e817d8",
     "SG Banks|/companies-markets/capital-markets-currencies/us-stocks-close-higher-third-day-micron-weighs-chip-rally",
     "Watchlist|/companies-markets/capital-markets-currencies/us-stocks-close-higher-third-day-micron-weighs-chip-rally",
@@ -5000,7 +4997,10 @@
     "SG Banks|/companies-markets/seatrium-supplier-bloomfoss-eyes-catalist-listing",
     "Watchlist|/companies-markets/koh-brothers-eco-engineering-close-5-7-higher-following-settlement-jv-partner",
     "Watchlist|/companies-markets/seatrium-supplier-bloomfoss-eyes-catalist-listing",
-    "Watchlist|87eca0c9-d5ae-303c-9aec-c1e00c38a5b1"
+    "Watchlist|87eca0c9-d5ae-303c-9aec-c1e00c38a5b1",
+    "War|eea31b17-0f8c-3ba4-90c2-3dba6be4bd24",
+    "AI|dbcd4a36-2f1d-34e1-8822-7b95296a564c",
+    "Watchlist|dbcd4a36-2f1d-34e1-8822-7b95296a564c"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798200037.7576573,
+  "last_check": 1798200968.2661307,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
