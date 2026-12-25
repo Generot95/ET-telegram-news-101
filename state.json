@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|a0c7bc14-d9a9-3720-a201-d790eec1caa9",
-    "AI|a0c7bc14-d9a9-3720-a201-d790eec1caa9",
-    "AI|807b6d4b-9614-3f0a-9e6f-20e2f63db992",
-    "AI|19330254-86da-31d9-9360-ee06f9488507",
-    "Crypto|807b6d4b-9614-3f0a-9e6f-20e2f63db992",
-    "Crypto|https://www.investing.com/news/cryptocurrency-news/eos-falls-11-in-bearish-trade-5099030",
     "Watchlist|a0c7bc14-d9a9-3720-a201-d790eec1caa9",
     "Watchlist|807b6d4b-9614-3f0a-9e6f-20e2f63db992",
     "War|f48a4b0a-05fd-3132-9696-2a2830ab8351",
@@ -5000,7 +4994,13 @@
     "Watchlist|150d4d28-a62f-3f09-8d0d-f991b3b3fcc7",
     "AI|53974aba-b6ce-367f-bb14-da1f7ecb7be3",
     "Watchlist|53974aba-b6ce-367f-bb14-da1f7ecb7be3",
-    "Iran|https://www.iranintl.com/en/202612251706"
+    "Iran|https://www.iranintl.com/en/202612251706",
+    "Watchlist|09b20f7b-2ec9-3d50-86ba-030d74dbea9f",
+    "AI|09b20f7b-2ec9-3d50-86ba-030d74dbea9f",
+    "AI|7bb0d4a4-5e1a-3c46-882f-cff740d6fc31",
+    "Watchlist|7bb0d4a4-5e1a-3c46-882f-cff740d6fc31",
+    "AI|eff562ac-4e08-306b-ae96-924d247ad26c",
+    "Watchlist|eff562ac-4e08-306b-ae96-924d247ad26c"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798224976.4787443,
+  "last_check": 1798225895.3616693,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
