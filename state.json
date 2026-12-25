@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/harbour-energy-sells-indonesia-assets-to-posco-for-120-mln-93CH-5102006",
-    "AI|https://www.investing.com/news/commodities-news/israel-open-to-syria-dialogue-israeli-pm-says-after-meeting-trump-5102007",
-    "AI|https://www.investing.com/news/analyst-ratings/piper-sandler-initiates-talawar-tx-stock-with-overweight-on-bispecific-drug-potential-93CH-5102008",
-    "AI|https://www.investing.com/news/analyst-ratings/mvb-financial-stock-gets-buy-rating-28-target-from-stonex-on-recovery-outlook-93CH-5102009",
-    "AI|https://www.investing.com/news/stock-market-news/skanska-wins-around-sek-490-mln-wastewater-contract-in-malmo-93CH-5102011",
     "AI|https://www.investing.com/news/analyst-ratings/palvella-therapeutics-stock-reaffirmed-strong-buy-by-raymond-james-on-dsap-trial-start-93CH-5102012",
     "AI|https://www.investing.com/news/analyst-ratings/barclays-initiates-innovage-stock-coverage-with-equalweight-rating-93CH-5102014",
     "AI|https://www.investing.com/news/economic-indicators/sweden-ppi-rises-27-in-november-up-135-yearonyear-93CH-5102015",
@@ -5000,7 +4995,12 @@
     "Cybersecurity|https://www.investing.com/news/economy-news/japan-agrees-record-10-billion-in-us-troop-hosting-payment-5104056",
     "SG Banks|https://www.investing.com/news/economy-news/japan-agrees-record-10-billion-in-us-troop-hosting-payment-5104056",
     "Watchlist|https://www.investing.com/news/economy-news/japan-agrees-record-10-billion-in-us-troop-hosting-payment-5104056",
-    "War|e3d4b754-cebf-3e19-a7f0-c603c1a5b088"
+    "War|e3d4b754-cebf-3e19-a7f0-c603c1a5b088",
+    "AI|ebd88111-ad19-3d24-975b-da18d059b5e1",
+    "Watchlist|ebd88111-ad19-3d24-975b-da18d059b5e1",
+    "Iran|https://www.iranintl.com/en/202612240127",
+    "AI|444a12b5-9c0d-34d9-9016-cb28c2eaab80",
+    "Watchlist|444a12b5-9c0d-34d9-9016-cb28c2eaab80"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798166846.557539,
+  "last_check": 1798167764.5046165,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
