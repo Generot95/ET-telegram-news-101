@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/hub-group-down-10-in-after-hours-as-raymond-james-flags-accounting-uncertainty-5102178",
-    "Watchlist|463749cb-071e-3267-9afe-bf436aa7fe81",
     "Watchlist|https://www.investing.com/news/sec-filings/sable-offshore-amends-credit-agreements-adds-new-loan-tranche-with-15-interest-93CH-5102157",
     "Watchlist|https://www.investing.com/news/insider-trading-news/greenwich-lifesciences-ceo-acquires-nearly-1m-in-stock-93CH-5102161",
     "Watchlist|https://www.investing.com/news/economy-news/european-us-bond-yields-edge-higher-ahead-of-key-inflation-data-5102162",
@@ -5000,7 +4998,9 @@
     "Watchlist|https://www.investing.com/news/company-news/coinbase-says-bug-led-to-theft-of-small-amount-of-corporate-cash-5104119",
     "Watchlist|https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120",
     "War|https://www.investing.com/news/world-news/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire-5102051",
-    "Iran|https://www.iranintl.com/en/202612259333"
+    "Iran|https://www.iranintl.com/en/202612259333",
+    "AI|287dcbd0-5b3d-3804-9429-df2937e686cf",
+    "Watchlist|f677fa9a-6f09-3970-b151-67256f248c05"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798236007.9384718,
+  "last_check": 1798236946.6769028,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
