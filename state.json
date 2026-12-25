@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|a0c7bc14-d9a9-3720-a201-d790eec1caa9",
-    "Watchlist|807b6d4b-9614-3f0a-9e6f-20e2f63db992",
-    "War|f48a4b0a-05fd-3132-9696-2a2830ab8351",
-    "AI|c06ae8d6-ab73-3774-aa93-6767021c1276",
-    "AI|c6f89230-28c5-38a3-b8e1-af8f9c376c50",
-    "AI|ff851edb-1072-3bc3-89d7-5c926b373dab",
-    "AI|20626d65-33c4-336e-94bd-3ee1cf380050",
-    "Watchlist|20626d65-33c4-336e-94bd-3ee1cf380050",
-    "AI|0fe9fb8c-4449-3756-8727-120c34290700",
     "AI|5a2c03cc-bcbe-3960-8074-367856c51f0b",
     "AI|d90c1302-0923-3835-b1dd-d53c94a35a0e",
     "AI|a9081027-0d09-34c6-9157-b0ebcde31077",
@@ -5000,7 +4991,16 @@
     "AI|7bb0d4a4-5e1a-3c46-882f-cff740d6fc31",
     "Watchlist|7bb0d4a4-5e1a-3c46-882f-cff740d6fc31",
     "AI|eff562ac-4e08-306b-ae96-924d247ad26c",
-    "Watchlist|eff562ac-4e08-306b-ae96-924d247ad26c"
+    "Watchlist|eff562ac-4e08-306b-ae96-924d247ad26c",
+    "AI|https://www.investing.com/news/stock-market-news/goods-trade-balance-and-retail-inventories-among-key-data-due-monday-93CH-5104111",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/goods-trade-balance-and-retail-inventories-among-key-data-due-monday-93CH-5104111",
+    "SG Banks|https://www.investing.com/news/stock-market-news/goods-trade-balance-and-retail-inventories-among-key-data-due-monday-93CH-5104111",
+    "Watchlist|https://www.investing.com/news/stock-market-news/goods-trade-balance-and-retail-inventories-among-key-data-due-monday-93CH-5104111",
+    "AI|18fd2760-5d8e-3179-b3b0-38b497752ad7",
+    "Watchlist|18fd2760-5d8e-3179-b3b0-38b497752ad7",
+    "AI|f7bd2956-b589-306f-b566-4da72c50e7cf",
+    "Watchlist|a230d0c9-f192-328a-98a9-59abeca827a3",
+    "Watchlist|f7bd2956-b589-306f-b566-4da72c50e7cf"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798225895.3616693,
+  "last_check": 1798226822.9438682,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
