@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/jefferies-reiterates-anthropic-as-top-pick-after-opus-56-launch-5102020",
-    "Cybersecurity|https://www.investing.com/news/company-news/uxin-gets-nasdaq-noncompliance-notice-over-minimum-bid-price-93CH-5102024",
-    "SG Banks|https://www.investing.com/news/stock-market-news/solar-foods-signs-us-supply-deal-for-solein-protein-ingredient-93CH-5102021",
-    "SG Banks|https://www.investing.com/news/economic-indicators/hungary-posts-458m-current-account-surplus-in-q3-2026-93CH-5102023",
-    "SG Banks|https://www.investing.com/news/stock-market-news/jefferies-reiterates-anthropic-as-top-pick-after-opus-56-launch-5102020",
     "SG Banks|https://www.investing.com/news/company-news/uxin-gets-nasdaq-noncompliance-notice-over-minimum-bid-price-93CH-5102024",
     "Watchlist|https://www.investing.com/news/stock-market-news/solar-foods-signs-us-supply-deal-for-solein-protein-ingredient-93CH-5102021",
     "Watchlist|https://www.investing.com/news/economic-indicators/hungary-posts-458m-current-account-surplus-in-q3-2026-93CH-5102023",
@@ -5000,7 +4995,12 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/japan-tobacco-shares-rise-as-imperial-brands-signals-support-for-joint-altria-bid-5104066",
     "Watchlist|https://www.investing.com/news/stock-market-news/japan-tobacco-shares-rise-as-imperial-brands-signals-support-for-joint-altria-bid-5104066",
     "AI|9706f0af-3b6a-39f8-af86-305114fcab0e",
-    "Watchlist|9706f0af-3b6a-39f8-af86-305114fcab0e"
+    "Watchlist|9706f0af-3b6a-39f8-af86-305114fcab0e",
+    "SG Banks|https://www.channelnewsasia.com/east-asia/asian-markets-mixed-us-china-trade-truce-offsets-chip-tensions-6736811",
+    "AI|https://www.investing.com/news/stock-market-news/china-plans-higher-fiscal-spending-in-2027-to-support-economic-growth-93CH-5104069",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/china-plans-higher-fiscal-spending-in-2027-to-support-economic-growth-93CH-5104069",
+    "SG Banks|https://www.investing.com/news/stock-market-news/china-plans-higher-fiscal-spending-in-2027-to-support-economic-growth-93CH-5104069",
+    "Watchlist|https://www.investing.com/news/stock-market-news/china-plans-higher-fiscal-spending-in-2027-to-support-economic-growth-93CH-5104069"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798179768.4699,
+  "last_check": 1798180717.5823367,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
