@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/philippine-congress-approves-vicente-sotto-as-vice-president-5101998",
-    "AI|https://www.investing.com/news/stock-market-news/munters-sells-foodtech-unit-speria-to-big-dutchman-for-27-bln-93CH-5101999",
-    "AI|https://www.investing.com/news/analyst-ratings/finwise-bancorp-stock-gets-buy-rating-18-target-from-stonex-93CH-5102000",
-    "Cybersecurity|https://www.investing.com/news/forex-news/australias-perpetual-faces-kkr-court-action-over-scrapped-a218-billion-deal-5101973",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/bravida-wins-sek-18b-atnorth-data-center-deal-in-sweden-93CH-5101993",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/intertek-stock-rating-cut-to-neutral-by-ubs-on-eqt-acquisition-progress-93CH-5101994",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/stephens-upgrades-trex-stock-rating-to-overweight-on-strong-decking-demand-93CH-5101995",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/philippine-congress-approves-vicente-sotto-as-vice-president-5101998",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/munters-sells-foodtech-unit-speria-to-big-dutchman-for-27-bln-93CH-5101999",
     "Cybersecurity|https://www.investing.com/news/analyst-ratings/finwise-bancorp-stock-gets-buy-rating-18-target-from-stonex-93CH-5102000",
@@ -5000,7 +4993,14 @@
     "Crypto|0edcd801-cc22-3de8-9e56-c9a83b5599cd",
     "Crypto|f7743027-4e95-3e58-9e31-af25456f56ed",
     "SG Banks|https://www.straitstimes.com/business/core-inflation-in-japans-capital-accelerates-cements-case-for-more-boj-hikes",
-    "Crypto|0ef05098-66a4-3d03-b0e3-474428aac749"
+    "Crypto|0ef05098-66a4-3d03-b0e3-474428aac749",
+    "SG Banks|https://www.straitstimes.com/business/indian-tax-agency-summonses-samsungs-south-west-asia-ceo-and-others-sources-say",
+    "AI|https://www.investing.com/news/economy-news/japans-cabinet-approves-record-budget-raising-sustainability-questions-5104052",
+    "Cybersecurity|https://www.investing.com/news/economy-news/japans-cabinet-approves-record-budget-raising-sustainability-questions-5104052",
+    "SG Banks|https://www.investing.com/news/economy-news/japans-cabinet-approves-record-budget-raising-sustainability-questions-5104052",
+    "Watchlist|https://www.investing.com/news/economy-news/japans-cabinet-approves-record-budget-raising-sustainability-questions-5104052",
+    "Crypto|e7ab0e71-cce3-3163-92cc-e3f1dd3d3be9",
+    "SG Banks|https://www.channelnewsasia.com/business/core-inflation-in-japans-capital-hits-1-12-year-high-cements-case-more-boj-hikes-6736606"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798158548.4463253,
+  "last_check": 1798159457.3418703,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
