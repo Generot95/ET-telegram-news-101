@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|efd244f7-3a0f-3845-8377-493c6be829ef",
-    "War|WP-MKTW-0005398355",
     "AI|efd244f7-3a0f-3845-8377-493c6be829ef",
     "AI|WP-MKTW-0005398355",
     "Cybersecurity|WP-MKTW-0005398355",
@@ -5000,7 +4998,9 @@
     "AI|3fd425ca-4b83-3b48-824c-7099d5e7131a",
     "Watchlist|3fd425ca-4b83-3b48-824c-7099d5e7131a",
     "AI|f32d384f-6ecb-3a19-86e4-cd4cc97a48d7",
-    "Watchlist|f32d384f-6ecb-3a19-86e4-cd4cc97a48d7"
+    "Watchlist|f32d384f-6ecb-3a19-86e4-cd4cc97a48d7",
+    "Crypto|2a682197-9293-3e03-b115-d21c21d1bc48",
+    "Cybersecurity|48c3261b-65f3-3900-aca9-e87a60c267cc"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798239707.068727,
+  "last_check": 1798240623.273691,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
