@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/analyst-ratings/palvella-therapeutics-stock-reaffirmed-strong-buy-by-raymond-james-on-dsap-trial-start-93CH-5102012",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/barclays-initiates-innovage-stock-coverage-with-equalweight-rating-93CH-5102014",
-    "Watchlist|https://www.investing.com/news/economic-indicators/sweden-ppi-rises-27-in-november-up-135-yearonyear-93CH-5102015",
-    "SG Banks|https://www.channelnewsasia.com/business/thai-central-bank-keeps-key-interest-rate-unchanged-6733701",
-    "SG Banks|https://www.channelnewsasia.com/business/german-minister-urges-tiktok-open-european-ownership-talks-6733771",
     "SG Banks|https://www.channelnewsasia.com/business/japan-eyes-record-938-billion-budget-limits-borrowing-strong-tax-revenue-6733496",
     "Watchlist|85e682da-50e4-35d0-850b-43e1b89d0d81",
     "AI|https://www.investing.com/news/stock-market-news/freenet-raises-2026-guidance-after-telefonica-deal-5102016",
@@ -5000,7 +4995,12 @@
     "AI|552d8ff2-99fd-3884-bc9d-566e3a855484",
     "Watchlist|552d8ff2-99fd-3884-bc9d-566e3a855484",
     "AI|3608148a-4bc3-3111-bfec-8a9882a2c3b5",
-    "Watchlist|3608148a-4bc3-3111-bfec-8a9882a2c3b5"
+    "Watchlist|3608148a-4bc3-3111-bfec-8a9882a2c3b5",
+    "AI|https://www.investing.com/news/stock-market-news/chinese-rare-earth-stocks-rally-as-us-chip-curbs-raise-retaliation-risk-5104061",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/chinese-rare-earth-stocks-rally-as-us-chip-curbs-raise-retaliation-risk-5104061",
+    "SG Banks|https://www.investing.com/news/stock-market-news/chinese-rare-earth-stocks-rally-as-us-chip-curbs-raise-retaliation-risk-5104061",
+    "Watchlist|https://www.investing.com/news/stock-market-news/chinese-rare-earth-stocks-rally-as-us-chip-curbs-raise-retaliation-risk-5104061",
+    "War|acf0c834-0777-3858-9ea9-df86d58e8cdf"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798173299.4366753,
+  "last_check": 1798174222.013364,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
