@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/why-is-alstom-stock-rallying-today-93CH-5102046",
-    "AI|https://www.investing.com/news/economy-news/china-weighs-rare-earth-export-ban-in-retaliation-for-us-chip-bill--report-5102043",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-prosus-stock-rallying-today-93CH-5102047",
-    "AI|https://www.investing.com/news/stock-market-news/toyota-nissan-in-talks-on-engine-supply-capital-tieup-nikkei-says-5102041",
-    "AI|https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-freenet-stock-rallying-today-93CH-5102049",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-alibaba-stock-rallying-today-93CH-5102039",
     "AI|https://www.investing.com/news/stock-market-news/why-is-stellantis-stock-gaining-today-93CH-5102040",
     "Cybersecurity|https://www.investing.com/news/analyst-ratings/hub-group-stock-rating-downgraded-by-raymond-james-on-accounting-uncertainty-93CH-5102042",
     "Cybersecurity|https://www.investing.com/news/economy-news/trump-on-chipexport-controls-pce-data-ahead--whats-moving-markets-5102045",
@@ -5000,7 +4993,14 @@
     "Watchlist|82678bd8-16b7-31aa-bf06-f4343db68d7d",
     "War|WP-MKTW-0005396130",
     "AI|WP-MKTW-0005396130",
-    "Cybersecurity|WP-MKTW-0005396130"
+    "Cybersecurity|WP-MKTW-0005396130",
+    "Cybersecurity|85b3a814-2639-3342-a828-b2439e485cd9",
+    "Crypto|971cff58-5e12-3d3a-8b62-79ffcc49897d",
+    "Watchlist|85b3a814-2639-3342-a828-b2439e485cd9",
+    "Watchlist|26471dc9-b00d-3708-a0fe-fcc4de7ae8f2",
+    "AI|26471dc9-b00d-3708-a0fe-fcc4de7ae8f2",
+    "AI|55b1f355-7982-3b75-9b18-76b8a0869d0d",
+    "Watchlist|55b1f355-7982-3b75-9b18-76b8a0869d0d"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798193611.197396,
+  "last_check": 1798194519.967774,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
