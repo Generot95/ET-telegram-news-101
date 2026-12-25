@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/raymond-james-sees-improving-european-airline-pricing-environment-favours-this-st-5102067",
-    "Cybersecurity|https://www.investing.com/news/economy-news/entity-backed-by-uaes-zayed-al-nahyan-divests-stake-in-trumpbacked-crypto-venture-wsj-reports-5102063",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-kb-home-stock-sliding-today-93CH-5102064",
-    "Cybersecurity|https://www.investing.com/news/economy-news/texas-scores-legal-win-in-suit-over-tiktoks-parental-controls-5101453",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/india-stocks-mixed-at-close-of-trade-nifty-50-down-002-5102065",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/raymond-james-sees-improving-european-airline-pricing-environment-favours-this-st-5102067",
-    "SG Banks|https://www.investing.com/news/economy-news/entity-backed-by-uaes-zayed-al-nahyan-divests-stake-in-trumpbacked-crypto-venture-wsj-reports-5102063",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-kb-home-stock-sliding-today-93CH-5102064",
-    "SG Banks|https://www.investing.com/news/economy-news/texas-scores-legal-win-in-suit-over-tiktoks-parental-controls-5101453",
     "SG Banks|https://www.investing.com/news/stock-market-news/india-stocks-mixed-at-close-of-trade-nifty-50-down-002-5102065",
     "SG Banks|https://www.investing.com/news/stock-market-news/raymond-james-sees-improving-european-airline-pricing-environment-favours-this-st-5102067",
     "Watchlist|https://www.investing.com/news/economy-news/entity-backed-by-uaes-zayed-al-nahyan-divests-stake-in-trumpbacked-crypto-venture-wsj-reports-5102063",
@@ -5000,7 +4991,16 @@
     "Crypto|01217ac8-c955-30b3-b3e2-d013ac99e25f",
     "Cybersecurity|13145ec1-8873-3c4e-83af-6d7e04b59fd4",
     "Crypto|402d629d-2425-31e6-bc24-03fd532b0110",
-    "AI|a2913136-9cc6-3db3-adfe-ec3f9b556aa9"
+    "AI|a2913136-9cc6-3db3-adfe-ec3f9b556aa9",
+    "AI|49d81bfb-5789-3f62-b8f2-6a694a48fa89",
+    "Watchlist|49d81bfb-5789-3f62-b8f2-6a694a48fa89",
+    "AI|222abc78-b24a-31e0-aa34-68395b92e446",
+    "Watchlist|222abc78-b24a-31e0-aa34-68395b92e446",
+    "AI|e480991f-c16d-3e28-aa8c-be1caf2b60b7",
+    "Iran|https://www.iranintl.com/en/202612255046",
+    "Iran|https://www.iranintl.com/en/202612250566",
+    "AI|60b0c755-36a2-4bff-ac73-89228a11e71f",
+    "Watchlist|60b0c755-36a2-4bff-ac73-89228a11e71f"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798206501.6824515,
+  "last_check": 1798207432.1004705,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
