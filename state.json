@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|/companies-markets/capital-markets-currencies/us-stocks-sp-500-nasdaq-open-subdued-micron-results-halt-ai-rally",
     "Watchlist|/companies-markets/capital-markets-currencies/us-stocks-sp-500-nasdaq-open-subdued-micron-results-halt-ai-rally",
     "AI|46c24dab-3b4b-3cf0-81c4-29c1d38f4a99",
     "SG Banks|/singapore/most-coe-premiums-fall-cat-b-prices-down-30-s90001",
@@ -5000,7 +4999,8 @@
     "Watchlist|96c81fff-356c-33e7-9299-950b46f549c3",
     "Watchlist|566d3b33-d157-3ab4-b154-ebc17928e006",
     "AI|96c81fff-356c-33e7-9299-950b46f549c3",
-    "AI|566d3b33-d157-3ab4-b154-ebc17928e006"
+    "AI|566d3b33-d157-3ab4-b154-ebc17928e006",
+    "Crypto|aa4edd8c-1fde-3dcf-bb9e-3884d05e7c93"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798191754.9450228,
+  "last_check": 1798192687.60723,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
