@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/sec-filings/blueport-acquisition-shareholders-to-vote-on-singauto-business-combination-and-abu-dhabi-asset-sale-93CH-5102134",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/news-corp-updates-on-ongoing-1-billion-stock-repurchase-program-93CH-5102139",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/spacex-stock-rating-upgraded-by-erste-group-on-ai-and-starlink-growth-93CH-5102141",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/erste-group-upgrades-broadcom-stock-rating-on-ai-revenue-surge-93CH-5102140",
     "Cybersecurity|https://www.investing.com/news/analyst-ratings/erste-group-downgrades-ebay-stock-rating-on-restructuring-and-gamestop-deal-risk-93CH-5102142",
     "Cybersecurity|https://www.investing.com/news/sec-filings/concord-acquisition-corp-ii-extends-deadline-for-business-combination-to-2027-93CH-5102153",
     "Cybersecurity|https://www.investing.com/news/company-news/aura-minerals-secures-coppergold-rights-in-brazils-carajas-93CH-5102154",
@@ -5000,7 +4996,11 @@
     "Watchlist|https://www.investing.com/news/press-releases/bo-international-strengthens-essential-oil-production-portfolio-for-international-businesses-5104108",
     "AI|390c97db-1240-3710-8ba3-6409b3cf81bb",
     "Crypto|a912aaa0-acd4-3ea4-9811-9bb445e0ad58",
-    "Watchlist|390c97db-1240-3710-8ba3-6409b3cf81bb"
+    "Watchlist|390c97db-1240-3710-8ba3-6409b3cf81bb",
+    "AI|5d1c8e34-60f2-3ba6-bcee-ea696097223d",
+    "Crypto|13a1a4ee-1e6d-3c41-b158-b40edcd33532",
+    "AI|3c139713-9b00-37fe-8e87-d13dd2b0c457",
+    "Watchlist|3c139713-9b00-37fe-8e87-d13dd2b0c457"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798220366.586102,
+  "last_check": 1798221273.26101,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
