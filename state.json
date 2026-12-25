@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-tomtom-stock-surging-today-93CH-5102132",
-    "SG Banks|https://www.investing.com/news/sec-filings/blueport-acquisition-shareholders-to-vote-on-singauto-business-combination-and-abu-dhabi-asset-sale-93CH-5102134",
-    "SG Banks|https://www.investing.com/news/sec-filings/news-corp-updates-on-ongoing-1-billion-stock-repurchase-program-93CH-5102139",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/spacex-stock-rating-upgraded-by-erste-group-on-ai-and-starlink-growth-93CH-5102141",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/erste-group-upgrades-broadcom-stock-rating-on-ai-revenue-surge-93CH-5102140",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/erste-group-downgrades-ebay-stock-rating-on-restructuring-and-gamestop-deal-risk-93CH-5102142",
-    "SG Banks|https://www.investing.com/news/sec-filings/concord-acquisition-corp-ii-extends-deadline-for-business-combination-to-2027-93CH-5102153",
-    "SG Banks|https://www.investing.com/news/company-news/aura-minerals-secures-coppergold-rights-in-brazils-carajas-93CH-5102154",
-    "Watchlist|19330254-86da-31d9-9360-ee06f9488507",
-    "Watchlist|e2d4b844-aafb-3282-a519-f56154b3aee9",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-tomtom-stock-surging-today-93CH-5102132",
-    "Watchlist|https://www.investing.com/news/sec-filings/blueport-acquisition-shareholders-to-vote-on-singauto-business-combination-and-abu-dhabi-asset-sale-93CH-5102134",
     "Watchlist|https://www.investing.com/news/sec-filings/news-corp-updates-on-ongoing-1-billion-stock-repurchase-program-93CH-5102139",
     "Watchlist|https://www.investing.com/news/analyst-ratings/spacex-stock-rating-upgraded-by-erste-group-on-ai-and-starlink-growth-93CH-5102141",
     "Watchlist|https://www.investing.com/news/analyst-ratings/erste-group-upgrades-broadcom-stock-rating-on-ai-revenue-surge-93CH-5102140",
@@ -5000,7 +4988,19 @@
     "Watchlist|3c139713-9b00-37fe-8e87-d13dd2b0c457",
     "AI|760f1b7b-acbd-3a17-999d-1ce45f3d45be",
     "Crypto|60b3eb1b-bf4b-313e-9de8-0ac475737074",
-    "Watchlist|760f1b7b-acbd-3a17-999d-1ce45f3d45be"
+    "Watchlist|760f1b7b-acbd-3a17-999d-1ce45f3d45be",
+    "AI|813bbb21-0fe5-34da-b8e0-21b48b3b50fb",
+    "Watchlist|813bbb21-0fe5-34da-b8e0-21b48b3b50fb",
+    "Watchlist|b2532521-78dd-3307-bf82-8cf5c71db807",
+    "AI|de1a9870-9f55-3dc6-ae6e-bc116aada78c",
+    "AI|b538fd37-5c22-35e0-bee6-24874e563b00",
+    "Crypto|de1a9870-9f55-3dc6-ae6e-bc116aada78c",
+    "Watchlist|de1a9870-9f55-3dc6-ae6e-bc116aada78c",
+    "Watchlist|b538fd37-5c22-35e0-bee6-24874e563b00",
+    "AI|3f51a49c-c8e5-348c-907d-3ac42f5a5472",
+    "AI|c81d54d5-04c9-33b8-a93c-97111f8b311c",
+    "Watchlist|3f51a49c-c8e5-348c-907d-3ac42f5a5472",
+    "Watchlist|c81d54d5-04c9-33b8-a93c-97111f8b311c"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798222202.1083045,
+  "last_check": 1798223119.4396682,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
