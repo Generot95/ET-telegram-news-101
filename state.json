@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.channelnewsasia.com/business/us-fcc-clears-sale-telecom-italias-subsea-unit-6733841",
-    "Watchlist|e41570d9-9987-3508-800a-86c376a2b5a3",
-    "Watchlist|6f5e6b25-3086-379d-8fb6-1af21664dfd6",
-    "AI|6f5e6b25-3086-379d-8fb6-1af21664dfd6",
-    "AI|https://www.investing.com/news/stock-market-news/up-62-since-april-target-hikes-send-this-aipicked-health-stock-to-a-new-record-5102029",
-    "AI|https://www.investing.com/news/stock-market-news/alstom-shares-jump-after-107-mln-brazil-metro-contract-5102033",
-    "AI|https://www.investing.com/news/economic-indicators/spain-gdp-grows-07-in-q3-up-27-yearonyear-93CH-5102034",
     "AI|https://www.investing.com/news/stock-market-news/prosus-shares-rise-after-tencent-jumps-on-report-of-intel-ai-chip-commitments-5102035",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/up-62-since-april-target-hikes-send-this-aipicked-health-stock-to-a-new-record-5102029",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/alstom-shares-jump-after-107-mln-brazil-metro-contract-5102033",
@@ -5000,7 +4993,14 @@
     "SG Banks|https://www.investing.com/news/economy-news/china-warns-of-resolute-countermeasures-against-new-us-chip-export-rules-5104073",
     "SG Banks|https://www.investing.com/news/commodities-news/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say-5104074",
     "Watchlist|https://www.investing.com/news/economy-news/china-warns-of-resolute-countermeasures-against-new-us-chip-export-rules-5104073",
-    "Watchlist|https://www.investing.com/news/commodities-news/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say-5104074"
+    "Watchlist|https://www.investing.com/news/commodities-news/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say-5104074",
+    "Watchlist|dcbb34c8-7630-300e-b446-2bec3d327f8f",
+    "AI|dcbb34c8-7630-300e-b446-2bec3d327f8f",
+    "Crypto|247d161b-acad-322a-a503-1a3d5fa54236",
+    "Crypto|aa06bc44-6189-3dd5-a8c0-36087615fea0",
+    "AI|1773d3bb-e3d8-35ef-a7de-dd4720a1e58f",
+    "Watchlist|1773d3bb-e3d8-35ef-a7de-dd4720a1e58f",
+    "Watchlist|02d7c7fa-08ab-3d8b-a3aa-db20eb92d2ec"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798189906.8725061,
+  "last_check": 1798190840.2186108,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
