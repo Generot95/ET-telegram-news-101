@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|efc49ad0-c831-3e20-afa4-6fd592ae9a0f",
-    "Watchlist|253ba39c-a648-37f8-92cb-65b6a94723bb",
     "War|5644742a-10a7-30bf-bbe2-0ca456a8d067",
     "Iran|https://www.iranintl.com/en/202612217216",
     "SG Banks|https://www.straitstimes.com/business/companies-markets/us-stocks-wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb",
@@ -5000,7 +4998,9 @@
     "Watchlist|32c8bdb6-f1a5-3c66-bc14-3a31f2d8108b",
     "Watchlist|38b53ae2-b928-372f-bf9a-e5e44534d1cf",
     "AI|54009f78-8c6b-383f-b0d2-8f8366516671",
-    "Watchlist|54009f78-8c6b-383f-b0d2-8f8366516671"
+    "Watchlist|54009f78-8c6b-383f-b0d2-8f8366516671",
+    "Cybersecurity|e1dfd85e-05d6-39af-af46-c732d8518644",
+    "SG Banks|efc49ad0-c831-3e20-afa4-6fd592ae9a0f"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798213895.0029054,
+  "last_check": 1798214832.5393085,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
