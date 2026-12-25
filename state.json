@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/us-fcc-clears-sale-of-telecom-italias-subsea-unit-5102031",
-    "SG Banks|https://www.investing.com/news/stock-market-news/toyota-recalls-over-146000-hybrid-vehicles-in-us-over-possible-engine-stallnhtsa-says-5102032",
-    "Watchlist|https://www.investing.com/news/economy-news/india-court-sets-aside-order-for-franklin-templeton-to-refund-5-billion-rupees-to-investors-5102025",
-    "Watchlist|https://www.investing.com/news/company-news/moodys-affirms-credit-ratings-of-freedom-holdings-insurance-subsidiaries-with-stable-outlooks-5102026",
-    "Watchlist|https://www.investing.com/news/stock-market-news/jefferies-warns-of-growing-uschina-friction-in-2027-flags-key-investment-risks-5102027",
-    "Watchlist|https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-rise-ahead-of-key-us-inflation-data-5102028",
-    "Watchlist|https://www.investing.com/news/stock-market-news/european-shares-rise-on-strength-in-banks-defence-stocks-5102030",
-    "Watchlist|https://www.investing.com/news/stock-market-news/us-fcc-clears-sale-of-telecom-italias-subsea-unit-5102031",
-    "Watchlist|https://www.investing.com/news/stock-market-news/toyota-recalls-over-146000-hybrid-vehicles-in-us-over-possible-engine-stallnhtsa-says-5102032",
     "SG Banks|https://www.channelnewsasia.com/business/us-fcc-clears-sale-telecom-italias-subsea-unit-6733841",
     "Watchlist|e41570d9-9987-3508-800a-86c376a2b5a3",
     "Watchlist|6f5e6b25-3086-379d-8fb6-1af21664dfd6",
@@ -5000,7 +4991,16 @@
     "Cybersecurity|https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072",
     "SG Banks|https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072",
     "Watchlist|https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072",
-    "Iran|https://www.iranintl.com/en/202612258424"
+    "Iran|https://www.iranintl.com/en/202612258424",
+    "War|https://www.investing.com/news/commodities-news/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say-5104074",
+    "AI|https://www.investing.com/news/economy-news/china-warns-of-resolute-countermeasures-against-new-us-chip-export-rules-5104073",
+    "AI|https://www.investing.com/news/commodities-news/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say-5104074",
+    "Cybersecurity|https://www.investing.com/news/economy-news/china-warns-of-resolute-countermeasures-against-new-us-chip-export-rules-5104073",
+    "Cybersecurity|https://www.investing.com/news/commodities-news/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say-5104074",
+    "SG Banks|https://www.investing.com/news/economy-news/china-warns-of-resolute-countermeasures-against-new-us-chip-export-rules-5104073",
+    "SG Banks|https://www.investing.com/news/commodities-news/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say-5104074",
+    "Watchlist|https://www.investing.com/news/economy-news/china-warns-of-resolute-countermeasures-against-new-us-chip-export-rules-5104073",
+    "Watchlist|https://www.investing.com/news/commodities-news/several-people-injured-in-strikes-on-ukraines-zaporizhzhia-authorities-say-5104074"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798188984.619602,
+  "last_check": 1798189906.8725061,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-24"
