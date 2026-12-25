@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|5a2c03cc-bcbe-3960-8074-367856c51f0b",
-    "AI|d90c1302-0923-3835-b1dd-d53c94a35a0e",
-    "AI|a9081027-0d09-34c6-9157-b0ebcde31077",
-    "AI|37dbe761-d763-3f57-bf59-9201b7f39d15",
-    "Watchlist|5a2c03cc-bcbe-3960-8074-367856c51f0b",
-    "Watchlist|c6f89230-28c5-38a3-b8e1-af8f9c376c50",
     "Watchlist|d90c1302-0923-3835-b1dd-d53c94a35a0e",
     "Watchlist|a9081027-0d09-34c6-9157-b0ebcde31077",
     "Watchlist|37dbe761-d763-3f57-bf59-9201b7f39d15",
@@ -5000,7 +4994,13 @@
     "Watchlist|18fd2760-5d8e-3179-b3b0-38b497752ad7",
     "AI|f7bd2956-b589-306f-b566-4da72c50e7cf",
     "Watchlist|a230d0c9-f192-328a-98a9-59abeca827a3",
-    "Watchlist|f7bd2956-b589-306f-b566-4da72c50e7cf"
+    "Watchlist|f7bd2956-b589-306f-b566-4da72c50e7cf",
+    "AI|4d9dac64-0066-30a1-9a01-bdda83405af1",
+    "AI|481b178a-4806-32e9-8193-3bfc507b96c6",
+    "Watchlist|4d9dac64-0066-30a1-9a01-bdda83405af1",
+    "Watchlist|481b178a-4806-32e9-8193-3bfc507b96c6",
+    "Crypto|8bfcbd23-4c54-3d88-8781-22b066884782",
+    "Crypto|373615da-560d-35f1-a062-971a44db8c61"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798226822.9438682,
+  "last_check": 1798227742.3614168,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
