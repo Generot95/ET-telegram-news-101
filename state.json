@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Iran|https://www.iranintl.com/en/202612188187",
-    "AI|13beb6b6-f640-34d6-b69b-aa5d9775fa0b",
-    "SG Banks|https://www.channelnewsasia.com/business/portugal-puts-cyber-crisis-office-alert-ai-driven-attacks-surge-6733926",
-    "Watchlist|13beb6b6-f640-34d6-b69b-aa5d9775fa0b",
-    "Crypto|a54b24fe-be8a-32a4-b351-358c6e123c8d",
-    "AI|1f707adb-0630-38a4-b6bc-bb5457346e42",
-    "Watchlist|1f707adb-0630-38a4-b6bc-bb5457346e42",
-    "AI|f198300b-7481-35a3-9589-29b141248b41",
-    "Watchlist|f198300b-7481-35a3-9589-29b141248b41",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-harbour-energy-stock-sliding-today-93CH-5102050",
-    "AI|https://www.investing.com/news/stock-market-news/jefferies-flags-aidriven-beauty-shakeup-names-sector-winners-5102058",
-    "Crypto|77bcd775-5374-393a-bc9d-56076bfae81c",
     "Crypto|e10c838c-d6f9-3436-97fc-c98a15014e88",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-harbour-energy-stock-sliding-today-93CH-5102050",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/jefferies-flags-aidriven-beauty-shakeup-names-sector-winners-5102058",
@@ -5000,7 +4988,19 @@
     "Watchlist|https://www.investing.com/news/economy-news/south-korea-customs-says-suspected-ai-hack-leaked-personal-data-5104080",
     "AI|cfa0230a-686a-3190-a7ea-f4d786b7a4b1",
     "Watchlist|cfa0230a-686a-3190-a7ea-f4d786b7a4b1",
-    "Iran|https://www.iranintl.com/en/202612218682"
+    "Iran|https://www.iranintl.com/en/202612218682",
+    "Crypto|4608c975-23d6-3aba-a585-61eb9f77fb17",
+    "SG Banks|https://www.channelnewsasia.com/business/uzbek-president-promises-banking-privatisations-and-ipos-in-2027-6736971",
+    "AI|df2ab990-7c4a-3a54-99ad-7b4a8efe18e9",
+    "AI|https://www.investing.com/news/investment-ideas/investingpros-fair-value-flagged-top-financials-56-plunge-one-month-early-93CH-5104081",
+    "AI|https://www.investing.com/news/investment-ideas/fulgent-genetics-surged-64-after-investingpro-flagged-it-as-undervalued-93CH-5104082",
+    "Cybersecurity|https://www.investing.com/news/investment-ideas/investingpros-fair-value-flagged-top-financials-56-plunge-one-month-early-93CH-5104081",
+    "Cybersecurity|https://www.investing.com/news/investment-ideas/fulgent-genetics-surged-64-after-investingpro-flagged-it-as-undervalued-93CH-5104082",
+    "SG Banks|https://www.investing.com/news/investment-ideas/investingpros-fair-value-flagged-top-financials-56-plunge-one-month-early-93CH-5104081",
+    "SG Banks|https://www.investing.com/news/investment-ideas/fulgent-genetics-surged-64-after-investingpro-flagged-it-as-undervalued-93CH-5104082",
+    "Watchlist|df2ab990-7c4a-3a54-99ad-7b4a8efe18e9",
+    "Watchlist|https://www.investing.com/news/investment-ideas/investingpros-fair-value-flagged-top-financials-56-plunge-one-month-early-93CH-5104081",
+    "Watchlist|https://www.investing.com/news/investment-ideas/fulgent-genetics-surged-64-after-investingpro-flagged-it-as-undervalued-93CH-5104082"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,8 +5091,8 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798196360.5944705,
+  "last_check": 1798197293.3127415,
   "last_board": "2026-10-27",
   "commands_version": 9,
-  "last_report": "2026-12-24"
+  "last_report": "2026-12-25"
 }
