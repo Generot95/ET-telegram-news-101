@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|d90c1302-0923-3835-b1dd-d53c94a35a0e",
-    "Watchlist|a9081027-0d09-34c6-9157-b0ebcde31077",
-    "Watchlist|37dbe761-d763-3f57-bf59-9201b7f39d15",
     "Watchlist|ff851edb-1072-3bc3-89d7-5c926b373dab",
     "Watchlist|c06ae8d6-ab73-3774-aa93-6767021c1276",
     "Watchlist|0fe9fb8c-4449-3756-8727-120c34290700",
@@ -5000,7 +4997,10 @@
     "Watchlist|4d9dac64-0066-30a1-9a01-bdda83405af1",
     "Watchlist|481b178a-4806-32e9-8193-3bfc507b96c6",
     "Crypto|8bfcbd23-4c54-3d88-8781-22b066884782",
-    "Crypto|373615da-560d-35f1-a062-971a44db8c61"
+    "Crypto|373615da-560d-35f1-a062-971a44db8c61",
+    "Crypto|34a7205c-38b7-33c2-8849-c8aa2c917b4d",
+    "Cybersecurity|204b56ec-c50b-34e2-a9f4-7479caaf6aca",
+    "Watchlist|204b56ec-c50b-34e2-a9f4-7479caaf6aca"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798227742.3614168,
+  "last_check": 1798228653.157008,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
