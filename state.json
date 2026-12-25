@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|774274f4-a5c6-31da-bc22-19174f9ac770",
-    "Watchlist|774274f4-a5c6-31da-bc22-19174f9ac770",
-    "Crypto|ef509ccc-9f67-3a56-8eab-ac49547a48e4",
-    "AI|487b1c9f-e475-37be-ad8d-2a6e12b5cff5",
     "Watchlist|487b1c9f-e475-37be-ad8d-2a6e12b5cff5",
     "AI|747d1583-a722-44ca-950a-90748256a14c",
     "AI|291cd88f-7e7e-4856-b387-9a80bb38ff3d",
@@ -5000,7 +4996,11 @@
     "Cybersecurity|https://www.investing.com/news/economy-news/russia-strikes-kyiv-within-hours-of-christmas-ceasefire-end-5104122",
     "SG Banks|https://www.investing.com/news/economy-news/russia-strikes-kyiv-within-hours-of-christmas-ceasefire-end-5104122",
     "Watchlist|https://www.investing.com/news/economy-news/russia-strikes-kyiv-within-hours-of-christmas-ceasefire-end-5104122",
-    "AI|0be8e121-2b55-334c-9ba3-8f5b406c154b"
+    "AI|0be8e121-2b55-334c-9ba3-8f5b406c154b",
+    "AI|https://www.investing.com/news/economy-news/kataib-hezbollah-claims-strike-on-us-base-in-kuwait-after-iraq-attack-5104123",
+    "Cybersecurity|https://www.investing.com/news/economy-news/kataib-hezbollah-claims-strike-on-us-base-in-kuwait-after-iraq-attack-5104123",
+    "SG Banks|https://www.investing.com/news/economy-news/kataib-hezbollah-claims-strike-on-us-base-in-kuwait-after-iraq-attack-5104123",
+    "Watchlist|https://www.investing.com/news/economy-news/kataib-hezbollah-claims-strike-on-us-base-in-kuwait-after-iraq-attack-5104123"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798241554.7417178,
+  "last_check": 1798242485.2283242,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
