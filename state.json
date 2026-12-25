@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Crypto|e10c838c-d6f9-3436-97fc-c98a15014e88",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-harbour-energy-stock-sliding-today-93CH-5102050",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/jefferies-flags-aidriven-beauty-shakeup-names-sector-winners-5102058",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-harbour-energy-stock-sliding-today-93CH-5102050",
     "SG Banks|https://www.investing.com/news/stock-market-news/jefferies-flags-aidriven-beauty-shakeup-names-sector-winners-5102058",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-harbour-energy-stock-sliding-today-93CH-5102050",
@@ -5000,7 +4997,10 @@
     "SG Banks|https://www.investing.com/news/investment-ideas/fulgent-genetics-surged-64-after-investingpro-flagged-it-as-undervalued-93CH-5104082",
     "Watchlist|df2ab990-7c4a-3a54-99ad-7b4a8efe18e9",
     "Watchlist|https://www.investing.com/news/investment-ideas/investingpros-fair-value-flagged-top-financials-56-plunge-one-month-early-93CH-5104081",
-    "Watchlist|https://www.investing.com/news/investment-ideas/fulgent-genetics-surged-64-after-investingpro-flagged-it-as-undervalued-93CH-5104082"
+    "Watchlist|https://www.investing.com/news/investment-ideas/fulgent-genetics-surged-64-after-investingpro-flagged-it-as-undervalued-93CH-5104082",
+    "Crypto|df2ab990-7c4a-3a54-99ad-7b4a8efe18e9",
+    "Iran|https://www.iranintl.com/en/202612254792",
+    "Crypto|7f4d2d06-a24a-3aeb-b45f-3d42eb26df88"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798197293.3127415,
+  "last_check": 1798198198.1380935,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
