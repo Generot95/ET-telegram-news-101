@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/erste-upgrades-broadcom-spacex-and-inditex-sees-positive-2027-for-stocks-5102168",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/walt-disney-stock-price-target-raised-to-145-by-guggenheim-on-model-update-93CH-5102170",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/hub-group-down-10-in-after-hours-as-raymond-james-flags-accounting-uncertainty-5102178",
-    "SG Banks|https://www.investing.com/news/sec-filings/sable-offshore-amends-credit-agreements-adds-new-loan-tranche-with-15-interest-93CH-5102157",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/greenwich-lifesciences-ceo-acquires-nearly-1m-in-stock-93CH-5102161",
-    "SG Banks|https://www.investing.com/news/economy-news/european-us-bond-yields-edge-higher-ahead-of-key-inflation-data-5102162",
-    "SG Banks|https://www.investing.com/news/sec-filings/amass-brands-shareholders-approve-reverse-stock-split-and-incentive-plan-changes-93CH-5102164",
-    "SG Banks|https://www.investing.com/news/stock-market-news/bofa-sees-cybersecurity-growth-opportunity-in-aidriven-threat-escalation-5102166",
-    "SG Banks|https://www.investing.com/news/stock-market-news/erste-upgrades-broadcom-spacex-and-inditex-sees-positive-2027-for-stocks-5102168",
     "SG Banks|https://www.investing.com/news/analyst-ratings/walt-disney-stock-price-target-raised-to-145-by-guggenheim-on-model-update-93CH-5102170",
     "SG Banks|https://www.investing.com/news/stock-market-news/hub-group-down-10-in-after-hours-as-raymond-james-flags-accounting-uncertainty-5102178",
     "Watchlist|463749cb-071e-3267-9afe-bf436aa7fe81",
@@ -5000,7 +4991,16 @@
     "Watchlist|https://www.investing.com/news/commodities-news/iranbacked-iraq-militia-says-it-attacked-us-base-in-kuwait-5104115",
     "SG Banks|https://www.straitstimes.com/business/invest/which-is-better-for-retirement-rental-income-or-high-cpf-life-payouts",
     "AI|08d7b692-43ba-37d9-bab7-0e97314eba4a",
-    "Watchlist|08d7b692-43ba-37d9-bab7-0e97314eba4a"
+    "Watchlist|08d7b692-43ba-37d9-bab7-0e97314eba4a",
+    "AI|https://www.investing.com/news/company-news/coinbase-says-bug-led-to-theft-of-small-amount-of-corporate-cash-5104119",
+    "AI|https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120",
+    "Cybersecurity|https://www.investing.com/news/company-news/coinbase-says-bug-led-to-theft-of-small-amount-of-corporate-cash-5104119",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120",
+    "SG Banks|https://www.investing.com/news/company-news/coinbase-says-bug-led-to-theft-of-small-amount-of-corporate-cash-5104119",
+    "SG Banks|https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120",
+    "Watchlist|https://www.investing.com/news/company-news/coinbase-says-bug-led-to-theft-of-small-amount-of-corporate-cash-5104119",
+    "Watchlist|https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-108-5104120",
+    "War|https://www.investing.com/news/world-news/russia-launches-heavy-missile-attack-on-ukraine-hours-before-christmas-ceasefire-5102051"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798234171.9014153,
+  "last_check": 1798235091.6196434,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
