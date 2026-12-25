@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/company-news/solidion-technology-completes-expion-energy-battery-unit-acquisition-93CH-5102093",
-    "SG Banks|https://www.investing.com/news/company-news/atco-emera-and-canadian-utilities-set-shareholder-votes-for-january-93CH-5102092",
-    "SG Banks|https://www.investing.com/news/company-news/me-therapeutics-to-present-car-therapy-data-at-sitc-2027-93CH-5102094",
-    "SG Banks|https://www.investing.com/news/company-news/cyberoo-h1-2026-slides-cybersecurity-revenue-jumps-29-net-loss-hits-93CH-5102095",
-    "Watchlist|https://www.investing.com/news/stock-market-news/factboxmajor-chipgear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china-5101454",
-    "Watchlist|https://www.investing.com/news/economy-news/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus-5102071",
-    "Watchlist|https://www.investing.com/news/investment-ideas/solaris-resources-fell-52-after-investingpros-overvalued-warning-93CH-5102087",
-    "Watchlist|https://www.investing.com/news/company-news/roboai-unit-wins-first-international-auto-supply-deal-93CH-5102090",
-    "Watchlist|https://www.investing.com/news/company-news/medicinova-als-drug-trial-misses-primary-endpoint-in-phase-study-93CH-5102091",
-    "Watchlist|https://www.investing.com/news/company-news/solidion-technology-completes-expion-energy-battery-unit-acquisition-93CH-5102093",
     "Watchlist|https://www.investing.com/news/company-news/atco-emera-and-canadian-utilities-set-shareholder-votes-for-january-93CH-5102092",
     "Watchlist|https://www.investing.com/news/company-news/me-therapeutics-to-present-car-therapy-data-at-sitc-2027-93CH-5102094",
     "Watchlist|https://www.investing.com/news/company-news/cyberoo-h1-2026-slides-cybersecurity-revenue-jumps-29-net-loss-hits-93CH-5102095",
@@ -5000,7 +4990,17 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-035-5104099",
     "Watchlist|https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-035-5104099",
     "War|2c0e1b9c-4f1a-39d0-8140-2f01db90c5cb",
-    "War|78a6c36d-05d4-31ce-a843-efe8c677fb91"
+    "War|78a6c36d-05d4-31ce-a843-efe8c677fb91",
+    "Watchlist|20ff41eb-fbfa-387e-a513-a8fac1b7bd15",
+    "AI|9c378776-ab88-3dc5-bece-e31f7d466ae8",
+    "Crypto|14d517ce-80f1-3114-aeee-72a85ddf0b53",
+    "War|724e93f9-4129-3e55-bbb2-6988a3a8eaf3",
+    "AI|6bf29848-2999-3f2f-aa06-49acb844191d",
+    "Watchlist|6bf29848-2999-3f2f-aa06-49acb844191d",
+    "AI|https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-019-5104101",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-019-5104101",
+    "SG Banks|https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-019-5104101",
+    "Watchlist|https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-019-5104101"
   ],
   "topic_error": "",
   "last_digest": "2026-12-25",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798212064.7435431,
+  "last_check": 1798212981.160258,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
