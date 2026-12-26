@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/legend-biotech-stock-price-target-cut-to-50-from-65-by-hc-wainwright-on-anitocel-approval-93CH-5102192",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/morgan-stanley-downgrades-reckitt-after-profit-warning-5102193",
     "Cybersecurity|https://www.investing.com/news/commodities-news/european-natural-gas-prices-slip-with-trump-iran-comments-storage-levels-in-focus-5102194",
     "Cybersecurity|https://www.investing.com/news/company-news/mastec-board-member-robert-dwyer-to-retire-after-22-years-93CH-5102196",
     "Cybersecurity|https://www.investing.com/news/analyst-ratings/baird-raises-paychex-stock-price-target-to-121-on-solid-growth-93CH-5102213",
@@ -5000,7 +4998,9 @@
     "Watchlist|09b65e8f-adb3-3a63-be17-ba14a58c5d1f",
     "SG Banks|/companies-markets/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry",
     "Watchlist|/companies-markets/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry",
-    "Iran|https://www.iranintl.com/en/202612262809"
+    "Iran|https://www.iranintl.com/en/202612262809",
+    "SG Banks|/companies-markets/honda-replaces-ceo-following-us2-6-billion-loss-electric-cars",
+    "Watchlist|/companies-markets/honda-replaces-ceo-following-us2-6-billion-loss-electric-cars"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798254536.578113,
+  "last_check": 1798255457.930983,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
