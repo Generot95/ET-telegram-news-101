@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/company-news/mastec-board-member-robert-dwyer-to-retire-after-22-years-93CH-5102196",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/baird-raises-paychex-stock-price-target-to-121-on-solid-growth-93CH-5102213",
-    "Cybersecurity|https://www.investing.com/news/company-news/qnity-electronics-plans-38m-taiwan-campus-acquisition-93CH-5102181",
-    "Cybersecurity|WP-MKTW-0005398243",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/guggenheim-reiterates-sysco-stock-buy-raises-eps-estimates-on-restaurant-depot-deal-93CH-5102184",
-    "SG Banks|https://www.investing.com/news/sec-filings/choice-hotels-adjusts-transition-terms-for-human-resources-executive-93CH-5102186",
     "SG Banks|https://www.investing.com/news/analyst-ratings/surf-air-mobility-stock-gets-buy-reiteration-at-hc-wainwright-on-flexjet-deal-93CH-5102190",
     "SG Banks|https://www.investing.com/news/analyst-ratings/protara-therapeutics-stock-buy-rating-reiterated-by-hc-wainwright-on-thrive3-trial-data-93CH-5102191",
     "SG Banks|https://www.investing.com/news/analyst-ratings/legend-biotech-stock-price-target-cut-to-50-from-65-by-hc-wainwright-on-anitocel-approval-93CH-5102192",
@@ -5000,7 +4994,13 @@
     "Iran|https://www.iranintl.com/en/202612262809",
     "SG Banks|/companies-markets/honda-replaces-ceo-following-us2-6-billion-loss-electric-cars",
     "Watchlist|/companies-markets/honda-replaces-ceo-following-us2-6-billion-loss-electric-cars",
-    "Watchlist|b7562d16-bc74-3f70-838d-6c656ee843d1"
+    "Watchlist|b7562d16-bc74-3f70-838d-6c656ee843d1",
+    "AI|eebb9f35-35ba-3bc5-abaa-b1eb1e53c491",
+    "Watchlist|eebb9f35-35ba-3bc5-abaa-b1eb1e53c491",
+    "AI|https://www.investing.com/news/economy-news/china-to-speed-up-ai-data-rules-and-build-national-data-market-5104129",
+    "Cybersecurity|https://www.investing.com/news/economy-news/china-to-speed-up-ai-data-rules-and-build-national-data-market-5104129",
+    "SG Banks|https://www.investing.com/news/economy-news/china-to-speed-up-ai-data-rules-and-build-national-data-market-5104129",
+    "Watchlist|https://www.investing.com/news/economy-news/china-to-speed-up-ai-data-rules-and-build-national-data-market-5104129"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798258220.9400272,
+  "last_check": 1798259134.3637683,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
