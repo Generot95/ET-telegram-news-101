@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/new-era-energy-shares-jump-on-52b-texas-data-center-deal-5102348",
-    "Watchlist|https://www.investing.com/news/company-news/youlife-group-sets-1for20-reverse-ads-split-for-dec-28-93CH-5102334",
-    "Watchlist|https://www.investing.com/news/sec-filings/fda-places-clinical-hold-on-cabaletta-bios-reset-trials-after-reported-fatality-93CH-5102335",
-    "Watchlist|https://www.investing.com/news/stock-market-news/dollar-tree-vs-dollar-general-margins-valuation-and-cash-flow-compared-93CH-5102336",
-    "Watchlist|https://www.investing.com/news/stock-market-news/cat-vs-de-caterpillar-leads-on-value-heading-into-2027-93CH-5102339",
-    "Watchlist|https://www.investing.com/news/economic-indicators/us-core-pce-seen-holding-steady-year-on-year-in-november-truflation-predicts-5102340",
-    "Watchlist|https://www.investing.com/news/stock-market-news/analyst-sees-spacex-anthropic-benefiting-from-ai-compute-boom-5102341",
-    "Watchlist|https://www.investing.com/news/stock-market-news/analysiswearable-devices-move-beyond-step-counts-with-push-into-womens-health-5102342",
-    "Watchlist|https://www.investing.com/news/cryptocurrency-news/bitrue-research-institute-releases-report-examining-xrps-eightyear-yearend-losing-streak-5102344",
-    "Watchlist|https://www.investing.com/news/sec-filings/lightwave-acquisition-postpones-annual-shareholder-meeting-to-december-24-93CH-5102347",
-    "Watchlist|https://www.investing.com/news/stock-market-news/new-era-energy-shares-jump-on-52b-texas-data-center-deal-5102348",
     "War|https://www.investing.com/news/commodities-news/oil-holds-gains-as-middle-east-shipping-attacks-fuel-supply-concerns-5099297",
     "SG Banks|/companies-markets/crypto-exchange-binance-reports-us3-billion-profit-2025",
     "SG Banks|https://www.straitstimes.com/business/how-major-currencies-fared-against-the-singdollar-in-2026-and-what-lies-ahead",
@@ -5000,7 +4989,18 @@
     "Crypto|a8fb6b91-89b8-3c71-ac0b-01908c0ea87b",
     "War|WP-MKTW-0005397464",
     "AI|WP-MKTW-0005397464",
-    "Cybersecurity|WP-MKTW-0005397464"
+    "Cybersecurity|WP-MKTW-0005397464",
+    "AI|ded158cf-e6a5-3ea9-873e-eacb7aaf534c",
+    "Watchlist|ded158cf-e6a5-3ea9-873e-eacb7aaf534c",
+    "Crypto|dab18fa1-218f-32be-930f-42367eb01e98",
+    "AI|21b62082-ccf1-39ce-af01-e3a905dcd4df",
+    "Watchlist|21b62082-ccf1-39ce-af01-e3a905dcd4df",
+    "Watchlist|d8a77101-fec0-332e-8835-8d5e02e83cca",
+    "AI|6074ac74-ad6f-3b9c-b775-d332b33d59ec",
+    "Cybersecurity|b2d5a1eb-954d-3b49-99cc-3327c622a088",
+    "Watchlist|6074ac74-ad6f-3b9c-b775-d332b33d59ec",
+    "Watchlist|dd22eb5d-56fd-3e5f-a53b-48825e763924",
+    "Watchlist|e223670c-7e0d-336d-9d69-a7b126d4a47c"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798305301.2180986,
+  "last_check": 1798306224.4619036,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
