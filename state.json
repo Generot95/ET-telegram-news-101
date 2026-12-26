@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|fd3648d0-dba6-3535-b03d-0936920c976b",
-    "SG Banks|/companies-markets/telcos-media-tech/seedly-hit-data-breach-some-users-financial-account-details-personal-information-exposed",
-    "War|WP-MKTW-0005397975",
-    "AI|49d0ba94-504e-3765-ac26-b43c7e0a49c8",
     "AI|WP-MKTW-0005397975",
     "Cybersecurity|WP-MKTW-0005397975",
     "SG Banks|/companies-markets/oue-unit-bids-acquire-china-merchants-50-stake-shenzhen-hospital",
@@ -5000,7 +4996,11 @@
     "AI|621068d6-bda7-3b15-b3bb-7f0de6d40ae4",
     "AI|c1453f48-5879-3de9-9a76-952a628f4f39",
     "Cybersecurity|c1453f48-5879-3de9-9a76-952a628f4f39",
-    "Watchlist|621068d6-bda7-3b15-b3bb-7f0de6d40ae4"
+    "Watchlist|621068d6-bda7-3b15-b3bb-7f0de6d40ae4",
+    "Cybersecurity|bbcf968f-c3cc-3ed8-be14-9596ae8c84df",
+    "Watchlist|bbcf968f-c3cc-3ed8-be14-9596ae8c84df",
+    "Cybersecurity|00bfde7b-3cfd-370b-aaa9-ece34dc4b08f",
+    "Watchlist|00bfde7b-3cfd-370b-aaa9-ece34dc4b08f"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798294236.8946977,
+  "last_check": 1798295139.2845368,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
