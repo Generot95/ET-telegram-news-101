@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|eb146cdd-78f5-35a0-a7d1-ca9def9181fb",
-    "AI|1d1091bf-5af4-3f76-adac-7a3bc11fd0c1",
-    "AI|https://www.investing.com/news/stock-market-news/citi-sees-anthropic-revenue-topping-1-trillion-by-2031-backs-185-target-5102235",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-xerox-stock-surging-today-93CH-5102238",
-    "AI|https://www.investing.com/news/economic-indicators/brazil-inflation-rises-to-067-in-middecember-above-prior-month-93CH-5102239",
-    "AI|https://www.investing.com/news/economy-news/how-much-is-ai-adding-to-us-inflation-goldman-sachs-weighs-in-5102240",
-    "AI|https://www.investing.com/news/sec-filings/allarity-therapeutics-receives-nasdaq-notice-for-minimum-bid-price-deficiency-93CH-5102242",
-    "AI|https://www.investing.com/news/analyst-ratings/kb-home-stock-price-target-cut-to-35-from-50-by-truist-on-margin-concerns-93CH-5102244",
     "AI|https://www.investing.com/news/analyst-ratings/innovative-aerosystems-shares-downgraded-by-freedom-broker-to-hold-after-rally-93CH-5102245",
     "AI|https://www.investing.com/news/analyst-ratings/truist-raises-amrize-stock-price-target-to-47-on-elliott-stake-93CH-5102246",
     "AI|https://www.investing.com/news/stock-market-news/pakistani-airstrike-in-afghanistan-kills-12-taliban-says-amid-mine-attack-tensions-5102250",
@@ -5000,7 +4992,15 @@
     "SG Banks|https://www.investing.com/news/forex-news/citis-2027-usdjpy-forecast-key-rate-drivers-and-currency-targets-5104134",
     "Watchlist|https://www.investing.com/news/forex-news/citis-2027-usdjpy-forecast-key-rate-drivers-and-currency-targets-5104134",
     "AI|47a23f73-fdd4-3503-a940-b2c2c09fb8ee",
-    "Watchlist|47a23f73-fdd4-3503-a940-b2c2c09fb8ee"
+    "Watchlist|47a23f73-fdd4-3503-a940-b2c2c09fb8ee",
+    "AI|https://www.investing.com/news/economy-news/ethiopia-rejects-claims-of-rsf-attacks-launched-from-its-territory-5104135",
+    "AI|https://www.investing.com/news/stock-market-news/japan-airlines-ana-cancel-117-flights-amid-japan-snowstorm-5104136",
+    "Cybersecurity|https://www.investing.com/news/economy-news/ethiopia-rejects-claims-of-rsf-attacks-launched-from-its-territory-5104135",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/japan-airlines-ana-cancel-117-flights-amid-japan-snowstorm-5104136",
+    "SG Banks|https://www.investing.com/news/economy-news/ethiopia-rejects-claims-of-rsf-attacks-launched-from-its-territory-5104135",
+    "SG Banks|https://www.investing.com/news/stock-market-news/japan-airlines-ana-cancel-117-flights-amid-japan-snowstorm-5104136",
+    "Watchlist|https://www.investing.com/news/economy-news/ethiopia-rejects-claims-of-rsf-attacks-launched-from-its-territory-5104135",
+    "Watchlist|https://www.investing.com/news/stock-market-news/japan-airlines-ana-cancel-117-flights-amid-japan-snowstorm-5104136"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798272964.1408463,
+  "last_check": 1798273875.1613839,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
