@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|15086a45-e2ba-3fd5-9582-4d44d5c1f75a",
-    "Watchlist|7d5db2e1-6b1b-3113-8c81-6cff22205587",
-    "Watchlist|635f7339-1f12-3853-b8be-6f5dd789c736",
     "Watchlist|1f21bd6f-92f8-3fbe-9bf6-79fd2bc2d3bf",
     "Watchlist|30d3a7a7-1d5a-3db9-8f1b-ef195fdeb2ca",
     "AI|e287fbc6-160d-33c8-be89-f2080d6b4e57",
@@ -5000,7 +4997,10 @@
     "Iran|https://www.iranintl.com/en/202612236003",
     "SG Banks|99ef4153-f379-3100-a1cd-c5c5a28e7992",
     "SG Banks|/companies-markets/banking-finance/goldman-jpmorgan-ubs-deepen-uae-wealth-push-even-war-drags",
-    "Watchlist|/companies-markets/banking-finance/goldman-jpmorgan-ubs-deepen-uae-wealth-push-even-war-drags"
+    "Watchlist|/companies-markets/banking-finance/goldman-jpmorgan-ubs-deepen-uae-wealth-push-even-war-drags",
+    "AI|a6bde617-f1d2-3742-b678-507836737ac3",
+    "Watchlist|a6bde617-f1d2-3742-b678-507836737ac3",
+    "Iran|https://www.iranintl.com/en/202612268435"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798284962.1058335,
+  "last_check": 1798285902.811568,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
