@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|bc04cbf6-5a4a-350f-ac77-c5a628d9ee35",
-    "AI|83cfafe2-77b4-351c-8da0-8105bc7487ea",
-    "Watchlist|0741ff7b-fea3-3984-9df6-6c4953bdaf0b",
-    "Watchlist|83cfafe2-77b4-351c-8da0-8105bc7487ea",
-    "AI|0741ff7b-fea3-3984-9df6-6c4953bdaf0b",
-    "Watchlist|2e10152e-ce5e-3e8a-8245-a7f615b1ed3b",
     "AI|2e10152e-ce5e-3e8a-8245-a7f615b1ed3b",
     "AI|https://www.investing.com/news/stock-market-news/why-is-energy-fuels-stock-rallying-today-93CH-5102255",
     "AI|https://www.investing.com/news/stock-market-news/why-is-mp-materials-stock-rallying-today-93CH-5102256",
@@ -5000,7 +4994,13 @@
     "AI|9c24623d-fd38-3c66-8efe-8e2f6f6160a3",
     "Watchlist|9c24623d-fd38-3c66-8efe-8e2f6f6160a3",
     "AI|1592a8b5-ceac-3727-8e03-cbd89b3fc92a",
-    "Watchlist|1592a8b5-ceac-3727-8e03-cbd89b3fc92a"
+    "Watchlist|1592a8b5-ceac-3727-8e03-cbd89b3fc92a",
+    "SG Banks|https://www.channelnewsasia.com/business/italys-nexi-says-card-data-relating-42000-transactions-affected-in-hack-6737161",
+    "AI|8c4ecd73-68c0-388e-b4a0-3488e23e5d53",
+    "Watchlist|8c4ecd73-68c0-388e-b4a0-3488e23e5d53",
+    "War|0d1ebd3e-a505-3c33-afac-a91a9c74a167",
+    "AI|2441f4ca-1b35-3217-9a2d-63da8f91c7af",
+    "Watchlist|2441f4ca-1b35-3217-9a2d-63da8f91c7af"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798286840.719834,
+  "last_check": 1798287785.6451235,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
