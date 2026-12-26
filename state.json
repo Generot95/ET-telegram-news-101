@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|https://www.investing.com/news/commodities-news/oil-holds-gains-as-middle-east-shipping-attacks-fuel-supply-concerns-5099297",
-    "SG Banks|/companies-markets/crypto-exchange-binance-reports-us3-billion-profit-2025",
-    "SG Banks|https://www.straitstimes.com/business/how-major-currencies-fared-against-the-singdollar-in-2026-and-what-lies-ahead",
-    "SG Banks|https://www.straitstimes.com/business/ringgit-opens-higher-on-sustained-demand-domestic-developments-in-focus",
-    "Watchlist|/companies-markets/crypto-exchange-binance-reports-us3-billion-profit-2025",
-    "AI|8e62c1a4-dfe1-3b06-956b-0ccb6bdd8410",
-    "Watchlist|8e62c1a4-dfe1-3b06-956b-0ccb6bdd8410",
-    "War|WP-MKTW-0005397448",
-    "AI|WP-MKTW-0005397448",
-    "Cybersecurity|WP-MKTW-0005397448",
-    "War|063fefd7-191a-3a49-be73-3afd6a16d9db",
-    "AI|cc9b22a5-b772-3e27-948c-4027d5f4b570",
     "Watchlist|cc9b22a5-b772-3e27-948c-4027d5f4b570",
     "AI|fa5a1d6c-6b80-3820-898f-635037702214",
     "AI|54006675-800c-3e2b-a4e6-75f6e40af89a",
@@ -5000,7 +4988,19 @@
     "Cybersecurity|b2d5a1eb-954d-3b49-99cc-3327c622a088",
     "Watchlist|6074ac74-ad6f-3b9c-b775-d332b33d59ec",
     "Watchlist|dd22eb5d-56fd-3e5f-a53b-48825e763924",
-    "Watchlist|e223670c-7e0d-336d-9d69-a7b126d4a47c"
+    "Watchlist|e223670c-7e0d-336d-9d69-a7b126d4a47c",
+    "AI|https://www.investing.com/news/economy-news/brazils-lula-to-return-to-davos-after-20-years-push-for-multilateralism-5104162",
+    "Cybersecurity|https://www.investing.com/news/economy-news/brazils-lula-to-return-to-davos-after-20-years-push-for-multilateralism-5104162",
+    "SG Banks|https://www.investing.com/news/economy-news/brazils-lula-to-return-to-davos-after-20-years-push-for-multilateralism-5104162",
+    "Watchlist|https://www.investing.com/news/economy-news/brazils-lula-to-return-to-davos-after-20-years-push-for-multilateralism-5104162",
+    "AI|f39e5cf7-39ba-3c56-a52c-7c34bcd883ac",
+    "AI|b6617221-0ca0-3b69-bf4d-c9d512c39c60",
+    "AI|23b6f7f8-a4a7-345e-9f16-a6c314199a70",
+    "SG Banks|/companies-markets/crypto-exchange-binance-reports-us3-billion-profit-2025",
+    "Watchlist|23b6f7f8-a4a7-345e-9f16-a6c314199a70",
+    "Watchlist|f39e5cf7-39ba-3c56-a52c-7c34bcd883ac",
+    "Watchlist|b6617221-0ca0-3b69-bf4d-c9d512c39c60",
+    "Watchlist|/companies-markets/crypto-exchange-binance-reports-us3-billion-profit-2025"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798306224.4619036,
+  "last_check": 1798307149.7462301,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
