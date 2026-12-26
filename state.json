@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/analyst-ratings/baird-raises-paychex-stock-price-target-to-121-on-solid-growth-93CH-5102213",
-    "Iran|https://www.iranintl.com/en/202612172175",
-    "SG Banks|ce8b5c57-06af-3705-9c61-09d11c14e6c3",
-    "SG Banks|/companies-markets/telcos-media-tech/trading-singapore-tech-stocks-surges-average-daily-value-trebles-s156-million",
-    "SG Banks|/companies-markets/energy-commodities/plantation-stocks-could-rise-higher-palm-oil-prices-2027-regulatory-risks-loom",
-    "Watchlist|/companies-markets/telcos-media-tech/trading-singapore-tech-stocks-surges-average-daily-value-trebles-s156-million",
-    "Watchlist|/companies-markets/energy-commodities/plantation-stocks-could-rise-higher-palm-oil-prices-2027-regulatory-risks-loom",
-    "AI|3d2c14e9-9bde-3da3-acaf-e819984103e2",
     "AI|503dabdb-515f-36fb-83cf-e492a59c54b2",
     "Watchlist|3d2c14e9-9bde-3da3-acaf-e819984103e2",
     "Watchlist|503dabdb-515f-36fb-83cf-e492a59c54b2",
@@ -5000,7 +4992,15 @@
     "SG Banks|https://www.investing.com/news/economy-news/south-korea-starts-nuclear-submarine-design-work-5104132",
     "Watchlist|https://www.investing.com/news/commodities-news/south-korea-to-begin-work-on-nuclearpowered-submarine-seeks-us-fuel-5104130",
     "Watchlist|https://www.investing.com/news/economy-news/us-navy-warship-spotted-off-cuba-coast-amid-rising-tensions--report-5104131",
-    "Watchlist|https://www.investing.com/news/economy-news/south-korea-starts-nuclear-submarine-design-work-5104132"
+    "Watchlist|https://www.investing.com/news/economy-news/south-korea-starts-nuclear-submarine-design-work-5104132",
+    "Watchlist|693a6af7-83c6-301a-abda-3f659142dd3d",
+    "AI|1b8c7d22-d6c7-3ceb-889b-da5080c3125f",
+    "Watchlist|1b8c7d22-d6c7-3ceb-889b-da5080c3125f",
+    "SG Banks|ce8b5c57-06af-3705-9c61-09d11c14e6c3",
+    "SG Banks|/companies-markets/telcos-media-tech/trading-singapore-tech-stocks-surges-average-daily-value-trebles-s156-million",
+    "SG Banks|/companies-markets/energy-commodities/plantation-stocks-could-rise-higher-palm-oil-prices-2027-regulatory-risks-loom",
+    "Watchlist|/companies-markets/telcos-media-tech/trading-singapore-tech-stocks-surges-average-daily-value-trebles-s156-million",
+    "Watchlist|/companies-markets/energy-commodities/plantation-stocks-could-rise-higher-palm-oil-prices-2027-regulatory-risks-loom"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798262829.7577581,
+  "last_check": 1798263748.479386,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
