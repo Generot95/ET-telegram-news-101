@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/analyst-ratings/innovative-aerosystems-shares-downgraded-by-freedom-broker-to-hold-after-rally-93CH-5102245",
-    "AI|https://www.investing.com/news/analyst-ratings/truist-raises-amrize-stock-price-target-to-47-on-elliott-stake-93CH-5102246",
-    "AI|https://www.investing.com/news/stock-market-news/pakistani-airstrike-in-afghanistan-kills-12-taliban-says-amid-mine-attack-tensions-5102250",
-    "AI|https://www.investing.com/news/stock-market-news/bofas-top-picks-for-2027-have-growth-deal-firepower-and-a-dash-of-takeover-buzz-5102252",
     "AI|https://www.investing.com/news/stock-market-news/ai-chip-stocks-shed-up-to-half-their-value-since-october-study-shows-5102229",
     "AI|https://www.investing.com/news/company-news/vision-lithium-closes-first-tranche-of-private-placement-at-42m-93CH-5102218",
     "AI|https://www.investing.com/news/company-news/noa-lithium-closes-136m-private-placement-financing-93CH-5102221",
@@ -5000,7 +4996,11 @@
     "SG Banks|https://www.investing.com/news/economy-news/ethiopia-rejects-claims-of-rsf-attacks-launched-from-its-territory-5104135",
     "SG Banks|https://www.investing.com/news/stock-market-news/japan-airlines-ana-cancel-117-flights-amid-japan-snowstorm-5104136",
     "Watchlist|https://www.investing.com/news/economy-news/ethiopia-rejects-claims-of-rsf-attacks-launched-from-its-territory-5104135",
-    "Watchlist|https://www.investing.com/news/stock-market-news/japan-airlines-ana-cancel-117-flights-amid-japan-snowstorm-5104136"
+    "Watchlist|https://www.investing.com/news/stock-market-news/japan-airlines-ana-cancel-117-flights-amid-japan-snowstorm-5104136",
+    "AI|bc28a7f0-e250-3db4-9fd0-8ae02b422408",
+    "Watchlist|bc28a7f0-e250-3db4-9fd0-8ae02b422408",
+    "AI|e6a3d1ed-3728-3636-93c8-f7a8d7b63844",
+    "Watchlist|e6a3d1ed-3728-3636-93c8-f7a8d7b63844"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798275732.4815142,
+  "last_check": 1798276660.5205207,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
