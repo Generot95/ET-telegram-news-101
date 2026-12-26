@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|2e10152e-ce5e-3e8a-8245-a7f615b1ed3b",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-energy-fuels-stock-rallying-today-93CH-5102255",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-mp-materials-stock-rallying-today-93CH-5102256",
-    "AI|https://www.investing.com/news/economic-indicators/mexican-inflation-hits-highest-point-in-two-years-in-early-october-5102260",
-    "AI|https://www.investing.com/news/analyst-ratings/msg-knickerbockers-stock-price-target-raised-to-382-by-susquehanna-on-nba-value-growth-93CH-5102272",
-    "AI|https://www.investing.com/news/analyst-ratings/msg-rangers-stock-price-target-raised-to-354-by-susquehanna-on-higher-valuation-93CH-5102273",
-    "AI|https://www.investing.com/news/stock-market-news/what-is-driving-the-bullish-outlook-on-apple-heading-into-2027-5102276",
-    "AI|https://www.investing.com/news/stock-market-news/tsx-futures-edge-higher-ahead-of-key-us-inflation-data-5102279",
     "AI|https://www.investing.com/news/sec-filings/graf-global-enters-nonredemption-agreement-with-shareholders-ahead-of-extension-vote-93CH-5102280",
     "AI|https://www.investing.com/news/stock-market-news/anthropic-climbs-premarket-chevron-exxonmobil-tick-lower-5102253",
     "AI|https://www.investing.com/news/stock-market-news/why-is-usa-rare-earth-stock-surging-today-93CH-5102254",
@@ -5000,7 +4992,15 @@
     "Watchlist|8c4ecd73-68c0-388e-b4a0-3488e23e5d53",
     "War|0d1ebd3e-a505-3c33-afac-a91a9c74a167",
     "AI|2441f4ca-1b35-3217-9a2d-63da8f91c7af",
-    "Watchlist|2441f4ca-1b35-3217-9a2d-63da8f91c7af"
+    "Watchlist|2441f4ca-1b35-3217-9a2d-63da8f91c7af",
+    "AI|eea8572f-2a6e-3e47-b7eb-d2b723bc8030",
+    "Watchlist|eea8572f-2a6e-3e47-b7eb-d2b723bc8030",
+    "Watchlist|f77b7c12-c8c5-3ccf-a00c-84253ba60ae4",
+    "War|https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away-5104146",
+    "AI|https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away-5104146",
+    "Cybersecurity|https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away-5104146",
+    "SG Banks|https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away-5104146",
+    "Watchlist|https://www.investing.com/news/commodities-news/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away-5104146"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798287785.6451235,
+  "last_check": 1798288694.3556185,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
