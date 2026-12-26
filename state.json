@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/sec-filings/allarity-therapeutics-receives-nasdaq-notice-for-minimum-bid-price-deficiency-93CH-5102242",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/kb-home-stock-price-target-cut-to-35-from-50-by-truist-on-margin-concerns-93CH-5102244",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/innovative-aerosystems-shares-downgraded-by-freedom-broker-to-hold-after-rally-93CH-5102245",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/truist-raises-amrize-stock-price-target-to-47-on-elliott-stake-93CH-5102246",
     "Watchlist|https://www.investing.com/news/stock-market-news/pakistani-airstrike-in-afghanistan-kills-12-taliban-says-amid-mine-attack-tensions-5102250",
     "Watchlist|https://www.investing.com/news/stock-market-news/bofas-top-picks-for-2027-have-growth-deal-firepower-and-a-dash-of-takeover-buzz-5102252",
     "Iran|https://exclusive.iranintl.com/iran-repression-sites-satellite-images-en",
@@ -5000,7 +4996,11 @@
     "War|https://www.investing.com/news/world-news/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says-5104138",
     "War|https://www.investing.com/news/world-news/indonesia-denies-planning-to-buy-s400-air-defence-from-turkey-5104133",
     "AI|ee4decaf-2800-3b65-9c5b-4ee2a47d69e5",
-    "Watchlist|ee4decaf-2800-3b65-9c5b-4ee2a47d69e5"
+    "Watchlist|ee4decaf-2800-3b65-9c5b-4ee2a47d69e5",
+    "AI|440d86d9-6ec0-37e2-a631-b1161b0d83be",
+    "AI|46e7ed5f-547e-33bb-b993-e5a2fb389fb8",
+    "Watchlist|440d86d9-6ec0-37e2-a631-b1161b0d83be",
+    "Watchlist|46e7ed5f-547e-33bb-b993-e5a2fb389fb8"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,8 +5091,8 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798282181.6175513,
+  "last_check": 1798283096.1580393,
   "last_board": "2026-10-27",
   "commands_version": 9,
-  "last_report": "2026-12-25"
+  "last_report": "2026-12-26"
 }
