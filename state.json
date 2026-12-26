@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/company-news/mbody-ai-shareholders-approve-all-proposals-elect-two-directors-93CH-5102384",
-    "Iran|https://www.iranintl.com/en/202612198441",
     "AI|b42983a8-7dfa-3ec6-984e-0817a43e2d50",
     "AI|5b20ec7a-be73-3903-b0f0-ca2dc9fc3a18",
     "SG Banks|8d2f333c-5153-312b-afa8-ece92f09c923",
@@ -5000,7 +4998,9 @@
     "AI|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104167",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104167",
     "SG Banks|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104167",
-    "Watchlist|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104167"
+    "Watchlist|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104167",
+    "War|https://www.investing.com/news/world-news/three-children-one-adult-killed-in-florida-mass-stabbing-5104165",
+    "War|https://www.investing.com/news/world-news/hezbollah-stages-longest-sitin-yet-outside-beirut-airport-disrupting-travelers-access-5104161"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798321037.8733988,
+  "last_check": 1798321956.2668731,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
