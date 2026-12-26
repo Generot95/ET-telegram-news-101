@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|9424f6e6-200b-3d0d-9078-582316317e1a",
-    "AI|https://www.investing.com/news/economic-indicators/gdp-growth-holds-steady-matching-forecast-and-previous-figures-93CH-5102372",
-    "AI|https://www.investing.com/news/economic-indicators/durable-goods-orders-decline-missing-forecasts-and-previous-figures-93CH-5102375",
-    "AI|https://www.investing.com/news/economy-news/canadas-economy-posts-modest-02-growth-in-october-matching-expectations-5102377",
     "AI|https://www.investing.com/news/company-news/ondas-unit-wins-60m-nato-member-defense-contract-93CH-5102378",
     "AI|https://www.investing.com/news/company-news/ffr-opens-san-bernardino-robotics-facility-targeting-10000-units-93CH-5102379",
     "AI|https://www.investing.com/news/stock-market-news/altria-japan-tobacco-launch-final-bid-for-imperial-brands-as-takeover-deadline-looms-5102380",
@@ -5000,7 +4996,11 @@
     "War|WP-MKTW-0005392203",
     "AI|WP-MKTW-0005392203",
     "Cybersecurity|WP-MKTW-0005392203",
-    "SG Banks|https://www.channelnewsasia.com/business/canadas-rogers-says-cyber-incident-hit-some-internet-tv-customers-data-accessed-6737766"
+    "SG Banks|https://www.channelnewsasia.com/business/canadas-rogers-says-cyber-incident-hit-some-internet-tv-customers-data-accessed-6737766",
+    "Crypto|7af52833-07c5-3847-92f4-f7144d5c6a68",
+    "Crypto|a7e54f24-a91c-3db6-aaf6-15d1618e4025",
+    "AI|991e33fd-048e-3ec3-9898-9b281f3b2ff2",
+    "Watchlist|991e33fd-048e-3ec3-9898-9b281f3b2ff2"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798308999.5898378,
+  "last_check": 1798309924.6070654,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
