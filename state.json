@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|bc18d38b-eae4-3d65-b351-2fbdca46a43c",
-    "War|7a5c70a2-1a68-3e1e-bd46-762270fae774",
-    "War|70c37a6a-b781-3730-ac48-c26cb0f0e2b5",
-    "AI|f2f191a8-c288-3b4f-8147-6270a53cbd0d",
-    "Watchlist|f2f191a8-c288-3b4f-8147-6270a53cbd0d",
-    "Watchlist|70c37a6a-b781-3730-ac48-c26cb0f0e2b5",
-    "AI|10c57154-e424-3377-b288-9ea34813202b",
-    "AI|54aad2de-bcc7-350a-82fb-306ef685dd2c",
     "Cybersecurity|54aad2de-bcc7-350a-82fb-306ef685dd2c",
     "Watchlist|10c57154-e424-3377-b288-9ea34813202b",
     "Watchlist|d0639c8d-dfe5-3806-ac72-59205a38a9d7",
@@ -5000,7 +4992,15 @@
     "Watchlist|8c419f46-2ef0-34ea-8918-c8221fcd4d9f",
     "SG Banks|/companies-markets/ai-high-yield-bonds-five-investment-themes-watch-2027",
     "Watchlist|/companies-markets/ai-high-yield-bonds-five-investment-themes-watch-2027",
-    "Iran|https://www.iranintl.com/en/202612269371"
+    "Iran|https://www.iranintl.com/en/202612269371",
+    "SG Banks|https://www.channelnewsasia.com/business/coinbase-says-hackers-exploited-bug-steal-corporate-cash-6737926",
+    "AI|df8d2881-0137-32cc-b82a-d372b7e393af",
+    "AI|https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104169",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104169",
+    "SG Banks|https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104169",
+    "Watchlist|https://www.investing.com/news/stock-market-news/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash-5104169",
+    "AI|49a6d912-707b-3336-b0e0-e32d75a6bbe2",
+    "Watchlist|49a6d912-707b-3336-b0e0-e32d75a6bbe2"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798326590.9368272,
+  "last_check": 1798327524.4501276,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
