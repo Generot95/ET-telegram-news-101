@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|a11427da-0eae-37b4-83b8-a557882ccf87",
-    "Watchlist|e1f75407-eb2f-3d46-a619-2650486ce6d8",
-    "Watchlist|bc18d38b-eae4-3d65-b351-2fbdca46a43c",
     "AI|bc18d38b-eae4-3d65-b351-2fbdca46a43c",
     "War|7a5c70a2-1a68-3e1e-bd46-762270fae774",
     "War|70c37a6a-b781-3730-ac48-c26cb0f0e2b5",
@@ -5000,7 +4997,10 @@
     "Watchlist|/startups-tech/technology/worlds-top-capacitor-maker-murata-races-meet-ai-data-centre-demand-ceo-says",
     "Watchlist|https://www.investing.com/news/cryptocurrency-news/coinbase-hit-by-christmas-day-hack-via-deposit-bug-5104168",
     "AI|8c419f46-2ef0-34ea-8918-c8221fcd4d9f",
-    "Watchlist|8c419f46-2ef0-34ea-8918-c8221fcd4d9f"
+    "Watchlist|8c419f46-2ef0-34ea-8918-c8221fcd4d9f",
+    "SG Banks|/companies-markets/ai-high-yield-bonds-five-investment-themes-watch-2027",
+    "Watchlist|/companies-markets/ai-high-yield-bonds-five-investment-themes-watch-2027",
+    "Iran|https://www.iranintl.com/en/202612269371"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798325662.998688,
+  "last_check": 1798326590.9368272,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
