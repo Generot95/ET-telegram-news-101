@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|7e203972-6fd7-3369-bfa4-1884a8575d30",
-    "War|3354d5de-7744-37b6-830a-f2f4da589089",
-    "War|https://www.investing.com/news/commodities-news/european-natural-gas-prices-slip-with-trump-iran-comments-storage-levels-in-focus-5102194",
-    "War|WP-MKTW-0005398243",
     "AI|https://www.investing.com/news/analyst-ratings/guggenheim-reiterates-sysco-stock-buy-raises-eps-estimates-on-restaurant-depot-deal-93CH-5102184",
     "AI|https://www.investing.com/news/sec-filings/choice-hotels-adjusts-transition-terms-for-human-resources-executive-93CH-5102186",
     "AI|https://www.investing.com/news/analyst-ratings/surf-air-mobility-stock-gets-buy-reiteration-at-hc-wainwright-on-flexjet-deal-93CH-5102190",
@@ -5000,7 +4996,11 @@
     "AI|3bd3a753-ab35-36f0-8662-89b493997772",
     "AI|372ba1ab-aa49-31f3-9f30-1e5719128c3f",
     "Watchlist|3bd3a753-ab35-36f0-8662-89b493997772",
-    "Watchlist|372ba1ab-aa49-31f3-9f30-1e5719128c3f"
+    "Watchlist|372ba1ab-aa49-31f3-9f30-1e5719128c3f",
+    "AI|https://www.investing.com/news/economy-news/britain-to-ban-unlicensed-gambling-sponsorships-from-august-2027-5104125",
+    "Cybersecurity|https://www.investing.com/news/economy-news/britain-to-ban-unlicensed-gambling-sponsorships-from-august-2027-5104125",
+    "SG Banks|https://www.investing.com/news/economy-news/britain-to-ban-unlicensed-gambling-sponsorships-from-august-2027-5104125",
+    "Watchlist|https://www.investing.com/news/economy-news/britain-to-ban-unlicensed-gambling-sponsorships-from-august-2027-5104125"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798245262.6097078,
+  "last_check": 1798246220.2631483,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
