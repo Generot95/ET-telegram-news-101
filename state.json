@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|503dabdb-515f-36fb-83cf-e492a59c54b2",
-    "Watchlist|3d2c14e9-9bde-3da3-acaf-e819984103e2",
     "Watchlist|503dabdb-515f-36fb-83cf-e492a59c54b2",
     "Iran|https://www.iranintl.com/en/202612188561",
     "AI|f8fad28c-42af-3107-86e7-babc9808cc88",
@@ -5000,7 +4998,9 @@
     "SG Banks|/companies-markets/telcos-media-tech/trading-singapore-tech-stocks-surges-average-daily-value-trebles-s156-million",
     "SG Banks|/companies-markets/energy-commodities/plantation-stocks-could-rise-higher-palm-oil-prices-2027-regulatory-risks-loom",
     "Watchlist|/companies-markets/telcos-media-tech/trading-singapore-tech-stocks-surges-average-daily-value-trebles-s156-million",
-    "Watchlist|/companies-markets/energy-commodities/plantation-stocks-could-rise-higher-palm-oil-prices-2027-regulatory-risks-loom"
+    "Watchlist|/companies-markets/energy-commodities/plantation-stocks-could-rise-higher-palm-oil-prices-2027-regulatory-risks-loom",
+    "AI|85e33c47-0aa4-37db-91c4-2b19a0095517",
+    "Watchlist|85e33c47-0aa4-37db-91c4-2b19a0095517"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798263748.479386,
+  "last_check": 1798264675.7483797,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
