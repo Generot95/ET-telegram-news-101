@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/economy-news/how-much-is-ai-adding-to-us-inflation-goldman-sachs-weighs-in-5102240",
     "Cybersecurity|https://www.investing.com/news/sec-filings/allarity-therapeutics-receives-nasdaq-notice-for-minimum-bid-price-deficiency-93CH-5102242",
     "Cybersecurity|https://www.investing.com/news/analyst-ratings/kb-home-stock-price-target-cut-to-35-from-50-by-truist-on-margin-concerns-93CH-5102244",
     "Cybersecurity|https://www.investing.com/news/analyst-ratings/innovative-aerosystems-shares-downgraded-by-freedom-broker-to-hold-after-rally-93CH-5102245",
@@ -5000,7 +4999,8 @@
     "AI|56422310-32ef-3d2b-9aaf-cacf2521cb36",
     "AI|ef326d27-1457-31ed-b458-ef5da73ed2fa",
     "Watchlist|56422310-32ef-3d2b-9aaf-cacf2521cb36",
-    "Watchlist|ef326d27-1457-31ed-b458-ef5da73ed2fa"
+    "Watchlist|ef326d27-1457-31ed-b458-ef5da73ed2fa",
+    "Watchlist|6c371963-53df-326e-a82c-a0fae2d4bf0c"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798278506.0837462,
+  "last_check": 1798279413.6038697,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
