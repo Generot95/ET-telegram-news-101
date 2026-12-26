@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/company-news/mastec-board-member-robert-dwyer-to-retire-after-22-years-93CH-5102196",
-    "AI|https://www.investing.com/news/analyst-ratings/baird-raises-paychex-stock-price-target-to-121-on-solid-growth-93CH-5102213",
-    "AI|https://www.investing.com/news/company-news/qnity-electronics-plans-38m-taiwan-campus-acquisition-93CH-5102181",
-    "AI|WP-MKTW-0005398243",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/guggenheim-reiterates-sysco-stock-buy-raises-eps-estimates-on-restaurant-depot-deal-93CH-5102184",
     "Cybersecurity|https://www.investing.com/news/sec-filings/choice-hotels-adjusts-transition-terms-for-human-resources-executive-93CH-5102186",
     "Cybersecurity|https://www.investing.com/news/analyst-ratings/surf-air-mobility-stock-gets-buy-reiteration-at-hc-wainwright-on-flexjet-deal-93CH-5102190",
     "Cybersecurity|https://www.investing.com/news/analyst-ratings/protara-therapeutics-stock-buy-rating-reiterated-by-hc-wainwright-on-thrive3-trial-data-93CH-5102191",
@@ -5000,7 +4995,12 @@
     "AI|https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
     "SG Banks|https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
-    "Watchlist|https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127"
+    "Watchlist|https://www.investing.com/news/stock-market-news/chinas-labgrown-diamond-boom-fading-demand-squeeze-global-industry-5104127",
+    "AI|a58e0495-f087-35d5-9f31-a5d7f3d84a1d",
+    "Watchlist|a58e0495-f087-35d5-9f31-a5d7f3d84a1d",
+    "AI|09b65e8f-adb3-3a63-be17-ba14a58c5d1f",
+    "Crypto|f8b8e273-720a-3db3-a091-129addbd21d0",
+    "Watchlist|09b65e8f-adb3-3a63-be17-ba14a58c5d1f"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798250834.2806742,
+  "last_check": 1798251760.8995886,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
