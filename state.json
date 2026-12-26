@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|WP-MKTW-0005395346",
-    "Cybersecurity|WP-MKTW-0005395346",
-    "War|6a8341a9-2668-3038-8adb-54f8b30b6073",
-    "AI|30977958-4369-3d62-9746-f6e80130c659",
-    "Watchlist|30977958-4369-3d62-9746-f6e80130c659",
-    "War|5c77e865-bc03-4a98-b680-edbf8b985b14",
     "AI|9424f6e6-200b-3d0d-9078-582316317e1a",
     "AI|https://www.investing.com/news/economic-indicators/gdp-growth-holds-steady-matching-forecast-and-previous-figures-93CH-5102372",
     "AI|https://www.investing.com/news/economic-indicators/durable-goods-orders-decline-missing-forecasts-and-previous-figures-93CH-5102375",
@@ -5000,7 +4994,13 @@
     "AI|09cf187a-fe14-37d9-b94d-fc05a0446f64",
     "AI|cb905cf0-0f82-3ef7-9df6-ffadda891b65",
     "Watchlist|09cf187a-fe14-37d9-b94d-fc05a0446f64",
-    "Watchlist|cb905cf0-0f82-3ef7-9df6-ffadda891b65"
+    "Watchlist|cb905cf0-0f82-3ef7-9df6-ffadda891b65",
+    "AI|58d44ccd-84c9-3793-9486-a316b10d1b2e",
+    "Watchlist|58d44ccd-84c9-3793-9486-a316b10d1b2e",
+    "War|WP-MKTW-0005392203",
+    "AI|WP-MKTW-0005392203",
+    "Cybersecurity|WP-MKTW-0005392203",
+    "SG Banks|https://www.channelnewsasia.com/business/canadas-rogers-says-cyber-incident-hit-some-internet-tv-customers-data-accessed-6737766"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798308067.5370834,
+  "last_check": 1798308999.5898378,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
