@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/economic-indicators/inflation-gauge-closely-watched-by-fed-rises-34-year-over-year-in-november-5102383",
-    "SG Banks|https://www.investing.com/news/company-news/mbody-ai-shareholders-approve-all-proposals-elect-two-directors-93CH-5102384",
-    "Watchlist|9424f6e6-200b-3d0d-9078-582316317e1a",
-    "Watchlist|https://www.investing.com/news/economic-indicators/gdp-growth-holds-steady-matching-forecast-and-previous-figures-93CH-5102372",
-    "Watchlist|https://www.investing.com/news/economic-indicators/durable-goods-orders-decline-missing-forecasts-and-previous-figures-93CH-5102375",
     "Watchlist|https://www.investing.com/news/economy-news/canadas-economy-posts-modest-02-growth-in-october-matching-expectations-5102377",
     "Watchlist|https://www.investing.com/news/company-news/ondas-unit-wins-60m-nato-member-defense-contract-93CH-5102378",
     "Watchlist|https://www.investing.com/news/company-news/ffr-opens-san-bernardino-robotics-facility-targeting-10000-units-93CH-5102379",
@@ -5000,7 +4995,12 @@
     "AI|ce9426a1-0553-3296-ad63-797797380e02",
     "Watchlist|ce9426a1-0553-3296-ad63-797797380e02",
     "AI|91c9786b-c5dd-3c68-bd96-5cfeb811bc9a",
-    "Watchlist|91c9786b-c5dd-3c68-bd96-5cfeb811bc9a"
+    "Watchlist|91c9786b-c5dd-3c68-bd96-5cfeb811bc9a",
+    "AI|6e44e0ff-c179-32b0-b197-6960404143fc",
+    "Watchlist|6e44e0ff-c179-32b0-b197-6960404143fc",
+    "SG Banks|https://www.straitstimes.com/business/invest/why-an-elderly-man-lived-in-a-6m-house-but-had-just-1k-in-saving",
+    "SG Banks|https://www.straitstimes.com/business/a-to-z-of-investing-know-your-stock-market-lingo-before-diving-in1",
+    "SG Banks|https://www.straitstimes.com/business/invest/blending-business-and-creativity-she-left-a-stable-marketing-job-to-set-up-an-art-studio"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798318264.1917682,
+  "last_check": 1798319186.9027689,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
