@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|8d2f333c-5153-312b-afa8-ece92f09c923",
     "SG Banks|/companies-markets/banking-finance/sumitomo-mitsui-boosts-trading-business-reduce-reliance-rate-hikes",
     "SG Banks|/companies-markets/barings-bank-hyflux-who-nicky-tan-singapore-inspector-probing-megaspeed-nvidia-saga",
     "Watchlist|b42983a8-7dfa-3ec6-984e-0817a43e2d50",
@@ -5000,7 +4999,8 @@
     "War|https://www.investing.com/news/world-news/three-children-one-adult-killed-in-florida-mass-stabbing-5104165",
     "War|https://www.investing.com/news/world-news/hezbollah-stages-longest-sitin-yet-outside-beirut-airport-disrupting-travelers-access-5104161",
     "AI|f6075c13-7bf9-32a3-a01e-bc0e811d0af9",
-    "Watchlist|f6075c13-7bf9-32a3-a01e-bc0e811d0af9"
+    "Watchlist|f6075c13-7bf9-32a3-a01e-bc0e811d0af9",
+    "Crypto|2e197b88-f985-35d8-ac0c-b45b81a9fc98"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798322910.20812,
+  "last_check": 1798323816.6857462,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
