@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/li-auto-xpeng-and-nio-compared-cash-burn-margins-and-risk-93CH-5102324",
-    "AI|https://www.investing.com/news/stock-market-news/amazon-vs-walmart-holiday-margins-amzn-leads-on-valuation-and-ecommerce-growth-93CH-5102325",
-    "Crypto|9a0b7f91-3079-3586-a152-9853d98ab444",
-    "Crypto|https://www.investing.com/news/cryptocurrency-news/bitrue-research-institute-releases-report-examining-xrps-eightyear-yearend-losing-streak-5102344",
-    "Cybersecurity|bd3998df-c044-3113-98e5-d8649ad48e64",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/fda-places-clinical-hold-on-cabaletta-bios-reset-trials-after-reported-fatality-93CH-5102335",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/dollar-tree-vs-dollar-general-margins-valuation-and-cash-flow-compared-93CH-5102336",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/cat-vs-de-caterpillar-leads-on-value-heading-into-2027-93CH-5102339",
     "Cybersecurity|https://www.investing.com/news/economic-indicators/us-core-pce-seen-holding-steady-year-on-year-in-november-truflation-predicts-5102340",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/analyst-sees-spacex-anthropic-benefiting-from-ai-compute-boom-5102341",
@@ -5000,7 +4993,14 @@
     "Watchlist|0759c7de-b06f-3079-96f1-ebf7325fd398",
     "War|https://www.investing.com/news/world-news/brazil-retirement-home-fire-kills-at-least-14-on-christmas-day-5104156",
     "AI|31423c5b-fd75-3717-8bfb-74731805394c",
-    "Watchlist|31423c5b-fd75-3717-8bfb-74731805394c"
+    "Watchlist|31423c5b-fd75-3717-8bfb-74731805394c",
+    "War|https://www.investing.com/news/commodities-news/russian-lng-tankers-race-to-reach-eu-ports-ahead-of-jan-1-ban-bloomberg-reports-5104159",
+    "AI|https://www.investing.com/news/commodities-news/russian-lng-tankers-race-to-reach-eu-ports-ahead-of-jan-1-ban-bloomberg-reports-5104159",
+    "Cybersecurity|https://www.investing.com/news/commodities-news/russian-lng-tankers-race-to-reach-eu-ports-ahead-of-jan-1-ban-bloomberg-reports-5104159",
+    "SG Banks|https://www.investing.com/news/commodities-news/russian-lng-tankers-race-to-reach-eu-ports-ahead-of-jan-1-ban-bloomberg-reports-5104159",
+    "Watchlist|https://www.investing.com/news/commodities-news/russian-lng-tankers-race-to-reach-eu-ports-ahead-of-jan-1-ban-bloomberg-reports-5104159",
+    "Crypto|https://www.investing.com/news/cryptocurrency-news/bitrue-research-institute-releases-report-examining-xrps-eightyear-yearend-losing-streak-5102344",
+    "Crypto|e2faa2f5-5ffb-30d4-8251-bd172a5e0d5f"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798301626.2644024,
+  "last_check": 1798302523.7002735,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
