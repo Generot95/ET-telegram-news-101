@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|747d1583-a722-44ca-950a-90748256a14c",
-    "AI|291cd88f-7e7e-4856-b387-9a80bb38ff3d",
-    "Watchlist|291cd88f-7e7e-4856-b387-9a80bb38ff3d",
-    "Watchlist|747d1583-a722-44ca-950a-90748256a14c",
     "Watchlist|7e203972-6fd7-3369-bfa4-1884a8575d30",
     "War|3354d5de-7744-37b6-830a-f2f4da589089",
     "War|https://www.investing.com/news/commodities-news/european-natural-gas-prices-slip-with-trump-iran-comments-storage-levels-in-focus-5102194",
@@ -5000,7 +4996,11 @@
     "Cybersecurity|https://www.investing.com/news/economy-news/kataib-hezbollah-claims-strike-on-us-base-in-kuwait-after-iraq-attack-5104123",
     "SG Banks|https://www.investing.com/news/economy-news/kataib-hezbollah-claims-strike-on-us-base-in-kuwait-after-iraq-attack-5104123",
     "Watchlist|https://www.investing.com/news/economy-news/kataib-hezbollah-claims-strike-on-us-base-in-kuwait-after-iraq-attack-5104123",
-    "SG Banks|https://www.channelnewsasia.com/commentary/china-luxury-louis-vuitton-gucci-richemont-local-brands-6735846"
+    "SG Banks|https://www.channelnewsasia.com/commentary/china-luxury-louis-vuitton-gucci-richemont-local-brands-6735846",
+    "AI|3bd3a753-ab35-36f0-8662-89b493997772",
+    "AI|372ba1ab-aa49-31f3-9f30-1e5719128c3f",
+    "Watchlist|3bd3a753-ab35-36f0-8662-89b493997772",
+    "Watchlist|372ba1ab-aa49-31f3-9f30-1e5719128c3f"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798244345.398563,
+  "last_check": 1798245262.6097078,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
