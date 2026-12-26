@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/sec-filings/lightwave-acquisition-postpones-annual-shareholder-meeting-to-december-24-93CH-5102347",
-    "AI|https://www.investing.com/news/stock-market-news/new-era-energy-shares-jump-on-52b-texas-data-center-deal-5102348",
-    "AI|https://www.investing.com/news/stock-market-news/azn-vs-gsk-pipeline-valuation-and-dividend-compared-93CH-5102322",
     "AI|https://www.investing.com/news/stock-market-news/li-auto-xpeng-and-nio-compared-cash-burn-margins-and-risk-93CH-5102324",
     "AI|https://www.investing.com/news/stock-market-news/amazon-vs-walmart-holiday-margins-amzn-leads-on-valuation-and-ecommerce-growth-93CH-5102325",
     "Crypto|9a0b7f91-3079-3586-a152-9853d98ab444",
@@ -5000,7 +4997,10 @@
     "AI|4339e4cc-afbe-3098-b8ae-0d18ea391d3f",
     "AI|0759c7de-b06f-3079-96f1-ebf7325fd398",
     "Watchlist|4339e4cc-afbe-3098-b8ae-0d18ea391d3f",
-    "Watchlist|0759c7de-b06f-3079-96f1-ebf7325fd398"
+    "Watchlist|0759c7de-b06f-3079-96f1-ebf7325fd398",
+    "War|https://www.investing.com/news/world-news/brazil-retirement-home-fire-kills-at-least-14-on-christmas-day-5104156",
+    "AI|31423c5b-fd75-3717-8bfb-74731805394c",
+    "Watchlist|31423c5b-fd75-3717-8bfb-74731805394c"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798300686.2011824,
+  "last_check": 1798301626.2644024,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
