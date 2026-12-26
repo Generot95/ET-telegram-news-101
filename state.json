@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/cat-vs-de-caterpillar-leads-on-value-heading-into-2027-93CH-5102339",
-    "Cybersecurity|https://www.investing.com/news/economic-indicators/us-core-pce-seen-holding-steady-year-on-year-in-november-truflation-predicts-5102340",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/analyst-sees-spacex-anthropic-benefiting-from-ai-compute-boom-5102341",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/analysiswearable-devices-move-beyond-step-counts-with-push-into-womens-health-5102342",
-    "Cybersecurity|https://www.investing.com/news/cryptocurrency-news/bitrue-research-institute-releases-report-examining-xrps-eightyear-yearend-losing-streak-5102344",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/lightwave-acquisition-postpones-annual-shareholder-meeting-to-december-24-93CH-5102347",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/new-era-energy-shares-jump-on-52b-texas-data-center-deal-5102348",
-    "SG Banks|https://www.investing.com/news/company-news/youlife-group-sets-1for20-reverse-ads-split-for-dec-28-93CH-5102334",
-    "SG Banks|https://www.investing.com/news/sec-filings/fda-places-clinical-hold-on-cabaletta-bios-reset-trials-after-reported-fatality-93CH-5102335",
-    "SG Banks|https://www.investing.com/news/stock-market-news/dollar-tree-vs-dollar-general-margins-valuation-and-cash-flow-compared-93CH-5102336",
     "SG Banks|https://www.investing.com/news/stock-market-news/cat-vs-de-caterpillar-leads-on-value-heading-into-2027-93CH-5102339",
     "SG Banks|https://www.investing.com/news/economic-indicators/us-core-pce-seen-holding-steady-year-on-year-in-november-truflation-predicts-5102340",
     "SG Banks|https://www.investing.com/news/stock-market-news/analyst-sees-spacex-anthropic-benefiting-from-ai-compute-boom-5102341",
@@ -5000,7 +4990,17 @@
     "SG Banks|https://www.investing.com/news/commodities-news/russian-lng-tankers-race-to-reach-eu-ports-ahead-of-jan-1-ban-bloomberg-reports-5104159",
     "Watchlist|https://www.investing.com/news/commodities-news/russian-lng-tankers-race-to-reach-eu-ports-ahead-of-jan-1-ban-bloomberg-reports-5104159",
     "Crypto|https://www.investing.com/news/cryptocurrency-news/bitrue-research-institute-releases-report-examining-xrps-eightyear-yearend-losing-streak-5102344",
-    "Crypto|e2faa2f5-5ffb-30d4-8251-bd172a5e0d5f"
+    "Crypto|e2faa2f5-5ffb-30d4-8251-bd172a5e0d5f",
+    "AI|97f6711b-f971-3c00-97bd-7acca28fee92",
+    "AI|130d071e-b840-3702-a403-26b991f5813f",
+    "Watchlist|97f6711b-f971-3c00-97bd-7acca28fee92",
+    "Watchlist|130d071e-b840-3702-a403-26b991f5813f",
+    "War|46e3b9fa-837a-348b-a644-8d7728715d4a",
+    "AI|890876a9-9e45-330e-b0f4-c9d6d90952de",
+    "Watchlist|890876a9-9e45-330e-b0f4-c9d6d90952de",
+    "AI|2c55f743-b07d-32b3-a619-7bc190fbd872",
+    "Watchlist|2c55f743-b07d-32b3-a619-7bc190fbd872",
+    "Crypto|4a52c9cc-b560-37d1-a983-db0008a5730e"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798302523.7002735,
+  "last_check": 1798303445.2317238,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
