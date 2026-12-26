@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/ai-chip-stocks-shed-up-to-half-their-value-since-october-study-shows-5102229",
     "AI|https://www.investing.com/news/company-news/vision-lithium-closes-first-tranche-of-private-placement-at-42m-93CH-5102218",
     "AI|https://www.investing.com/news/company-news/noa-lithium-closes-136m-private-placement-financing-93CH-5102221",
     "AI|https://www.investing.com/news/company-news/alpha-modus-raises-225m-from-full-warrant-exercise-by-investors-93CH-5102220",
@@ -5000,7 +4999,8 @@
     "AI|bc28a7f0-e250-3db4-9fd0-8ae02b422408",
     "Watchlist|bc28a7f0-e250-3db4-9fd0-8ae02b422408",
     "AI|e6a3d1ed-3728-3636-93c8-f7a8d7b63844",
-    "Watchlist|e6a3d1ed-3728-3636-93c8-f7a8d7b63844"
+    "Watchlist|e6a3d1ed-3728-3636-93c8-f7a8d7b63844",
+    "Crypto|89673388-1a81-3798-b253-4f3397ada93d"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798276660.5205207,
+  "last_check": 1798277582.958503,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
