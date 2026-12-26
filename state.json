@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/sec-filings/graf-global-enters-nonredemption-agreement-with-shareholders-ahead-of-extension-vote-93CH-5102280",
-    "Crypto|6119b5f8-8ed6-3986-9480-9af28051fb41",
-    "Crypto|d3dfd8dc-3c89-3eaa-8a92-e85ce7a161a6",
-    "SG Banks|/international/global/why-does-nvidia-matter-its-pillar-ai-industry-wall-street-and-us-economy",
-    "SG Banks|/international/global/ceos-split-investors-over-china-india-asia-remains-key-investment-destination-2027-report",
-    "SG Banks|/companies-markets/capital-markets-currencies/asian-tech-stocks-may-decline-ai-rally-wavers",
-    "Watchlist|/international/global/why-does-nvidia-matter-its-pillar-ai-industry-wall-street-and-us-economy",
-    "Watchlist|/international/global/ceos-split-investors-over-china-india-asia-remains-key-investment-destination-2027-report",
-    "Watchlist|/companies-markets/capital-markets-currencies/asian-tech-stocks-may-decline-ai-rally-wavers",
     "SG Banks|/companies-markets/stocks-watch-oue-geo-energy-resources-elite-uk-reit-ireit-global",
     "Watchlist|/companies-markets/stocks-watch-oue-geo-energy-resources-elite-uk-reit-ireit-global",
     "Watchlist|f90086f8-3dfc-3216-a0f0-a5d7d696e3cb",
@@ -5000,7 +4991,16 @@
     "Cybersecurity|https://www.investing.com/news/commodities-news/seven-killed-in-strike-on-school-in-yemens-taiz-medical-sources-say-5104148",
     "SG Banks|https://www.investing.com/news/commodities-news/seven-killed-in-strike-on-school-in-yemens-taiz-medical-sources-say-5104148",
     "Watchlist|https://www.investing.com/news/commodities-news/seven-killed-in-strike-on-school-in-yemens-taiz-medical-sources-say-5104148",
-    "Crypto|ca7af1a5-ca46-32cb-9a33-814c429a6692"
+    "Crypto|ca7af1a5-ca46-32cb-9a33-814c429a6692",
+    "Iran|https://www.iranintl.com/en/202612265338",
+    "War|https://www.investing.com/news/world-news/from-desert-skies-to-gulf-buyers-libyas-falcons-offer-lifeline-to-hardup-workers-5104144",
+    "War|https://www.investing.com/news/world-news/sheikh-hasina-bangladeshs-ousted-pm-plans-to-return-home-despite-death-sentence-5104095",
+    "War|https://www.investing.com/news/world-news/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism-5104149",
+    "AI|24a0e781-d20b-30bf-b6a0-3927c5135265",
+    "Watchlist|24a0e781-d20b-30bf-b6a0-3927c5135265",
+    "SG Banks|/international/global/ceos-split-investors-over-china-india-asia-remains-key-investment-destination-2027-report",
+    "SG Banks|/companies-markets/capital-markets-currencies/asian-tech-stocks-may-decline-ai-rally-wavers",
+    "Watchlist|/international/global/ceos-split-investors-over-china-india-asia-remains-key-investment-destination-2027-report"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798292358.5415409,
+  "last_check": 1798293302.091609,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
