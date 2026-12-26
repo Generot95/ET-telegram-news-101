@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|a11427da-0eae-37b4-83b8-a557882ccf87",
-    "Watchlist|544ee0e8-4c78-3ffb-b5b5-c4002cfc482e",
     "Watchlist|a11427da-0eae-37b4-83b8-a557882ccf87",
     "Watchlist|e1f75407-eb2f-3d46-a619-2650486ce6d8",
     "Watchlist|bc18d38b-eae4-3d65-b351-2fbdca46a43c",
@@ -5000,7 +4998,9 @@
     "SG Banks|https://www.investing.com/news/cryptocurrency-news/coinbase-hit-by-christmas-day-hack-via-deposit-bug-5104168",
     "Watchlist|e67e9550-324f-3ca3-9588-232b5cae85f2",
     "Watchlist|/startups-tech/technology/worlds-top-capacitor-maker-murata-races-meet-ai-data-centre-demand-ceo-says",
-    "Watchlist|https://www.investing.com/news/cryptocurrency-news/coinbase-hit-by-christmas-day-hack-via-deposit-bug-5104168"
+    "Watchlist|https://www.investing.com/news/cryptocurrency-news/coinbase-hit-by-christmas-day-hack-via-deposit-bug-5104168",
+    "AI|8c419f46-2ef0-34ea-8918-c8221fcd4d9f",
+    "Watchlist|8c419f46-2ef0-34ea-8918-c8221fcd4d9f"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798324751.603195,
+  "last_check": 1798325662.998688,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
