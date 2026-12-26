@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/company-news/leonabio-names-new-ceo-raises-80m-in-private-placement-93CH-5102320",
-    "Cybersecurity|https://www.investing.com/news/company-news/nanox-winds-down-core-business-ceo-resigns-amid-liquidity-crisis-93CH-5102321",
-    "Cybersecurity|https://www.investing.com/news/company-news/radiopharm-gets-nasdaq-minimum-bid-price-deficiency-notice-93CH-5102333",
     "Cybersecurity|https://www.investing.com/news/company-news/youlife-group-sets-1for20-reverse-ads-split-for-dec-28-93CH-5102334",
     "SG Banks|https://www.channelnewsasia.com/business/analysiswearable-devices-move-beyond-step-counts-push-womens-health-6734341",
     "Watchlist|3fa2a385-835d-33c1-88ed-876a2dd8328c",
@@ -5000,78 +4997,81 @@
     "Watchlist|e615f758-f4fe-3ad8-82c2-6306d2ae9044",
     "Watchlist|1bd78388-52cf-3f5b-83ae-eb01879e89e3",
     "AI|a6ec8855-27b9-3e0a-8268-cefaba1971d3",
-    "Watchlist|a6ec8855-27b9-3e0a-8268-cefaba1971d3"
+    "Watchlist|a6ec8855-27b9-3e0a-8268-cefaba1971d3",
+    "AI|d0ed1257-c98a-3ce9-a718-4441efe0c102",
+    "Watchlist|d0ed1257-c98a-3ce9-a718-4441efe0c102",
+    "Crypto|984349ef-d887-390a-b39c-469d5d3ddf88"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
   "earnings": {
     "AMD": {
       "ts": 1801602000,
-      "fetched": 1798213346.5748317
+      "fetched": 1798299758.164396
     },
     "NVDA": {
       "ts": 1803502800,
-      "fetched": 1798213346.5748317
+      "fetched": 1798299758.164396
     },
     "CRWD": {
       "ts": 1803994200,
-      "fetched": 1798213346.5748317
+      "fetched": 1798299758.164396
     },
     "MSFT": {
       "ts": 1801083600,
-      "fetched": 1798213346.5748317
+      "fetched": 1798299758.164396
     },
     "INTU": {
       "ts": 1803589200,
-      "fetched": 1798213346.5748317
+      "fetched": 1798299758.164396
     },
     "BRK-B": {
       "ts": 1803895200,
-      "fetched": 1798213346.5748317
+      "fetched": 1798299758.164396
     },
     "AMZN": {
       "ts": 1801774800,
-      "fetched": 1798213346.5748317
+      "fetched": 1798299758.164396
     },
     "GOOG": {
       "ts": 1801688400,
-      "fetched": 1798213346.5748317
+      "fetched": 1798299758.164396
     },
     "ZTS": {
       "ts": 1802352600,
-      "fetched": 1798213346.5748317
+      "fetched": 1798299758.164396
     },
     "LIN": {
       "ts": 1801747800,
-      "fetched": 1798213346.5748317
+      "fetched": 1798299758.164396
     },
     "VLO": {
       "ts": 1801143000,
-      "fetched": 1798213346.5748317
+      "fetched": 1798299758.164396
     },
     "D05.SI": {
       "ts": 1802685600,
-      "fetched": 1798213346.5748317
+      "fetched": 1798299758.164396
     },
     "O39.SI": {
       "ts": 1803636000,
-      "fetched": 1798213346.5748317
+      "fetched": 1798299758.164396
     },
     "U11.SI": {
       "ts": 1803463200,
-      "fetched": 1798213346.5748317
+      "fetched": 1798299758.164396
     },
     "A17U.SI": {
       "ts": 1801562400,
-      "fetched": 1798213346.5748317
+      "fetched": 1798299758.164396
     },
     "HMN.SI": {
       "ts": 1801130400,
-      "fetched": 1798213346.5748317
+      "fetched": 1798299758.164396
     },
     "JYEU.SI": {
       "ts": null,
-      "fetched": 1798213346.5748317
+      "fetched": 1798299758.164396
     }
   },
   "earnings_notified": [
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798298853.4072914,
+  "last_check": 1798299758.1639698,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
