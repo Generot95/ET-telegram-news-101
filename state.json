@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|f8fad28c-42af-3107-86e7-babc9808cc88",
-    "AI|8cf0c2b2-d493-33af-8fee-bc75bdd455ec",
     "Watchlist|8cf0c2b2-d493-33af-8fee-bc75bdd455ec",
     "War|9c1b4842-5b6f-4c50-8d4d-86d5eafd71d4",
     "War|b570a792-c16d-3a84-9d0c-fe4426e76418",
@@ -5000,7 +4998,9 @@
     "AI|85e33c47-0aa4-37db-91c4-2b19a0095517",
     "Watchlist|85e33c47-0aa4-37db-91c4-2b19a0095517",
     "Iran|https://www.iranintl.com/en/202612252987",
-    "Iran|https://www.iranintl.com/en/202612266018"
+    "Iran|https://www.iranintl.com/en/202612266018",
+    "AI|40263bd8-a477-3993-8c6c-e6162c64993f",
+    "Watchlist|40263bd8-a477-3993-8c6c-e6162c64993f"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798270201.8373294,
+  "last_check": 1798271106.7247925,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
