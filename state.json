@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/economy-news/canadas-economy-posts-modest-02-growth-in-october-matching-expectations-5102377",
-    "SG Banks|https://www.investing.com/news/company-news/ondas-unit-wins-60m-nato-member-defense-contract-93CH-5102378",
     "SG Banks|https://www.investing.com/news/company-news/ffr-opens-san-bernardino-robotics-facility-targeting-10000-units-93CH-5102379",
     "SG Banks|https://www.investing.com/news/stock-market-news/altria-japan-tobacco-launch-final-bid-for-imperial-brands-as-takeover-deadline-looms-5102380",
     "SG Banks|https://www.investing.com/news/company-news/ramp-metals-closes-first-tranche-of-flowthrough-placement-93CH-5102381",
@@ -5000,7 +4998,9 @@
     "Crypto|69e8165d-4b27-32c5-aafa-c5bd227c4b91",
     "Watchlist|69e8165d-4b27-32c5-aafa-c5bd227c4b91",
     "AI|a725467f-fa4d-3922-b670-945ad8d86f77",
-    "Watchlist|a725467f-fa4d-3922-b670-945ad8d86f77"
+    "Watchlist|a725467f-fa4d-3922-b670-945ad8d86f77",
+    "AI|d158af9d-5e69-32bc-b81d-67852854847f",
+    "Watchlist|d158af9d-5e69-32bc-b81d-67852854847f"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798315458.6551528,
+  "last_check": 1798316394.0254114,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
