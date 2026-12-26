@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/altria-japan-tobacco-launch-final-bid-for-imperial-brands-as-takeover-deadline-looms-5102380",
-    "Watchlist|https://www.investing.com/news/company-news/ramp-metals-closes-first-tranche-of-flowthrough-placement-93CH-5102381",
-    "Watchlist|https://www.investing.com/news/economic-indicators/us-jobless-claims-steady-matching-forecasts-amid-economic-uncertainty-93CH-5102382",
-    "Watchlist|https://www.investing.com/news/economic-indicators/inflation-gauge-closely-watched-by-fed-rises-34-year-over-year-in-november-5102383",
     "Watchlist|https://www.investing.com/news/company-news/mbody-ai-shareholders-approve-all-proposals-elect-two-directors-93CH-5102384",
     "Iran|https://www.iranintl.com/en/202612198441",
     "AI|b42983a8-7dfa-3ec6-984e-0817a43e2d50",
@@ -5000,7 +4996,11 @@
     "SG Banks|https://www.straitstimes.com/business/invest/blending-business-and-creativity-she-left-a-stable-marketing-job-to-set-up-an-art-studio",
     "Iran|https://www.iranintl.com/en/202612260660",
     "AI|79ceec08-cfab-34aa-8b2b-e19a91de6f7e",
-    "Watchlist|79ceec08-cfab-34aa-8b2b-e19a91de6f7e"
+    "Watchlist|79ceec08-cfab-34aa-8b2b-e19a91de6f7e",
+    "AI|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104167",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104167",
+    "SG Banks|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104167",
+    "Watchlist|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104167"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798320114.1361792,
+  "last_check": 1798321037.8733988,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
