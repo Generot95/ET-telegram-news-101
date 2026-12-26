@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|cc9b22a5-b772-3e27-948c-4027d5f4b570",
-    "AI|fa5a1d6c-6b80-3820-898f-635037702214",
-    "AI|54006675-800c-3e2b-a4e6-75f6e40af89a",
-    "Watchlist|54006675-800c-3e2b-a4e6-75f6e40af89a",
-    "Watchlist|fa5a1d6c-6b80-3820-898f-635037702214",
-    "SG Banks|https://www.channelnewsasia.com/business/altria-japan-tobacco-launch-final-bid-imperial-brands-takeover-deadline-looms-6734361",
-    "War|WP-MKTW-0005395346",
     "AI|WP-MKTW-0005395346",
     "Cybersecurity|WP-MKTW-0005395346",
     "War|6a8341a9-2668-3038-8adb-54f8b30b6073",
@@ -5000,7 +4993,14 @@
     "Watchlist|23b6f7f8-a4a7-345e-9f16-a6c314199a70",
     "Watchlist|f39e5cf7-39ba-3c56-a52c-7c34bcd883ac",
     "Watchlist|b6617221-0ca0-3b69-bf4d-c9d512c39c60",
-    "Watchlist|/companies-markets/crypto-exchange-binance-reports-us3-billion-profit-2025"
+    "Watchlist|/companies-markets/crypto-exchange-binance-reports-us3-billion-profit-2025",
+    "AI|e38fcf20-eae1-3ead-a4c0-7a2e00400761",
+    "Watchlist|e38fcf20-eae1-3ead-a4c0-7a2e00400761",
+    "Iran|https://www.iranintl.com/en/202612266000",
+    "AI|09cf187a-fe14-37d9-b94d-fc05a0446f64",
+    "AI|cb905cf0-0f82-3ef7-9df6-ffadda891b65",
+    "Watchlist|09cf187a-fe14-37d9-b94d-fc05a0446f64",
+    "Watchlist|cb905cf0-0f82-3ef7-9df6-ffadda891b65"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798307149.7462301,
+  "last_check": 1798308067.5370834,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
