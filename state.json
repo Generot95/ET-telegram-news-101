@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|487b1c9f-e475-37be-ad8d-2a6e12b5cff5",
     "AI|747d1583-a722-44ca-950a-90748256a14c",
     "AI|291cd88f-7e7e-4856-b387-9a80bb38ff3d",
     "Watchlist|291cd88f-7e7e-4856-b387-9a80bb38ff3d",
@@ -5000,7 +4999,8 @@
     "AI|https://www.investing.com/news/economy-news/kataib-hezbollah-claims-strike-on-us-base-in-kuwait-after-iraq-attack-5104123",
     "Cybersecurity|https://www.investing.com/news/economy-news/kataib-hezbollah-claims-strike-on-us-base-in-kuwait-after-iraq-attack-5104123",
     "SG Banks|https://www.investing.com/news/economy-news/kataib-hezbollah-claims-strike-on-us-base-in-kuwait-after-iraq-attack-5104123",
-    "Watchlist|https://www.investing.com/news/economy-news/kataib-hezbollah-claims-strike-on-us-base-in-kuwait-after-iraq-attack-5104123"
+    "Watchlist|https://www.investing.com/news/economy-news/kataib-hezbollah-claims-strike-on-us-base-in-kuwait-after-iraq-attack-5104123",
+    "SG Banks|https://www.channelnewsasia.com/commentary/china-luxury-louis-vuitton-gucci-richemont-local-brands-6735846"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798243412.6089637,
+  "last_check": 1798244345.398563,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
