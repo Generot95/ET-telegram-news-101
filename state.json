@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/analyst-ratings/surf-air-mobility-stock-gets-buy-reiteration-at-hc-wainwright-on-flexjet-deal-93CH-5102190",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/protara-therapeutics-stock-buy-rating-reiterated-by-hc-wainwright-on-thrive3-trial-data-93CH-5102191",
     "SG Banks|https://www.investing.com/news/analyst-ratings/legend-biotech-stock-price-target-cut-to-50-from-65-by-hc-wainwright-on-anitocel-approval-93CH-5102192",
     "SG Banks|https://www.investing.com/news/stock-market-news/morgan-stanley-downgrades-reckitt-after-profit-warning-5102193",
     "SG Banks|https://www.investing.com/news/commodities-news/european-natural-gas-prices-slip-with-trump-iran-comments-storage-levels-in-focus-5102194",
@@ -5000,7 +4998,9 @@
     "AI|https://www.investing.com/news/economy-news/china-to-speed-up-ai-data-rules-and-build-national-data-market-5104129",
     "Cybersecurity|https://www.investing.com/news/economy-news/china-to-speed-up-ai-data-rules-and-build-national-data-market-5104129",
     "SG Banks|https://www.investing.com/news/economy-news/china-to-speed-up-ai-data-rules-and-build-national-data-market-5104129",
-    "Watchlist|https://www.investing.com/news/economy-news/china-to-speed-up-ai-data-rules-and-build-national-data-market-5104129"
+    "Watchlist|https://www.investing.com/news/economy-news/china-to-speed-up-ai-data-rules-and-build-national-data-market-5104129",
+    "AI|b92409d7-a414-36dd-8431-aa3d220f43c4",
+    "AI|3572f112-cc97-31c3-8a14-64b0486b3445"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798259134.3637683,
+  "last_check": 1798260072.2106676,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
