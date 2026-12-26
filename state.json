@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/analyst-ratings/guggenheim-reiterates-sysco-stock-buy-raises-eps-estimates-on-restaurant-depot-deal-93CH-5102184",
     "AI|https://www.investing.com/news/sec-filings/choice-hotels-adjusts-transition-terms-for-human-resources-executive-93CH-5102186",
     "AI|https://www.investing.com/news/analyst-ratings/surf-air-mobility-stock-gets-buy-reiteration-at-hc-wainwright-on-flexjet-deal-93CH-5102190",
     "AI|https://www.investing.com/news/analyst-ratings/protara-therapeutics-stock-buy-rating-reiterated-by-hc-wainwright-on-thrive3-trial-data-93CH-5102191",
@@ -5000,7 +4999,8 @@
     "AI|https://www.investing.com/news/economy-news/britain-to-ban-unlicensed-gambling-sponsorships-from-august-2027-5104125",
     "Cybersecurity|https://www.investing.com/news/economy-news/britain-to-ban-unlicensed-gambling-sponsorships-from-august-2027-5104125",
     "SG Banks|https://www.investing.com/news/economy-news/britain-to-ban-unlicensed-gambling-sponsorships-from-august-2027-5104125",
-    "Watchlist|https://www.investing.com/news/economy-news/britain-to-ban-unlicensed-gambling-sponsorships-from-august-2027-5104125"
+    "Watchlist|https://www.investing.com/news/economy-news/britain-to-ban-unlicensed-gambling-sponsorships-from-august-2027-5104125",
+    "AI|1208ddd3-0462-353f-b3b6-f294f1da20f2"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798247120.8429713,
+  "last_check": 1798248067.3205998,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-25"
