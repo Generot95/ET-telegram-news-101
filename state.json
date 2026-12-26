@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/sec-filings/graf-global-enters-nonredemption-agreement-with-shareholders-ahead-of-extension-vote-93CH-5102280",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-energy-fuels-stock-rallying-today-93CH-5102255",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-mp-materials-stock-rallying-today-93CH-5102256",
-    "Watchlist|https://www.investing.com/news/economic-indicators/mexican-inflation-hits-highest-point-in-two-years-in-early-october-5102260",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/msg-knickerbockers-stock-price-target-raised-to-382-by-susquehanna-on-nba-value-growth-93CH-5102272",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/msg-rangers-stock-price-target-raised-to-354-by-susquehanna-on-higher-valuation-93CH-5102273",
-    "Watchlist|https://www.investing.com/news/stock-market-news/what-is-driving-the-bullish-outlook-on-apple-heading-into-2027-5102276",
-    "Watchlist|https://www.investing.com/news/stock-market-news/tsx-futures-edge-higher-ahead-of-key-us-inflation-data-5102279",
     "Watchlist|https://www.investing.com/news/sec-filings/graf-global-enters-nonredemption-agreement-with-shareholders-ahead-of-extension-vote-93CH-5102280",
     "Crypto|6119b5f8-8ed6-3986-9480-9af28051fb41",
     "Crypto|d3dfd8dc-3c89-3eaa-8a92-e85ce7a161a6",
@@ -5000,7 +4992,15 @@
     "War|dbddbf92-6d8f-3cfd-91b9-e7e931b078fe",
     "War|3b516f16-c461-36ce-88b0-9f869094e272",
     "AI|303ca723-b5ca-3a7d-b662-4737f2868c1a",
-    "Watchlist|303ca723-b5ca-3a7d-b662-4737f2868c1a"
+    "Watchlist|303ca723-b5ca-3a7d-b662-4737f2868c1a",
+    "AI|87f62824-11b6-35ac-8095-0b00027f3768",
+    "Watchlist|87f62824-11b6-35ac-8095-0b00027f3768",
+    "War|https://www.investing.com/news/commodities-news/seven-killed-in-strike-on-school-in-yemens-taiz-medical-sources-say-5104148",
+    "AI|https://www.investing.com/news/commodities-news/seven-killed-in-strike-on-school-in-yemens-taiz-medical-sources-say-5104148",
+    "Cybersecurity|https://www.investing.com/news/commodities-news/seven-killed-in-strike-on-school-in-yemens-taiz-medical-sources-say-5104148",
+    "SG Banks|https://www.investing.com/news/commodities-news/seven-killed-in-strike-on-school-in-yemens-taiz-medical-sources-say-5104148",
+    "Watchlist|https://www.investing.com/news/commodities-news/seven-killed-in-strike-on-school-in-yemens-taiz-medical-sources-say-5104148",
+    "Crypto|ca7af1a5-ca46-32cb-9a33-814c429a6692"
   ],
   "topic_error": "",
   "last_digest": "2026-12-26",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798291457.8474944,
+  "last_check": 1798292358.5415409,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
