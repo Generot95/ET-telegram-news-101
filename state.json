@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|/companies-markets/banking-finance/ageing-populations-could-push-75-sovereign-borrowers-junk-territory-sp-warns",
-    "War|ac34ce60-c9d4-34f3-b583-597d8846408b",
-    "AI|73443330-ea78-32eb-969a-8d377ec132fd",
-    "AI|4c1d1d7c-61f1-33d3-be9c-30f8755256bb",
     "AI|f16baf77-bee3-47a5-a26f-c4fcc2d9094a",
     "Watchlist|4c1d1d7c-61f1-33d3-be9c-30f8755256bb",
     "Watchlist|f16baf77-bee3-47a5-a26f-c4fcc2d9094a",
@@ -5000,7 +4996,11 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/bofa-lists-5-market-opportunities-as-us-demographic-shifts-accelerate-5104206",
     "Watchlist|https://www.investing.com/news/stock-market-news/bofa-lists-5-market-opportunities-as-us-demographic-shifts-accelerate-5104206",
     "AI|e2e14009-5bc5-3407-ba1a-0aab0d0f212b",
-    "Watchlist|e2e14009-5bc5-3407-ba1a-0aab0d0f212b"
+    "Watchlist|e2e14009-5bc5-3407-ba1a-0aab0d0f212b",
+    "AI|2f57769c-3c30-3735-8a94-481de995c993",
+    "Watchlist|2f57769c-3c30-3735-8a94-481de995c993",
+    "AI|c79e7b58-bca0-3e16-b35d-aac9034cea1c",
+    "Watchlist|c79e7b58-bca0-3e16-b35d-aac9034cea1c"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798393914.722695,
+  "last_check": 1798394857.8063426,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
