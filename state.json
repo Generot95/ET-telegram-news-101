@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|f33aaef6-4966-35c4-9090-0f215c014813",
-    "War|WP-MKTW-0005397795",
-    "AI|WP-MKTW-0005397795",
     "Crypto|b59a13f6-907a-4ed0-a990-80ad5fb874e6",
     "Cybersecurity|WP-MKTW-0005397795",
     "Watchlist|f33aaef6-4966-35c4-9090-0f215c014813",
@@ -5000,7 +4997,10 @@
     "Watchlist|49a6d912-707b-3336-b0e0-e32d75a6bbe2",
     "AI|ac2badca-afaf-3285-a419-02299cb1796f",
     "Watchlist|ac2badca-afaf-3285-a419-02299cb1796f",
-    "SG Banks|https://www.straitstimes.com/business/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash"
+    "SG Banks|https://www.straitstimes.com/business/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash",
+    "AI|4dd4ae85-9202-3ad7-9f75-79890c07bdb3",
+    "Watchlist|4dd4ae85-9202-3ad7-9f75-79890c07bdb3",
+    "SG Banks|https://www.channelnewsasia.com/business/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-6737946"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798330264.5048487,
+  "last_check": 1798331191.0987399,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
