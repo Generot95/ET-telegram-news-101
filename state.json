@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/retail-traders-flock-to-xerox-kodak-as-cyberattack-fears-revive-analog-bets-5102497",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/in8bio-stock-rating-downgraded-by-jones-trading-on-funding-uncertainty-93CH-5102498",
     "Cybersecurity|https://www.investing.com/news/company-news/transdigm-closes-240m-woodward-hydraulic-product-line-deal-93CH-5102469",
     "Cybersecurity|https://www.investing.com/news/company-news/arcatrader-supports-five-perpetuals-prop-firm-launches-over-black-friday-5102476",
     "SG Banks|https://www.investing.com/news/sec-filings/clearone-receives-nasdaq-panel-decision-on-continued-listing-pending-merger-outcome-93CH-5102478",
@@ -5000,7 +4998,9 @@
     "Watchlist|2361942b-7652-3013-8577-57ccf9be6c2d",
     "War|https://www.investing.com/news/world-news/israeli-military-says-it-struck-hezbollahs-chief-of-staff-5104180",
     "War|https://www.investing.com/news/world-news/pronetanyahu-protesters-clash-with-israeli-police-set-fires-5104184",
-    "War|https://www.investing.com/news/world-news/serbia-to-choose-a-president-in-vote-overshadowed-by-deadly-munitions-plant-explosion-5104170"
+    "War|https://www.investing.com/news/world-news/serbia-to-choose-a-president-in-vote-overshadowed-by-deadly-munitions-plant-explosion-5104170",
+    "SG Banks|/companies-markets/consumer-healthcare/electrolux-says-cyberattack-australian-online-stores-may-impact-18000-customers",
+    "Watchlist|/companies-markets/consumer-healthcare/electrolux-says-cyberattack-australian-online-stores-may-impact-18000-customers"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798357964.5799518,
+  "last_check": 1798358860.7786293,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
