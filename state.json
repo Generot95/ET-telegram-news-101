@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|fc75879f-a829-3bfc-a1cd-73bc5eab0165",
-    "AI|7b42f071-48b5-39de-a078-a691648eeec0",
-    "Watchlist|7b42f071-48b5-39de-a078-a691648eeec0",
-    "AI|e7f7e351-db2c-3f21-ac67-a7c814ed3afa",
-    "Cybersecurity|31f12243-355f-32c4-b08b-62da8238f9fc",
-    "Cybersecurity|5fbf061b-35bc-35d6-8a94-0cab0fe562ce",
-    "SG Banks|https://www.straitstimes.com/business/worlds-top-capacitor-maker-murata-races-to-meet-ai-data-centre-demand-ceo-says",
-    "War|107ebf30-6f24-38bc-a95c-03433103ad6d",
-    "War|78e41a4e-138e-3583-bb1a-89b5edf024b2",
-    "War|1fe95726-c249-3ad6-ab3f-a84c7d6e3e9b",
-    "AI|330dea3d-bf2a-4fd0-8094-bbce2f671630",
     "AI|823f17eb-d65e-3cab-b051-4c702b41b084",
     "Watchlist|823f17eb-d65e-3cab-b051-4c702b41b084",
     "Watchlist|330dea3d-bf2a-4fd0-8094-bbce2f671630",
@@ -5000,7 +4989,18 @@
     "Watchlist|b309ed38-c407-38d7-9f88-4a68a33a4592",
     "SG Banks|/companies-markets/asean-could-overtake-russia-food-empires-biggest-market-within-2-years-says-its-ceo",
     "Watchlist|/companies-markets/asean-could-overtake-russia-food-empires-biggest-market-within-2-years-says-its-ceo",
-    "Crypto|74248103-18d8-30e1-bbf6-6ce2c043347d"
+    "Crypto|74248103-18d8-30e1-bbf6-6ce2c043347d",
+    "AI|https://www.investing.com/news/economy-news/china-payment-accounts-hit-by-aiassisted-cyberattacks-caixin-reports-5104181",
+    "Cybersecurity|https://www.investing.com/news/economy-news/china-payment-accounts-hit-by-aiassisted-cyberattacks-caixin-reports-5104181",
+    "SG Banks|https://www.investing.com/news/economy-news/china-payment-accounts-hit-by-aiassisted-cyberattacks-caixin-reports-5104181",
+    "Watchlist|https://www.investing.com/news/economy-news/china-payment-accounts-hit-by-aiassisted-cyberattacks-caixin-reports-5104181",
+    "SG Banks|/singapore/recent-data-breaches-involved-use-ai-tools-such-artex-suspects-overseas-police-csa",
+    "Watchlist|/singapore/recent-data-breaches-involved-use-ai-tools-such-artex-suspects-overseas-police-csa",
+    "SG Banks|https://www.channelnewsasia.com/east-asia/sk-hynix-nvidia-supplier-chip-samsung-rivalry-data-centres-6737946",
+    "AI|e6649cc6-6516-3831-aee3-c7b59c4f717c",
+    "AI|fceb6daf-aaed-3dc4-9079-578591b703f0",
+    "Watchlist|e6649cc6-6516-3831-aee3-c7b59c4f717c",
+    "Watchlist|fceb6daf-aaed-3dc4-9079-578591b703f0"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798346000.8488038,
+  "last_check": 1798346899.594217,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
