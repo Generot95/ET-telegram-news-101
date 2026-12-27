@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|fa3d85bb-b20d-3c59-bc5f-3df422049228",
-    "Iran|https://www.iranintl.com/en/202612197211",
-    "Iran|https://www.iranintl.com/en/202612192554",
-    "Watchlist|4c73314e-ab9a-3c98-891a-f41d176c4110",
-    "Watchlist|1ae23fe8-e2b7-383b-b6b8-5a22a0224823",
     "AI|fa87705d-2933-43bd-8f00-bde4744f4669",
     "SG Banks|https://www.straitstimes.com/business/hk-regulator-exchange-probe-unauthorised-trades-at-13-brokers-report",
     "Watchlist|fa87705d-2933-43bd-8f00-bde4744f4669",
@@ -5000,7 +4995,12 @@
     "Watchlist|https://www.investing.com/news/investment-ideas/investingpros-fair-value-call-on-epc-delivered-a-61-return-in-7-months-93CH-5104190",
     "Watchlist|https://www.investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191",
     "Crypto|70e94f0e-2dc6-3d3e-a087-cc8f73b36468",
-    "Iran|https://www.iranintl.com/en/202612275000"
+    "Iran|https://www.iranintl.com/en/202612275000",
+    "AI|612b3f05-152a-31af-8ba3-d0ee514916cc",
+    "AI|1405abdb-8efa-3260-962a-57e8ccb8ef2c",
+    "Watchlist|612b3f05-152a-31af-8ba3-d0ee514916cc",
+    "Watchlist|1405abdb-8efa-3260-962a-57e8ccb8ef2c",
+    "Iran|https://www.iranintl.com/en/202612279073"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798371774.7829423,
+  "last_check": 1798372717.473845,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
