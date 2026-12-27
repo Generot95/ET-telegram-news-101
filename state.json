@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|168412ae-82ad-33b2-b994-48297e8ce82c",
-    "Watchlist|d25802e9-9156-376b-a2c1-24b572ac80e5",
-    "Watchlist|f8ddcd75-5b2b-3e18-9d3d-a0b4095855b8",
-    "War|2fec8155-fa4b-453b-8bea-c5b477349994",
-    "AI|02c2f53f-c8f3-3c2f-841b-6804488e7ba9",
-    "Crypto|a3def8ed-e58b-35c0-b009-28b3c10e17d5",
-    "Watchlist|02c2f53f-c8f3-3c2f-841b-6804488e7ba9",
-    "Watchlist|d1380a26-e399-3678-85b7-c30af141c1a8",
-    "AI|817183db-cc9e-369a-ab92-6510c21eaa35",
-    "Watchlist|817183db-cc9e-369a-ab92-6510c21eaa35",
     "Watchlist|7031264d-ffd2-3e0d-81b3-997458c018b1",
     "AI|ec500dfb-af17-330a-9dcf-ef8bda2700f1",
     "SG Banks|https://www.channelnewsasia.com/business/altria-japan-tobacco-lift-imperial-brands-bid-40-billion-deadline-looms-6734361",
@@ -5000,7 +4990,17 @@
     "Watchlist|7b0aec9b-8095-3f76-afc6-066cf5db184c",
     "Crypto|fe466570-4cc4-3c1d-bb0d-941b4bdad997",
     "SG Banks|/international/year-market-shocks-leaves-wall-street-split-2027-trades",
-    "Watchlist|/international/year-market-shocks-leaves-wall-street-split-2027-trades"
+    "Watchlist|/international/year-market-shocks-leaves-wall-street-split-2027-trades",
+    "AI|a6bf1c56-4c53-3e16-8c07-49dff918d7dc",
+    "Watchlist|a6bf1c56-4c53-3e16-8c07-49dff918d7dc",
+    "AI|https://www.investing.com/news/world-news/pronetanyahu-protesters-clash-with-israeli-police-set-fires-5104184",
+    "AI|https://www.investing.com/news/world-news/israeli-military-says-it-struck-hezbollahs-chief-of-staff-5104180",
+    "Cybersecurity|https://www.investing.com/news/world-news/pronetanyahu-protesters-clash-with-israeli-police-set-fires-5104184",
+    "Cybersecurity|https://www.investing.com/news/world-news/israeli-military-says-it-struck-hezbollahs-chief-of-staff-5104180",
+    "SG Banks|https://www.investing.com/news/world-news/pronetanyahu-protesters-clash-with-israeli-police-set-fires-5104184",
+    "SG Banks|https://www.investing.com/news/world-news/israeli-military-says-it-struck-hezbollahs-chief-of-staff-5104180",
+    "Watchlist|https://www.investing.com/news/world-news/pronetanyahu-protesters-clash-with-israeli-police-set-fires-5104184",
+    "Watchlist|https://www.investing.com/news/world-news/israeli-military-says-it-struck-hezbollahs-chief-of-staff-5104180"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798363486.158758,
+  "last_check": 1798364403.8320372,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
