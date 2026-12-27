@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/why-is-imperial-brands-stock-surging-today-93CH-5102479",
-    "AI|https://www.investing.com/news/company-news/umb-financial-gets-regulatory-approval-for-el-dorado-savings-deal-93CH-5102489",
     "AI|https://www.investing.com/news/economic-indicators/us-thirdquarter-gdp-growth-unrevised-at-43-5102496",
     "AI|https://www.investing.com/news/stock-market-news/william-blair-reveals-its-top-12-largecap-stock-picks-for-2027-5102488",
     "AI|https://www.investing.com/news/stock-market-news/retail-traders-flock-to-xerox-kodak-as-cyberattack-fears-revive-analog-bets-5102497",
@@ -5000,7 +4998,9 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183",
     "Watchlist|https://www.investing.com/news/stock-market-news/aipowered-hack-hits-over-50-chinese-payment-firms-caixin-reports-5104183",
     "SG Banks|/companies-markets/banking-finance/ai-powered-hack-hits-over-50-chinese-payment-firms-report",
-    "Watchlist|/companies-markets/banking-finance/ai-powered-hack-hits-over-50-chinese-payment-firms-report"
+    "Watchlist|/companies-markets/banking-finance/ai-powered-hack-hits-over-50-chinese-payment-firms-report",
+    "Crypto|bea4aaab-3de0-3aed-b2f4-d91b4ed5028b",
+    "Watchlist|20be3da0-920e-30df-a921-d555176da1a8"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798351519.573352,
+  "last_check": 1798352447.8257499,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
