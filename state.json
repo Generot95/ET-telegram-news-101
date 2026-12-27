@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|f16baf77-bee3-47a5-a26f-c4fcc2d9094a",
-    "Watchlist|73443330-ea78-32eb-969a-8d377ec132fd",
-    "War|c2b10a85-5fe5-39d9-91a8-50a85e39b72b",
-    "AI|https://www.investing.com/news/economic-indicators/us-new-home-sales-drop-to-more-than-fouryear-low-in-november-5102594",
-    "AI|https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-008-5102595",
-    "AI|https://www.investing.com/news/stock-market-news/norway-stocks-higher-at-close-of-trade-oslo-obx-up-054-5102596",
     "AI|https://www.investing.com/news/stock-market-news/why-is-netflix-stock-climbing-today-93CH-5102597",
     "AI|https://www.investing.com/news/stock-market-news/why-is-walt-disney-stock-climbing-to-a-52week-high-today-93CH-5102598",
     "AI|https://www.investing.com/news/forex-news/latin-american-currencies-mixed-as-inflation-pressures-persist-93CH-5102601",
@@ -5000,7 +4994,13 @@
     "AI|c79e7b58-bca0-3e16-b35d-aac9034cea1c",
     "Watchlist|c79e7b58-bca0-3e16-b35d-aac9034cea1c",
     "AI|2bc9460c-b71b-361f-a4a6-89d4fe784363",
-    "Watchlist|2bc9460c-b71b-361f-a4a6-89d4fe784363"
+    "Watchlist|2bc9460c-b71b-361f-a4a6-89d4fe784363",
+    "SG Banks|https://www.channelnewsasia.com/business/axis-bank-says-it-detected-cybersecurity-incident-no-impact-operations-6738541",
+    "AI|https://www.investing.com/news/company-news/san-francisco-tribune-names-10-companies-powering-the-move-from-ai-experiments-to-production-5104209",
+    "Cybersecurity|https://www.investing.com/news/company-news/san-francisco-tribune-names-10-companies-powering-the-move-from-ai-experiments-to-production-5104209",
+    "Watchlist|0f31594d-75e1-3b4c-a6be-2229adc42530",
+    "AI|da49d592-6d04-3d94-b2da-561f31a41754",
+    "Watchlist|da49d592-6d04-3d94-b2da-561f31a41754"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798396691.98971,
+  "last_check": 1798397606.4473898,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
