@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|WP-MKTW-0005398023",
-    "Cybersecurity|WP-MKTW-0005398023",
-    "Watchlist|05a36a36-fea7-3510-bc9d-3c64298eaaea",
-    "War|https://www.investing.com/news/commodities-news/us-crude-and-fuel-stockpiles-rise-in-latest-weekly-eia-data-93CH-5102604",
     "AI|https://www.investing.com/news/stock-market-news/why-is-dxc-technology-stock-sliding-today-93CH-5102610",
     "AI|https://www.investing.com/news/stock-market-news/why-is-vishay-precision-stock-sliding-today-93CH-5102615",
     "AI|https://www.investing.com/news/stock-market-news/why-is-xpeng-stock-sliding-today-93CH-5102616",
@@ -5000,7 +4996,11 @@
     "Crypto|e917d64a-b38e-3de5-a53d-d1f26a107243",
     "Crypto|2952ac51-6eb0-358d-b680-b9a97c71a1a2",
     "AI|cda9c91e-2d69-35cb-bf03-95a5c8a9b834",
-    "Watchlist|cda9c91e-2d69-35cb-bf03-95a5c8a9b834"
+    "Watchlist|cda9c91e-2d69-35cb-bf03-95a5c8a9b834",
+    "AI|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104211",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104211",
+    "SG Banks|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104211",
+    "Watchlist|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104211"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798405946.857266,
+  "last_check": 1798406877.0575216,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
