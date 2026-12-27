@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|4c73314e-ab9a-3c98-891a-f41d176c4110",
-    "AI|1ae23fe8-e2b7-383b-b6b8-5a22a0224823",
     "Watchlist|fa3d85bb-b20d-3c59-bc5f-3df422049228",
     "Iran|https://www.iranintl.com/en/202612197211",
     "Iran|https://www.iranintl.com/en/202612192554",
@@ -5000,7 +4998,9 @@
     "SG Banks|https://www.investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191",
     "Watchlist|https://www.investing.com/news/investment-ideas/investingpro-called-kards-47-fall-while-wall-street-said-buy-93CH-5104189",
     "Watchlist|https://www.investing.com/news/investment-ideas/investingpros-fair-value-call-on-epc-delivered-a-61-return-in-7-months-93CH-5104190",
-    "Watchlist|https://www.investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191"
+    "Watchlist|https://www.investing.com/news/commodities-news/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander-5104191",
+    "Crypto|70e94f0e-2dc6-3d3e-a087-cc8f73b36468",
+    "Iran|https://www.iranintl.com/en/202612275000"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798370850.0020576,
+  "last_check": 1798371774.7829423,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
