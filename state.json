@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/company-news/alps-group-reports-90-organoid-formation-rate-in-breast-cancer-study-93CH-5102425",
-    "Cybersecurity|https://www.investing.com/news/company-news/advent-technologies-names-froso-markantoni-as-cao-and-controller-93CH-5102440",
-    "Cybersecurity|https://www.investing.com/news/company-news/palo-alto-networks-to-acquire-terra-security-in-ai-defense-deal-93CH-5102461",
-    "Cybersecurity|https://www.investing.com/news/company-news/canfor-sells-bc-forest-tenure-to-carrier-lumber-for-20m-93CH-5102463",
-    "Cybersecurity|https://www.investing.com/news/company-news/cortigent-wins-new-uspto-patent-ahead-of-clearone-merger-93CH-5102464",
-    "Cybersecurity|https://www.investing.com/news/company-news/ddc-enterprise-tender-offer-set-at-84-premium-to-market-price-93CH-5102465",
-    "SG Banks|https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-unchanged-at-historically-low-levels-5102428",
-    "SG Banks|https://www.investing.com/news/economy-news/monthly-us-inflation-slows-as-expected-in-november-5102424",
-    "SG Banks|https://www.investing.com/news/stock-market-news/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash-5102426",
-    "SG Banks|https://www.investing.com/news/stock-market-news/imperial-brands-stock-surges-as-altria-japan-tobacco-raise-bid-to-40-billion-5102446",
-    "SG Banks|https://www.investing.com/news/stock-market-news/tuesday-insider-buys-and-sells-cmct-kodiak-sciences-samsara-93CH-5102452",
     "SG Banks|https://www.investing.com/news/sec-filings/telos-extends-executive-psu-performance-period-and-increases-ceo-awards-93CH-5102458",
     "SG Banks|https://www.investing.com/news/company-news/arch-insurance-names-matt-olsen-as-head-of-surety-unit-93CH-5102462",
     "Watchlist|12768d6b-f61d-37a1-b311-02e1be0ed223",
@@ -5000,7 +4989,18 @@
     "Watchlist|https://www.investing.com/news/world-news/hezbollah-stages-longest-sitin-yet-outside-beirut-airport-disrupting-travelers-access-5104161",
     "Watchlist|https://www.investing.com/news/world-news/serbia-to-choose-a-president-in-vote-overshadowed-by-deadly-munitions-plant-explosion-5104170",
     "Watchlist|https://www.investing.com/news/world-news/three-children-one-adult-killed-in-florida-mass-stabbing-5104165",
-    "Watchlist|73513e5a-d657-3137-91d7-ef133edb842d"
+    "Watchlist|73513e5a-d657-3137-91d7-ef133edb842d",
+    "SG Banks|/companies-markets/telcos-media-tech/sk-hynix-starts-making-next-generation-ai-memory-chips-samsung-closes",
+    "SG Banks|https://www.straitstimes.com/a-to-z-of-investing-know-your-stock-market-lingo-before-diving-in",
+    "Watchlist|/companies-markets/telcos-media-tech/sk-hynix-starts-making-next-generation-ai-memory-chips-samsung-closes",
+    "AI|96e3ae4f-14c2-39b8-8466-e89db1db0e0f",
+    "Watchlist|96e3ae4f-14c2-39b8-8466-e89db1db0e0f",
+    "SG Banks|/companies-markets/sgx-listed-etfs-book-turnover-s11-2-billion-surging-past-2025s-total-aum-hits-s18-7-billion",
+    "Watchlist|/companies-markets/sgx-listed-etfs-book-turnover-s11-2-billion-surging-past-2025s-total-aum-hits-s18-7-billion",
+    "AI|https://www.investing.com/news/stock-market-news/musk-says-spacex-to-give-two-shares-to-newly-claimed-child-accounts-5104178",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/musk-says-spacex-to-give-two-shares-to-newly-claimed-child-accounts-5104178",
+    "SG Banks|https://www.investing.com/news/stock-market-news/musk-says-spacex-to-give-two-shares-to-newly-claimed-child-accounts-5104178",
+    "Watchlist|https://www.investing.com/news/stock-market-news/musk-says-spacex-to-give-two-shares-to-newly-claimed-child-accounts-5104178"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798340458.9725647,
+  "last_check": 1798341377.1629863,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
