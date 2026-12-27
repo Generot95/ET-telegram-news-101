@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|fa87705d-2933-43bd-8f00-bde4744f4669",
-    "SG Banks|https://www.straitstimes.com/business/hk-regulator-exchange-probe-unauthorised-trades-at-13-brokers-report",
-    "Watchlist|fa87705d-2933-43bd-8f00-bde4744f4669",
-    "War|c3b312c7-b143-394e-b41f-8a53d5aee664",
-    "War|93eb1d60-434c-3039-9c96-f969f0f4f822",
-    "War|b13a2227-5490-3786-af63-e41613c05934",
     "War|d79e1896-fd70-3b32-b7d1-c561085960fa",
     "AI|d79e1896-fd70-3b32-b7d1-c561085960fa",
     "War|5c106d7b-9dcb-34f6-a85a-79962f4a6270",
@@ -5000,7 +4994,13 @@
     "AI|1405abdb-8efa-3260-962a-57e8ccb8ef2c",
     "Watchlist|612b3f05-152a-31af-8ba3-d0ee514916cc",
     "Watchlist|1405abdb-8efa-3260-962a-57e8ccb8ef2c",
-    "Iran|https://www.iranintl.com/en/202612279073"
+    "Iran|https://www.iranintl.com/en/202612279073",
+    "AI|https://www.investing.com/news/economy-news/iran-prioritises-military-spending-as-war-squeezes-finances-5104192",
+    "Cybersecurity|https://www.investing.com/news/economy-news/iran-prioritises-military-spending-as-war-squeezes-finances-5104192",
+    "SG Banks|https://www.investing.com/news/economy-news/iran-prioritises-military-spending-as-war-squeezes-finances-5104192",
+    "Watchlist|https://www.investing.com/news/economy-news/iran-prioritises-military-spending-as-war-squeezes-finances-5104192",
+    "AI|aa18ab41-c2ab-3e9a-8dda-7a97a2dcb34d",
+    "Watchlist|aa18ab41-c2ab-3e9a-8dda-7a97a2dcb34d"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798372717.473845,
+  "last_check": 1798373630.218355,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
