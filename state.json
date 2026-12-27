@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-caredx-stock-sliding-today-93CH-5102629",
-    "SG Banks|https://www.investing.com/news/stock-market-news/mizuho-eyes-powl-structure-to-expand-us-share-sales-in-japan-bloomberg-reports-5102631",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/hc-wainwright-cuts-medicinova-stock-rating-on-clinical-uncertainty-93CH-5102632",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-ftai-aviation-stock-surging-today-93CH-5102633",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-dxc-technology-stock-sliding-today-93CH-5102610",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-vishay-precision-stock-sliding-today-93CH-5102615",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-xpeng-stock-sliding-today-93CH-5102616",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-figma-stock-sliding-to-a-new-52week-low-today-93CH-5102627",
-    "Watchlist|https://www.investing.com/news/company-news/american-financial-group-stock-hits-52week-low-at-162-usd-93CH-5102628",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-caredx-stock-sliding-today-93CH-5102629",
     "Watchlist|https://www.investing.com/news/stock-market-news/mizuho-eyes-powl-structure-to-expand-us-share-sales-in-japan-bloomberg-reports-5102631",
     "Watchlist|https://www.investing.com/news/analyst-ratings/hc-wainwright-cuts-medicinova-stock-rating-on-clinical-uncertainty-93CH-5102632",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-ftai-aviation-stock-surging-today-93CH-5102633",
@@ -5000,7 +4990,17 @@
     "AI|https://www.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214",
     "SG Banks|https://www.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214",
-    "Watchlist|https://www.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214"
+    "Watchlist|https://www.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214",
+    "Watchlist|8ce37f41-3ccc-33db-ac39-0d2221ec53be",
+    "Watchlist|6726b50f-589f-355e-94de-ad1e2af907ac",
+    "AI|8ce37f41-3ccc-33db-ac39-0d2221ec53be",
+    "AI|6726b50f-589f-355e-94de-ad1e2af907ac",
+    "AI|7aab1953-5c91-399b-bf19-812e9652f73c",
+    "Watchlist|7aab1953-5c91-399b-bf19-812e9652f73c",
+    "AI|887acafd-1284-31f8-9b8c-565c8041ea65",
+    "Watchlist|887acafd-1284-31f8-9b8c-565c8041ea65",
+    "AI|697a4ead-910c-31b3-946a-5d158985662d",
+    "Watchlist|697a4ead-910c-31b3-946a-5d158985662d"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798410544.6803596,
+  "last_check": 1798411468.0486124,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
