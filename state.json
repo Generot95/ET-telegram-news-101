@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|b309ed38-c407-38d7-9f88-4a68a33a4592",
-    "AI|2be1d918-c5de-3ee6-a61a-6ef3acbc6d25",
-    "AI|6925e996-fefe-37b9-8ab4-76d1f9433193",
-    "AI|7895c86a-4f6c-3119-a173-45888533be7f",
-    "Cybersecurity|81351bd3-96d4-3887-b807-3a1b110b24ae",
-    "Cybersecurity|4ffb590a-085c-3ec0-bb80-c0fec38ae267",
-    "Watchlist|6925e996-fefe-37b9-8ab4-76d1f9433193",
-    "Watchlist|2be1d918-c5de-3ee6-a61a-6ef3acbc6d25",
     "Watchlist|7895c86a-4f6c-3119-a173-45888533be7f",
     "Watchlist|fc75879f-a829-3bfc-a1cd-73bc5eab0165",
     "AI|7b42f071-48b5-39de-a078-a691648eeec0",
@@ -5000,7 +4992,15 @@
     "SG Banks|/international/global/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry",
     "Watchlist|/international/global/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry",
     "Crypto|e4e2ec40-426b-3334-80a8-8434954c443b",
-    "SG Banks|b309ed38-c407-38d7-9f88-4a68a33a4592"
+    "SG Banks|b309ed38-c407-38d7-9f88-4a68a33a4592",
+    "AI|https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179",
+    "Crypto|https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179",
+    "Cybersecurity|https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179",
+    "SG Banks|https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179",
+    "Watchlist|https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179",
+    "Watchlist|b309ed38-c407-38d7-9f88-4a68a33a4592",
+    "SG Banks|/companies-markets/asean-could-overtake-russia-food-empires-biggest-market-within-2-years-says-its-ceo",
+    "Watchlist|/companies-markets/asean-could-overtake-russia-food-empires-biggest-market-within-2-years-says-its-ceo"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798343231.651349,
+  "last_check": 1798344152.4814134,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
