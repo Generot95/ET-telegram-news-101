@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|7031264d-ffd2-3e0d-81b3-997458c018b1",
-    "AI|ec500dfb-af17-330a-9dcf-ef8bda2700f1",
-    "SG Banks|https://www.channelnewsasia.com/business/altria-japan-tobacco-lift-imperial-brands-bid-40-billion-deadline-looms-6734361",
-    "Watchlist|ec500dfb-af17-330a-9dcf-ef8bda2700f1",
-    "AI|https://www.investing.com/news/company-news/atlanta-braves-holdings-stock-hits-alltime-high-at-6296-usd-93CH-5102522",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-ondas-stock-rallying-today-93CH-5102524",
-    "AI|https://www.investing.com/news/analyst-ratings/draftkings-stock-buy-rating-reiterated-by-stonex-on-2027-supreme-court-catalyst-93CH-5102528",
     "AI|https://www.investing.com/news/cryptocurrency-news/schwab-favors-bitcoin-ethereum-over-xrp-ledger-avalanche-heading-into-2027-5102530",
     "AI|https://www.investing.com/news/company-news/crane-co-stock-hits-alltime-high-at-23117-usd-93CH-5102533",
     "AI|https://www.investing.com/news/stock-market-news/ondas-stock-rises-on-60m-nato-member-defense-contract-5102500",
@@ -5000,7 +4993,14 @@
     "SG Banks|https://www.investing.com/news/world-news/pronetanyahu-protesters-clash-with-israeli-police-set-fires-5104184",
     "SG Banks|https://www.investing.com/news/world-news/israeli-military-says-it-struck-hezbollahs-chief-of-staff-5104180",
     "Watchlist|https://www.investing.com/news/world-news/pronetanyahu-protesters-clash-with-israeli-police-set-fires-5104184",
-    "Watchlist|https://www.investing.com/news/world-news/israeli-military-says-it-struck-hezbollahs-chief-of-staff-5104180"
+    "Watchlist|https://www.investing.com/news/world-news/israeli-military-says-it-struck-hezbollahs-chief-of-staff-5104180",
+    "Watchlist|5a27082f-486f-36c8-87c9-6fa16b83d3a0",
+    "Watchlist|b12562d1-1477-3eec-8d76-36e77e8f0f82",
+    "AI|897e996d-5777-3b0e-9011-ee60b9bc50ee",
+    "AI|b12562d1-1477-3eec-8d76-36e77e8f0f82",
+    "AI|5a27082f-486f-36c8-87c9-6fa16b83d3a0",
+    "Watchlist|897e996d-5777-3b0e-9011-ee60b9bc50ee",
+    "Watchlist|7031264d-ffd2-3e0d-81b3-997458c018b1"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798364403.8320372,
+  "last_check": 1798365326.3533745,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
