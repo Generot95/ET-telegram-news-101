@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/company-news/hub-group-stock-hits-52week-low-at-1653-usd-93CH-5102513",
-    "Cybersecurity|https://www.investing.com/news/company-news/blackrock-muniholdings-ca-q-stock-hits-52week-low-at-928-usd-93CH-5102515",
-    "Cybersecurity|https://www.investing.com/news/company-news/arcus-biosciences-stock-hits-52week-low-at-1526-93CH-5102516",
-    "Cybersecurity|https://www.investing.com/news/company-news/disney-stock-hits-52week-high-at-13439-93CH-5102517",
-    "Cybersecurity|https://www.investing.com/news/company-news/lazard-stock-hits-52week-low-at-3327-usd-93CH-5102519",
     "SG Banks|https://www.investing.com/news/company-news/atlanta-braves-holdings-stock-hits-alltime-high-at-6296-usd-93CH-5102522",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-ondas-stock-rallying-today-93CH-5102524",
     "SG Banks|https://www.investing.com/news/analyst-ratings/draftkings-stock-buy-rating-reiterated-by-stonex-on-2027-supreme-court-catalyst-93CH-5102528",
@@ -5000,7 +4995,12 @@
     "AI|https://www.investing.com/news/press-releases/bohemiax-ai-announces-framework-for-aiassisted-trading-and-financial-market-analysis-5104188",
     "Cybersecurity|https://www.investing.com/news/press-releases/bohemiax-ai-announces-framework-for-aiassisted-trading-and-financial-market-analysis-5104188",
     "SG Banks|https://www.investing.com/news/press-releases/bohemiax-ai-announces-framework-for-aiassisted-trading-and-financial-market-analysis-5104188",
-    "Watchlist|https://www.investing.com/news/press-releases/bohemiax-ai-announces-framework-for-aiassisted-trading-and-financial-market-analysis-5104188"
+    "Watchlist|https://www.investing.com/news/press-releases/bohemiax-ai-announces-framework-for-aiassisted-trading-and-financial-market-analysis-5104188",
+    "AI|1250df03-1af5-3498-9cc2-4f9188012ad3",
+    "Watchlist|1250df03-1af5-3498-9cc2-4f9188012ad3",
+    "Crypto|cda2594d-8ef5-3b8d-bb10-b32792fceae3",
+    "AI|5a173089-cf44-33cd-8bf6-26f4974997b0",
+    "Watchlist|5a173089-cf44-33cd-8bf6-26f4974997b0"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,8 +5091,8 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798368993.6007404,
+  "last_check": 1798369918.3971696,
   "last_board": "2026-10-27",
   "commands_version": 9,
-  "last_report": "2026-12-26"
+  "last_report": "2026-12-27"
 }
