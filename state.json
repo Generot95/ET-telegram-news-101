@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-figma-stock-sliding-to-a-new-52week-low-today-93CH-5102627",
-    "Cybersecurity|https://www.investing.com/news/company-news/american-financial-group-stock-hits-52week-low-at-162-usd-93CH-5102628",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-caredx-stock-sliding-today-93CH-5102629",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/mizuho-eyes-powl-structure-to-expand-us-share-sales-in-japan-bloomberg-reports-5102631",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/hc-wainwright-cuts-medicinova-stock-rating-on-clinical-uncertainty-93CH-5102632",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-ftai-aviation-stock-surging-today-93CH-5102633",
-    "Cybersecurity|https://www.investing.com/news/company-news/churchill-downs-sells-two-casinos-for-940m-to-cut-debt-93CH-5102607",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-dxc-technology-stock-sliding-today-93CH-5102610",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-vishay-precision-stock-sliding-today-93CH-5102615",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-xpeng-stock-sliding-today-93CH-5102616",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-figma-stock-sliding-to-a-new-52week-low-today-93CH-5102627",
-    "SG Banks|https://www.investing.com/news/company-news/american-financial-group-stock-hits-52week-low-at-162-usd-93CH-5102628",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-caredx-stock-sliding-today-93CH-5102629",
     "SG Banks|https://www.investing.com/news/stock-market-news/mizuho-eyes-powl-structure-to-expand-us-share-sales-in-japan-bloomberg-reports-5102631",
     "SG Banks|https://www.investing.com/news/analyst-ratings/hc-wainwright-cuts-medicinova-stock-rating-on-clinical-uncertainty-93CH-5102632",
@@ -5000,7 +4988,19 @@
     "AI|a2e7e8a1-693e-3f3c-9663-5cc53f7129d2",
     "Watchlist|a2e7e8a1-693e-3f3c-9663-5cc53f7129d2",
     "Iran|https://www.iranintl.com/en/202612273098",
-    "SG Banks|https://www.straitstimes.com/business/companies-markets/singapore-investors-home-owners-can-look-to-fed-minutes-for-clues-on-further-rate-hikes"
+    "SG Banks|https://www.straitstimes.com/business/companies-markets/singapore-investors-home-owners-can-look-to-fed-minutes-for-clues-on-further-rate-hikes",
+    "AI|abd7a11b-c744-40e7-a97d-f16a0345259e",
+    "AI|128d0e21-493c-3629-8db4-7cc118391252",
+    "AI|fdef8396-56a4-3738-b459-a2aa0c672f63",
+    "Crypto|01cd8687-91c9-3c76-b579-a90ce9a7a3d3",
+    "Watchlist|abd7a11b-c744-40e7-a97d-f16a0345259e",
+    "Watchlist|128d0e21-493c-3629-8db4-7cc118391252",
+    "Watchlist|fdef8396-56a4-3738-b459-a2aa0c672f63",
+    "Crypto|b1f23e85-daa8-3cd6-82bf-e59bda259fe6",
+    "AI|https://www.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214",
+    "SG Banks|https://www.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214",
+    "Watchlist|https://www.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798409631.9341033,
+  "last_check": 1798410544.6803596,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
