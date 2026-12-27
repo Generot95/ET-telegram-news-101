@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/company-news/american-financial-group-stock-hits-52week-low-at-162-usd-93CH-5102628",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-caredx-stock-sliding-today-93CH-5102629",
-    "AI|https://www.investing.com/news/stock-market-news/mizuho-eyes-powl-structure-to-expand-us-share-sales-in-japan-bloomberg-reports-5102631",
-    "AI|https://www.investing.com/news/analyst-ratings/hc-wainwright-cuts-medicinova-stock-rating-on-clinical-uncertainty-93CH-5102632",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-ftai-aviation-stock-surging-today-93CH-5102633",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-gamestop-stock-rallying-today-93CH-5102609",
-    "AI|https://www.investing.com/news/company-news/churchill-downs-sells-two-casinos-for-940m-to-cut-debt-93CH-5102607",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-dxc-technology-stock-sliding-today-93CH-5102610",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-vishay-precision-stock-sliding-today-93CH-5102615",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-xpeng-stock-sliding-today-93CH-5102616",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-figma-stock-sliding-to-a-new-52week-low-today-93CH-5102627",
     "Cybersecurity|https://www.investing.com/news/company-news/american-financial-group-stock-hits-52week-low-at-162-usd-93CH-5102628",
@@ -5000,7 +4991,16 @@
     "AI|aa60b3e3-99c6-30ad-b98e-5ff9e3224ba9",
     "Watchlist|aa60b3e3-99c6-30ad-b98e-5ff9e3224ba9",
     "SG Banks|https://www.straitstimes.com/singapore/jobs/askst-jobs-is-it-unreasonable-to-take-annual-leave-during-a-busy-period-at-work",
-    "SG Banks|https://www.channelnewsasia.com/business/google-rolls-out-gemini-safeguards-curb-cryptography-risks-6738661"
+    "SG Banks|https://www.channelnewsasia.com/business/google-rolls-out-gemini-safeguards-curb-cryptography-risks-6738661",
+    "AI|b93ca24f-ed6b-3c16-885b-6095ef65a35f",
+    "Watchlist|b93ca24f-ed6b-3c16-885b-6095ef65a35f",
+    "AI|https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks-5104213",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks-5104213",
+    "SG Banks|https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks-5104213",
+    "Watchlist|https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks-5104213",
+    "AI|a2e7e8a1-693e-3f3c-9663-5cc53f7129d2",
+    "Watchlist|a2e7e8a1-693e-3f3c-9663-5cc53f7129d2",
+    "Iran|https://www.iranintl.com/en/202612273098"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798407782.4692404,
+  "last_check": 1798408718.846396,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
