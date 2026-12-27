@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|WP-MKTW-0005398538",
-    "AI|WP-MKTW-0005398538",
-    "Cybersecurity|WP-MKTW-0005398538",
-    "Cybersecurity|2be4b4d9-7030-3dc8-bb11-238eb1416a4f",
-    "Cybersecurity|a253630a-b49d-350c-87b0-10f9be6609db",
-    "Watchlist|2be4b4d9-7030-3dc8-bb11-238eb1416a4f",
-    "Watchlist|c22ba24e-0f7f-3fdb-afe9-89a5e0890247",
-    "AI|2b75e57a-3432-35f6-8f92-ed7a67a80117",
-    "AI|95aca39e-f349-4eb8-9905-808ebc5bcdd4",
-    "Crypto|5fc9aa3d-895b-313e-aa7b-7f03a047a06f",
-    "Watchlist|2b75e57a-3432-35f6-8f92-ed7a67a80117",
-    "Watchlist|95aca39e-f349-4eb8-9905-808ebc5bcdd4",
     "War|1ed02ada-b491-3def-8d26-7a40c8716097",
     "Crypto|cfb99e72-e912-4411-8b5e-a536352d1386",
     "Watchlist|4479f623-29f3-3b8b-9d67-e9fd50221e5f",
@@ -5000,7 +4988,19 @@
     "Watchlist|be15aa34-3791-3701-ace6-8ecb06db1bcf",
     "Watchlist|03411e24-6b30-3755-a762-9a6ae11fac56",
     "AI|f1ac9450-480a-3b38-b9aa-1b32d1371080",
-    "Watchlist|f1ac9450-480a-3b38-b9aa-1b32d1371080"
+    "Watchlist|f1ac9450-480a-3b38-b9aa-1b32d1371080",
+    "SG Banks|/companies-markets/wealthy-asian-investors-turn-hedge-funds-navigate-volatile-markets-2027",
+    "SG Banks|/companies-markets/where-regional-deals-go-wrong",
+    "SG Banks|/companies-markets/nasdaq-100-reclaims-key-moving-averages-recovery-gains-momentum",
+    "Watchlist|/companies-markets/where-regional-deals-go-wrong",
+    "Watchlist|/companies-markets/wealthy-asian-investors-turn-hedge-funds-navigate-volatile-markets-2027",
+    "Watchlist|/companies-markets/nasdaq-100-reclaims-key-moving-averages-recovery-gains-momentum",
+    "AI|e9a5e1dc-7afd-39e0-b369-e85b218d0c7f",
+    "Crypto|e9a5e1dc-7afd-39e0-b369-e85b218d0c7f",
+    "Watchlist|e9a5e1dc-7afd-39e0-b369-e85b218d0c7f",
+    "Iran|https://www.iranintl.com/en/202612273812",
+    "SG Banks|/companies-markets/goldman-ceo-tells-private-equity-stop-blaming-market-and-sell-already",
+    "Watchlist|/companies-markets/goldman-ceo-tells-private-equity-stop-blaming-market-and-sell-already"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798412384.1822495,
+  "last_check": 1798413310.116053,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
