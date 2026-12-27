@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/economic-indicators/us-thirdquarter-gdp-growth-unrevised-at-43-5102496",
-    "Watchlist|https://www.investing.com/news/stock-market-news/william-blair-reveals-its-top-12-largecap-stock-picks-for-2027-5102488",
-    "Watchlist|https://www.investing.com/news/stock-market-news/retail-traders-flock-to-xerox-kodak-as-cyberattack-fears-revive-analog-bets-5102497",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/in8bio-stock-rating-downgraded-by-jones-trading-on-funding-uncertainty-93CH-5102498",
-    "AI|6482542f-d373-36d8-8f93-a954221c7768",
-    "Watchlist|6482542f-d373-36d8-8f93-a954221c7768",
     "Watchlist|40ae79a9-bdcc-3965-9cf1-47c6f4fd8204",
     "War|9b84ccf4-7425-45f1-a684-518ff58eb3c9",
     "War|09aefee4-c0b4-3004-a46d-1a166fef2fd1",
@@ -5000,7 +4994,13 @@
     "Watchlist|9dfd1f75-fd80-3a47-b3c4-98a2f36087f4",
     "War|71d6095e-9697-3149-b97e-256c2ced276f",
     "Crypto|1ee2c530-868e-3122-8dcc-780ea22be5cf",
-    "Cybersecurity|04e9f6e8-3ae0-3625-8fd9-6031b10a11f8"
+    "Cybersecurity|04e9f6e8-3ae0-3625-8fd9-6031b10a11f8",
+    "SG Banks|/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027",
+    "Watchlist|/companies-markets/capital-markets-currencies/us-fed-minutes-focus-wall-street-weighs-another-rate-hike-january-2027",
+    "AI|6a036925-3ef0-3bf7-840b-7d6feb284ae3",
+    "AI|d7bbcecf-0ca7-3096-8e3d-b562fd4d52f7",
+    "Watchlist|6a036925-3ef0-3bf7-840b-7d6feb284ae3",
+    "Watchlist|d7bbcecf-0ca7-3096-8e3d-b562fd4d52f7"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798361636.125923,
+  "last_check": 1798362567.1609812,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
