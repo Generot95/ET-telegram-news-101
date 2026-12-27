@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|40ae79a9-bdcc-3965-9cf1-47c6f4fd8204",
-    "War|9b84ccf4-7425-45f1-a684-518ff58eb3c9",
-    "War|09aefee4-c0b4-3004-a46d-1a166fef2fd1",
-    "AI|168412ae-82ad-33b2-b994-48297e8ce82c",
-    "AI|c3b49ca8-ac75-31fa-b968-2f3704ee8d67",
-    "AI|d25802e9-9156-376b-a2c1-24b572ac80e5",
     "Watchlist|168412ae-82ad-33b2-b994-48297e8ce82c",
     "Watchlist|d25802e9-9156-376b-a2c1-24b572ac80e5",
     "Watchlist|f8ddcd75-5b2b-3e18-9d3d-a0b4095855b8",
@@ -5000,7 +4994,13 @@
     "AI|6a036925-3ef0-3bf7-840b-7d6feb284ae3",
     "AI|d7bbcecf-0ca7-3096-8e3d-b562fd4d52f7",
     "Watchlist|6a036925-3ef0-3bf7-840b-7d6feb284ae3",
-    "Watchlist|d7bbcecf-0ca7-3096-8e3d-b562fd4d52f7"
+    "Watchlist|d7bbcecf-0ca7-3096-8e3d-b562fd4d52f7",
+    "AI|8116c5e4-e6a8-39f9-aab6-38443ea26e57",
+    "Watchlist|8116c5e4-e6a8-39f9-aab6-38443ea26e57",
+    "Watchlist|7b0aec9b-8095-3f76-afc6-066cf5db184c",
+    "Crypto|fe466570-4cc4-3c1d-bb0d-941b4bdad997",
+    "SG Banks|/international/year-market-shocks-leaves-wall-street-split-2027-trades",
+    "Watchlist|/international/year-market-shocks-leaves-wall-street-split-2027-trades"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798362567.1609812,
+  "last_check": 1798363486.158758,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
