@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-xpeng-stock-sliding-today-93CH-5102616",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-figma-stock-sliding-to-a-new-52week-low-today-93CH-5102627",
     "Cybersecurity|https://www.investing.com/news/company-news/american-financial-group-stock-hits-52week-low-at-162-usd-93CH-5102628",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-caredx-stock-sliding-today-93CH-5102629",
@@ -5000,7 +4999,8 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks-5104213",
     "AI|a2e7e8a1-693e-3f3c-9663-5cc53f7129d2",
     "Watchlist|a2e7e8a1-693e-3f3c-9663-5cc53f7129d2",
-    "Iran|https://www.iranintl.com/en/202612273098"
+    "Iran|https://www.iranintl.com/en/202612273098",
+    "SG Banks|https://www.straitstimes.com/business/companies-markets/singapore-investors-home-owners-can-look-to-fed-minutes-for-clues-on-further-rate-hikes"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798408718.846396,
+  "last_check": 1798409631.9341033,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
