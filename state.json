@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|f95d12fa-af5a-36d7-bc3b-53aa07b4c5c6",
-    "War|50179fd4-2da6-4a13-b14a-1cdbbe5662a3",
-    "Cybersecurity|c7e305ba-1d92-3c3a-bc9d-2f7dde4a8d43",
-    "Crypto|d22e38bf-568c-4dda-9304-2ec179ea764d",
-    "Crypto|ed656ec2-6d8f-4892-91d0-529853d5d3a2",
-    "AI|bd75daf4-c758-3645-8d7e-7cc5e405dc48",
-    "AI|af894dd2-87ba-3bad-b754-8002db05d6c7",
-    "Watchlist|bd75daf4-c758-3645-8d7e-7cc5e405dc48",
-    "Watchlist|af894dd2-87ba-3bad-b754-8002db05d6c7",
-    "War|98dd20e5-092f-32a3-bc2d-df7758141d20",
-    "War|706f2f36-0046-3c7f-9aa5-fd1fd8358096",
-    "War|WP-MKTW-0005398023",
     "AI|WP-MKTW-0005398023",
     "Cybersecurity|WP-MKTW-0005398023",
     "Watchlist|05a36a36-fea7-3510-bc9d-3c64298eaaea",
@@ -5000,7 +4988,19 @@
     "SG Banks|/companies-markets/geo-energy-sells-6-7-stake-indonesia-infrastructure-unit-resinvest",
     "Watchlist|d803d91a-9893-3ef5-94dc-9d56821eb33b",
     "Watchlist|ecbd006f-6d5f-35d2-aeba-5e40dafb1a65",
-    "Watchlist|/companies-markets/geo-energy-sells-6-7-stake-indonesia-infrastructure-unit-resinvest"
+    "Watchlist|/companies-markets/geo-energy-sells-6-7-stake-indonesia-infrastructure-unit-resinvest",
+    "AI|9f207871-5dfb-3dac-aee8-c2d1fd270d8c",
+    "Crypto|dec6c85f-c389-31a9-a474-0558ec456021",
+    "Watchlist|7bfaad88-4e69-3086-87e9-c08e12916cba",
+    "Watchlist|9f207871-5dfb-3dac-aee8-c2d1fd270d8c",
+    "AI|7bfaad88-4e69-3086-87e9-c08e12916cba",
+    "SG Banks|https://www.straitstimes.com/business/askst-jobs-is-it-unreasonable-to-take-annual-leave-during-a-busy-period-at-work",
+    "SG Banks|https://www.straitstimes.com/business/new-year-new-rules-whats-ahead-for-singapore-workers-and-bosses-in-2027",
+    "Crypto|4dbfa7a9-e99a-3f8e-9cc9-4ed8ca7d3bfb",
+    "Crypto|e917d64a-b38e-3de5-a53d-d1f26a107243",
+    "Crypto|2952ac51-6eb0-358d-b680-b9a97c71a1a2",
+    "AI|cda9c91e-2d69-35cb-bf03-95a5c8a9b834",
+    "Watchlist|cda9c91e-2d69-35cb-bf03-95a5c8a9b834"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798405022.3123908,
+  "last_check": 1798405946.857266,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
