@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/tuesday-insider-buys-and-sells-cmct-kodiak-sciences-samsara-93CH-5102452",
-    "AI|https://www.investing.com/news/sec-filings/telos-extends-executive-psu-performance-period-and-increases-ceo-awards-93CH-5102458",
-    "AI|https://www.investing.com/news/company-news/arch-insurance-names-matt-olsen-as-head-of-surety-unit-93CH-5102462",
-    "AI|https://www.investing.com/news/stock-market-news/rare-earth-stocks-rally-on-china-curb-fears-which-setups-stand-out-93CH-5102351",
     "AI|https://www.investing.com/news/stock-market-news/compass-pathways-jumps-as-fda-accepts-comp360-nda-for-depression-93CH-5102430",
     "AI|https://www.investing.com/news/company-news/alps-group-reports-90-organoid-formation-rate-in-breast-cancer-study-93CH-5102425",
     "AI|https://www.investing.com/news/company-news/advent-technologies-names-froso-markantoni-as-cao-and-controller-93CH-5102440",
@@ -5000,7 +4996,11 @@
     "SG Banks|https://www.investing.com/news/economic-indicators/chinas-industrial-profits-rise-148-in-januarynovember-5104175",
     "Watchlist|https://www.investing.com/news/economic-indicators/chinas-industrial-profits-rise-148-in-januarynovember-5104175",
     "AI|fafd5658-d0ea-3412-9c6f-6dc1f790780d",
-    "Watchlist|fafd5658-d0ea-3412-9c6f-6dc1f790780d"
+    "Watchlist|fafd5658-d0ea-3412-9c6f-6dc1f790780d",
+    "AI|https://www.investing.com/news/stock-market-news/musk-says-spacex-will-transfer-two-shares-to-claimed-us-child-accounts-5104177",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/musk-says-spacex-will-transfer-two-shares-to-claimed-us-child-accounts-5104177",
+    "SG Banks|https://www.investing.com/news/stock-market-news/musk-says-spacex-will-transfer-two-shares-to-claimed-us-child-accounts-5104177",
+    "Watchlist|https://www.investing.com/news/stock-market-news/musk-says-spacex-will-transfer-two-shares-to-claimed-us-child-accounts-5104177"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798338610.2288225,
+  "last_check": 1798339539.8326101,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
