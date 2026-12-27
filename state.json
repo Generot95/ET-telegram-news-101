@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/sec-filings/telos-extends-executive-psu-performance-period-and-increases-ceo-awards-93CH-5102458",
-    "Watchlist|https://www.investing.com/news/company-news/arch-insurance-names-matt-olsen-as-head-of-surety-unit-93CH-5102462",
-    "SG Banks|b309ed38-c407-38d7-9f88-4a68a33a4592",
-    "SG Banks|https://www.straitstimes.com/business/crypto-exchange-binance-reports-3-9-billion-profit-in-2025",
     "Watchlist|b309ed38-c407-38d7-9f88-4a68a33a4592",
     "AI|2be1d918-c5de-3ee6-a61a-6ef3acbc6d25",
     "AI|6925e996-fefe-37b9-8ab4-76d1f9433193",
@@ -5000,7 +4996,11 @@
     "AI|a4aeaea4-409b-31b3-a07b-bd46778cb6ce",
     "Watchlist|a4aeaea4-409b-31b3-a07b-bd46778cb6ce",
     "AI|d57ff46f-bf60-371e-9736-b876eaa286c3",
-    "Watchlist|d57ff46f-bf60-371e-9736-b876eaa286c3"
+    "Watchlist|d57ff46f-bf60-371e-9736-b876eaa286c3",
+    "SG Banks|/international/global/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry",
+    "Watchlist|/international/global/chinas-lab-grown-diamond-boom-fading-demand-squeeze-global-industry",
+    "Crypto|e4e2ec40-426b-3334-80a8-8434954c443b",
+    "SG Banks|b309ed38-c407-38d7-9f88-4a68a33a4592"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798342292.8979423,
+  "last_check": 1798343231.651349,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
