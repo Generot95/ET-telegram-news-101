@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/vpg-stock-slips-as-company-names-benjamin-phillips-as-new-cfo-5102592",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-space-exploration-technologies-stock-surging-today-93CH-5102593",
-    "Cybersecurity|https://www.investing.com/news/economic-indicators/us-new-home-sales-drop-to-more-than-fouryear-low-in-november-5102594",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-008-5102595",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/norway-stocks-higher-at-close-of-trade-oslo-obx-up-054-5102596",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-netflix-stock-climbing-today-93CH-5102597",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-walt-disney-stock-climbing-to-a-52week-high-today-93CH-5102598",
     "Cybersecurity|https://www.investing.com/news/forex-news/latin-american-currencies-mixed-as-inflation-pressures-persist-93CH-5102601",
@@ -5000,7 +4995,12 @@
     "AI|95e5f8e2-dcad-3164-af6d-84fad4f8ee3e",
     "SG Banks|https://www.investing.com/news/company-news/san-francisco-tribune-names-10-companies-powering-the-move-from-ai-experiments-to-production-5104209",
     "Watchlist|95e5f8e2-dcad-3164-af6d-84fad4f8ee3e",
-    "Watchlist|https://www.investing.com/news/company-news/san-francisco-tribune-names-10-companies-powering-the-move-from-ai-experiments-to-production-5104209"
+    "Watchlist|https://www.investing.com/news/company-news/san-francisco-tribune-names-10-companies-powering-the-move-from-ai-experiments-to-production-5104209",
+    "AI|e0eb5025-7504-384f-833a-6eba05092b79",
+    "Cybersecurity|e0eb5025-7504-384f-833a-6eba05092b79",
+    "Watchlist|e0eb5025-7504-384f-833a-6eba05092b79",
+    "Watchlist|9cbe9995-dcd0-3313-9d06-c4a33598def9",
+    "AI|9cbe9995-dcd0-3313-9d06-c4a33598def9"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798398542.1973233,
+  "last_check": 1798399480.0481477,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
