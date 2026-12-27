@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/why-is-netflix-stock-climbing-today-93CH-5102597",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-walt-disney-stock-climbing-to-a-52week-high-today-93CH-5102598",
-    "AI|https://www.investing.com/news/forex-news/latin-american-currencies-mixed-as-inflation-pressures-persist-93CH-5102601",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-strategy-stock-sliding-today-93CH-5102602",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-anthropic-stock-surging-today-93CH-5102590",
-    "AI|https://www.investing.com/news/stock-market-news/global-ma-and-venture-deals-fall-in-2026-but-globaldata-sees-eventual-rebound-5102591",
     "AI|https://www.investing.com/news/stock-market-news/vpg-stock-slips-as-company-names-benjamin-phillips-as-new-cfo-5102592",
     "AI|https://www.investing.com/news/stock-market-news/why-is-space-exploration-technologies-stock-surging-today-93CH-5102593",
     "Cybersecurity|https://www.investing.com/news/economic-indicators/us-new-home-sales-drop-to-more-than-fouryear-low-in-november-5102594",
@@ -5000,7 +4994,13 @@
     "Cybersecurity|https://www.investing.com/news/company-news/san-francisco-tribune-names-10-companies-powering-the-move-from-ai-experiments-to-production-5104209",
     "Watchlist|0f31594d-75e1-3b4c-a6be-2229adc42530",
     "AI|da49d592-6d04-3d94-b2da-561f31a41754",
-    "Watchlist|da49d592-6d04-3d94-b2da-561f31a41754"
+    "Watchlist|da49d592-6d04-3d94-b2da-561f31a41754",
+    "AI|98199412-5fb4-32a2-b6b4-0f45df095e63",
+    "Watchlist|98199412-5fb4-32a2-b6b4-0f45df095e63",
+    "AI|95e5f8e2-dcad-3164-af6d-84fad4f8ee3e",
+    "SG Banks|https://www.investing.com/news/company-news/san-francisco-tribune-names-10-companies-powering-the-move-from-ai-experiments-to-production-5104209",
+    "Watchlist|95e5f8e2-dcad-3164-af6d-84fad4f8ee3e",
+    "Watchlist|https://www.investing.com/news/company-news/san-francisco-tribune-names-10-companies-powering-the-move-from-ai-experiments-to-production-5104209"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798397606.4473898,
+  "last_check": 1798398542.1973233,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
