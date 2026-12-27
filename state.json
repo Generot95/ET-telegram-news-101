@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|71074973-93ef-339e-8f24-94945e804f90",
-    "AI|27b7c243-90ab-3c78-8a85-117187bba9df",
-    "AI|cf26d42b-15d3-3bb6-9fb7-751e4e45541d",
-    "Cybersecurity|221c689d-72db-3c71-923d-74b59e33a1f5",
-    "War|WP-MKTW-0005398018",
-    "AI|221c689d-72db-3c71-923d-74b59e33a1f5",
-    "AI|f9a005eb-1a3a-3f9e-98d9-c9f541cdceec",
-    "AI|WP-MKTW-0005398018",
-    "Cybersecurity|WP-MKTW-0005398018",
-    "SG Banks|https://www.channelnewsasia.com/business/dollar-gains-inflation-growth-data-back-fed-hike-bets-6733936",
-    "Watchlist|71074973-93ef-339e-8f24-94945e804f90",
     "Watchlist|27b7c243-90ab-3c78-8a85-117187bba9df",
     "Watchlist|221c689d-72db-3c71-923d-74b59e33a1f5",
     "Watchlist|cf26d42b-15d3-3bb6-9fb7-751e4e45541d",
@@ -5000,7 +4989,18 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18000-customers-5104197",
     "Watchlist|https://www.investing.com/news/stock-market-news/switzerlands-rieter-to-cut-100-jobs-at-heinsberg-plant-in-germany-5104198",
     "AI|4d1e76d2-8c37-3b9a-9fff-251d4837c685",
-    "Watchlist|4d1e76d2-8c37-3b9a-9fff-251d4837c685"
+    "Watchlist|4d1e76d2-8c37-3b9a-9fff-251d4837c685",
+    "SG Banks|/companies-markets/banking-finance/maybank-hit-cyberattack-unauthorised-fund-transfers-amount-s227000",
+    "Watchlist|/companies-markets/banking-finance/maybank-hit-cyberattack-unauthorised-fund-transfers-amount-s227000",
+    "SG Banks|/companies-markets/banking-finance/maybank-hit-cyberattack-unauthorised-fund-transfers-total-s227000",
+    "Watchlist|/companies-markets/banking-finance/maybank-hit-cyberattack-unauthorised-fund-transfers-total-s227000",
+    "SG Banks|/companies-markets/banking-finance/maybank-singapore-hit-cyberattack-unauthorised-fund-transfers-total-s227000",
+    "Watchlist|/companies-markets/banking-finance/maybank-singapore-hit-cyberattack-unauthorised-fund-transfers-total-s227000",
+    "AI|d1829377-b766-3dba-bf11-61f05e67709d",
+    "AI|d64cd5b4-2378-3df1-8c1b-d0be41ef9cd6",
+    "Watchlist|d1829377-b766-3dba-bf11-61f05e67709d",
+    "Watchlist|d64cd5b4-2378-3df1-8c1b-d0be41ef9cd6",
+    "War|cbe37581-1f04-4acb-9cc1-1b84faac1226"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798382857.4347713,
+  "last_check": 1798383770.3011556,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
