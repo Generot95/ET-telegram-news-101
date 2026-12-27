@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/eog-resources-coo-sells-340619-in-company-stock-93CH-5102559",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/kb-home-stock-price-target-cut-to-44-by-rbc-capital-on-weak-results-93CH-5102561",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/piper-sandler-reiterates-sharkninja-stock-rating-amid-fda-review-93CH-5102562",
-    "Cybersecurity|https://www.investing.com/news/company-news/uipath-stock-hits-52week-low-at-884-93CH-5102566",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/paychex-stock-price-target-held-at-130-by-rbc-on-peo-strength-ai-ramp-93CH-5102571",
     "SG Banks|https://www.investing.com/news/company-news/steven-madden-stock-hits-52week-low-at-2995-93CH-5102553",
     "SG Banks|https://www.investing.com/news/cryptocurrency-news/bitcoin-2027-outlook-5-forces-that-could-shape-the-year-93CH-5102555",
     "SG Banks|https://www.investing.com/news/insider-trading-news/eog-resources-coo-sells-340619-in-company-stock-93CH-5102559",
@@ -5000,7 +4995,12 @@
     "SG Banks|https://www.channelnewsasia.com/business/vodafone-hit-cyberattack-christmas-times-reports-6738431",
     "Watchlist|6e8d9e2a-76ad-31d8-a0ba-8e36eba07155",
     "Watchlist|a89ec236-bc8a-3b8c-bea8-8a70409054dd",
-    "Crypto|https://www.investing.com/news/cryptocurrency-news/bitcoin-2027-outlook-5-forces-that-could-shape-the-year-93CH-5102555"
+    "Crypto|https://www.investing.com/news/cryptocurrency-news/bitcoin-2027-outlook-5-forces-that-could-shape-the-year-93CH-5102555",
+    "AI|c035b876-cb8e-346e-891d-413cd6a83930",
+    "AI|9660d3fb-d80b-3c4d-9274-fe0abfe1b31a",
+    "Watchlist|9660d3fb-d80b-3c4d-9274-fe0abfe1b31a",
+    "AI|bb5df31c-81ec-3f73-947e-2f2f00820645",
+    "Watchlist|bb5df31c-81ec-3f73-947e-2f2f00820645"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798386522.9707308,
+  "last_check": 1798387476.5119472,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
