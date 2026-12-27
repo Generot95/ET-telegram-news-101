@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-walt-disney-stock-climbing-to-a-52week-high-today-93CH-5102598",
-    "SG Banks|https://www.investing.com/news/forex-news/latin-american-currencies-mixed-as-inflation-pressures-persist-93CH-5102601",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-strategy-stock-sliding-today-93CH-5102602",
-    "Watchlist|https://www.investing.com/news/economic-indicators/us-new-home-sales-drop-to-more-than-fouryear-low-in-november-5102594",
-    "Watchlist|https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-008-5102595",
-    "Watchlist|https://www.investing.com/news/stock-market-news/norway-stocks-higher-at-close-of-trade-oslo-obx-up-054-5102596",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-netflix-stock-climbing-today-93CH-5102597",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-walt-disney-stock-climbing-to-a-52week-high-today-93CH-5102598",
     "Watchlist|https://www.investing.com/news/forex-news/latin-american-currencies-mixed-as-inflation-pressures-persist-93CH-5102601",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-strategy-stock-sliding-today-93CH-5102602",
@@ -5000,7 +4993,14 @@
     "AI|fb1c4485-57e6-32d6-ba49-2ba9579dd566",
     "AI|59670786-a834-314a-a4ba-06313988fc8b",
     "Watchlist|fb1c4485-57e6-32d6-ba49-2ba9579dd566",
-    "Watchlist|59670786-a834-314a-a4ba-06313988fc8b"
+    "Watchlist|59670786-a834-314a-a4ba-06313988fc8b",
+    "Watchlist|15488d39-129b-368d-a437-354d918806c1",
+    "SG Banks|https://www.straitstimes.com/business/banking/banking-app-fee-waivers-how-to-pay-easily-in-china-uob",
+    "AI|da9d49c3-7502-39df-a056-d6b4b8019148",
+    "Watchlist|da9d49c3-7502-39df-a056-d6b4b8019148",
+    "Watchlist|8fb5f567-1aba-3565-9d08-f857241366fb",
+    "Watchlist|6d0c7f78-49b6-3d20-8d84-a2bc8b500ded",
+    "AI|798d49c9-c96e-302b-ba97-be2cf9835e41"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798401326.8641274,
+  "last_check": 1798402257.6345973,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
