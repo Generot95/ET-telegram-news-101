@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/anthropic-spacex-among-market-cap-stock-movers-on-wednesday-93CH-5102582",
-    "AI|https://www.investing.com/news/company-news/liberty-live-holdings-inc-series-c-stock-hits-alltime-high-at-11614-usd-93CH-5102584",
-    "AI|https://www.investing.com/news/stock-market-news/exclusive-nayax-ceo-on-growth-new-markets-and-path-to-1-billion-in-revenue-5102585",
-    "AI|https://www.investing.com/news/stock-market-news/turkey-stocks-higher-at-close-of-trade-bist-100-up-018-5102575",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/usar-jumps-as-china-eyes-rare-earth-export-ban-5102578",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/progressive-officer-steven-broz-sells-277780-in-common-stock-93CH-5102579",
-    "Cybersecurity|https://www.investing.com/news/economic-indicators/crude-oil-inventories-rise-defying-forecasts-and-previous-trends-93CH-5102581",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/anthropic-spacex-among-market-cap-stock-movers-on-wednesday-93CH-5102582",
-    "Cybersecurity|https://www.investing.com/news/company-news/liberty-live-holdings-inc-series-c-stock-hits-alltime-high-at-11614-usd-93CH-5102584",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/exclusive-nayax-ceo-on-growth-new-markets-and-path-to-1-billion-in-revenue-5102585",
     "SG Banks|https://www.investing.com/news/stock-market-news/usar-jumps-as-china-eyes-rare-earth-export-ban-5102578",
     "SG Banks|https://www.investing.com/news/insider-trading-news/progressive-officer-steven-broz-sells-277780-in-common-stock-93CH-5102579",
     "SG Banks|https://www.investing.com/news/economic-indicators/crude-oil-inventories-rise-defying-forecasts-and-previous-trends-93CH-5102581",
@@ -5000,7 +4990,17 @@
     "Watchlist|cf86672e-1d0f-3efd-95c9-d6d08b662cf3",
     "War|WP-MKTW-0005389928",
     "AI|WP-MKTW-0005389928",
-    "Cybersecurity|WP-MKTW-0005389928"
+    "Cybersecurity|WP-MKTW-0005389928",
+    "AI|8d4ea684-41c0-355c-8b5a-809816c84bf2",
+    "Watchlist|8d4ea684-41c0-355c-8b5a-809816c84bf2",
+    "AI|520c9c79-27c6-3847-bf0f-8c5f878616fb",
+    "Watchlist|520c9c79-27c6-3847-bf0f-8c5f878616fb",
+    "AI|85c8d7d0-12b8-3e70-b23a-017f597a7c8e",
+    "Watchlist|85c8d7d0-12b8-3e70-b23a-017f597a7c8e",
+    "AI|f46f1914-4d73-3aa3-8983-5af3a6f644ce",
+    "Watchlist|f46f1914-4d73-3aa3-8983-5af3a6f644ce",
+    "AI|982f0858-8bfc-32ed-9e39-1dcfb860865a",
+    "Watchlist|982f0858-8bfc-32ed-9e39-1dcfb860865a"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798390241.8482842,
+  "last_check": 1798391159.2930374,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
