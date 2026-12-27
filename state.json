@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|2d7f8e23-5809-3521-94e2-a81a155e4107",
-    "Watchlist|2d7f8e23-5809-3521-94e2-a81a155e4107",
-    "Watchlist|37ae9bf8-91f6-30be-8a53-7df9442e1455",
-    "War|b5d38953-5233-3512-8506-8781dd01255c",
     "AI|ef79d4e8-44b3-3369-b599-9f40fd538359",
     "AI|3deea55c-45a7-3438-9213-7e2d775ba0fa",
     "AI|https://www.investing.com/news/analyst-ratings/anthropic-stock-rating-reiterated-by-stonex-on-ai-selfimprovement-research-93CH-5102537",
@@ -5000,7 +4996,11 @@
     "Crypto|3eb03e82-a665-3844-a0ad-1db19350476f",
     "Watchlist|2ae6cffa-f948-3153-bcb5-d7d949999884",
     "AI|98f92cee-58f7-314b-baa6-5d73e4237c70",
-    "Watchlist|98f92cee-58f7-314b-baa6-5d73e4237c70"
+    "Watchlist|98f92cee-58f7-314b-baa6-5d73e4237c70",
+    "AI|a5be7b02-f5e5-3c88-bf27-b56af5a1b768",
+    "AI|b567a777-b4d6-3c65-93bf-0f1c3a8e901d",
+    "Watchlist|b567a777-b4d6-3c65-93bf-0f1c3a8e901d",
+    "Watchlist|066f168b-40f7-3520-b78a-e33ced72ef03"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798374555.3926487,
+  "last_check": 1798375485.4783971,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
