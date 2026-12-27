@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/company-news/steven-madden-stock-hits-52week-low-at-2995-93CH-5102553",
-    "AI|https://www.investing.com/news/cryptocurrency-news/bitcoin-2027-outlook-5-forces-that-could-shape-the-year-93CH-5102555",
-    "AI|https://www.investing.com/news/insider-trading-news/eog-resources-coo-sells-340619-in-company-stock-93CH-5102559",
-    "AI|https://www.investing.com/news/analyst-ratings/kb-home-stock-price-target-cut-to-44-by-rbc-capital-on-weak-results-93CH-5102561",
-    "AI|https://www.investing.com/news/analyst-ratings/piper-sandler-reiterates-sharkninja-stock-rating-amid-fda-review-93CH-5102562",
-    "AI|https://www.investing.com/news/company-news/uipath-stock-hits-52week-low-at-884-93CH-5102566",
-    "AI|https://www.investing.com/news/analyst-ratings/paychex-stock-price-target-held-at-130-by-rbc-on-peo-strength-ai-ramp-93CH-5102571",
-    "AI|https://www.investing.com/news/stock-market-news/bnp-paribas-shares-rise-on-reported-plan-to-lift-2030-return-target-above-15-5102551",
-    "AI|https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-020-5102552",
-    "Crypto|https://www.investing.com/news/cryptocurrency-news/bitcoin-2027-outlook-5-forces-that-could-shape-the-year-93CH-5102555",
-    "Cybersecurity|https://www.investing.com/news/company-news/steven-madden-stock-hits-52week-low-at-2995-93CH-5102553",
-    "Cybersecurity|https://www.investing.com/news/cryptocurrency-news/bitcoin-2027-outlook-5-forces-that-could-shape-the-year-93CH-5102555",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/eog-resources-coo-sells-340619-in-company-stock-93CH-5102559",
     "Cybersecurity|https://www.investing.com/news/analyst-ratings/kb-home-stock-price-target-cut-to-44-by-rbc-capital-on-weak-results-93CH-5102561",
     "Cybersecurity|https://www.investing.com/news/analyst-ratings/piper-sandler-reiterates-sharkninja-stock-rating-amid-fda-review-93CH-5102562",
@@ -5000,78 +4988,90 @@
     "SG Banks|/companies-markets/energy-commodities/oil-edges-lower-trump-eisenkot-meet-ship-attacks-focus",
     "SG Banks|/companies-markets/energy-commodities/gold-extends-loss-rally-crude-oil-revives-inflation-risks",
     "Watchlist|/companies-markets/energy-commodities/oil-edges-lower-trump-eisenkot-meet-ship-attacks-focus",
-    "Watchlist|/companies-markets/energy-commodities/gold-extends-loss-rally-crude-oil-revives-inflation-risks"
+    "Watchlist|/companies-markets/energy-commodities/gold-extends-loss-rally-crude-oil-revives-inflation-risks",
+    "AI|ac3bc5e6-1446-3833-bc95-3064e9e8ddba",
+    "AI|d0478061-9d15-32af-9d9b-ece52235639d",
+    "Watchlist|ffa74781-7c50-3642-8d74-e463928c4804",
+    "Watchlist|ac3bc5e6-1446-3833-bc95-3064e9e8ddba",
+    "Watchlist|d0478061-9d15-32af-9d9b-ece52235639d",
+    "AI|a89ec236-bc8a-3b8c-bea8-8a70409054dd",
+    "AI|6e8d9e2a-76ad-31d8-a0ba-8e36eba07155",
+    "AI|ffa74781-7c50-3642-8d74-e463928c4804",
+    "SG Banks|https://www.channelnewsasia.com/business/vodafone-hit-cyberattack-christmas-times-reports-6738431",
+    "Watchlist|6e8d9e2a-76ad-31d8-a0ba-8e36eba07155",
+    "Watchlist|a89ec236-bc8a-3b8c-bea8-8a70409054dd",
+    "Crypto|https://www.investing.com/news/cryptocurrency-news/bitcoin-2027-outlook-5-forces-that-could-shape-the-year-93CH-5102555"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
   "earnings": {
     "AMD": {
       "ts": 1801602000,
-      "fetched": 1798299758.164396
+      "fetched": 1798386163.1115358
     },
     "NVDA": {
       "ts": 1803502800,
-      "fetched": 1798299758.164396
+      "fetched": 1798386163.1115358
     },
     "CRWD": {
       "ts": 1803994200,
-      "fetched": 1798299758.164396
+      "fetched": 1798386163.1115358
     },
     "MSFT": {
       "ts": 1801083600,
-      "fetched": 1798299758.164396
+      "fetched": 1798386163.1115358
     },
     "INTU": {
       "ts": 1803589200,
-      "fetched": 1798299758.164396
+      "fetched": 1798386163.1115358
     },
     "BRK-B": {
       "ts": 1803895200,
-      "fetched": 1798299758.164396
+      "fetched": 1798386163.1115358
     },
     "AMZN": {
       "ts": 1801774800,
-      "fetched": 1798299758.164396
+      "fetched": 1798386163.1115358
     },
     "GOOG": {
       "ts": 1801688400,
-      "fetched": 1798299758.164396
+      "fetched": 1798386163.1115358
     },
     "ZTS": {
       "ts": 1802352600,
-      "fetched": 1798299758.164396
+      "fetched": 1798386163.1115358
     },
     "LIN": {
       "ts": 1801747800,
-      "fetched": 1798299758.164396
+      "fetched": 1798386163.1115358
     },
     "VLO": {
       "ts": 1801143000,
-      "fetched": 1798299758.164396
+      "fetched": 1798386163.1115358
     },
     "D05.SI": {
       "ts": 1802685600,
-      "fetched": 1798299758.164396
+      "fetched": 1798386163.1115358
     },
     "O39.SI": {
       "ts": 1803636000,
-      "fetched": 1798299758.164396
+      "fetched": 1798386163.1115358
     },
     "U11.SI": {
       "ts": 1803463200,
-      "fetched": 1798299758.164396
+      "fetched": 1798386163.1115358
     },
     "A17U.SI": {
       "ts": 1801562400,
-      "fetched": 1798299758.164396
+      "fetched": 1798386163.1115358
     },
     "HMN.SI": {
       "ts": 1801130400,
-      "fetched": 1798299758.164396
+      "fetched": 1798386163.1115358
     },
     "JYEU.SI": {
       "ts": null,
-      "fetched": 1798299758.164396
+      "fetched": 1798386163.1115358
     }
   },
   "earnings_notified": [
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798385626.4377062,
+  "last_check": 1798386522.9707308,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
