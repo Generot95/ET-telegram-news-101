@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|/startups-tech/technology/us200-million-nvidia-chip-heist-exposes-growing-weak-link-ai-supply-chain",
-    "Iran|https://www.iranintl.com/en/202612196668",
-    "SG Banks|https://www.straitstimes.com/business/inflation-ai-and-debt-will-test-central-bankers-mettle-in-2027",
-    "SG Banks|https://www.straitstimes.com/business/pop-mart-ramps-up-global-expansion-with-new-york-store",
-    "AI|240189fe-7ea4-3799-8063-e4b0340e0600",
-    "AI|7694631b-eb04-3d74-bc0c-a5cd4164c494",
     "AI|5e4e7904-8e08-350d-8c91-f6d1297e83f3",
     "AI|c1e464b9-1e72-31ed-a925-4fa1f53a0f23",
     "SG Banks|788968a0-6057-3765-bc1e-af560d330fdf",
@@ -5000,7 +4994,13 @@
     "War|b128a44a-18a1-47bf-a167-9d622d525edc",
     "War|WP-MKTW-0005398890",
     "AI|WP-MKTW-0005398890",
-    "Cybersecurity|WP-MKTW-0005398890"
+    "Cybersecurity|WP-MKTW-0005398890",
+    "AI|7e143cb7-99a5-4206-b964-504637657403",
+    "Crypto|7e143cb7-99a5-4206-b964-504637657403",
+    "Watchlist|7e143cb7-99a5-4206-b964-504637657403",
+    "Watchlist|/startups-tech/technology/us200-million-nvidia-chip-heist-exposes-growing-weak-link-ai-supply-chain",
+    "War|8f41c3d4-a264-392c-895a-aa6b48b2609b",
+    "War|ef8dbd62-4577-3aa1-bb30-a1c0ce986f62"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798380070.5095804,
+  "last_check": 1798381016.0580745,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
