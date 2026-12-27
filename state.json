@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|85cee32c-4c94-3e3d-b47e-c122a8e9d78b",
-    "Watchlist|e5d906bd-ebf6-33f7-810a-2c354b3387a5",
-    "Watchlist|fc82e956-d86c-3bc1-88d1-be601e1f1d63",
-    "Watchlist|7bacdfe5-5925-33fe-9ab1-3d4024616613",
-    "Watchlist|a86d1fbe-00ca-3a9a-8d7f-ab28524ef562",
     "Watchlist|/startups-tech/technology/us200-million-nvidia-chip-heist-exposes-growing-weak-link-ai-supply-chain",
     "Iran|https://www.iranintl.com/en/202612196668",
     "SG Banks|https://www.straitstimes.com/business/inflation-ai-and-debt-will-test-central-bankers-mettle-in-2027",
@@ -5000,7 +4995,12 @@
     "SG Banks|https://www.investing.com/news/economy-news/goldmans-10-questions-for-2026-what-they-predicted-vs-what-actually-happened-5104195",
     "SG Banks|https://www.investing.com/news/economy-news/israels-central-bank-governor-amir-yaron-announces-his-resignation-5104196",
     "Watchlist|https://www.investing.com/news/economy-news/goldmans-10-questions-for-2026-what-they-predicted-vs-what-actually-happened-5104195",
-    "Watchlist|https://www.investing.com/news/economy-news/israels-central-bank-governor-amir-yaron-announces-his-resignation-5104196"
+    "Watchlist|https://www.investing.com/news/economy-news/israels-central-bank-governor-amir-yaron-announces-his-resignation-5104196",
+    "SG Banks|/startups-tech/technology/us200-million-nvidia-chip-heist-exposes-growing-weak-link-ai-supply-chain",
+    "War|b128a44a-18a1-47bf-a167-9d622d525edc",
+    "War|WP-MKTW-0005398890",
+    "AI|WP-MKTW-0005398890",
+    "Cybersecurity|WP-MKTW-0005398890"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798379164.754452,
+  "last_check": 1798380070.5095804,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
