@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/ondas-stock-rises-on-60m-nato-member-defense-contract-5102500",
-    "AI|https://www.investing.com/news/stock-market-news/medicinova-stock-drops-70-after-als-drug-trial-fails-key-goal-5102509",
-    "AI|https://www.investing.com/news/stock-market-news/roboai-stock-jumps-after-unit-wins-first-international-auto-deal-5102518",
-    "AI|https://www.investing.com/news/stock-market-news/wall-st-opens-subdued-after-inflation-data-ai-worries-linger-5102520",
-    "AI|https://www.investing.com/news/company-news/cosmos-health-uk-unit-gains-amazon-reseller-role-for-glucose-brands-93CH-5102501",
     "AI|https://www.investing.com/news/company-news/hub-group-stock-hits-52week-low-at-1653-usd-93CH-5102513",
     "AI|https://www.investing.com/news/company-news/blackrock-muniholdings-ca-q-stock-hits-52week-low-at-928-usd-93CH-5102515",
     "AI|https://www.investing.com/news/company-news/arcus-biosciences-stock-hits-52week-low-at-1526-93CH-5102516",
@@ -5000,7 +4995,12 @@
     "Watchlist|897e996d-5777-3b0e-9011-ee60b9bc50ee",
     "Watchlist|7031264d-ffd2-3e0d-81b3-997458c018b1",
     "War|e553b6e5-84a8-3c39-bc4a-4dc2ef780096",
-    "AI|3a017e6f-fcb2-32b9-a230-155c2cb76854"
+    "AI|3a017e6f-fcb2-32b9-a230-155c2cb76854",
+    "AI|83e96d46-c7d3-37f3-ab5e-1ad844309a67",
+    "Watchlist|83e96d46-c7d3-37f3-ab5e-1ad844309a67",
+    "SG Banks|https://www.straitstimes.com/business/companies-markets/how-can-smaller-companies-on-sgx-tap-the-value-unlock-programme-and-grow",
+    "AI|d7f1c04e-0b4d-38bd-a4b7-8529f9480b67",
+    "Watchlist|d7f1c04e-0b4d-38bd-a4b7-8529f9480b67"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798366257.3124342,
+  "last_check": 1798367167.146666,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
