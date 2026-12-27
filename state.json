@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Crypto|b59a13f6-907a-4ed0-a990-80ad5fb874e6",
-    "Cybersecurity|WP-MKTW-0005397795",
-    "Watchlist|f33aaef6-4966-35c4-9090-0f215c014813",
-    "AI|605ad357-86d1-3b12-bf47-9a49e7f2f286",
-    "AI|02daee4d-121c-343b-8d9c-900f967ccac0",
-    "Watchlist|605ad357-86d1-3b12-bf47-9a49e7f2f286",
-    "War|79d01c82-83b8-340c-828c-cc0f3234d424",
-    "AI|de370da6-8082-3ea6-a937-0cf3b522bc1f",
     "AI|3d6efb61-4dbe-3d1b-a8d2-11b19dcd8eb1",
     "AI|1276c42b-40ce-3ba7-9b8c-13f0f0b273e8",
     "Watchlist|3d6efb61-4dbe-3d1b-a8d2-11b19dcd8eb1",
@@ -5000,7 +4992,15 @@
     "SG Banks|https://www.straitstimes.com/business/coinbase-says-hackers-exploited-bug-to-steal-corporate-cash",
     "AI|4dd4ae85-9202-3ad7-9f75-79890c07bdb3",
     "Watchlist|4dd4ae85-9202-3ad7-9f75-79890c07bdb3",
-    "SG Banks|https://www.channelnewsasia.com/business/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-6737946"
+    "SG Banks|https://www.channelnewsasia.com/business/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-6737946",
+    "AI|https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
+    "AI|https://www.investing.com/news/stock-market-news/sk-hynix-begins-mass-production-of-nextgeneration-hbm4e-chips-5104173",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/sk-hynix-begins-mass-production-of-nextgeneration-hbm4e-chips-5104173",
+    "SG Banks|https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
+    "SG Banks|https://www.investing.com/news/stock-market-news/sk-hynix-begins-mass-production-of-nextgeneration-hbm4e-chips-5104173",
+    "Watchlist|https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
+    "Watchlist|https://www.investing.com/news/stock-market-news/sk-hynix-begins-mass-production-of-nextgeneration-hbm4e-chips-5104173"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798331191.0987399,
+  "last_check": 1798332119.7881923,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
