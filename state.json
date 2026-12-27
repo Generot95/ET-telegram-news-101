@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|1276c42b-40ce-3ba7-9b8c-13f0f0b273e8",
-    "Watchlist|3d6efb61-4dbe-3d1b-a8d2-11b19dcd8eb1",
-    "Watchlist|1276c42b-40ce-3ba7-9b8c-13f0f0b273e8",
     "Watchlist|8857550f-09cf-3e2f-a434-2dd5d41085d7",
     "Watchlist|deebaa3a-3105-31b7-b9fb-0fe3a66724d2",
     "AI|8857550f-09cf-3e2f-a434-2dd5d41085d7",
@@ -5000,7 +4997,10 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/sk-hynix-begins-mass-production-of-nextgeneration-hbm4e-chips-5104173",
     "Watchlist|https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
     "Watchlist|https://www.investing.com/news/stock-market-news/sk-hynix-begins-mass-production-of-nextgeneration-hbm4e-chips-5104173",
-    "Crypto|978be3a1-7735-3436-a934-68e96afad9c2"
+    "Crypto|978be3a1-7735-3436-a934-68e96afad9c2",
+    "SG Banks|https://www.straitstimes.com/business/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies",
+    "SG Banks|/companies-markets/telcos-media-tech/chinas-push-build-its-own-ai-chip-supply-chain-faces-critical-test-2028",
+    "Watchlist|/companies-markets/telcos-media-tech/chinas-push-build-its-own-ai-chip-supply-chain-faces-critical-test-2028"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798333957.4599266,
+  "last_check": 1798334909.647154,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
