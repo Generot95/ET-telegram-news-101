@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|d79e1896-fd70-3b32-b7d1-c561085960fa",
-    "AI|d79e1896-fd70-3b32-b7d1-c561085960fa",
-    "War|5c106d7b-9dcb-34f6-a85a-79962f4a6270",
-    "AI|01120e2e-2b72-3dbc-8956-fc94d847e96f",
-    "Watchlist|01120e2e-2b72-3dbc-8956-fc94d847e96f",
     "AI|2d7f8e23-5809-3521-94e2-a81a155e4107",
     "Watchlist|2d7f8e23-5809-3521-94e2-a81a155e4107",
     "Watchlist|37ae9bf8-91f6-30be-8a53-7df9442e1455",
@@ -5000,7 +4995,12 @@
     "SG Banks|https://www.investing.com/news/economy-news/iran-prioritises-military-spending-as-war-squeezes-finances-5104192",
     "Watchlist|https://www.investing.com/news/economy-news/iran-prioritises-military-spending-as-war-squeezes-finances-5104192",
     "AI|aa18ab41-c2ab-3e9a-8dda-7a97a2dcb34d",
-    "Watchlist|aa18ab41-c2ab-3e9a-8dda-7a97a2dcb34d"
+    "Watchlist|aa18ab41-c2ab-3e9a-8dda-7a97a2dcb34d",
+    "Iran|https://www.iranintl.com/en/202612272712",
+    "Crypto|3eb03e82-a665-3844-a0ad-1db19350476f",
+    "Watchlist|2ae6cffa-f948-3153-bcb5-d7d949999884",
+    "AI|98f92cee-58f7-314b-baa6-5d73e4237c70",
+    "Watchlist|98f92cee-58f7-314b-baa6-5d73e4237c70"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798373630.218355,
+  "last_check": 1798374555.3926487,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
