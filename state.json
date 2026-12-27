@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/why-is-dxc-technology-stock-sliding-today-93CH-5102610",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-vishay-precision-stock-sliding-today-93CH-5102615",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-xpeng-stock-sliding-today-93CH-5102616",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-figma-stock-sliding-to-a-new-52week-low-today-93CH-5102627",
     "AI|https://www.investing.com/news/company-news/american-financial-group-stock-hits-52week-low-at-162-usd-93CH-5102628",
     "AI|https://www.investing.com/news/stock-market-news/why-is-caredx-stock-sliding-today-93CH-5102629",
     "AI|https://www.investing.com/news/stock-market-news/mizuho-eyes-powl-structure-to-expand-us-share-sales-in-japan-bloomberg-reports-5102631",
@@ -5000,7 +4996,11 @@
     "AI|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104211",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104211",
     "SG Banks|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104211",
-    "Watchlist|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104211"
+    "Watchlist|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104211",
+    "AI|aa60b3e3-99c6-30ad-b98e-5ff9e3224ba9",
+    "Watchlist|aa60b3e3-99c6-30ad-b98e-5ff9e3224ba9",
+    "SG Banks|https://www.straitstimes.com/singapore/jobs/askst-jobs-is-it-unreasonable-to-take-annual-leave-during-a-busy-period-at-work",
+    "SG Banks|https://www.channelnewsasia.com/business/google-rolls-out-gemini-safeguards-curb-cryptography-risks-6738661"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798406877.0575216,
+  "last_check": 1798407782.4692404,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
