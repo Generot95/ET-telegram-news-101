@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-walt-disney-stock-climbing-to-a-52week-high-today-93CH-5102598",
-    "Watchlist|https://www.investing.com/news/forex-news/latin-american-currencies-mixed-as-inflation-pressures-persist-93CH-5102601",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-strategy-stock-sliding-today-93CH-5102602",
-    "Iran|https://www.iranintl.com/en/202612174857",
-    "AI|543bca88-3adb-3c28-9502-e2f938ca6796",
-    "AI|027dcfbf-4a09-359c-8add-cf872f8de50c",
-    "Crypto|543bca88-3adb-3c28-9502-e2f938ca6796",
     "Watchlist|543bca88-3adb-3c28-9502-e2f938ca6796",
     "Watchlist|027dcfbf-4a09-359c-8add-cf872f8de50c",
     "SG Banks|/companies-markets/capital-markets-currencies/chinas-state-backed-fund-changes-stock-buying-strategy-citic-securities",
@@ -5000,7 +4993,14 @@
     "Watchlist|da9d49c3-7502-39df-a056-d6b4b8019148",
     "Watchlist|8fb5f567-1aba-3565-9d08-f857241366fb",
     "Watchlist|6d0c7f78-49b6-3d20-8d84-a2bc8b500ded",
-    "AI|798d49c9-c96e-302b-ba97-be2cf9835e41"
+    "AI|798d49c9-c96e-302b-ba97-be2cf9835e41",
+    "Watchlist|798d49c9-c96e-302b-ba97-be2cf9835e41",
+    "AI|126733de-1ffb-3db5-b11b-6d6d3eea804a",
+    "AI|e3642c49-7e44-301a-811c-139477b696f7",
+    "Watchlist|126733de-1ffb-3db5-b11b-6d6d3eea804a",
+    "Watchlist|e3642c49-7e44-301a-811c-139477b696f7",
+    "AI|857fe376-ce98-35d3-928c-5fe98e6a23f8",
+    "Watchlist|857fe376-ce98-35d3-928c-5fe98e6a23f8"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798402257.6345973,
+  "last_check": 1798403179.4622273,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
