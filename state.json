@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|f16baf77-bee3-47a5-a26f-c4fcc2d9094a",
-    "Watchlist|4c1d1d7c-61f1-33d3-be9c-30f8755256bb",
     "Watchlist|f16baf77-bee3-47a5-a26f-c4fcc2d9094a",
     "Watchlist|73443330-ea78-32eb-969a-8d377ec132fd",
     "War|c2b10a85-5fe5-39d9-91a8-50a85e39b72b",
@@ -5000,7 +4998,9 @@
     "AI|2f57769c-3c30-3735-8a94-481de995c993",
     "Watchlist|2f57769c-3c30-3735-8a94-481de995c993",
     "AI|c79e7b58-bca0-3e16-b35d-aac9034cea1c",
-    "Watchlist|c79e7b58-bca0-3e16-b35d-aac9034cea1c"
+    "Watchlist|c79e7b58-bca0-3e16-b35d-aac9034cea1c",
+    "AI|2bc9460c-b71b-361f-a4a6-89d4fe784363",
+    "Watchlist|2bc9460c-b71b-361f-a4a6-89d4fe784363"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798395776.243372,
+  "last_check": 1798396691.98971,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
