@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/cryptocurrency-news/schwab-favors-bitcoin-ethereum-over-xrp-ledger-avalanche-heading-into-2027-5102530",
-    "AI|https://www.investing.com/news/company-news/crane-co-stock-hits-alltime-high-at-23117-usd-93CH-5102533",
     "AI|https://www.investing.com/news/stock-market-news/ondas-stock-rises-on-60m-nato-member-defense-contract-5102500",
     "AI|https://www.investing.com/news/stock-market-news/medicinova-stock-drops-70-after-als-drug-trial-fails-key-goal-5102509",
     "AI|https://www.investing.com/news/stock-market-news/roboai-stock-jumps-after-unit-wins-first-international-auto-deal-5102518",
@@ -5000,7 +4998,9 @@
     "AI|b12562d1-1477-3eec-8d76-36e77e8f0f82",
     "AI|5a27082f-486f-36c8-87c9-6fa16b83d3a0",
     "Watchlist|897e996d-5777-3b0e-9011-ee60b9bc50ee",
-    "Watchlist|7031264d-ffd2-3e0d-81b3-997458c018b1"
+    "Watchlist|7031264d-ffd2-3e0d-81b3-997458c018b1",
+    "War|e553b6e5-84a8-3c39-bc4a-4dc2ef780096",
+    "AI|3a017e6f-fcb2-32b9-a230-155c2cb76854"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798365326.3533745,
+  "last_check": 1798366257.3124342,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
