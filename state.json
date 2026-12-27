@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|3d6efb61-4dbe-3d1b-a8d2-11b19dcd8eb1",
     "AI|1276c42b-40ce-3ba7-9b8c-13f0f0b273e8",
     "Watchlist|3d6efb61-4dbe-3d1b-a8d2-11b19dcd8eb1",
     "Watchlist|1276c42b-40ce-3ba7-9b8c-13f0f0b273e8",
@@ -5000,7 +4999,8 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
     "SG Banks|https://www.investing.com/news/stock-market-news/sk-hynix-begins-mass-production-of-nextgeneration-hbm4e-chips-5104173",
     "Watchlist|https://www.investing.com/news/stock-market-news/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies-5104172",
-    "Watchlist|https://www.investing.com/news/stock-market-news/sk-hynix-begins-mass-production-of-nextgeneration-hbm4e-chips-5104173"
+    "Watchlist|https://www.investing.com/news/stock-market-news/sk-hynix-begins-mass-production-of-nextgeneration-hbm4e-chips-5104173",
+    "Crypto|978be3a1-7735-3436-a934-68e96afad9c2"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798332119.7881923,
+  "last_check": 1798333025.7655132,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
