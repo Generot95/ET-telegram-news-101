@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|d786f8ba-df60-3752-a31c-2821ec2a6d26",
-    "Watchlist|7e202b85-e89e-3994-b830-b2d2014f5b94",
-    "War|6be6fb54-c215-46d5-b6b1-884d03281699",
-    "War|f29e1990-27f7-380d-89fd-97946d82ed28",
-    "AI|3f3abf6b-85eb-3cc6-a278-1a9e2b1e1d64",
-    "AI|2eb91ea5-01a7-3e4f-b60b-43ffb5296b34",
-    "AI|93b404f6-077c-37bb-aeec-b8a852a71cf2",
-    "Watchlist|2eb91ea5-01a7-3e4f-b60b-43ffb5296b34",
-    "Watchlist|93b404f6-077c-37bb-aeec-b8a852a71cf2",
-    "Crypto|61e01df2-c491-343d-9616-642b5e405bdc",
     "SG Banks|/companies-markets/banking-finance/ageing-populations-could-push-75-sovereign-borrowers-junk-territory-sp-warns",
     "War|ac34ce60-c9d4-34f3-b583-597d8846408b",
     "AI|73443330-ea78-32eb-969a-8d377ec132fd",
@@ -5000,7 +4990,17 @@
     "Watchlist|d9eed03c-6c24-3029-bfae-db1f59d6d607",
     "War|7ce98a4c-1e15-394b-a233-3928ff9ed341",
     "AI|0109fdf6-0b9d-3da5-a432-5463e1883a87",
-    "Watchlist|0109fdf6-0b9d-3da5-a432-5463e1883a87"
+    "Watchlist|0109fdf6-0b9d-3da5-a432-5463e1883a87",
+    "AI|6b9ffb4e-8dcf-3c22-b951-05fe96fcc3ed",
+    "Watchlist|6b9ffb4e-8dcf-3c22-b951-05fe96fcc3ed",
+    "AI|844b99cf-7b81-38f5-acc8-d8363899fc3d",
+    "Watchlist|844b99cf-7b81-38f5-acc8-d8363899fc3d",
+    "AI|https://www.investing.com/news/stock-market-news/bofa-lists-5-market-opportunities-as-us-demographic-shifts-accelerate-5104206",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/bofa-lists-5-market-opportunities-as-us-demographic-shifts-accelerate-5104206",
+    "SG Banks|https://www.investing.com/news/stock-market-news/bofa-lists-5-market-opportunities-as-us-demographic-shifts-accelerate-5104206",
+    "Watchlist|https://www.investing.com/news/stock-market-news/bofa-lists-5-market-opportunities-as-us-demographic-shifts-accelerate-5104206",
+    "AI|e2e14009-5bc5-3407-ba1a-0aab0d0f212b",
+    "Watchlist|e2e14009-5bc5-3407-ba1a-0aab0d0f212b"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798392994.3381414,
+  "last_check": 1798393914.722695,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
