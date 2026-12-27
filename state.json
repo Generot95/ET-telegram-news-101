@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|823f17eb-d65e-3cab-b051-4c702b41b084",
-    "Watchlist|823f17eb-d65e-3cab-b051-4c702b41b084",
     "Watchlist|330dea3d-bf2a-4fd0-8094-bbce2f671630",
     "War|35fc42fa-4692-3e5d-9ea6-8f4a74e60d05",
     "SG Banks|https://www.channelnewsasia.com/business/london-court-judge-upholds-asset-freezing-order-against-radiant-world-6734411",
@@ -5000,7 +4998,9 @@
     "AI|e6649cc6-6516-3831-aee3-c7b59c4f717c",
     "AI|fceb6daf-aaed-3dc4-9079-578591b703f0",
     "Watchlist|e6649cc6-6516-3831-aee3-c7b59c4f717c",
-    "Watchlist|fceb6daf-aaed-3dc4-9079-578591b703f0"
+    "Watchlist|fceb6daf-aaed-3dc4-9079-578591b703f0",
+    "SG Banks|/companies-markets/banking-finance/china-payment-accounts-hit-christmas-eve-cyberattacks-report",
+    "Watchlist|/companies-markets/banking-finance/china-payment-accounts-hit-christmas-eve-cyberattacks-report"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798346899.594217,
+  "last_check": 1798347828.801372,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
