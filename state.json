@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/sec-filings/clearone-receives-nasdaq-panel-decision-on-continued-listing-pending-merger-outcome-93CH-5102478",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-imperial-brands-stock-surging-today-93CH-5102479",
-    "Cybersecurity|https://www.investing.com/news/company-news/umb-financial-gets-regulatory-approval-for-el-dorado-savings-deal-93CH-5102489",
-    "Cybersecurity|https://www.investing.com/news/economic-indicators/us-thirdquarter-gdp-growth-unrevised-at-43-5102496",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/william-blair-reveals-its-top-12-largecap-stock-picks-for-2027-5102488",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/retail-traders-flock-to-xerox-kodak-as-cyberattack-fears-revive-analog-bets-5102497",
     "Cybersecurity|https://www.investing.com/news/analyst-ratings/in8bio-stock-rating-downgraded-by-jones-trading-on-funding-uncertainty-93CH-5102498",
     "Cybersecurity|https://www.investing.com/news/company-news/transdigm-closes-240m-woodward-hydraulic-product-line-deal-93CH-5102469",
@@ -5000,7 +4995,12 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/china-securities-group-urges-coordinated-support-to-stabilize-stock-market-report-5104185",
     "Watchlist|/companies-markets/kpmg-approves-funding-package-australian-business-amid-audit-scandal",
     "Watchlist|https://www.investing.com/news/stock-market-news/china-securities-group-urges-coordinated-support-to-stabilize-stock-market-report-5104185",
-    "SG Banks|https://www.channelnewsasia.com/business/electrolux-says-cyberattack-australian-online-stores-may-impact-18000-customers-6738151"
+    "SG Banks|https://www.channelnewsasia.com/business/electrolux-says-cyberattack-australian-online-stores-may-impact-18000-customers-6738151",
+    "AI|2361942b-7652-3013-8577-57ccf9be6c2d",
+    "Watchlist|2361942b-7652-3013-8577-57ccf9be6c2d",
+    "War|https://www.investing.com/news/world-news/israeli-military-says-it-struck-hezbollahs-chief-of-staff-5104180",
+    "War|https://www.investing.com/news/world-news/pronetanyahu-protesters-clash-with-israeli-police-set-fires-5104184",
+    "War|https://www.investing.com/news/world-news/serbia-to-choose-a-president-in-vote-overshadowed-by-deadly-munitions-plant-explosion-5104170"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798357016.2462196,
+  "last_check": 1798357964.5799518,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
