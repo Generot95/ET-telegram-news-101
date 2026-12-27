@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|74fc59b2-fddd-346a-b71b-90633225f4cb",
-    "Watchlist|0c0910e3-09e0-33ef-8ac5-01b24da18110",
-    "Watchlist|25e01b5c-0327-3742-999a-086813760da6",
-    "Watchlist|b5a460bc-a952-30a7-9cb0-d0a73cfb7bca",
-    "Watchlist|https://www.investing.com/news/company-news/steven-madden-stock-hits-52week-low-at-2995-93CH-5102553",
-    "Watchlist|https://www.investing.com/news/cryptocurrency-news/bitcoin-2027-outlook-5-forces-that-could-shape-the-year-93CH-5102555",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/eog-resources-coo-sells-340619-in-company-stock-93CH-5102559",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/kb-home-stock-price-target-cut-to-44-by-rbc-capital-on-weak-results-93CH-5102561",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/piper-sandler-reiterates-sharkninja-stock-rating-amid-fda-review-93CH-5102562",
-    "Watchlist|https://www.investing.com/news/company-news/uipath-stock-hits-52week-low-at-884-93CH-5102566",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/paychex-stock-price-target-held-at-130-by-rbc-on-peo-strength-ai-ramp-93CH-5102571",
-    "AI|572ac08c-fe32-3724-bca2-98c6ee39aa42",
     "SG Banks|0fb9812f-6cbf-3053-b60f-a2dc5acc40f3",
     "Watchlist|ee3a0919-515e-3165-a785-65ffb21a8430",
     "Watchlist|e7c658ec-4741-3786-a0c6-a74d19a5f9b1",
@@ -5000,7 +4988,19 @@
     "AI|ae0aabec-3123-3a20-adce-76b5cc8e18c2",
     "Watchlist|ae0aabec-3123-3a20-adce-76b5cc8e18c2",
     "Crypto|fb74dc66-ad96-3359-a2bd-47d002e00e8b",
-    "SG Banks|https://www.channelnewsasia.com/business/vodafone-says-it-was-hit-cyberattack-christmas-6738431"
+    "SG Banks|https://www.channelnewsasia.com/business/vodafone-says-it-was-hit-cyberattack-christmas-6738431",
+    "AI|5dc431d9-b51a-3eb9-932c-cd217a2c28f6",
+    "Watchlist|5dc431d9-b51a-3eb9-932c-cd217a2c28f6",
+    "AI|c2d23c68-4ab1-37fb-83a3-8be076a9c25e",
+    "AI|317379e4-7043-3518-8e6c-608b866c373c",
+    "AI|fa57797a-ddf3-3aa4-a90f-ec9ac7563f11",
+    "Watchlist|c2d23c68-4ab1-37fb-83a3-8be076a9c25e",
+    "Watchlist|317379e4-7043-3518-8e6c-608b866c373c",
+    "Watchlist|fa57797a-ddf3-3aa4-a90f-ec9ac7563f11",
+    "AI|ce7b1a64-4869-383b-9589-c82a3dce2cc8",
+    "War|WP-MKTW-0005392600",
+    "AI|WP-MKTW-0005392600",
+    "Cybersecurity|WP-MKTW-0005392600"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798388384.2982183,
+  "last_check": 1798389300.1710813,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
