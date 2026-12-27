@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|c3f0d6ea-fc85-3a90-a888-84cc9ffa3382",
-    "SG Banks|/companies-markets/energy-commodities/oil-edges-lower-trump-eisenkot-meet-ship-attacks-focus",
-    "SG Banks|/companies-markets/energy-commodities/gold-extends-loss-rally-crude-oil-revives-inflation-risks",
-    "Watchlist|/companies-markets/energy-commodities/oil-edges-lower-trump-eisenkot-meet-ship-attacks-focus",
-    "Watchlist|/companies-markets/energy-commodities/gold-extends-loss-rally-crude-oil-revives-inflation-risks",
-    "AI|b5a460bc-a952-30a7-9cb0-d0a73cfb7bca",
-    "AI|f76623f3-5370-46a8-bc6c-f13f15b8675a",
-    "AI|3a88860a-d731-3eab-a111-e5afc46dcaea",
-    "AI|456ab072-175e-398f-80e9-8d69cdbe8ca0",
-    "AI|74fc59b2-fddd-346a-b71b-90633225f4cb",
     "AI|https://www.investing.com/news/company-news/steven-madden-stock-hits-52week-low-at-2995-93CH-5102553",
     "AI|https://www.investing.com/news/cryptocurrency-news/bitcoin-2027-outlook-5-forces-that-could-shape-the-year-93CH-5102555",
     "AI|https://www.investing.com/news/insider-trading-news/eog-resources-coo-sells-340619-in-company-stock-93CH-5102559",
@@ -5000,7 +4990,17 @@
     "AI|2d31b009-a662-3100-b28d-ec672362fa1b",
     "Watchlist|2d31b009-a662-3100-b28d-ec672362fa1b",
     "AI|c53a8df6-e38e-323c-9304-55c910b7545d",
-    "Watchlist|c53a8df6-e38e-323c-9304-55c910b7545d"
+    "Watchlist|c53a8df6-e38e-323c-9304-55c910b7545d",
+    "Crypto|d4db3af3-467d-33b6-aa78-ac3c9b2dc05c",
+    "AI|35588686-ee4e-3a85-b02c-22ab7e52bc76",
+    "AI|8a9bce37-7dac-3517-952a-44bc4eb43706",
+    "AI|2054faf6-d7e6-329c-bf00-3930d8457d88",
+    "Watchlist|8a9bce37-7dac-3517-952a-44bc4eb43706",
+    "Watchlist|2054faf6-d7e6-329c-bf00-3930d8457d88",
+    "SG Banks|/companies-markets/energy-commodities/oil-edges-lower-trump-eisenkot-meet-ship-attacks-focus",
+    "SG Banks|/companies-markets/energy-commodities/gold-extends-loss-rally-crude-oil-revives-inflation-risks",
+    "Watchlist|/companies-markets/energy-commodities/oil-edges-lower-trump-eisenkot-meet-ship-attacks-focus",
+    "Watchlist|/companies-markets/energy-commodities/gold-extends-loss-rally-crude-oil-revives-inflation-risks"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798384695.5098405,
+  "last_check": 1798385626.4377062,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
