@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|27b7c243-90ab-3c78-8a85-117187bba9df",
-    "Watchlist|221c689d-72db-3c71-923d-74b59e33a1f5",
-    "Watchlist|cf26d42b-15d3-3bb6-9fb7-751e4e45541d",
-    "War|532b1b81-7f06-4e42-8db2-31b5ef1b6945",
-    "AI|c3f0d6ea-fc85-3a90-a888-84cc9ffa3382",
-    "AI|e3f7d3cc-d08b-391f-a901-ad0057e472e4",
-    "Cybersecurity|b99d9cc8-13f3-3c7d-b40d-92e39048c9e1",
-    "Cybersecurity|09198923-53c3-33ef-accb-d7e93356ae82",
     "Watchlist|c3f0d6ea-fc85-3a90-a888-84cc9ffa3382",
     "SG Banks|/companies-markets/energy-commodities/oil-edges-lower-trump-eisenkot-meet-ship-attacks-focus",
     "SG Banks|/companies-markets/energy-commodities/gold-extends-loss-rally-crude-oil-revives-inflation-risks",
@@ -5000,7 +4992,15 @@
     "AI|d64cd5b4-2378-3df1-8c1b-d0be41ef9cd6",
     "Watchlist|d1829377-b766-3dba-bf11-61f05e67709d",
     "Watchlist|d64cd5b4-2378-3df1-8c1b-d0be41ef9cd6",
-    "War|cbe37581-1f04-4acb-9cc1-1b84faac1226"
+    "War|cbe37581-1f04-4acb-9cc1-1b84faac1226",
+    "AI|https://www.investing.com/news/stock-market-news/iraq-appoints-new-military-commanders-amid-rising-tensions-with-iranbacked-militia-5104199",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/iraq-appoints-new-military-commanders-amid-rising-tensions-with-iranbacked-militia-5104199",
+    "SG Banks|https://www.investing.com/news/stock-market-news/iraq-appoints-new-military-commanders-amid-rising-tensions-with-iranbacked-militia-5104199",
+    "Watchlist|https://www.investing.com/news/stock-market-news/iraq-appoints-new-military-commanders-amid-rising-tensions-with-iranbacked-militia-5104199",
+    "AI|2d31b009-a662-3100-b28d-ec672362fa1b",
+    "Watchlist|2d31b009-a662-3100-b28d-ec672362fa1b",
+    "AI|c53a8df6-e38e-323c-9304-55c910b7545d",
+    "Watchlist|c53a8df6-e38e-323c-9304-55c910b7545d"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798383770.3011556,
+  "last_check": 1798384695.5098405,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
