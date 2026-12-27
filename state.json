@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/company-news/arcatrader-supports-five-perpetuals-prop-firm-launches-over-black-friday-5102476",
     "Cybersecurity|https://www.investing.com/news/sec-filings/clearone-receives-nasdaq-panel-decision-on-continued-listing-pending-merger-outcome-93CH-5102478",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-imperial-brands-stock-surging-today-93CH-5102479",
     "Cybersecurity|https://www.investing.com/news/company-news/umb-financial-gets-regulatory-approval-for-el-dorado-savings-deal-93CH-5102489",
@@ -5000,7 +4999,8 @@
     "SG Banks|/companies-markets/kpmg-approves-funding-package-australian-business-amid-audit-scandal",
     "SG Banks|https://www.investing.com/news/stock-market-news/china-securities-group-urges-coordinated-support-to-stabilize-stock-market-report-5104185",
     "Watchlist|/companies-markets/kpmg-approves-funding-package-australian-business-amid-audit-scandal",
-    "Watchlist|https://www.investing.com/news/stock-market-news/china-securities-group-urges-coordinated-support-to-stabilize-stock-market-report-5104185"
+    "Watchlist|https://www.investing.com/news/stock-market-news/china-securities-group-urges-coordinated-support-to-stabilize-stock-market-report-5104185",
+    "SG Banks|https://www.channelnewsasia.com/business/electrolux-says-cyberattack-australian-online-stores-may-impact-18000-customers-6738151"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798355203.398366,
+  "last_check": 1798356110.7736526,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
