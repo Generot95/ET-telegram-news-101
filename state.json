@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Iran|https://www.iranintl.com/en/202612192149",
-    "AI|be31370b-d55b-304e-a056-c0aba66bc6fa",
-    "Crypto|0bb0b778-4cb9-3d45-93f6-8147b9693af3",
-    "Watchlist|be31370b-d55b-304e-a056-c0aba66bc6fa",
-    "War|1d58c5e0-17ec-384c-8acc-e4dcec081be9",
     "Cybersecurity|d786f8ba-df60-3752-a31c-2821ec2a6d26",
     "Watchlist|7e202b85-e89e-3994-b830-b2d2014f5b94",
     "War|6be6fb54-c215-46d5-b6b1-884d03281699",
@@ -5000,7 +4995,12 @@
     "AI|6dec481b-2d9e-322b-b295-5cc5483bb880",
     "Watchlist|6dec481b-2d9e-322b-b295-5cc5483bb880",
     "AI|6db7ebf7-9c00-377d-be47-362c5c8e85ee",
-    "Watchlist|6db7ebf7-9c00-377d-be47-362c5c8e85ee"
+    "Watchlist|6db7ebf7-9c00-377d-be47-362c5c8e85ee",
+    "AI|d9eed03c-6c24-3029-bfae-db1f59d6d607",
+    "Watchlist|d9eed03c-6c24-3029-bfae-db1f59d6d607",
+    "War|7ce98a4c-1e15-394b-a233-3928ff9ed341",
+    "AI|0109fdf6-0b9d-3da5-a432-5463e1883a87",
+    "Watchlist|0109fdf6-0b9d-3da5-a432-5463e1883a87"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798392055.6322794,
+  "last_check": 1798392994.3381414,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
