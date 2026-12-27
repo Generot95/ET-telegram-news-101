@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/economic-indicators/us-new-home-sales-drop-to-more-than-fouryear-low-in-november-5102594",
-    "SG Banks|https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-008-5102595",
-    "SG Banks|https://www.investing.com/news/stock-market-news/norway-stocks-higher-at-close-of-trade-oslo-obx-up-054-5102596",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-netflix-stock-climbing-today-93CH-5102597",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-walt-disney-stock-climbing-to-a-52week-high-today-93CH-5102598",
     "SG Banks|https://www.investing.com/news/forex-news/latin-american-currencies-mixed-as-inflation-pressures-persist-93CH-5102601",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-strategy-stock-sliding-today-93CH-5102602",
@@ -5000,7 +4996,11 @@
     "Watchlist|b5cdaca4-5df8-3906-b543-a4f4d2a56e9f",
     "AI|70da31cd-cd0e-3bf9-872c-96a0e5995b31",
     "Watchlist|70da31cd-cd0e-3bf9-872c-96a0e5995b31",
-    "Watchlist|4f09875f-9bbf-3526-9e7f-4e1380294db6"
+    "Watchlist|4f09875f-9bbf-3526-9e7f-4e1380294db6",
+    "AI|fb1c4485-57e6-32d6-ba49-2ba9579dd566",
+    "AI|59670786-a834-314a-a4ba-06313988fc8b",
+    "Watchlist|fb1c4485-57e6-32d6-ba49-2ba9579dd566",
+    "Watchlist|59670786-a834-314a-a4ba-06313988fc8b"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798400410.2420866,
+  "last_check": 1798401326.8641274,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
