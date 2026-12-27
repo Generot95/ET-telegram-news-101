@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/retail-traders-flock-to-xerox-kodak-as-cyberattack-fears-revive-analog-bets-5102497",
-    "AI|https://www.investing.com/news/analyst-ratings/in8bio-stock-rating-downgraded-by-jones-trading-on-funding-uncertainty-93CH-5102498",
-    "AI|https://www.investing.com/news/stock-market-news/which-magnificent-7-stock-offers-the-most-upside-for-2027-93CH-5102466",
-    "AI|https://www.investing.com/news/stock-market-news/factboxsmart-glasses-face-growing-global-privacy-pushback-5102468",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-compass-pathways-stock-surging-today-93CH-5102477",
-    "AI|https://www.investing.com/news/company-news/transdigm-closes-240m-woodward-hydraulic-product-line-deal-93CH-5102469",
     "AI|https://www.investing.com/news/company-news/arcatrader-supports-five-perpetuals-prop-firm-launches-over-black-friday-5102476",
     "Cybersecurity|https://www.investing.com/news/sec-filings/clearone-receives-nasdaq-panel-decision-on-continued-listing-pending-merger-outcome-93CH-5102478",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-imperial-brands-stock-surging-today-93CH-5102479",
@@ -5000,7 +4994,13 @@
     "Crypto|bea4aaab-3de0-3aed-b2f4-d91b4ed5028b",
     "Watchlist|20be3da0-920e-30df-a921-d555176da1a8",
     "AI|cccb0c68-9add-3b0a-93f6-d95ad7d7eb09",
-    "Watchlist|cccb0c68-9add-3b0a-93f6-d95ad7d7eb09"
+    "Watchlist|cccb0c68-9add-3b0a-93f6-d95ad7d7eb09",
+    "AI|https://www.investing.com/news/stock-market-news/china-securities-group-urges-coordinated-support-to-stabilize-stock-market-report-5104185",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/china-securities-group-urges-coordinated-support-to-stabilize-stock-market-report-5104185",
+    "SG Banks|/companies-markets/kpmg-approves-funding-package-australian-business-amid-audit-scandal",
+    "SG Banks|https://www.investing.com/news/stock-market-news/china-securities-group-urges-coordinated-support-to-stabilize-stock-market-report-5104185",
+    "Watchlist|/companies-markets/kpmg-approves-funding-package-australian-business-amid-audit-scandal",
+    "Watchlist|https://www.investing.com/news/stock-market-news/china-securities-group-urges-coordinated-support-to-stabilize-stock-market-report-5104185"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798354266.3218892,
+  "last_check": 1798355203.398366,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
