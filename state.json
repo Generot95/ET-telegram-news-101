@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|543bca88-3adb-3c28-9502-e2f938ca6796",
-    "Watchlist|027dcfbf-4a09-359c-8add-cf872f8de50c",
-    "SG Banks|/companies-markets/capital-markets-currencies/chinas-state-backed-fund-changes-stock-buying-strategy-citic-securities",
-    "SG Banks|/companies-markets/geo-energy-sells-6-7-stake-indonesia-infrastructure-unit-resinvest",
-    "Watchlist|/companies-markets/capital-markets-currencies/chinas-state-backed-fund-changes-stock-buying-strategy-citic-securities",
-    "Watchlist|/companies-markets/geo-energy-sells-6-7-stake-indonesia-infrastructure-unit-resinvest",
-    "SG Banks|https://www.channelnewsasia.com/business/spacex-says-unauthorized-drone-use-starlink-in-ukraine-was-extensive-6734581",
-    "AI|0b77eced-3b76-3fb6-a74d-4eadcc54ab50",
-    "Watchlist|0b77eced-3b76-3fb6-a74d-4eadcc54ab50",
-    "Crypto|72b556c4-9471-3f4f-acee-8cbb750399bb",
-    "Watchlist|f95d12fa-af5a-36d7-bc3b-53aa07b4c5c6",
     "AI|f95d12fa-af5a-36d7-bc3b-53aa07b4c5c6",
     "War|50179fd4-2da6-4a13-b14a-1cdbbe5662a3",
     "Cybersecurity|c7e305ba-1d92-3c3a-bc9d-2f7dde4a8d43",
@@ -5000,7 +4989,18 @@
     "Watchlist|126733de-1ffb-3db5-b11b-6d6d3eea804a",
     "Watchlist|e3642c49-7e44-301a-811c-139477b696f7",
     "AI|857fe376-ce98-35d3-928c-5fe98e6a23f8",
-    "Watchlist|857fe376-ce98-35d3-928c-5fe98e6a23f8"
+    "Watchlist|857fe376-ce98-35d3-928c-5fe98e6a23f8",
+    "AI|440bf52e-e3d7-377d-8ec5-9dc1916a92df",
+    "Watchlist|440bf52e-e3d7-377d-8ec5-9dc1916a92df",
+    "AI|0065960f-db96-373a-ba33-07bf0549faaa",
+    "AI|c99b83d9-3789-3c4e-b750-2297fc4eeb11",
+    "Watchlist|0065960f-db96-373a-ba33-07bf0549faaa",
+    "Watchlist|c99b83d9-3789-3c4e-b750-2297fc4eeb11",
+    "AI|d803d91a-9893-3ef5-94dc-9d56821eb33b",
+    "SG Banks|/companies-markets/geo-energy-sells-6-7-stake-indonesia-infrastructure-unit-resinvest",
+    "Watchlist|d803d91a-9893-3ef5-94dc-9d56821eb33b",
+    "Watchlist|ecbd006f-6d5f-35d2-aeba-5e40dafb1a65",
+    "Watchlist|/companies-markets/geo-energy-sells-6-7-stake-indonesia-infrastructure-unit-resinvest"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798404085.7870648,
+  "last_check": 1798405022.3123908,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
