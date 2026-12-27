@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|7895c86a-4f6c-3119-a173-45888533be7f",
     "Watchlist|fc75879f-a829-3bfc-a1cd-73bc5eab0165",
     "AI|7b42f071-48b5-39de-a078-a691648eeec0",
     "Watchlist|7b42f071-48b5-39de-a078-a691648eeec0",
@@ -5000,7 +4999,8 @@
     "Watchlist|https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179",
     "Watchlist|b309ed38-c407-38d7-9f88-4a68a33a4592",
     "SG Banks|/companies-markets/asean-could-overtake-russia-food-empires-biggest-market-within-2-years-says-its-ceo",
-    "Watchlist|/companies-markets/asean-could-overtake-russia-food-empires-biggest-market-within-2-years-says-its-ceo"
+    "Watchlist|/companies-markets/asean-could-overtake-russia-food-empires-biggest-market-within-2-years-says-its-ceo",
+    "Crypto|74248103-18d8-30e1-bbf6-6ce2c043347d"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798344152.4814134,
+  "last_check": 1798345048.7911377,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
