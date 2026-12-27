@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/company-news/steven-madden-stock-hits-52week-low-at-2995-93CH-5102553",
-    "SG Banks|https://www.investing.com/news/cryptocurrency-news/bitcoin-2027-outlook-5-forces-that-could-shape-the-year-93CH-5102555",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/eog-resources-coo-sells-340619-in-company-stock-93CH-5102559",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/kb-home-stock-price-target-cut-to-44-by-rbc-capital-on-weak-results-93CH-5102561",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/piper-sandler-reiterates-sharkninja-stock-rating-amid-fda-review-93CH-5102562",
-    "SG Banks|https://www.investing.com/news/company-news/uipath-stock-hits-52week-low-at-884-93CH-5102566",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/paychex-stock-price-target-held-at-130-by-rbc-on-peo-strength-ai-ramp-93CH-5102571",
-    "Watchlist|572ac08c-fe32-3724-bca2-98c6ee39aa42",
-    "Watchlist|f76623f3-5370-46a8-bc6c-f13f15b8675a",
-    "Watchlist|456ab072-175e-398f-80e9-8d69cdbe8ca0",
     "Watchlist|74fc59b2-fddd-346a-b71b-90633225f4cb",
     "Watchlist|0c0910e3-09e0-33ef-8ac5-01b24da18110",
     "Watchlist|25e01b5c-0327-3742-999a-086813760da6",
@@ -5000,7 +4990,17 @@
     "AI|9660d3fb-d80b-3c4d-9274-fe0abfe1b31a",
     "Watchlist|9660d3fb-d80b-3c4d-9274-fe0abfe1b31a",
     "AI|bb5df31c-81ec-3f73-947e-2f2f00820645",
-    "Watchlist|bb5df31c-81ec-3f73-947e-2f2f00820645"
+    "Watchlist|bb5df31c-81ec-3f73-947e-2f2f00820645",
+    "Iran|https://www.iranintl.com/en/202612271880",
+    "War|e2523079-fdfc-3227-8013-130e40f17c96",
+    "AI|e2523079-fdfc-3227-8013-130e40f17c96",
+    "Watchlist|e2523079-fdfc-3227-8013-130e40f17c96",
+    "AI|8bc5c1aa-e052-35d8-bb56-0509a04bb80e",
+    "Watchlist|8bc5c1aa-e052-35d8-bb56-0509a04bb80e",
+    "AI|ae0aabec-3123-3a20-adce-76b5cc8e18c2",
+    "Watchlist|ae0aabec-3123-3a20-adce-76b5cc8e18c2",
+    "Crypto|fb74dc66-ad96-3359-a2bd-47d002e00e8b",
+    "SG Banks|https://www.channelnewsasia.com/business/vodafone-says-it-was-hit-cyberattack-christmas-6738431"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798387476.5119472,
+  "last_check": 1798388384.2982183,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
