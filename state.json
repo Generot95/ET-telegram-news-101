@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/sec-filings/clearone-receives-nasdaq-panel-decision-on-continued-listing-pending-merger-outcome-93CH-5102478",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-imperial-brands-stock-surging-today-93CH-5102479",
-    "Watchlist|https://www.investing.com/news/company-news/umb-financial-gets-regulatory-approval-for-el-dorado-savings-deal-93CH-5102489",
     "Watchlist|https://www.investing.com/news/economic-indicators/us-thirdquarter-gdp-growth-unrevised-at-43-5102496",
     "Watchlist|https://www.investing.com/news/stock-market-news/william-blair-reveals-its-top-12-largecap-stock-picks-for-2027-5102488",
     "Watchlist|https://www.investing.com/news/stock-market-news/retail-traders-flock-to-xerox-kodak-as-cyberattack-fears-revive-analog-bets-5102497",
@@ -5000,7 +4997,10 @@
     "SG Banks|https://www.channelnewsasia.com/east-asia/ai-hack-50-chinese-payment-firms-6738096",
     "AI|9dfd1f75-fd80-3a47-b3c4-98a2f36087f4",
     "Cybersecurity|9dfd1f75-fd80-3a47-b3c4-98a2f36087f4",
-    "Watchlist|9dfd1f75-fd80-3a47-b3c4-98a2f36087f4"
+    "Watchlist|9dfd1f75-fd80-3a47-b3c4-98a2f36087f4",
+    "War|71d6095e-9697-3149-b97e-256c2ced276f",
+    "Crypto|1ee2c530-868e-3122-8dcc-780ea22be5cf",
+    "Cybersecurity|04e9f6e8-3ae0-3625-8fd9-6031b10a11f8"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798360717.837724,
+  "last_check": 1798361636.125923,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
