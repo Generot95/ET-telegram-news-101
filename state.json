@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.channelnewsasia.com/business/london-court-judge-upholds-asset-freezing-order-against-radiant-world-6734411",
-    "War|1b40bbb2-1e72-327d-a431-1f4d7446e860",
-    "AI|7143dfb8-ccd1-3380-8468-d02c21d4ab83",
-    "AI|62cf4ce4-d5af-3a01-a4a4-df8fb43808cc",
-    "AI|841f943e-4610-3d38-82b6-ed8e8278563f",
-    "AI|f9709c1b-633f-3141-b3ca-fbe910622a42",
-    "Crypto|38c4b8bd-d916-3327-bbef-0a67a0d9cae0",
     "Cybersecurity|7143dfb8-ccd1-3380-8468-d02c21d4ab83",
     "Watchlist|62cf4ce4-d5af-3a01-a4a4-df8fb43808cc",
     "Watchlist|0ab8c051-322c-3eba-b9dd-b3fb17214d64",
@@ -5000,7 +4993,14 @@
     "SG Banks|/companies-markets/banking-finance/china-payment-accounts-hit-christmas-eve-cyberattacks-report",
     "Watchlist|/companies-markets/banking-finance/china-payment-accounts-hit-christmas-eve-cyberattacks-report",
     "AI|396488a2-4f32-387f-abb3-7e5827257844",
-    "Watchlist|396488a2-4f32-387f-abb3-7e5827257844"
+    "Watchlist|396488a2-4f32-387f-abb3-7e5827257844",
+    "AI|415662de-ab68-35e6-8f7c-d3eae1f205ab",
+    "Watchlist|415662de-ab68-35e6-8f7c-d3eae1f205ab",
+    "AI|https://www.investing.com/news/stock-market-news/israel-kills-hezbollah-military-commander-near-beirut-93CH-5104182",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/israel-kills-hezbollah-military-commander-near-beirut-93CH-5104182",
+    "SG Banks|https://www.investing.com/news/stock-market-news/israel-kills-hezbollah-military-commander-near-beirut-93CH-5104182",
+    "Watchlist|https://www.investing.com/news/stock-market-news/israel-kills-hezbollah-military-commander-near-beirut-93CH-5104182",
+    "AI|7521c7ea-b606-3129-9379-9e9f4a8c5202"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798348744.430711,
+  "last_check": 1798349678.6821501,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
