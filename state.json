@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/draftkings-stock-buy-rating-reiterated-by-stonex-on-2027-supreme-court-catalyst-93CH-5102528",
-    "Cybersecurity|https://www.investing.com/news/cryptocurrency-news/schwab-favors-bitcoin-ethereum-over-xrp-ledger-avalanche-heading-into-2027-5102530",
-    "Cybersecurity|https://www.investing.com/news/company-news/crane-co-stock-hits-alltime-high-at-23117-usd-93CH-5102533",
-    "Cybersecurity|https://www.investing.com/news/company-news/cosmos-health-uk-unit-gains-amazon-reseller-role-for-glucose-brands-93CH-5102501",
     "Cybersecurity|https://www.investing.com/news/company-news/hub-group-stock-hits-52week-low-at-1653-usd-93CH-5102513",
     "Cybersecurity|https://www.investing.com/news/company-news/blackrock-muniholdings-ca-q-stock-hits-52week-low-at-928-usd-93CH-5102515",
     "Cybersecurity|https://www.investing.com/news/company-news/arcus-biosciences-stock-hits-52week-low-at-1526-93CH-5102516",
@@ -5000,7 +4996,11 @@
     "SG Banks|https://www.investing.com/news/economy-news/china-completes-us-trade-barrier-probes-holds-back-findings-5104187",
     "Watchlist|https://www.investing.com/news/economy-news/china-completes-us-trade-barrier-probes-holds-back-findings-5104187",
     "Crypto|https://www.investing.com/news/cryptocurrency-news/schwab-favors-bitcoin-ethereum-over-xrp-ledger-avalanche-heading-into-2027-5102530",
-    "Crypto|c03b3d80-d073-3f09-a050-fe4d53760452"
+    "Crypto|c03b3d80-d073-3f09-a050-fe4d53760452",
+    "AI|https://www.investing.com/news/press-releases/bohemiax-ai-announces-framework-for-aiassisted-trading-and-financial-market-analysis-5104188",
+    "Cybersecurity|https://www.investing.com/news/press-releases/bohemiax-ai-announces-framework-for-aiassisted-trading-and-financial-market-analysis-5104188",
+    "SG Banks|https://www.investing.com/news/press-releases/bohemiax-ai-announces-framework-for-aiassisted-trading-and-financial-market-analysis-5104188",
+    "Watchlist|https://www.investing.com/news/press-releases/bohemiax-ai-announces-framework-for-aiassisted-trading-and-financial-market-analysis-5104188"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798368099.7886465,
+  "last_check": 1798368993.6007404,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
