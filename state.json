@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/company-news/hub-group-stock-hits-52week-low-at-1653-usd-93CH-5102513",
-    "AI|https://www.investing.com/news/company-news/blackrock-muniholdings-ca-q-stock-hits-52week-low-at-928-usd-93CH-5102515",
-    "AI|https://www.investing.com/news/company-news/arcus-biosciences-stock-hits-52week-low-at-1526-93CH-5102516",
-    "AI|https://www.investing.com/news/company-news/disney-stock-hits-52week-high-at-13439-93CH-5102517",
-    "AI|https://www.investing.com/news/company-news/lazard-stock-hits-52week-low-at-3327-usd-93CH-5102519",
-    "Crypto|https://www.investing.com/news/cryptocurrency-news/schwab-favors-bitcoin-ethereum-over-xrp-ledger-avalanche-heading-into-2027-5102530",
-    "Cybersecurity|https://www.investing.com/news/company-news/atlanta-braves-holdings-stock-hits-alltime-high-at-6296-usd-93CH-5102522",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-ondas-stock-rallying-today-93CH-5102524",
     "Cybersecurity|https://www.investing.com/news/analyst-ratings/draftkings-stock-buy-rating-reiterated-by-stonex-on-2027-supreme-court-catalyst-93CH-5102528",
     "Cybersecurity|https://www.investing.com/news/cryptocurrency-news/schwab-favors-bitcoin-ethereum-over-xrp-ledger-avalanche-heading-into-2027-5102530",
     "Cybersecurity|https://www.investing.com/news/company-news/crane-co-stock-hits-alltime-high-at-23117-usd-93CH-5102533",
@@ -5000,7 +4992,15 @@
     "Watchlist|83e96d46-c7d3-37f3-ab5e-1ad844309a67",
     "SG Banks|https://www.straitstimes.com/business/companies-markets/how-can-smaller-companies-on-sgx-tap-the-value-unlock-programme-and-grow",
     "AI|d7f1c04e-0b4d-38bd-a4b7-8529f9480b67",
-    "Watchlist|d7f1c04e-0b4d-38bd-a4b7-8529f9480b67"
+    "Watchlist|d7f1c04e-0b4d-38bd-a4b7-8529f9480b67",
+    "SG Banks|/international/asian-markets-face-new-cyberattacks-hackers-expand-targets",
+    "Watchlist|/international/asian-markets-face-new-cyberattacks-hackers-expand-targets",
+    "AI|https://www.investing.com/news/economy-news/china-completes-us-trade-barrier-probes-holds-back-findings-5104187",
+    "Cybersecurity|https://www.investing.com/news/economy-news/china-completes-us-trade-barrier-probes-holds-back-findings-5104187",
+    "SG Banks|https://www.investing.com/news/economy-news/china-completes-us-trade-barrier-probes-holds-back-findings-5104187",
+    "Watchlist|https://www.investing.com/news/economy-news/china-completes-us-trade-barrier-probes-holds-back-findings-5104187",
+    "Crypto|https://www.investing.com/news/cryptocurrency-news/schwab-favors-bitcoin-ethereum-over-xrp-ledger-avalanche-heading-into-2027-5102530",
+    "Crypto|c03b3d80-d073-3f09-a050-fe4d53760452"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798367167.146666,
+  "last_check": 1798368099.7886465,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
