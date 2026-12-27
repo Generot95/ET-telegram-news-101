@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/economic-indicators/us-thirdquarter-gdp-growth-unrevised-at-43-5102496",
-    "AI|https://www.investing.com/news/stock-market-news/william-blair-reveals-its-top-12-largecap-stock-picks-for-2027-5102488",
     "AI|https://www.investing.com/news/stock-market-news/retail-traders-flock-to-xerox-kodak-as-cyberattack-fears-revive-analog-bets-5102497",
     "AI|https://www.investing.com/news/analyst-ratings/in8bio-stock-rating-downgraded-by-jones-trading-on-funding-uncertainty-93CH-5102498",
     "AI|https://www.investing.com/news/stock-market-news/which-magnificent-7-stock-offers-the-most-upside-for-2027-93CH-5102466",
@@ -5000,7 +4998,9 @@
     "SG Banks|/companies-markets/banking-finance/ai-powered-hack-hits-over-50-chinese-payment-firms-report",
     "Watchlist|/companies-markets/banking-finance/ai-powered-hack-hits-over-50-chinese-payment-firms-report",
     "Crypto|bea4aaab-3de0-3aed-b2f4-d91b4ed5028b",
-    "Watchlist|20be3da0-920e-30df-a921-d555176da1a8"
+    "Watchlist|20be3da0-920e-30df-a921-d555176da1a8",
+    "AI|cccb0c68-9add-3b0a-93f6-d95ad7d7eb09",
+    "Watchlist|cccb0c68-9add-3b0a-93f6-d95ad7d7eb09"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798353365.00878,
+  "last_check": 1798354266.3218892,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-26"
