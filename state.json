@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Crypto|cfb99e72-e912-4411-8b5e-a536352d1386",
-    "Watchlist|4479f623-29f3-3b8b-9d67-e9fd50221e5f",
-    "SG Banks|/companies-markets/asiaphos-pivots-ai-data-centres-fertiliser-trading-struggles",
-    "AI|35911401-e7d0-3800-8f02-eaf9a28e22c0",
-    "AI|bd7c6288-4d49-336b-b8af-29ae8ec0dfeb",
-    "Watchlist|35911401-e7d0-3800-8f02-eaf9a28e22c0",
-    "Watchlist|/companies-markets/asiaphos-pivots-ai-data-centres-fertiliser-trading-struggles",
-    "War|https://www.investing.com/news/commodities-news/exclusivevenezuelan-shipping-tycoon-ruperti-says-his-detention-followed-bid-to-recoup-610-million-from-pdvsa-5102644",
-    "AI|https://www.investing.com/news/stock-market-news/denmark-stocks-higher-at-close-of-trade-omx-copenhagen-20-up-068-5102634",
     "AI|https://www.investing.com/news/stock-market-news/shift4-sees-encouraging-growth-amid-challenging-backdrop-ceo-lauber-says-5102639",
     "AI|https://www.investing.com/news/stock-market-news/poland-stocks-higher-at-close-of-trade-wig30-up-099-5102641",
     "AI|https://www.investing.com/news/stock-market-news/why-is-mimedx-stock-surging-today-93CH-5102642",
@@ -5000,7 +4991,16 @@
     "Iran|https://www.iranintl.com/en/202612273812",
     "SG Banks|/companies-markets/goldman-ceo-tells-private-equity-stop-blaming-market-and-sell-already",
     "Watchlist|/companies-markets/goldman-ceo-tells-private-equity-stop-blaming-market-and-sell-already",
-    "Iran|https://www.iranintl.com/en/202612275953"
+    "Iran|https://www.iranintl.com/en/202612275953",
+    "AI|6516fd98-4d13-3e60-b4b6-bab37c50babe",
+    "Watchlist|6516fd98-4d13-3e60-b4b6-bab37c50babe",
+    "SG Banks|/international/global/goldman-ceo-tells-private-equity-stop-blaming-market-and-sell-already",
+    "Watchlist|/international/global/goldman-ceo-tells-private-equity-stop-blaming-market-and-sell-already",
+    "War|370d3172-54ab-3db4-b011-609f3930db81",
+    "AI|https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218",
+    "SG Banks|https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218",
+    "Watchlist|https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218"
   ],
   "topic_error": "",
   "last_digest": "2026-12-27",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798414241.4652228,
+  "last_check": 1798415165.1084273,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
