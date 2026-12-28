@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/santa-lucia-in-talks-to-buy-elliotts-medvida-partners-bloomberg-reports-5102657",
-    "Watchlist|https://www.investing.com/news/stock-market-news/finland-stocks-higher-at-close-of-trade-omx-helsinki-25-up-105-5102658",
-    "Watchlist|https://www.investing.com/news/stock-market-news/sweden-stocks-higher-at-close-of-trade-omx-stockholm-30-up-137-5102669",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/carson-llc-acquires-gaia-stock-for-177293-93CH-5102672",
-    "Watchlist|https://www.investing.com/news/company-news/axogen-stock-hits-alltime-high-at-6686-usd-93CH-5102673",
-    "Watchlist|https://www.investing.com/news/economic-indicators/natural-gas-storage-dips-below-forecast-signals-rising-demand-93CH-5102674",
-    "Watchlist|https://www.investing.com/news/stock-market-news/belgium-stocks-higher-at-close-of-trade-bel-20-up-117-5102675",
-    "Watchlist|https://www.investing.com/news/stock-market-news/france-stocks-higher-at-close-of-trade-cac-40-up-107-5102677",
-    "AI|784b90ae-2075-3264-8ab2-e82bfcffa5f5",
-    "Crypto|7a2c7cbc-ad93-3844-946d-9d20bac60e36",
-    "SG Banks|/companies-markets/crystal-jade-fine-dining-fined-s1250-tax-breach-eagle-i-security-fined-s10000-over-cpf",
-    "Watchlist|784b90ae-2075-3264-8ab2-e82bfcffa5f5",
     "Watchlist|7f84093c-6053-3a70-aa5b-09cccaa1656f",
     "Watchlist|0cc757c7-5e6c-3c43-8cea-6d978101c968",
     "Watchlist|/companies-markets/crystal-jade-fine-dining-fined-s1250-tax-breach-eagle-i-security-fined-s10000-over-cpf",
@@ -5000,7 +4988,19 @@
     "SG Banks|https://www.channelnewsasia.com/business/bank-japan-debated-inflationary-impact-weak-yen-december-summary-shows-6738791",
     "Cybersecurity|4aab684b-48ab-355b-87ac-aa325618ab8a",
     "SG Banks|https://www.straitstimes.com/business/indonesian-airline-garudas-financial-recovery-faces-fresh-test-as-jet-fuel-costs-surge",
-    "SG Banks|https://www.channelnewsasia.com/business/hackers-breached-samsung-electronics-systems-infiltrating-vendor-mp-says-6738921"
+    "SG Banks|https://www.channelnewsasia.com/business/hackers-breached-samsung-electronics-systems-infiltrating-vendor-mp-says-6738921",
+    "War|885a65ea-f0d6-37d3-b5b8-1a2b21cb1b51",
+    "AI|a8a20599-df76-3540-87ee-7682bfaf8159",
+    "AI|https://www.investing.com/news/forex-news/yen-briefly-hits-5month-low-after-boj-policy-signals-5104233",
+    "Cybersecurity|https://www.investing.com/news/forex-news/yen-briefly-hits-5month-low-after-boj-policy-signals-5104233",
+    "SG Banks|https://www.investing.com/news/forex-news/yen-briefly-hits-5month-low-after-boj-policy-signals-5104233",
+    "Watchlist|a8a20599-df76-3540-87ee-7682bfaf8159",
+    "Watchlist|https://www.investing.com/news/forex-news/yen-briefly-hits-5month-low-after-boj-policy-signals-5104233",
+    "AI|aad0ee4d-e2bd-34ca-b598-e610854bc6fc",
+    "Watchlist|aad0ee4d-e2bd-34ca-b598-e610854bc6fc",
+    "AI|8d25f6b6-95b9-385e-af43-2a4a70a59103",
+    "Watchlist|8d25f6b6-95b9-385e-af43-2a4a70a59103",
+    "SG Banks|/companies-markets/crystal-jade-fine-dining-fined-s1250-tax-breach-eagle-i-security-fined-s10000-over-cpf"
   ],
   "topic_error": "",
   "last_digest": "2026-12-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798424367.6772645,
+  "last_check": 1798425277.0802567,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
