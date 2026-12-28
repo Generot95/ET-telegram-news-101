@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/company-news/american-financial-group-stock-hits-52week-low-at-1811-usd-93CH-5102685",
-    "SG Banks|https://www.investing.com/news/stock-market-news/uk-stocks-higher-at-close-of-trade-investingcom-united-kingdom-100-up-094-5102686",
-    "SG Banks|https://www.investing.com/news/sec-filings/infinite-group-enters-agreement-to-sell-nodeware-business-to-data-storage-corporation-93CH-5102689",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/mario-gabelli-sheds-114025-in-bancroft-fund-shares-93CH-5102692",
-    "Watchlist|https://www.investing.com/news/stock-market-news/portugal-stocks-higher-at-close-of-trade-psi-up-141-5102683",
-    "Watchlist|https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-085-5102684",
-    "Watchlist|https://www.investing.com/news/company-news/american-financial-group-stock-hits-52week-low-at-1811-usd-93CH-5102685",
-    "Watchlist|https://www.investing.com/news/stock-market-news/uk-stocks-higher-at-close-of-trade-investingcom-united-kingdom-100-up-094-5102686",
-    "Watchlist|https://www.investing.com/news/sec-filings/infinite-group-enters-agreement-to-sell-nodeware-business-to-data-storage-corporation-93CH-5102689",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/mario-gabelli-sheds-114025-in-bancroft-fund-shares-93CH-5102692",
-    "War|2a194a1f-f1dc-3cda-a058-1586352c2f42",
-    "Crypto|08ad94d1-367e-3049-8c13-7e3c42239b1f",
     "Crypto|51ab33f2-4787-3476-af74-877203eb8005",
     "Watchlist|02ab70ec-96ba-3e05-aee9-700ee1e282f0",
     "AI|216d6278-809e-4cce-9718-3324f9276146",
@@ -5000,7 +4988,19 @@
     "AI|https://www.investing.com/news/stock-market-news/asia-stocks-fall-on-us-bill-targeting-chinas-access-to-ai-chips-5104243",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/asia-stocks-fall-on-us-bill-targeting-chinas-access-to-ai-chips-5104243",
     "SG Banks|https://www.investing.com/news/stock-market-news/asia-stocks-fall-on-us-bill-targeting-chinas-access-to-ai-chips-5104243",
-    "Watchlist|https://www.investing.com/news/stock-market-news/asia-stocks-fall-on-us-bill-targeting-chinas-access-to-ai-chips-5104243"
+    "Watchlist|https://www.investing.com/news/stock-market-news/asia-stocks-fall-on-us-bill-targeting-chinas-access-to-ai-chips-5104243",
+    "AI|e9c68d7f-11ee-3567-855f-15089a793711",
+    "SG Banks|/companies-markets/stoneweg-europe-stapled-trust-gets-principle-nod-issue-stapled-securities-internalisation",
+    "Watchlist|e9c68d7f-11ee-3567-855f-15089a793711",
+    "Watchlist|/companies-markets/stoneweg-europe-stapled-trust-gets-principle-nod-issue-stapled-securities-internalisation",
+    "SG Banks|/companies-markets/power-banks-above-100wh-not-allowed-sia-and-scoot-flights-jan-1",
+    "Watchlist|/companies-markets/power-banks-above-100wh-not-allowed-sia-and-scoot-flights-jan-1",
+    "AI|90fea0cf-2004-3bf5-a6ef-a3253ee2e584",
+    "Watchlist|90fea0cf-2004-3bf5-a6ef-a3253ee2e584",
+    "AI|https://www.investing.com/news/stock-market-news/samsung-cloud-systems-breached-through-hacked-vendor-lawmaker-says-5104244",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/samsung-cloud-systems-breached-through-hacked-vendor-lawmaker-says-5104244",
+    "SG Banks|https://www.investing.com/news/stock-market-news/samsung-cloud-systems-breached-through-hacked-vendor-lawmaker-says-5104244",
+    "Watchlist|https://www.investing.com/news/stock-market-news/samsung-cloud-systems-breached-through-hacked-vendor-lawmaker-says-5104244"
   ],
   "topic_error": "",
   "last_digest": "2026-12-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798429877.3737888,
+  "last_check": 1798430805.5048432,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
