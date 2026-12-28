@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|70825e07-e6cc-3279-8b69-95becfdc31fa",
-    "AI|a47693c3-1472-3de3-a099-04462b176256",
-    "AI|074c5619-ed02-3af6-907b-870628aa299c",
-    "AI|5c15a18f-f8bb-3935-b8ee-6d550d804671",
     "Cybersecurity|0adc61c7-93e9-3847-9b37-72877bfd5265",
     "Watchlist|074c5619-ed02-3af6-907b-870628aa299c",
     "Watchlist|5c15a18f-f8bb-3935-b8ee-6d550d804671",
@@ -5000,7 +4996,11 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/winklevoss-capital-buys-148m-in-gemini-space-station-stock-93CH-5105391",
     "Watchlist|https://www.investing.com/news/insider-trading-news/box-chief-operating-officer-sells-244324-in-company-stock-93CH-5105392",
     "Watchlist|https://www.investing.com/news/sec-filings/southland-holdings-assigns-litigation-proceeds-to-zurich-in-settlement-agreement-93CH-5105393",
-    "SG Banks|bbda3cf8-4bb8-30d5-80d9-d11d04713c6a"
+    "SG Banks|bbda3cf8-4bb8-30d5-80d9-d11d04713c6a",
+    "SG Banks|/opinion-features/sia-shareholders-deserve-more-visibility-airlines-dividend-policy",
+    "Watchlist|/opinion-features/sia-shareholders-deserve-more-visibility-airlines-dividend-policy",
+    "AI|247ba9f2-3e20-3614-92f9-0da149a6f109",
+    "Watchlist|247ba9f2-3e20-3614-92f9-0da149a6f109"
   ],
   "topic_error": "",
   "last_digest": "2026-12-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798499212.1790593,
+  "last_check": 1798500134.1057231,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-28"
