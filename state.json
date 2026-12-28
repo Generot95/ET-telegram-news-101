@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.straitstimes.com/business/firm-uses-ai-to-enhance-diamond-photo-in-legal-dispute-but-court-gives-image-no-weight",
-    "Watchlist|085acd78-9d7d-3480-ba12-490341888017",
-    "AI|007c6f96-2dfa-393c-811b-14f361dc813e",
-    "AI|8ab9728b-b229-359c-922e-3c45faef7ce4",
     "War|00f96b5f-ee0e-358c-8919-dcffb675b0a4",
     "War|WP-MKTW-0005398648",
     "AI|7d991b47-e01a-364f-8d2b-4eb59c02387a",
@@ -5000,7 +4996,11 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-sk-hynix-stock-sliding-today-93CH-5104247",
     "Watchlist|https://www.investing.com/news/stock-market-news/trump-calls-taiwan-part-of-china-in-social-media-post-5104249",
     "Crypto|d454943a-b7a7-33f3-910c-39b6124da561",
-    "SG Banks|https://www.straitstimes.com/business/three-unhappy-ex-directors-of-happiness-world-demand-over-342000-in-unpaid-fees"
+    "SG Banks|https://www.straitstimes.com/business/three-unhappy-ex-directors-of-happiness-world-demand-over-342000-in-unpaid-fees",
+    "AI|350569f5-029d-3688-bf88-57c846e85ec9",
+    "Watchlist|350569f5-029d-3688-bf88-57c846e85ec9",
+    "AI|ad346663-4cc3-3d98-9db8-30af6ff87a6e",
+    "Watchlist|ad346663-4cc3-3d98-9db8-30af6ff87a6e"
   ],
   "topic_error": "",
   "last_digest": "2026-12-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798432659.6109354,
+  "last_check": 1798433585.733383,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
