@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|6ff84094-748a-32a6-afd1-c818032bbcd5",
-    "Watchlist|6ff84094-748a-32a6-afd1-c818032bbcd5",
-    "Cybersecurity|8b6ec682-7f39-317f-bdb7-e5c70d49fdc4",
     "AI|425e8d1f-1932-3c0f-8fc1-fe25dd627e64",
     "Watchlist|425e8d1f-1932-3c0f-8fc1-fe25dd627e64",
     "War|21ff1c2e-1233-395b-ac37-5e022403526a",
@@ -5000,7 +4997,10 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/fomc-december-minutes-due-wednesday-in-holidayshortened-week-deutche-bank-comments-93CH-5104325",
     "Watchlist|https://www.investing.com/news/analyst-ratings/acuity-brands-stock-rating-maintained-by-william-blair-on-macro-concerns-93CH-5104327",
     "AI|ac8cc758-1aea-31e0-9614-023e16a376a4",
-    "Watchlist|ac8cc758-1aea-31e0-9614-023e16a376a4"
+    "Watchlist|ac8cc758-1aea-31e0-9614-023e16a376a4",
+    "War|c277dcec-644a-307b-ab10-2059f05a45a6",
+    "AI|8ccce98d-2710-393e-ba47-d85a09772523",
+    "Watchlist|8ccce98d-2710-393e-ba47-d85a09772523"
   ],
   "topic_error": "",
   "last_digest": "2026-12-28",
@@ -5091,8 +5091,8 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798454843.8833888,
+  "last_check": 1798455752.0331905,
   "last_board": "2026-10-27",
   "commands_version": 9,
-  "last_report": "2026-12-27"
+  "last_report": "2026-12-28"
 }
