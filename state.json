@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/alstom-stock-rises-extending-gains-after-107m-brazil-contract-93CH-5103738",
-    "Watchlist|https://www.investing.com/news/economy-news/investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year-5103739",
-    "Watchlist|https://www.investing.com/news/economy-news/highlightsreuters-interview-with-ecb-policymaker-stournaras-5103740",
-    "Watchlist|https://www.investing.com/news/press-releases/mexc-futures-earn-surpasses-132000-users-as-platform-expands-yield-opportunities-5103741",
-    "Crypto|aea51d75-4b02-3589-987e-d388256b84fb",
-    "AI|2c1f6e2f-d11e-31ed-a4ac-c9f203d105e1",
-    "AI|c2090493-9dc9-3182-9f54-81ec097006ec",
-    "Watchlist|c2090493-9dc9-3182-9f54-81ec097006ec",
-    "Watchlist|2c1f6e2f-d11e-31ed-a4ac-c9f203d105e1",
     "AI|f5e1c9cc-0550-3b8b-947e-882e9676cac1",
     "AI|e4a1f651-b197-35bd-9701-68f5fec752c9",
     "AI|e66b0a48-eabf-3bd6-a1fd-f641228c5f17",
@@ -5000,7 +4991,16 @@
     "AI|fd252a7f-be4b-34f0-af4f-209a5f601eee",
     "Watchlist|fd252a7f-be4b-34f0-af4f-209a5f601eee",
     "AI|67a03443-eaf7-3a3b-a838-8e83515fc6a4",
-    "AI|c79be206-27a9-3b82-bb5c-d006ca20e412"
+    "AI|c79be206-27a9-3b82-bb5c-d006ca20e412",
+    "AI|425cd9f1-4bbf-317b-9f78-b5f2a6b1d22f",
+    "Watchlist|c79be206-27a9-3b82-bb5c-d006ca20e412",
+    "War|1b78c885-6156-3854-b4a7-5d133189bc15",
+    "Watchlist|c1574df7-92d1-37a1-9c88-9a8e38f07f58",
+    "AI|c1574df7-92d1-37a1-9c88-9a8e38f07f58",
+    "AI|fee70bf8-08ef-40c3-9ef5-9de6e0bbfd92",
+    "Watchlist|fee70bf8-08ef-40c3-9ef5-9de6e0bbfd92",
+    "Cybersecurity|753bf63b-9f42-3cfe-9409-46a2b30f661a",
+    "Crypto|5f30a909-c916-3356-8450-3736a849595d"
   ],
   "topic_error": "",
   "last_digest": "2026-12-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798487129.6076715,
+  "last_check": 1798488031.8352194,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-28"
