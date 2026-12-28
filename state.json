@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|c54d365f-5955-31f3-ab78-b391edcf9928",
-    "Watchlist|005b9848-61de-3848-a5a2-bac92b7e2792",
-    "Watchlist|43602a01-1c8b-3a26-9f22-8024ee5fe715",
-    "Watchlist|/companies-markets/energy-commodities/china-records-first-shipment-gallium-us-2023",
     "AI|1d7abc1a-03f1-36c7-b246-fa4d0faa464d",
     "SG Banks|/companies-markets/singapore-stocks-rise-despite-drag-local-banks-sti-0-2",
     "Watchlist|1d7abc1a-03f1-36c7-b246-fa4d0faa464d",
@@ -5000,7 +4996,11 @@
     "SG Banks|https://www.investing.com/news/analyst-ratings/sumitomo-mitsui-stock-rating-reiterated-by-ubs-on-yes-bank-stake-plan-93CH-5104267",
     "Watchlist|https://www.investing.com/news/stock-market-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-5104264",
     "Watchlist|https://www.investing.com/news/analyst-ratings/sumitomo-mitsui-stock-rating-reiterated-by-ubs-on-yes-bank-stake-plan-93CH-5104267",
-    "Crypto|f3502dfe-59ea-3918-976e-82de23d7b180"
+    "Crypto|f3502dfe-59ea-3918-976e-82de23d7b180",
+    "SG Banks|https://www.channelnewsasia.com/business/philippines-extends-pork-import-ban-allows-limited-exemptions-6739236",
+    "Watchlist|c54d365f-5955-31f3-ab78-b391edcf9928",
+    "Watchlist|005b9848-61de-3848-a5a2-bac92b7e2792",
+    "Watchlist|43602a01-1c8b-3a26-9f22-8024ee5fe715"
   ],
   "topic_error": "",
   "last_digest": "2026-12-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798440078.6661458,
+  "last_check": 1798440995.7323697,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
