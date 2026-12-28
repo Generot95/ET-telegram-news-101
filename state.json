@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|1d7abc1a-03f1-36c7-b246-fa4d0faa464d",
-    "SG Banks|/companies-markets/singapore-stocks-rise-despite-drag-local-banks-sti-0-2",
-    "Watchlist|1d7abc1a-03f1-36c7-b246-fa4d0faa464d",
-    "Watchlist|/companies-markets/dbs-and-ocbc-lead-weeks-buybacks",
-    "Watchlist|/companies-markets/singapore-stocks-rise-despite-drag-local-banks-sti-0-2",
-    "AI|6af182f0-c743-38c2-a930-baa01d808ac1",
-    "AI|https://www.investing.com/news/insider-trading-news/director-buys-865000-in-energy-services-of-america-stock-93CH-5102708",
-    "AI|https://www.investing.com/news/insider-trading-news/energy-services-of-america-president-buys-101001-in-stock-93CH-5102709",
     "AI|https://www.investing.com/news/stock-market-news/toyota-and-nissan-discuss-hybrid-engine-supply-and-capital-alliance--nikkei-5102710",
     "AI|https://www.investing.com/news/economy-news/us-probed-susquehannas-copper-trades-closed-case-document-shows-5102713",
     "AI|https://www.investing.com/news/stock-market-news/explainerafter-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-5102711",
@@ -5000,7 +4992,15 @@
     "SG Banks|https://www.channelnewsasia.com/business/philippines-extends-pork-import-ban-allows-limited-exemptions-6739236",
     "Watchlist|c54d365f-5955-31f3-ab78-b391edcf9928",
     "Watchlist|005b9848-61de-3848-a5a2-bac92b7e2792",
-    "Watchlist|43602a01-1c8b-3a26-9f22-8024ee5fe715"
+    "Watchlist|43602a01-1c8b-3a26-9f22-8024ee5fe715",
+    "SG Banks|/companies-markets/telcos-media-tech/ai-affecting-job-market-more-evidence-points-yes",
+    "Watchlist|/companies-markets/telcos-media-tech/ai-affecting-job-market-more-evidence-points-yes",
+    "AI|https://www.investing.com/news/stock-market-news/china-submits-draft-ai-law-to-top-legislature-for-first-review-xinhua-reports-5104269",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/china-submits-draft-ai-law-to-top-legislature-for-first-review-xinhua-reports-5104269",
+    "SG Banks|/companies-markets/singapore-stocks-rise-despite-drag-local-banks-sti-0-2",
+    "SG Banks|https://www.investing.com/news/stock-market-news/china-submits-draft-ai-law-to-top-legislature-for-first-review-xinhua-reports-5104269",
+    "Watchlist|https://www.investing.com/news/stock-market-news/china-submits-draft-ai-law-to-top-legislature-for-first-review-xinhua-reports-5104269",
+    "Watchlist|/companies-markets/singapore-stocks-rise-despite-drag-local-banks-sti-0-2"
   ],
   "topic_error": "",
   "last_digest": "2026-12-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798440995.7323697,
+  "last_check": 1798441917.502812,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
