@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/analysischina-competition-software-costs-push-nissan-towards-japanese-rivals-5103742",
-    "Cybersecurity|https://www.investing.com/news/economy-news/ecb-very-likely-to-pause-rate-hikes-at-next-meeting-stournaras-says--report-5103744",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-alstom-stock-climbing-today-93CH-5103745",
-    "SG Banks|https://www.investing.com/news/stock-market-news/india-stocks-lower-at-close-of-trade-nifty-50-down-103-5103743",
-    "SG Banks|https://www.investing.com/news/stock-market-news/analysischina-competition-software-costs-push-nissan-towards-japanese-rivals-5103742",
-    "SG Banks|https://www.investing.com/news/economy-news/ecb-very-likely-to-pause-rate-hikes-at-next-meeting-stournaras-says--report-5103744",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-alstom-stock-climbing-today-93CH-5103745",
-    "Watchlist|https://www.investing.com/news/stock-market-news/india-stocks-lower-at-close-of-trade-nifty-50-down-103-5103743",
     "Watchlist|https://www.investing.com/news/stock-market-news/analysischina-competition-software-costs-push-nissan-towards-japanese-rivals-5103742",
     "Watchlist|https://www.investing.com/news/economy-news/ecb-very-likely-to-pause-rate-hikes-at-next-meeting-stournaras-says--report-5103744",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-alstom-stock-climbing-today-93CH-5103745",
@@ -5000,7 +4992,15 @@
     "AI|e38b14bb-b74c-35c8-8fdc-f0faf99683a7",
     "Watchlist|e38b14bb-b74c-35c8-8fdc-f0faf99683a7",
     "AI|66002cad-3386-3b51-bbab-bd34d4678cea",
-    "Watchlist|66002cad-3386-3b51-bbab-bd34d4678cea"
+    "Watchlist|66002cad-3386-3b51-bbab-bd34d4678cea",
+    "Iran|https://www.iranintl.com/en/202612281850",
+    "AI|2064824a-0107-360d-8fef-64164b47efa0",
+    "Watchlist|2064824a-0107-360d-8fef-64164b47efa0",
+    "Crypto|0b39160e-fbfa-3066-9941-5e5b1d98d816",
+    "AI|0483ee1a-ddf4-34ef-8505-7690f71cbe37",
+    "Cybersecurity|7c8d002c-15ce-330c-bb2a-f59169fbf208",
+    "Watchlist|0483ee1a-ddf4-34ef-8505-7690f71cbe37",
+    "AI|e379cf94-d20e-3a8b-87fc-67de635bf03d"
   ],
   "topic_error": "",
   "last_digest": "2026-12-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798488969.6546345,
+  "last_check": 1798489901.6588082,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-28"
