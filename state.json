@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|b7b1c8b3-f9d9-304d-ac51-ebd247f97965",
-    "AI|d10c77fa-c971-395a-929a-54181be6b103",
-    "Watchlist|fc75c87a-fbc0-3306-9ad9-68682f38c955",
-    "War|WP-MKTW-0005394093",
-    "AI|WP-MKTW-0005394093",
-    "Cybersecurity|WP-MKTW-0005394093",
-    "AI|2a36d8e8-d41f-3539-ba7e-95e66b469fb7",
-    "Watchlist|2a36d8e8-d41f-3539-ba7e-95e66b469fb7",
-    "AI|190952cd-d4b1-34cb-85b3-df6071e00d2e",
-    "SG Banks|https://www.channelnewsasia.com/business/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-6734716",
-    "Watchlist|190952cd-d4b1-34cb-85b3-df6071e00d2e",
-    "AI|d9238061-e10a-3433-9f43-a7e11f21b1b6",
     "AI|23809524-a270-354e-a402-54a5fa821332",
     "AI|ac15d384-d7a0-3156-98df-6053ad56d67e",
     "Crypto|7f4a741c-00e5-3ad7-a7cd-81a3f784b202",
@@ -5000,7 +4988,19 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/openai-revenue-growth-slows-as-q4-results-miss-targets-ft-reports-5104252",
     "Watchlist|https://www.investing.com/news/stock-market-news/openai-revenue-growth-slows-as-q4-results-miss-targets-ft-reports-5104252",
     "SG Banks|https://www.channelnewsasia.com/business/brent-futures-edge-lower-hopes-us-iran-talks-offset-tanker-attacks-6738951",
-    "SG Banks|https://www.straitstimes.com/business/concerned-customers-head-to-maybank-branches-to-check-on-accounts-following-cyberattack"
+    "SG Banks|https://www.straitstimes.com/business/concerned-customers-head-to-maybank-branches-to-check-on-accounts-following-cyberattack",
+    "Crypto|2bdf227a-64d4-3a57-a9b7-acb9066a4d5b",
+    "SG Banks|/companies-markets/energy-commodities/gold-drops-over-1-fed-rate-hike-bets-firm-dollar-weigh",
+    "Watchlist|/companies-markets/energy-commodities/gold-drops-over-1-fed-rate-hike-bets-firm-dollar-weigh",
+    "AI|https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-034-5104253",
+    "AI|https://www.investing.com/news/cryptocurrency-news/bitcoin-slips-below-48500-as-china-chip-curbs-weigh-on-risk-appetite-5104254",
+    "Crypto|https://www.investing.com/news/cryptocurrency-news/bitcoin-slips-below-48500-as-china-chip-curbs-weigh-on-risk-appetite-5104254",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-034-5104253",
+    "Cybersecurity|https://www.investing.com/news/cryptocurrency-news/bitcoin-slips-below-48500-as-china-chip-curbs-weigh-on-risk-appetite-5104254",
+    "SG Banks|https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-034-5104253",
+    "SG Banks|https://www.investing.com/news/cryptocurrency-news/bitcoin-slips-below-48500-as-china-chip-curbs-weigh-on-risk-appetite-5104254",
+    "Watchlist|https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-034-5104253",
+    "Watchlist|https://www.investing.com/news/cryptocurrency-news/bitcoin-slips-below-48500-as-china-chip-curbs-weigh-on-risk-appetite-5104254"
   ],
   "topic_error": "",
   "last_digest": "2026-12-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798437326.4866242,
+  "last_check": 1798438217.2618403,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
