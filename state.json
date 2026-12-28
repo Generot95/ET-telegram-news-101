@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/shift4-sees-encouraging-growth-amid-challenging-backdrop-ceo-lauber-says-5102639",
-    "AI|https://www.investing.com/news/stock-market-news/poland-stocks-higher-at-close-of-trade-wig30-up-099-5102641",
     "AI|https://www.investing.com/news/stock-market-news/why-is-mimedx-stock-surging-today-93CH-5102642",
     "AI|https://www.investing.com/news/commodities-news/exclusivevenezuelan-shipping-tycoon-ruperti-says-his-detention-followed-bid-to-recoup-610-million-from-pdvsa-5102644",
     "AI|https://www.investing.com/news/insider-trading-news/japan-post-sells-118-million-of-aflac-stock-93CH-5102649",
@@ -5000,10 +4998,12 @@
     "AI|https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218",
     "SG Banks|https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218",
-    "Watchlist|https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218"
+    "Watchlist|https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-trump-lets-china-ai-chip-bill-become-law-5104218",
+    "Crypto|3d9aaf13-8242-33bd-8417-86e089e7c26d",
+    "SG Banks|https://www.channelnewsasia.com/business/frances-mistral-says-security-incident-hit-sandboxes-6738766"
   ],
   "topic_error": "",
-  "last_digest": "2026-12-27",
+  "last_digest": "2026-12-28",
   "earnings": {
     "AMD": {
       "ts": 1801602000,
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798415165.1084273,
+  "last_check": 1798416074.538914,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
