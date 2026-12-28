@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/belgium-stocks-higher-at-close-of-trade-bel-20-up-117-5102675",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/france-stocks-higher-at-close-of-trade-cac-40-up-107-5102677",
-    "Cybersecurity|https://www.investing.com/news/company-news/pharmings-ruconest-manufacturing-stays-paused-update-due-midjan-93CH-5102652",
     "SG Banks|https://www.investing.com/news/stock-market-news/santa-lucia-in-talks-to-buy-elliotts-medvida-partners-bloomberg-reports-5102657",
     "SG Banks|https://www.investing.com/news/stock-market-news/finland-stocks-higher-at-close-of-trade-omx-helsinki-25-up-105-5102658",
     "SG Banks|https://www.investing.com/news/stock-market-news/sweden-stocks-higher-at-close-of-trade-omx-stockholm-30-up-137-5102669",
@@ -5000,7 +4997,10 @@
     "SG Banks|https://www.investing.com/news/commodities-news/gold-prices-slip-as-fed-rate-hike-bets-firm-dollar-weigh-5104231",
     "Watchlist|https://www.investing.com/news/economy-news/investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year-5104228",
     "Watchlist|https://www.investing.com/news/stock-market-news/japanese-education-minister-resigns-over-fundraising-scandal-5104229",
-    "Watchlist|https://www.investing.com/news/commodities-news/gold-prices-slip-as-fed-rate-hike-bets-firm-dollar-weigh-5104231"
+    "Watchlist|https://www.investing.com/news/commodities-news/gold-prices-slip-as-fed-rate-hike-bets-firm-dollar-weigh-5104231",
+    "SG Banks|https://www.channelnewsasia.com/business/euro-set-worst-year-2015-yen-intervention-watch-6738901",
+    "AI|fa654d6f-b4e9-3518-a278-a0da1ef85a26",
+    "Watchlist|fa654d6f-b4e9-3518-a278-a0da1ef85a26"
   ],
   "topic_error": "",
   "last_digest": "2026-12-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798422520.1234813,
+  "last_check": 1798423449.948873,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
