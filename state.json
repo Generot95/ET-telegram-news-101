@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|c8709d88-8372-3889-917a-be97747916b8",
-    "Watchlist|c8709d88-8372-3889-917a-be97747916b8",
-    "Watchlist|4d384042-e60b-3c60-babc-8345a2b558d3",
-    "Watchlist|dacc9f12-c071-351c-b46c-a7053b5a2eb2",
-    "AI|dacc9f12-c071-351c-b46c-a7053b5a2eb2",
-    "AI|c3e3b645-baf6-3cf9-9cd3-f06ad828f323",
-    "AI|aa1d2faf-f2db-3c25-a7d6-8dc87e826f2c",
     "AI|263bf4f6-4d0e-3011-90d3-a3043e7d727e",
     "Watchlist|aa1d2faf-f2db-3c25-a7d6-8dc87e826f2c",
     "Watchlist|263bf4f6-4d0e-3011-90d3-a3043e7d727e",
@@ -5000,7 +4993,14 @@
     "AI|https://www.investing.com/news/stock-market-news/chinas-banks-to-boost-cybersecurity-budgets-for-2027-amid-ai-threats--report-5104297",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/chinas-banks-to-boost-cybersecurity-budgets-for-2027-amid-ai-threats--report-5104297",
     "SG Banks|https://www.investing.com/news/stock-market-news/chinas-banks-to-boost-cybersecurity-budgets-for-2027-amid-ai-threats--report-5104297",
-    "Watchlist|https://www.investing.com/news/stock-market-news/chinas-banks-to-boost-cybersecurity-budgets-for-2027-amid-ai-threats--report-5104297"
+    "Watchlist|https://www.investing.com/news/stock-market-news/chinas-banks-to-boost-cybersecurity-budgets-for-2027-amid-ai-threats--report-5104297",
+    "Iran|https://www.iranintl.com/en/202612282044",
+    "Crypto|5cc1c193-eaf4-3013-9853-d4417950cda9",
+    "AI|https://www.investing.com/news/economy-news/israels-central-bank-governor-to-resign-in-march-93CH-5104298",
+    "AI|https://www.investing.com/news/stock-market-news/indonesia-stocks-lower-at-close-of-trade-idx-composite-index-down-030-5104299",
+    "Cybersecurity|https://www.investing.com/news/economy-news/israels-central-bank-governor-to-resign-in-march-93CH-5104298",
+    "SG Banks|https://www.investing.com/news/economy-news/israels-central-bank-governor-to-resign-in-march-93CH-5104298",
+    "Watchlist|https://www.investing.com/news/economy-news/israels-central-bank-governor-to-resign-in-march-93CH-5104298"
   ],
   "topic_error": "",
   "last_digest": "2026-12-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798450200.1680686,
+  "last_check": 1798451114.6282713,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
