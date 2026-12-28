@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/imperial-provisionally-backs-final-385-billion-altria-japan-tobacco-offer-5103719",
-    "Cybersecurity|https://www.investing.com/news/economy-news/ecb-likely-to-pause-rate-hikes-at-next-meeting-stournaras-says-5103717",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-andrada-mining-stock-surging-today-93CH-5103714",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-abivax-stock-climbing-today-93CH-5103715",
-    "SG Banks|https://www.investing.com/news/stock-market-news/greece-needs-to-cut-debt-and-boost-competitivenessto-regain-a-rating-says-stournaras-5103716",
-    "SG Banks|https://www.investing.com/news/economy-news/japan-plans-235-billion-fiveyear-spending-blitz-to-power-growth-5103718",
-    "SG Banks|https://www.investing.com/news/stock-market-news/imperial-provisionally-backs-final-385-billion-altria-japan-tobacco-offer-5103719",
-    "SG Banks|https://www.investing.com/news/economy-news/ecb-likely-to-pause-rate-hikes-at-next-meeting-stournaras-says-5103717",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-andrada-mining-stock-surging-today-93CH-5103714",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-abivax-stock-climbing-today-93CH-5103715",
-    "Watchlist|https://www.investing.com/news/stock-market-news/greece-needs-to-cut-debt-and-boost-competitivenessto-regain-a-rating-says-stournaras-5103716",
-    "Watchlist|https://www.investing.com/news/economy-news/japan-plans-235-billion-fiveyear-spending-blitz-to-power-growth-5103718",
     "Watchlist|https://www.investing.com/news/stock-market-news/imperial-provisionally-backs-final-385-billion-altria-japan-tobacco-offer-5103719",
     "Watchlist|https://www.investing.com/news/economy-news/ecb-likely-to-pause-rate-hikes-at-next-meeting-stournaras-says-5103717",
     "War|bef8d2c3-e81e-3f8f-8c7b-596549c51c78",
@@ -5000,7 +4988,19 @@
     "SG Banks|https://www.investing.com/news/insider-trading-news/darden-restaurants-officer-sells-912816-in-common-stock-93CH-5104968",
     "SG Banks|https://www.investing.com/news/stock-market-news/cuba-strike-market-jitters-likely-to-fade-unless-conflict-widens-devere-ceo-says-5104971",
     "Watchlist|https://www.investing.com/news/insider-trading-news/darden-restaurants-officer-sells-912816-in-common-stock-93CH-5104968",
-    "Watchlist|https://www.investing.com/news/stock-market-news/cuba-strike-market-jitters-likely-to-fade-unless-conflict-widens-devere-ceo-says-5104971"
+    "Watchlist|https://www.investing.com/news/stock-market-news/cuba-strike-market-jitters-likely-to-fade-unless-conflict-widens-devere-ceo-says-5104971",
+    "AI|01fa4745-e693-3bb5-b830-a1c8191adab0",
+    "AI|557b198e-91d3-3883-83f4-e15dc748f861",
+    "Watchlist|557b198e-91d3-3883-83f4-e15dc748f861",
+    "AI|32ebce95-bb36-4a3d-8926-58c9b4cb6e8d",
+    "Watchlist|32ebce95-bb36-4a3d-8926-58c9b4cb6e8d",
+    "Crypto|5fdd860c-5195-3199-be19-db5dd81dbeef",
+    "AI|16031dfc-33ce-3c7b-9d6c-75e3237c2c6b",
+    "Watchlist|16031dfc-33ce-3c7b-9d6c-75e3237c2c6b",
+    "AI|f951b218-8024-3d28-86f2-15b2058bc156",
+    "Crypto|9f1d1f32-ac8e-361c-9984-7abab4532f3d",
+    "Crypto|f79d3519-3cc4-3b8e-a1e5-2163395dec1d",
+    "Watchlist|474e21f3-c2ca-3b6c-a8d8-1fde6043fca7"
   ],
   "topic_error": "",
   "last_digest": "2026-12-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798483446.1860752,
+  "last_check": 1798484372.1382976,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-28"
