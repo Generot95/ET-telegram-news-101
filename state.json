@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|d9238061-e10a-3433-9f43-a7e11f21b1b6",
-    "Watchlist|23809524-a270-354e-a402-54a5fa821332",
-    "War|d2579242-8aa0-37a6-ab0b-b18509e99d50",
-    "AI|3c45282b-2f99-484e-946c-5921a9d5e947",
-    "SG Banks|/companies-markets/energy-commodities/china-records-first-shipment-gallium-us-2023",
-    "SG Banks|/companies-markets/dbs-and-ocbc-lead-weeks-buybacks",
-    "Watchlist|3c45282b-2f99-484e-946c-5921a9d5e947",
-    "Watchlist|e6b6146d-7da1-30b2-85f6-b5eb43120254",
-    "Watchlist|8bee1427-8258-3f28-98d6-49197ed54932",
     "Watchlist|c54d365f-5955-31f3-ab78-b391edcf9928",
     "Watchlist|005b9848-61de-3848-a5a2-bac92b7e2792",
     "Watchlist|43602a01-1c8b-3a26-9f22-8024ee5fe715",
@@ -5000,7 +4991,16 @@
     "Watchlist|https://www.investing.com/news/cryptocurrency-news/bitcoin-slips-below-48500-as-china-chip-curbs-weigh-on-risk-appetite-5104254",
     "Crypto|c14a940e-a257-3801-91cd-5f0963af7bac",
     "SG Banks|/companies-markets/telcos-media-tech/hackers-breached-samsung-electronics-systems-infiltrating-vendor-mp-says",
-    "Watchlist|/companies-markets/telcos-media-tech/hackers-breached-samsung-electronics-systems-infiltrating-vendor-mp-says"
+    "Watchlist|/companies-markets/telcos-media-tech/hackers-breached-samsung-electronics-systems-infiltrating-vendor-mp-says",
+    "AI|https://www.investing.com/news/stock-market-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-5104264",
+    "AI|https://www.investing.com/news/analyst-ratings/sumitomo-mitsui-stock-rating-reiterated-by-ubs-on-yes-bank-stake-plan-93CH-5104267",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-5104264",
+    "Cybersecurity|https://www.investing.com/news/analyst-ratings/sumitomo-mitsui-stock-rating-reiterated-by-ubs-on-yes-bank-stake-plan-93CH-5104267",
+    "SG Banks|https://www.investing.com/news/stock-market-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-5104264",
+    "SG Banks|https://www.investing.com/news/analyst-ratings/sumitomo-mitsui-stock-rating-reiterated-by-ubs-on-yes-bank-stake-plan-93CH-5104267",
+    "Watchlist|https://www.investing.com/news/stock-market-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-5104264",
+    "Watchlist|https://www.investing.com/news/analyst-ratings/sumitomo-mitsui-stock-rating-reiterated-by-ubs-on-yes-bank-stake-plan-93CH-5104267",
+    "Crypto|f3502dfe-59ea-3918-976e-82de23d7b180"
   ],
   "topic_error": "",
   "last_digest": "2026-12-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798439137.0302756,
+  "last_check": 1798440078.6661458,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
