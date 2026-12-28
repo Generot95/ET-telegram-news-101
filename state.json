@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/portugal-stocks-higher-at-close-of-trade-psi-up-141-5102683",
-    "AI|https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-085-5102684",
     "AI|https://www.investing.com/news/company-news/american-financial-group-stock-hits-52week-low-at-1811-usd-93CH-5102685",
     "AI|https://www.investing.com/news/stock-market-news/uk-stocks-higher-at-close-of-trade-investingcom-united-kingdom-100-up-094-5102686",
     "AI|https://www.investing.com/news/sec-filings/infinite-group-enters-agreement-to-sell-nodeware-business-to-data-storage-corporation-93CH-5102689",
@@ -5000,7 +4998,9 @@
     "SG Banks|https://www.investing.com/news/commodities-news/us-asked-iran-for-direct-talks-says-senior-iranian-official-5104236",
     "SG Banks|https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237",
     "Watchlist|https://www.investing.com/news/commodities-news/us-asked-iran-for-direct-talks-says-senior-iranian-official-5104236",
-    "Watchlist|https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237"
+    "Watchlist|https://www.investing.com/news/forex-news/asia-fx-yen-hits-5month-low-as-boj-flags-inflation-risks-from-currency-weakness-5104237",
+    "Crypto|f2a12282-653c-3e28-988a-ea2592808023",
+    "War|c5bbad86-1b10-36ed-a210-ff8133582abc"
   ],
   "topic_error": "",
   "last_digest": "2026-12-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798427125.673079,
+  "last_check": 1798428049.6586018,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
