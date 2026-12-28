@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|fc75c87a-fbc0-3306-9ad9-68682f38c955",
     "AI|b7b1c8b3-f9d9-304d-ac51-ebd247f97965",
     "AI|d10c77fa-c971-395a-929a-54181be6b103",
     "Watchlist|fc75c87a-fbc0-3306-9ad9-68682f38c955",
@@ -5000,7 +4999,8 @@
     "Cybersecurity|https://www.investing.com/news/stock-market-news/openai-revenue-growth-slows-as-q4-results-miss-targets-ft-reports-5104252",
     "SG Banks|https://www.investing.com/news/stock-market-news/openai-revenue-growth-slows-as-q4-results-miss-targets-ft-reports-5104252",
     "Watchlist|https://www.investing.com/news/stock-market-news/openai-revenue-growth-slows-as-q4-results-miss-targets-ft-reports-5104252",
-    "SG Banks|https://www.channelnewsasia.com/business/brent-futures-edge-lower-hopes-us-iran-talks-offset-tanker-attacks-6738951"
+    "SG Banks|https://www.channelnewsasia.com/business/brent-futures-edge-lower-hopes-us-iran-talks-offset-tanker-attacks-6738951",
+    "SG Banks|https://www.straitstimes.com/business/concerned-customers-head-to-maybank-branches-to-check-on-accounts-following-cyberattack"
   ],
   "topic_error": "",
   "last_digest": "2026-12-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798436391.913986,
+  "last_check": 1798437326.4866242,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
