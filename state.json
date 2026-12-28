@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/meta-nearterm-technical-setup-bullish-trend-crowded-oscillators-93CH-5103795",
-    "SG Banks|https://www.investing.com/news/stock-market-news/mp-materials-usa-rare-earth-and-critical-metals-compared-quality-optionality-and-risk-93CH-5103798",
-    "SG Banks|https://www.investing.com/news/economy-news/exclusivepotential-democratic-us-presidential-candidatekhanna-to-float-universal-healthcare-tax-hike-on-wealthy-sources-say-5103796",
-    "SG Banks|https://www.investing.com/news/stock-market-news/premarket-movers-rare-earth-stocks-fall-on-uschina-trade-truce-5103801",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/new-era-energy-stock-price-target-raised-to-16-by-alliance-global-partners-on-52b-lease-deal-93CH-5103803",
-    "SG Banks|https://www.investing.com/news/company-news/legacy-gold-closes-second-tranche-of-private-placement-for-c440k-93CH-5103806",
-    "Watchlist|https://www.investing.com/news/stock-market-news/meta-nearterm-technical-setup-bullish-trend-crowded-oscillators-93CH-5103795",
-    "Watchlist|https://www.investing.com/news/stock-market-news/mp-materials-usa-rare-earth-and-critical-metals-compared-quality-optionality-and-risk-93CH-5103798",
     "Watchlist|https://www.investing.com/news/economy-news/exclusivepotential-democratic-us-presidential-candidatekhanna-to-float-universal-healthcare-tax-hike-on-wealthy-sources-say-5103796",
     "Watchlist|https://www.investing.com/news/stock-market-news/premarket-movers-rare-earth-stocks-fall-on-uschina-trade-truce-5103801",
     "Watchlist|https://www.investing.com/news/analyst-ratings/new-era-energy-stock-price-target-raised-to-16-by-alliance-global-partners-on-52b-lease-deal-93CH-5103803",
@@ -5000,7 +4992,15 @@
     "Watchlist|https://www.investing.com/news/sec-filings/first-trust-mortgage-income-fund-announces-trustee-retirement-93CH-5105199",
     "Watchlist|https://www.investing.com/news/sec-filings/stubhub-holdings-announces-change-in-executive-roles-for-nayaab-islam-93CH-5105211",
     "Watchlist|https://www.investing.com/news/sec-filings/first-trust-intermediate-duration-preferred--income-fund-trustee-to-retire-93CH-5105212",
-    "Crypto|48633a9e-a9ba-3ea3-95ca-7517444e4618"
+    "Crypto|48633a9e-a9ba-3ea3-95ca-7517444e4618",
+    "War|fe9ab49a-76d1-3d3b-a2a3-9d1e8a2305f9",
+    "AI|b3912c08-8217-36cc-bb33-0ef4003b21c7",
+    "Watchlist|b3912c08-8217-36cc-bb33-0ef4003b21c7",
+    "AI|63d186d3-6326-3b84-9ab5-f49e34533794",
+    "SG Banks|/companies-markets/us-wall-street-ends-lower-cuba-attack-dampens-risk-appetite",
+    "Watchlist|63d186d3-6326-3b84-9ab5-f49e34533794",
+    "Watchlist|/companies-markets/us-wall-street-ends-lower-cuba-attack-dampens-risk-appetite",
+    "SG Banks|https://www.channelnewsasia.com/luxury/people/tai-sun-singapore-snack-brand-family-business-6737446"
   ],
   "topic_error": "",
   "last_digest": "2026-12-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798494495.051952,
+  "last_check": 1798495407.751848,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-28"
