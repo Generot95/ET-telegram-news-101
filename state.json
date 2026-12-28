@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|3fb6a176-b6e3-3acb-a93d-3353e3da9497",
-    "War|7fef5f4c-8bf3-3e53-ac98-c88b03c4364b",
-    "AI|0348489e-1016-33e2-9388-be87a611e9ec",
-    "AI|54025b1c-c15f-3653-ae35-308c21140b59",
-    "Watchlist|0348489e-1016-33e2-9388-be87a611e9ec",
-    "Watchlist|54025b1c-c15f-3653-ae35-308c21140b59",
-    "Watchlist|cc942802-1cfb-35df-a58c-a6684e6ff3e6",
-    "War|a18ef667-de62-3d79-bd9e-85cad39149f3",
-    "SG Banks|https://www.channelnewsasia.com/business/exclusive-sports-streamer-dazn-explores-sale-other-options-sources-say-6734756",
-    "AI|bb58ba35-50f2-3f2a-b225-764c78964b6a",
-    "Watchlist|bb58ba35-50f2-3f2a-b225-764c78964b6a",
     "AI|09e307ac-fa5c-3d0d-aa95-473a8a935a38",
     "AI|fcc17112-7eb8-343e-85d0-504334cb558b",
     "AI|3c5eb996-4e67-3bb0-b1e1-e532acd01de9",
@@ -5000,7 +4989,18 @@
     "Watchlist|https://www.investing.com/news/economy-news/global-equity-funds-draw-largest-weekly-inflow-in-five-weeks-5104286",
     "Watchlist|https://www.investing.com/news/stock-market-news/european-shares-edge-up-toward-1month-highs-bucking-global-tech-slide-5104273",
     "SG Banks|/companies-markets/banking-finance/stanchart-mobile-app-website-down-some-users",
-    "Watchlist|/companies-markets/banking-finance/stanchart-mobile-app-website-down-some-users"
+    "Watchlist|/companies-markets/banking-finance/stanchart-mobile-app-website-down-some-users",
+    "AI|4bff6071-1937-3746-abdb-3cd9d03854a6",
+    "AI|91fd4095-adcb-36f6-8917-d8d4329037ff",
+    "Crypto|4cf166fe-771e-3a66-a669-e69d1cb830eb",
+    "Watchlist|4bff6071-1937-3746-abdb-3cd9d03854a6",
+    "Watchlist|91fd4095-adcb-36f6-8917-d8d4329037ff",
+    "SG Banks|/companies-markets/banking-finance/bitcoin-slips-under-us50000-china-chip-curbs-dent-appetite",
+    "Watchlist|/companies-markets/banking-finance/bitcoin-slips-under-us50000-china-chip-curbs-dent-appetite",
+    "Watchlist|cc942802-1cfb-35df-a58c-a6684e6ff3e6",
+    "SG Banks|/companies-markets/strategic-review-was-name-game-cdl-hk-land-whos-ahead",
+    "Watchlist|/companies-markets/strategic-review-was-name-game-cdl-hk-land-whos-ahead",
+    "SG Banks|https://www.channelnewsasia.com/business/prysmian-acquire-tkh-groups-optical-fibre-business-240-million-6739356"
   ],
   "topic_error": "",
   "last_digest": "2026-12-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798446500.6937,
+  "last_check": 1798447429.475447,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
