@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/exclusivesports-streamer-dazn-explores-sale-other-options-sources-say-5102734",
-    "Watchlist|https://www.investing.com/news/stock-market-news/almonty-industries-surges-as-sangdong-mine-hits-steadystate-5102741",
-    "Watchlist|https://www.investing.com/news/economy-news/bank-of-canada-reached-a-clear-consensus-to-cut-interest-rate-to-reduce-inflation-risk-deliberations-show-5102742",
-    "Watchlist|668a6c77-d184-496f-92e4-e656d05a1054",
-    "War|WP-MKTW-0005397612",
-    "AI|WP-MKTW-0005397612",
-    "Cybersecurity|WP-MKTW-0005397612",
-    "War|ed382224-4328-345a-ab4d-ab4505755d3c",
-    "War|4478227c-7c87-3e37-9fce-d28a88f63ead",
-    "AI|fa0c0a8b-fa76-36c2-806d-038a6ec8d066",
-    "Watchlist|fa0c0a8b-fa76-36c2-806d-038a6ec8d066",
-    "War|64e9130f-3a8b-3f3e-861c-66e826d9d6c2",
     "AI|c8709d88-8372-3889-917a-be97747916b8",
     "Watchlist|c8709d88-8372-3889-917a-be97747916b8",
     "Watchlist|4d384042-e60b-3c60-babc-8345a2b558d3",
@@ -5000,7 +4988,19 @@
     "AI|a6661f5f-dcc9-3527-b4b3-ab13488c8bc0",
     "Watchlist|a6661f5f-dcc9-3527-b4b3-ab13488c8bc0",
     "Crypto|a2c6577b-1cde-332e-9ca9-4e83d497a041",
-    "Crypto|fd2ae99f-69d2-368d-83d8-7ea49db22fbe"
+    "Crypto|fd2ae99f-69d2-368d-83d8-7ea49db22fbe",
+    "SG Banks|/companies-markets/banking-finance/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources",
+    "Watchlist|/companies-markets/banking-finance/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources",
+    "Crypto|b9461b2f-9558-35f2-a1e8-5a4a914d05c3",
+    "Watchlist|b9461b2f-9558-35f2-a1e8-5a4a914d05c3",
+    "AI|a20e2087-7896-32dc-95e7-496c66e54c2b",
+    "AI|b9461b2f-9558-35f2-a1e8-5a4a914d05c3",
+    "Watchlist|a20e2087-7896-32dc-95e7-496c66e54c2b",
+    "War|c6286572-112e-3a63-92af-c54d299ee52c",
+    "AI|https://www.investing.com/news/stock-market-news/chinas-banks-to-boost-cybersecurity-budgets-for-2027-amid-ai-threats--report-5104297",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/chinas-banks-to-boost-cybersecurity-budgets-for-2027-amid-ai-threats--report-5104297",
+    "SG Banks|https://www.investing.com/news/stock-market-news/chinas-banks-to-boost-cybersecurity-budgets-for-2027-amid-ai-threats--report-5104297",
+    "Watchlist|https://www.investing.com/news/stock-market-news/chinas-banks-to-boost-cybersecurity-budgets-for-2027-amid-ai-threats--report-5104297"
   ],
   "topic_error": "",
   "last_digest": "2026-12-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798449276.5277665,
+  "last_check": 1798450200.1680686,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
