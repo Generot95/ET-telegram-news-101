@@ -1,66 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-gains-on-trade-truce-extension-5103528",
-    "AI|https://www.investing.com/news/insider-trading-news/kestra-medical-ceo-sells-347019-in-company-stock-93CH-5103549",
-    "AI|https://www.investing.com/news/insider-trading-news/costco-evp-sells-over-25m-in-company-stock-93CH-5103550",
-    "AI|https://www.investing.com/news/insider-trading-news/blend-labs-head-sells-25726-in-company-shares-93CH-5103551",
-    "AI|https://www.investing.com/news/insider-trading-news/sprinklr-general-counsel-jacob-scott-sells-4027-in-stock-93CH-5103552",
-    "AI|https://www.investing.com/news/insider-trading-news/eric-l-oliver-buys-130000-in-cross-timbers-royalty-trust-93CH-5103553",
-    "AI|https://www.investing.com/news/insider-trading-news/nexpoint-residential-trust-president-reports-270089-share-sale-93CH-5103554",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-gains-on-trade-truce-extension-5103528",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/kestra-medical-ceo-sells-347019-in-company-stock-93CH-5103549",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/costco-evp-sells-over-25m-in-company-stock-93CH-5103550",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/blend-labs-head-sells-25726-in-company-shares-93CH-5103551",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/sprinklr-general-counsel-jacob-scott-sells-4027-in-stock-93CH-5103552",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/eric-l-oliver-buys-130000-in-cross-timbers-royalty-trust-93CH-5103553",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/nexpoint-residential-trust-president-reports-270089-share-sale-93CH-5103554",
-    "SG Banks|https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-gains-on-trade-truce-extension-5103528",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/kestra-medical-ceo-sells-347019-in-company-stock-93CH-5103549",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/costco-evp-sells-over-25m-in-company-stock-93CH-5103550",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/blend-labs-head-sells-25726-in-company-shares-93CH-5103551",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/sprinklr-general-counsel-jacob-scott-sells-4027-in-stock-93CH-5103552",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/eric-l-oliver-buys-130000-in-cross-timbers-royalty-trust-93CH-5103553",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/nexpoint-residential-trust-president-reports-270089-share-sale-93CH-5103554",
-    "Watchlist|https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-gains-on-trade-truce-extension-5103528",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/kestra-medical-ceo-sells-347019-in-company-stock-93CH-5103549",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/costco-evp-sells-over-25m-in-company-stock-93CH-5103550",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/blend-labs-head-sells-25726-in-company-shares-93CH-5103551",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/sprinklr-general-counsel-jacob-scott-sells-4027-in-stock-93CH-5103552",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/eric-l-oliver-buys-130000-in-cross-timbers-royalty-trust-93CH-5103553",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/nexpoint-residential-trust-president-reports-270089-share-sale-93CH-5103554",
-    "AI|17e284ad-72d8-35b4-8699-1badbc5acddb",
-    "Watchlist|17e284ad-72d8-35b4-8699-1badbc5acddb",
-    "Crypto|ec2faec6-c939-3dc9-8571-2358e9ab7c00",
-    "SG Banks|/companies-markets/surge-ai-enabled-hacks-overwhelms-cyber-firms-and-victims",
-    "Watchlist|/companies-markets/surge-ai-enabled-hacks-overwhelms-cyber-firms-and-victims",
-    "AI|https://www.investing.com/news/economy-news/japan-to-more-than-double-retail-bond-issuance-in-fiscal-2027-bloomberg-reports-5103561",
-    "AI|https://www.investing.com/news/insider-trading-news/eric-l-oliver-buys-231525-in-san-juan-basin-royalty-trust-units-93CH-5103582",
-    "AI|https://www.investing.com/news/insider-trading-news/frequency-electronics-director-sells-952333-in-common-stock-93CH-5103584",
-    "AI|https://www.investing.com/news/insider-trading-news/beta-bionics-chief-commercial-officer-sells-30279-in-stock-93CH-5103585",
-    "AI|https://www.investing.com/news/insider-trading-news/lamar-advertising-director-sells-455700-in-common-stock-93CH-5103586",
-    "AI|https://www.investing.com/news/insider-trading-news/axogen-director-sells-142-million-in-company-stock-93CH-5103587",
-    "AI|https://www.investing.com/news/insider-trading-news/dell-director-lynn-vojvodich-radakovich-sells-684730-in-stock-93CH-5103588",
-    "Cybersecurity|https://www.investing.com/news/economy-news/japan-to-more-than-double-retail-bond-issuance-in-fiscal-2027-bloomberg-reports-5103561",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/eric-l-oliver-buys-231525-in-san-juan-basin-royalty-trust-units-93CH-5103582",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/frequency-electronics-director-sells-952333-in-common-stock-93CH-5103584",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/beta-bionics-chief-commercial-officer-sells-30279-in-stock-93CH-5103585",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/lamar-advertising-director-sells-455700-in-common-stock-93CH-5103586",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/axogen-director-sells-142-million-in-company-stock-93CH-5103587",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/dell-director-lynn-vojvodich-radakovich-sells-684730-in-stock-93CH-5103588",
-    "SG Banks|https://www.investing.com/news/economy-news/japan-to-more-than-double-retail-bond-issuance-in-fiscal-2027-bloomberg-reports-5103561",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/eric-l-oliver-buys-231525-in-san-juan-basin-royalty-trust-units-93CH-5103582",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/frequency-electronics-director-sells-952333-in-common-stock-93CH-5103584",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/beta-bionics-chief-commercial-officer-sells-30279-in-stock-93CH-5103585",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/lamar-advertising-director-sells-455700-in-common-stock-93CH-5103586",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/axogen-director-sells-142-million-in-company-stock-93CH-5103587",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/dell-director-lynn-vojvodich-radakovich-sells-684730-in-stock-93CH-5103588",
-    "Watchlist|https://www.investing.com/news/economy-news/japan-to-more-than-double-retail-bond-issuance-in-fiscal-2027-bloomberg-reports-5103561",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/eric-l-oliver-buys-231525-in-san-juan-basin-royalty-trust-units-93CH-5103582",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/frequency-electronics-director-sells-952333-in-common-stock-93CH-5103584",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/beta-bionics-chief-commercial-officer-sells-30279-in-stock-93CH-5103585",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/lamar-advertising-director-sells-455700-in-common-stock-93CH-5103586",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/axogen-director-sells-142-million-in-company-stock-93CH-5103587",
     "Watchlist|https://www.investing.com/news/insider-trading-news/dell-director-lynn-vojvodich-radakovich-sells-684730-in-stock-93CH-5103588",
     "SG Banks|/companies-markets/australias-anz-escapes-third-strike-over-executive-pay",
     "SG Banks|/companies-markets/who-are-singapore-based-firms-being-probed-megaspeed-over-illicit-semiconductor-shipments",
@@ -5000,78 +4940,138 @@
     "SG Banks|WP-MKTW-0003509284",
     "Watchlist|d39b86ff-4643-4507-b7e4-888b4f88eb62",
     "SG Banks|/companies-markets/uae-exits-trump-linked-crypto-stake-ahead-democrat-takeover",
-    "Watchlist|/companies-markets/uae-exits-trump-linked-crypto-stake-ahead-democrat-takeover"
+    "Watchlist|/companies-markets/uae-exits-trump-linked-crypto-stake-ahead-democrat-takeover",
+    "AI|f701eda9-68cc-3fe3-9267-e0c540269130",
+    "AI|b0b504e4-f508-3c87-b319-5780ac73db8b",
+    "AI|8085405a-b157-3abc-a749-bdde6288048b",
+    "Watchlist|b0b504e4-f508-3c87-b319-5780ac73db8b",
+    "Watchlist|8085405a-b157-3abc-a749-bdde6288048b",
+    "Watchlist|f701eda9-68cc-3fe3-9267-e0c540269130",
+    "AI|4cc1c513-e780-3108-acdd-27d4ee20d169",
+    "SG Banks|https://www.straitstimes.com/business/us-goods-trade-deficit-hits-a-record-on-ai-led-imports-surge",
+    "Watchlist|4cc1c513-e780-3108-acdd-27d4ee20d169",
+    "Watchlist|7f828968-162a-3d97-b833-e23062833c07",
+    "War|WP-MKTW-0005400064",
+    "AI|1aa336d0-f282-3819-b5ab-415427f81675",
+    "AI|WP-MKTW-0005400064",
+    "Cybersecurity|WP-MKTW-0005400064",
+    "Watchlist|1aa336d0-f282-3819-b5ab-415427f81675",
+    "AI|https://www.investing.com/news/stock-market-news/why-is-cerebras-systems-stock-sliding-today-93CH-5104809",
+    "AI|https://www.investing.com/news/company-news/anta-and-jaylen-brown-form-multiyear-global-sportswear-partnership-93CH-5104810",
+    "AI|https://www.investing.com/news/company-news/cocacola-consolidated-stock-hits-alltime-high-at-2286-usd-93CH-5104811",
+    "AI|https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-027-5104812",
+    "AI|https://www.investing.com/news/stock-market-news/why-is-alphabet-stock-sliding-today-93CH-5104817",
+    "AI|https://www.investing.com/news/stock-market-news/dell-tesla-among-market-cap-stock-movers-on-monday-93CH-5104823",
+    "AI|https://www.investing.com/news/stock-market-news/why-is-asml-stock-rallying-today-93CH-5104826",
+    "AI|https://www.investing.com/news/stock-market-news/conduent-stock-surges-on-225m-receivables-facility-deal-5104827",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-cerebras-systems-stock-sliding-today-93CH-5104809",
+    "Cybersecurity|https://www.investing.com/news/company-news/anta-and-jaylen-brown-form-multiyear-global-sportswear-partnership-93CH-5104810",
+    "Cybersecurity|https://www.investing.com/news/company-news/cocacola-consolidated-stock-hits-alltime-high-at-2286-usd-93CH-5104811",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-027-5104812",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-alphabet-stock-sliding-today-93CH-5104817",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/dell-tesla-among-market-cap-stock-movers-on-monday-93CH-5104823",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-asml-stock-rallying-today-93CH-5104826",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/conduent-stock-surges-on-225m-receivables-facility-deal-5104827",
+    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-cerebras-systems-stock-sliding-today-93CH-5104809",
+    "SG Banks|https://www.investing.com/news/company-news/anta-and-jaylen-brown-form-multiyear-global-sportswear-partnership-93CH-5104810",
+    "SG Banks|https://www.investing.com/news/company-news/cocacola-consolidated-stock-hits-alltime-high-at-2286-usd-93CH-5104811",
+    "SG Banks|https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-027-5104812",
+    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-alphabet-stock-sliding-today-93CH-5104817",
+    "SG Banks|https://www.investing.com/news/stock-market-news/dell-tesla-among-market-cap-stock-movers-on-monday-93CH-5104823",
+    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-asml-stock-rallying-today-93CH-5104826",
+    "SG Banks|https://www.investing.com/news/stock-market-news/conduent-stock-surges-on-225m-receivables-facility-deal-5104827",
+    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-cerebras-systems-stock-sliding-today-93CH-5104809",
+    "Watchlist|https://www.investing.com/news/company-news/anta-and-jaylen-brown-form-multiyear-global-sportswear-partnership-93CH-5104810",
+    "Watchlist|https://www.investing.com/news/company-news/cocacola-consolidated-stock-hits-alltime-high-at-2286-usd-93CH-5104811",
+    "Watchlist|https://www.investing.com/news/stock-market-news/turkey-stocks-lower-at-close-of-trade-bist-100-down-027-5104812",
+    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-alphabet-stock-sliding-today-93CH-5104817",
+    "Watchlist|https://www.investing.com/news/stock-market-news/dell-tesla-among-market-cap-stock-movers-on-monday-93CH-5104823",
+    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-asml-stock-rallying-today-93CH-5104826",
+    "Watchlist|https://www.investing.com/news/stock-market-news/conduent-stock-surges-on-225m-receivables-facility-deal-5104827",
+    "AI|6d060bd9-1a20-32fa-8809-d26d2425d775",
+    "SG Banks|/companies-markets/surge-ai-enabled-hacks-overwhelms-cyber-firms-and-victims",
+    "Watchlist|6d060bd9-1a20-32fa-8809-d26d2425d775",
+    "Watchlist|/companies-markets/surge-ai-enabled-hacks-overwhelms-cyber-firms-and-victims",
+    "War|0aeddb08-9e13-4ae9-bee6-f8cc88bbe86a",
+    "AI|d90831c2-ae84-39e7-b731-268928830030",
+    "AI|9cf21ca4-53c4-3a21-988e-ed7640a20407",
+    "Watchlist|d90831c2-ae84-39e7-b731-268928830030",
+    "Watchlist|9cf21ca4-53c4-3a21-988e-ed7640a20407",
+    "AI|0f3deb3f-62e9-3aab-883b-aae8be001376",
+    "AI|535b6b1e-c4b7-3d0b-8aba-4113e970ab7a",
+    "Watchlist|535b6b1e-c4b7-3d0b-8aba-4113e970ab7a",
+    "Watchlist|0f3deb3f-62e9-3aab-883b-aae8be001376"
   ],
   "topic_error": "",
   "last_digest": "2026-12-28",
   "earnings": {
     "AMD": {
       "ts": 1801602000,
-      "fetched": 1798386163.1115358
+      "fetched": 1798472615.9240377
     },
     "NVDA": {
       "ts": 1803502800,
-      "fetched": 1798386163.1115358
+      "fetched": 1798472615.9240377
     },
     "CRWD": {
       "ts": 1803994200,
-      "fetched": 1798386163.1115358
+      "fetched": 1798472615.9240377
     },
     "MSFT": {
       "ts": 1801083600,
-      "fetched": 1798386163.1115358
+      "fetched": 1798472615.9240377
     },
     "INTU": {
       "ts": 1803589200,
-      "fetched": 1798386163.1115358
+      "fetched": 1798472615.9240377
     },
     "BRK-B": {
       "ts": 1803895200,
-      "fetched": 1798386163.1115358
+      "fetched": 1798472615.9240377
     },
     "AMZN": {
       "ts": 1801774800,
-      "fetched": 1798386163.1115358
+      "fetched": 1798472615.9240377
     },
     "GOOG": {
       "ts": 1801688400,
-      "fetched": 1798386163.1115358
+      "fetched": 1798472615.9240377
     },
     "ZTS": {
       "ts": 1802352600,
-      "fetched": 1798386163.1115358
+      "fetched": 1798472615.9240377
     },
     "LIN": {
       "ts": 1801747800,
-      "fetched": 1798386163.1115358
+      "fetched": 1798472615.9240377
     },
     "VLO": {
       "ts": 1801143000,
-      "fetched": 1798386163.1115358
+      "fetched": 1798472615.9240377
     },
     "D05.SI": {
       "ts": 1802685600,
-      "fetched": 1798386163.1115358
+      "fetched": 1798472615.9240377
     },
     "O39.SI": {
       "ts": 1803636000,
-      "fetched": 1798386163.1115358
+      "fetched": 1798472615.9240377
     },
     "U11.SI": {
       "ts": 1803463200,
-      "fetched": 1798386163.1115358
+      "fetched": 1798472615.9240377
     },
     "A17U.SI": {
       "ts": 1801562400,
-      "fetched": 1798386163.1115358
+      "fetched": 1798472615.9240377
     },
     "HMN.SI": {
       "ts": 1801130400,
-      "fetched": 1798386163.1115358
+      "fetched": 1798472615.9240377
     },
     "JYEU.SI": {
       "ts": null,
-      "fetched": 1798386163.1115358
+      "fetched": 1798472615.9240377
     }
   },
   "earnings_notified": [
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798472372.7422187,
+  "last_check": 1798473299.019416,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-28"
