@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/sec-filings/infinite-group-enters-agreement-to-sell-nodeware-business-to-data-storage-corporation-93CH-5102689",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/mario-gabelli-sheds-114025-in-bancroft-fund-shares-93CH-5102692",
-    "SG Banks|https://www.investing.com/news/stock-market-news/portugal-stocks-higher-at-close-of-trade-psi-up-141-5102683",
-    "SG Banks|https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-085-5102684",
     "SG Banks|https://www.investing.com/news/company-news/american-financial-group-stock-hits-52week-low-at-1811-usd-93CH-5102685",
     "SG Banks|https://www.investing.com/news/stock-market-news/uk-stocks-higher-at-close-of-trade-investingcom-united-kingdom-100-up-094-5102686",
     "SG Banks|https://www.investing.com/news/sec-filings/infinite-group-enters-agreement-to-sell-nodeware-business-to-data-storage-corporation-93CH-5102689",
@@ -5000,7 +4996,11 @@
     "Watchlist|8e011601-2808-3be4-9457-a8ff50df3f7f",
     "Watchlist|https://www.investing.com/news/stock-market-news/singapore-charges-megaspeed-over-alleged-handling-of-criminal-proceeds-5104239",
     "Watchlist|https://www.investing.com/news/economic-indicators/german-job-market-set-to-stay-lacklustre-in-2027-says-labour-office-head-5104240",
-    "SG Banks|https://www.straitstimes.com/business/asian-stocks-sink-as-trump-to-allow-us-chip-bill-to-become-law"
+    "SG Banks|https://www.straitstimes.com/business/asian-stocks-sink-as-trump-to-allow-us-chip-bill-to-become-law",
+    "AI|https://www.investing.com/news/stock-market-news/asia-stocks-fall-on-us-bill-targeting-chinas-access-to-ai-chips-5104243",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/asia-stocks-fall-on-us-bill-targeting-chinas-access-to-ai-chips-5104243",
+    "SG Banks|https://www.investing.com/news/stock-market-news/asia-stocks-fall-on-us-bill-targeting-chinas-access-to-ai-chips-5104243",
+    "Watchlist|https://www.investing.com/news/stock-market-news/asia-stocks-fall-on-us-bill-targeting-chinas-access-to-ai-chips-5104243"
   ],
   "topic_error": "",
   "last_digest": "2026-12-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798428969.2875488,
+  "last_check": 1798429877.3737888,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
