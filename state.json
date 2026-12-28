@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|00f96b5f-ee0e-358c-8919-dcffb675b0a4",
-    "War|WP-MKTW-0005398648",
-    "AI|7d991b47-e01a-364f-8d2b-4eb59c02387a",
     "AI|WP-MKTW-0005398648",
     "Cybersecurity|WP-MKTW-0005398648",
     "Watchlist|007c6f96-2dfa-393c-811b-14f361dc813e",
@@ -5000,7 +4997,10 @@
     "AI|350569f5-029d-3688-bf88-57c846e85ec9",
     "Watchlist|350569f5-029d-3688-bf88-57c846e85ec9",
     "AI|ad346663-4cc3-3d98-9db8-30af6ff87a6e",
-    "Watchlist|ad346663-4cc3-3d98-9db8-30af6ff87a6e"
+    "Watchlist|ad346663-4cc3-3d98-9db8-30af6ff87a6e",
+    "Crypto|fefff411-2b6f-3b1b-a6c3-a89d4a4f8045",
+    "SG Banks|https://www.straitstimes.com/business/economy/singapore-factory-output-up-10-8-in-november-growth-in-precision-engineering-and-electronics",
+    "War|WP-MKTW-0005398648"
   ],
   "topic_error": "",
   "last_digest": "2026-12-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798433585.733383,
+  "last_check": 1798434505.5891087,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
