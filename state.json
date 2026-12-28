@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|6313da9c-b95b-3206-be21-694d063fdfe2",
-    "War|https://www.investing.com/news/commodities-news/south-america-battles-deadly-floods-as-el-nino-threatens-more-heavy-rain-5102731",
-    "AI|https://www.investing.com/news/stock-market-news/tesla-delivers-first-cybercab-to-private-customer-amid-us-scrutiny-5102723",
-    "AI|https://www.investing.com/news/insider-trading-news/first-merchants-director-clark-c-kellogg-buys-14778-in-stock-93CH-5102727",
-    "AI|https://www.investing.com/news/stock-market-news/mizuho-names-top-healthcare-reit-picks-for-2027-5102728",
-    "AI|https://www.investing.com/news/stock-market-news/schwab-neutral-on-stocks-for-2027-as-earnings-growth-slows-volatility-persists-5102729",
-    "AI|https://www.investing.com/news/commodities-news/south-america-battles-deadly-floods-as-el-nino-threatens-more-heavy-rain-5102731",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/tesla-delivers-first-cybercab-to-private-customer-amid-us-scrutiny-5102723",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/first-merchants-director-clark-c-kellogg-buys-14778-in-stock-93CH-5102727",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/mizuho-names-top-healthcare-reit-picks-for-2027-5102728",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/schwab-neutral-on-stocks-for-2027-as-earnings-growth-slows-volatility-persists-5102729",
-    "Cybersecurity|https://www.investing.com/news/commodities-news/south-america-battles-deadly-floods-as-el-nino-threatens-more-heavy-rain-5102731",
     "SG Banks|https://www.investing.com/news/stock-market-news/tesla-delivers-first-cybercab-to-private-customer-amid-us-scrutiny-5102723",
     "SG Banks|https://www.investing.com/news/insider-trading-news/first-merchants-director-clark-c-kellogg-buys-14778-in-stock-93CH-5102727",
     "SG Banks|https://www.investing.com/news/stock-market-news/mizuho-names-top-healthcare-reit-picks-for-2027-5102728",
@@ -5000,7 +4988,19 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-sam-chun-dang-pharm-stock-rallying-today-93CH-5104281",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-dolphin-drilling-stock-climbing-today-93CH-5104282",
     "SG Banks|/companies-markets/stanchart-mobile-app-down-some-users",
-    "Watchlist|/companies-markets/stanchart-mobile-app-down-some-users"
+    "Watchlist|/companies-markets/stanchart-mobile-app-down-some-users",
+    "AI|356dd6cd-017b-31e7-9b4a-6e7f9bf6c8d9",
+    "Watchlist|356dd6cd-017b-31e7-9b4a-6e7f9bf6c8d9",
+    "AI|64614efd-5dcb-3bc3-91b6-6438bf08e1bd",
+    "Watchlist|64614efd-5dcb-3bc3-91b6-6438bf08e1bd",
+    "AI|https://www.investing.com/news/world-news/trump-says-us-launches-strike-on-cuban-military-facility-in-havana-5104283",
+    "Cybersecurity|https://www.investing.com/news/world-news/trump-says-us-launches-strike-on-cuban-military-facility-in-havana-5104283",
+    "SG Banks|https://www.investing.com/news/world-news/trump-says-us-launches-strike-on-cuban-military-facility-in-havana-5104283",
+    "Watchlist|https://www.investing.com/news/world-news/trump-says-us-launches-strike-on-cuban-military-facility-in-havana-5104283",
+    "SG Banks|/companies-markets/telcos-media-tech/investors-brace-wild-2027-us-curbs-and-tumbling-stocks-deflate-asias-ai-bubble",
+    "Watchlist|/companies-markets/telcos-media-tech/investors-brace-wild-2027-us-curbs-and-tumbling-stocks-deflate-asias-ai-bubble",
+    "SG Banks|https://www.channelnewsasia.com/business/global-equity-funds-draw-largest-weekly-inflow-in-five-weeks-6739331",
+    "Crypto|fbbbfa55-d5bc-36e9-9cc9-97b3ca032dd6"
   ],
   "topic_error": "",
   "last_digest": "2026-12-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798444677.5339704,
+  "last_check": 1798445596.966782,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
