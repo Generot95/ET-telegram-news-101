@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|df90b418-bedc-3786-9374-63a666bb9675",
-    "Watchlist|df90b418-bedc-3786-9374-63a666bb9675",
-    "War|0def66c2-1741-3469-bdf0-4d50faad044c",
-    "Watchlist|b7b1c8b3-f9d9-304d-ac51-ebd247f97965",
-    "Watchlist|d10c77fa-c971-395a-929a-54181be6b103",
     "AI|fc75c87a-fbc0-3306-9ad9-68682f38c955",
     "AI|b7b1c8b3-f9d9-304d-ac51-ebd247f97965",
     "AI|d10c77fa-c971-395a-929a-54181be6b103",
@@ -5000,7 +4995,12 @@
     "Cybersecurity|WP-MKTW-0005398648",
     "War|c2a43031-79e9-3904-a245-0e3795e896bd",
     "AI|c46da371-2fcb-3d28-a5a3-7764bf3a0859",
-    "Watchlist|c46da371-2fcb-3d28-a5a3-7764bf3a0859"
+    "Watchlist|c46da371-2fcb-3d28-a5a3-7764bf3a0859",
+    "AI|https://www.investing.com/news/stock-market-news/openai-revenue-growth-slows-as-q4-results-miss-targets-ft-reports-5104252",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/openai-revenue-growth-slows-as-q4-results-miss-targets-ft-reports-5104252",
+    "SG Banks|https://www.investing.com/news/stock-market-news/openai-revenue-growth-slows-as-q4-results-miss-targets-ft-reports-5104252",
+    "Watchlist|https://www.investing.com/news/stock-market-news/openai-revenue-growth-slows-as-q4-results-miss-targets-ft-reports-5104252",
+    "SG Banks|https://www.channelnewsasia.com/business/brent-futures-edge-lower-hopes-us-iran-talks-offset-tanker-attacks-6738951"
   ],
   "topic_error": "",
   "last_digest": "2026-12-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798435447.0532377,
+  "last_check": 1798436391.913986,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
