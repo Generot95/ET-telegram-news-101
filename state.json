@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|21c0680b-7715-38c5-834c-6ef780c6cb21",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/director-buys-865000-in-energy-services-of-america-stock-93CH-5102708",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/energy-services-of-america-president-buys-101001-in-stock-93CH-5102709",
-    "Watchlist|https://www.investing.com/news/stock-market-news/toyota-and-nissan-discuss-hybrid-engine-supply-and-capital-alliance--nikkei-5102710",
-    "Watchlist|https://www.investing.com/news/economy-news/us-probed-susquehannas-copper-trades-closed-case-document-shows-5102713",
-    "Watchlist|https://www.investing.com/news/stock-market-news/explainerafter-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions-5102711",
-    "Watchlist|https://www.investing.com/news/stock-market-news/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-5102720",
     "Iran|https://www.iranintl.com/en/202612176208",
     "Iran|https://www.iranintl.com/en/202612191764",
     "AI|fcd3ac9c-e9b3-3200-8f55-2004a1b761df",
@@ -5000,7 +4993,14 @@
     "SG Banks|https://www.investing.com/news/analyst-ratings/chagee-stock-rating-upgraded-by-clsa-on-sss-recovery-price-target-raised-to-16-from-11-93CH-5104271",
     "SG Banks|https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-038-5104272",
     "Watchlist|https://www.investing.com/news/analyst-ratings/chagee-stock-rating-upgraded-by-clsa-on-sss-recovery-price-target-raised-to-16-from-11-93CH-5104271",
-    "Watchlist|https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-038-5104272"
+    "Watchlist|https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-038-5104272",
+    "War|d4f74a57-1ba4-329b-9e67-e4dd359729c6",
+    "SG Banks|/companies-markets/banking-finance/long-wait-some-maybank-branches-after-cyberattack-led-unauthorised-transfers",
+    "Watchlist|/companies-markets/banking-finance/long-wait-some-maybank-branches-after-cyberattack-led-unauthorised-transfers",
+    "AI|c151d334-eaba-361d-8f2e-e4a9627d703d",
+    "Watchlist|c151d334-eaba-361d-8f2e-e4a9627d703d",
+    "Iran|https://www.iranintl.com/en/202612286454",
+    "SG Banks|https://www.channelnewsasia.com/business/belgiums-french-speaking-regions-government-hit-major-cybersecurity-incident-6739291"
   ],
   "topic_error": "",
   "last_digest": "2026-12-28",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798442834.2108493,
+  "last_check": 1798443756.8980477,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-27"
