@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-agility-robotics-stock-surging-today-93CH-5103924",
     "Watchlist|https://www.investing.com/news/company-news/accelerant-holdings-stock-hits-52week-high-at-2006-usd-93CH-5103925",
     "Watchlist|https://www.investing.com/news/company-news/zim-stock-hits-52week-high-at-3375-usd-93CH-5103926",
     "Iran|https://www.iranintl.com/en/202612175050",
@@ -5000,7 +4999,8 @@
     "Watchlist|https://www.investing.com/news/commodities-news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern-5105689",
     "Watchlist|https://www.investing.com/news/commodities-news/gold-edges-higher-amid-geopolitical-risks-but-fed-hike-bets-cap-upside-5105690",
     "Watchlist|https://www.investing.com/news/stock-market-news/standard-chartered-hit-by-second-online-banking-outage-in-asia-this-month-5105692",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/navan-ceo-ariel-cohen-sells-147-million-in-stock-93CH-5105693"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/navan-ceo-ariel-cohen-sells-147-million-in-stock-93CH-5105693",
+    "SG Banks|https://www.channelnewsasia.com/business/ant-group-founded-ai-firm-robbyant-raises-840-million-in-funding-round-6740536"
   ],
   "topic_error": "",
   "last_digest": "2026-12-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798510263.6487634,
+  "last_check": 1798511188.6647701,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-28"
