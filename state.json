@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|171a08ab-0084-3017-b3d4-1ec8d44da3bd",
-    "AI|WP-MKTW-0005396076",
-    "Cybersecurity|WP-MKTW-0005396076",
-    "Watchlist|171a08ab-0084-3017-b3d4-1ec8d44da3bd",
-    "Crypto|f04a954c-9f93-3d8f-a6ba-fa64e7e95c16",
-    "War|f1cbc178-5c0c-3217-9b2d-a3ee655bd94d",
     "War|dab27fd4-4add-492a-9154-914b04b3e275",
     "Cybersecurity|cfe3dd29-492c-3dce-b4d3-64c5f87d1275",
     "Watchlist|cfe3dd29-492c-3dce-b4d3-64c5f87d1275",
@@ -5000,7 +4994,13 @@
     "Watchlist|/companies-markets/endowus-latest-be-hit-data-breach-amid-wave-cyberattacks",
     "War|WP-MKTW-0005400329",
     "AI|WP-MKTW-0005400329",
-    "Cybersecurity|WP-MKTW-0005400329"
+    "Cybersecurity|WP-MKTW-0005400329",
+    "AI|https://www.investing.com/news/stock-market-news/china-vanke-plans-restructuring-of-19-bln-domestic-bonds-shares-drop-5105713",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/china-vanke-plans-restructuring-of-19-bln-domestic-bonds-shares-drop-5105713",
+    "SG Banks|https://www.investing.com/news/stock-market-news/china-vanke-plans-restructuring-of-19-bln-domestic-bonds-shares-drop-5105713",
+    "Watchlist|https://www.investing.com/news/stock-market-news/china-vanke-plans-restructuring-of-19-bln-domestic-bonds-shares-drop-5105713",
+    "AI|ba9c0ada-b03c-3db1-af0c-4526ac14ce8e",
+    "Watchlist|ba9c0ada-b03c-3db1-af0c-4526ac14ce8e"
   ],
   "topic_error": "",
   "last_digest": "2026-12-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798512138.8933969,
+  "last_check": 1798513059.883261,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-28"
