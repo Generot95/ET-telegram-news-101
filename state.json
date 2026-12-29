@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Crypto|1844d245-c7be-3e22-9f17-8a7c99c02ac6",
-    "Crypto|d0155fa3-9db8-3a37-98ee-3535df5fca3b",
     "War|WP-MKTW-0005399303",
     "AI|a24f2347-3dd6-3513-8f61-e0bb650e513b",
     "AI|52760682-275f-3790-a33d-377f52bd3fca",
@@ -5000,7 +4998,9 @@
     "SG Banks|https://www.investing.com/news/economy-news/uk-grid-delays-slow-electric-bus-and-truck-switch--report-93CH-5105759",
     "Watchlist|https://www.investing.com/news/economic-indicators/russias-manufacturing-grows-in-december-for-first-time-in-five-months--pmi-5105747",
     "Watchlist|https://www.investing.com/news/economy-news/uk-grid-delays-slow-electric-bus-and-truck-switch--report-93CH-5105759",
-    "Crypto|0ce3693a-6dad-3195-87c2-3cefde01b725"
+    "Crypto|0ce3693a-6dad-3195-87c2-3cefde01b725",
+    "AI|3db81760-cf55-3e06-9418-2d5656e20951",
+    "Watchlist|3db81760-cf55-3e06-9418-2d5656e20951"
   ],
   "topic_error": "",
   "last_digest": "2026-12-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798525756.235936,
+  "last_check": 1798526667.3619561,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-28"
