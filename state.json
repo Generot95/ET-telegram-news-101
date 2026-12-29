@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/coinbase-circle-and-block-compared-amid-crypto-equity-rebound-93CH-5104002",
-    "SG Banks|https://www.investing.com/news/stock-market-news/toyota-vs-hyundai-valuation-verdict-for-global-auto-stocks-93CH-5104003",
-    "SG Banks|https://www.investing.com/news/stock-market-news/canadian-aerospace-valuations-earnings-and-peer-multiples-compared-93CH-5104005",
-    "SG Banks|https://www.investing.com/news/press-releases/alfieholdingslimited-launches-alfie-secure-intelligence-a-new-aipowered-financial-data-security-and-verification-system-5104006",
-    "SG Banks|https://www.investing.com/news/stock-market-news/weekly-earnings-review-dec-2024-results-and-what-they-signaled-93CH-5104007",
-    "SG Banks|https://www.investing.com/news/stock-market-news/midcap-defense-stocks-valuations-and-outlook-for-2027-93CH-5104009",
-    "SG Banks|https://www.investing.com/news/stock-market-news/trump-signs-memo-seeking-ways-to-prevent-offshoring-of-whitecollar-jobs-5104011",
-    "Watchlist|ea41a5ab-9d00-3f67-bac2-efba87c6a9fe",
-    "Watchlist|318f3de6-d5b5-351a-bf65-d2d79e80d08d",
-    "Watchlist|https://www.investing.com/news/company-news/centerspace-merger-with-irt-set-for-jan-4-dividend-declared-93CH-5104001",
-    "Watchlist|https://www.investing.com/news/stock-market-news/coinbase-circle-and-block-compared-amid-crypto-equity-rebound-93CH-5104002",
-    "Watchlist|https://www.investing.com/news/stock-market-news/toyota-vs-hyundai-valuation-verdict-for-global-auto-stocks-93CH-5104003",
     "Watchlist|https://www.investing.com/news/stock-market-news/canadian-aerospace-valuations-earnings-and-peer-multiples-compared-93CH-5104005",
     "Watchlist|https://www.investing.com/news/press-releases/alfieholdingslimited-launches-alfie-secure-intelligence-a-new-aipowered-financial-data-security-and-verification-system-5104006",
     "Watchlist|https://www.investing.com/news/stock-market-news/weekly-earnings-review-dec-2024-results-and-what-they-signaled-93CH-5104007",
@@ -5000,7 +4988,19 @@
     "Watchlist|5c8348ce-0b02-3ed7-ac8d-e88fa5077347",
     "War|WP-MKTW-0005399834",
     "AI|WP-MKTW-0005399834",
-    "Cybersecurity|WP-MKTW-0005399834"
+    "Cybersecurity|WP-MKTW-0005399834",
+    "Cybersecurity|WP-MKTW-0005399587",
+    "War|WP-MKTW-0005399871",
+    "AI|WP-MKTW-0005399871",
+    "Cybersecurity|WP-MKTW-0005399871",
+    "AI|https://www.investing.com/news/company-news/freedom-holdings-bank-receives-five-visa-awards-for-card-issuance-tokenization-and-crossborder-payments-5105820",
+    "Cybersecurity|https://www.investing.com/news/company-news/freedom-holdings-bank-receives-five-visa-awards-for-card-issuance-tokenization-and-crossborder-payments-5105820",
+    "SG Banks|https://www.investing.com/news/company-news/freedom-holdings-bank-receives-five-visa-awards-for-card-issuance-tokenization-and-crossborder-payments-5105820",
+    "Watchlist|https://www.investing.com/news/company-news/freedom-holdings-bank-receives-five-visa-awards-for-card-issuance-tokenization-and-crossborder-payments-5105820",
+    "AI|d5adca96-c8e6-36dc-ba41-de9fa7181d44",
+    "Watchlist|d5adca96-c8e6-36dc-ba41-de9fa7181d44",
+    "Cybersecurity|0d39ce10-a085-3fd1-a6b4-6a38137dd1bb",
+    "Watchlist|0d39ce10-a085-3fd1-a6b4-6a38137dd1bb"
   ],
   "topic_error": "",
   "last_digest": "2026-12-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798538655.1509695,
+  "last_check": 1798539554.2552114,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-28"
