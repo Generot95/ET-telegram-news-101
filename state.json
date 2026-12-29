@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|5f24bc82-5d63-3a88-9b91-2e72e5d5e952",
-    "AI|ad27b532-fac4-3f40-9e6e-05d19876558d",
-    "Watchlist|ad27b532-fac4-3f40-9e6e-05d19876558d",
-    "SG Banks|https://www.straitstimes.com/business/bank-of-japan-board-agreed-to-keep-hiking-rates-october-minutes-show",
-    "War|9eb79d3b-b63b-31a0-8c66-ddca994930b7",
-    "Cybersecurity|635d4301-8d0f-34c7-82ba-8bfb8079ba13",
-    "War|https://www.investing.com/news/commodities-news/us-senators-press-epa-to-reallocate-biofuel-volumes-lost-to-refinery-waivers-5103979",
     "AI|https://www.investing.com/news/stock-market-news/why-is-relmada-therapeutics-stock-rallying-today-93CH-5103978",
     "AI|https://www.investing.com/news/commodities-news/us-senators-press-epa-to-reallocate-biofuel-volumes-lost-to-refinery-waivers-5103979",
     "AI|https://www.investing.com/news/stock-market-news/why-is-resources-connection-stock-surging-today-93CH-5103980",
@@ -5000,7 +4993,14 @@
     "War|d0d578d1-4c49-308b-bac8-b29dc41b7e78",
     "SG Banks|https://www.channelnewsasia.com/business/oil-prices-rise-hormuz-tanker-attacks-revive-supply-concerns-6740511",
     "AI|9a4ff704-0dc3-3f0e-b20b-b39dcf15de31",
-    "Crypto|15d836ee-4356-3806-bfcc-af802e24ff41"
+    "Crypto|15d836ee-4356-3806-bfcc-af802e24ff41",
+    "AI|https://www.investing.com/news/economy-news/south-korea-seeks-quick-us-nuclear-submarine-fuel-deal--report-5105788",
+    "Cybersecurity|https://www.investing.com/news/economy-news/south-korea-seeks-quick-us-nuclear-submarine-fuel-deal--report-5105788",
+    "SG Banks|https://www.investing.com/news/economy-news/south-korea-seeks-quick-us-nuclear-submarine-fuel-deal--report-5105788",
+    "Watchlist|https://www.investing.com/news/economy-news/south-korea-seeks-quick-us-nuclear-submarine-fuel-deal--report-5105788",
+    "Crypto|8e962b74-8637-35bc-b20b-52740ae86f8c",
+    "AI|36304d6d-d793-358d-8ee0-7a070894ac2c",
+    "Watchlist|36304d6d-d793-358d-8ee0-7a070894ac2c"
   ],
   "topic_error": "",
   "last_digest": "2026-12-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798530354.5905943,
+  "last_check": 1798531261.756463,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-28"
