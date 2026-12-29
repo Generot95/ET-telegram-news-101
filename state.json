@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|7ed4bb03-fb57-343b-a04d-0476f0c2c696",
-    "SG Banks|https://www.channelnewsasia.com/business/imperial-provisionally-backs-final-385-billion-altria-japan-tobacco-takeover-offer-6735721",
-    "Crypto|17eb9b72-e1e7-35c5-9a4a-7f7943cfb97d",
-    "War|06d7c372-16a6-3996-8b64-2060b04ca66c",
-    "AI|304f6fc7-1f0a-364e-a9a9-5eb79e7f4c04",
-    "Watchlist|304f6fc7-1f0a-364e-a9a9-5eb79e7f4c04",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-x-energy-stock-rallying-today-93CH-5103919",
-    "AI|https://www.investing.com/news/company-news/mastercard-stock-hits-alltime-high-at-68216-usd-93CH-5103920",
-    "AI|https://www.investing.com/news/company-news/hinge-health-stock-reaches-alltime-high-at-1339-usd-93CH-5103921",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-critical-metals-stock-sliding-today-93CH-5103922",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-agility-robotics-stock-surging-today-93CH-5103924",
     "AI|https://www.investing.com/news/company-news/accelerant-holdings-stock-hits-52week-high-at-2006-usd-93CH-5103925",
     "AI|https://www.investing.com/news/company-news/zim-stock-hits-52week-high-at-3375-usd-93CH-5103926",
     "AI|https://www.investing.com/news/stock-market-news/why-is-dell-technologies-stock-rallying-today-93CH-5103916",
@@ -5000,7 +4989,18 @@
     "Watchlist|9a442886-1691-3b00-81bc-5a9a285506e6",
     "AI|edf03076-ed33-3aaa-a45c-5d4716516d0d",
     "Watchlist|edf03076-ed33-3aaa-a45c-5d4716516d0d",
-    "War|1beea07b-0f29-353f-ba32-bd7562921582"
+    "War|1beea07b-0f29-353f-ba32-bd7562921582",
+    "Iran|https://www.iranintl.com/en/202612298442",
+    "AI|https://www.investing.com/news/insider-trading-news/sofi-technologies-executive-sells-128890-in-common-stock-93CH-5105673",
+    "AI|https://www.investing.com/news/stock-market-news/nextdc-rejects-goodman-digital-realty-plan-over-control-concerns-5105675",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/sofi-technologies-executive-sells-128890-in-common-stock-93CH-5105673",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/nextdc-rejects-goodman-digital-realty-plan-over-control-concerns-5105675",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/sofi-technologies-executive-sells-128890-in-common-stock-93CH-5105673",
+    "SG Banks|https://www.investing.com/news/stock-market-news/nextdc-rejects-goodman-digital-realty-plan-over-control-concerns-5105675",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/sofi-technologies-executive-sells-128890-in-common-stock-93CH-5105673",
+    "Watchlist|https://www.investing.com/news/stock-market-news/nextdc-rejects-goodman-digital-realty-plan-over-control-concerns-5105675",
+    "Crypto|882d7891-16dd-3b32-a798-6e91ffa14afe",
+    "SG Banks|https://www.channelnewsasia.com/business/oil-edges-up-hormuz-attacks-stoke-supply-concern-6740511"
   ],
   "topic_error": "",
   "last_digest": "2026-12-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798508423.3067818,
+  "last_check": 1798509331.2889216,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-28"
