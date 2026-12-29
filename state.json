@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/why-is-relmada-therapeutics-stock-rallying-today-93CH-5103978",
-    "AI|https://www.investing.com/news/commodities-news/us-senators-press-epa-to-reallocate-biofuel-volumes-lost-to-refinery-waivers-5103979",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-resources-connection-stock-surging-today-93CH-5103980",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-coreweave-stock-climbing-today-93CH-5103981",
     "AI|https://www.investing.com/news/stock-market-news/why-is-mara-holdings-stock-gaining-today-93CH-5103982",
     "AI|https://www.investing.com/news/stock-market-news/ford-warns-gas-leak-tied-to-2-deaths-on-bronco-escape-suvs-can-also-occur-while-moving-5103985",
     "AI|https://www.investing.com/news/stock-market-news/why-is-whitefiber-stock-sliding-today-93CH-5103976",
@@ -5000,7 +4996,11 @@
     "Watchlist|https://www.investing.com/news/economy-news/south-korea-seeks-quick-us-nuclear-submarine-fuel-deal--report-5105788",
     "Crypto|8e962b74-8637-35bc-b20b-52740ae86f8c",
     "AI|36304d6d-d793-358d-8ee0-7a070894ac2c",
-    "Watchlist|36304d6d-d793-358d-8ee0-7a070894ac2c"
+    "Watchlist|36304d6d-d793-358d-8ee0-7a070894ac2c",
+    "AI|439e406c-efbd-3a4a-99d3-e282158942bb",
+    "Watchlist|439e406c-efbd-3a4a-99d3-e282158942bb",
+    "SG Banks|/international/chinese-state-buyers-snap-us-soybeans-despite-concerns-about-ai-chip-bill",
+    "Watchlist|/international/chinese-state-buyers-snap-us-soybeans-despite-concerns-about-ai-chip-bill"
   ],
   "topic_error": "",
   "last_digest": "2026-12-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798531261.756463,
+  "last_check": 1798532183.6444037,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-28"
