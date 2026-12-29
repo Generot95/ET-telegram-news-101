@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/whitefiber-shares-slide-10-after-warning-on-cloud-services-outlook-5103963",
-    "AI|https://www.investing.com/news/press-releases/equator-announces-perpbacked-lending-product-opens-private-beta-applications-and-publishes-manifesto-5103965",
     "AI|https://www.investing.com/news/forex-news/loonie-steady-as-growth-worries-and-firm-us-dollar-restrain-gains-on-christmas-eve-5103966",
     "AI|https://www.investing.com/news/economy-news/canadas-budget-deficit-over-first-seven-months-of-202627-at-c1097-billion-5103964",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/whitefiber-shares-slide-10-after-warning-on-cloud-services-outlook-5103963",
@@ -5000,7 +4998,9 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/hong-kong-home-prices-fall-for-second-straight-month-93CH-5105738",
     "Watchlist|https://www.investing.com/news/stock-market-news/cxmt-shares-climb-after-us-removes-it-from-chinese-military-blacklist-5105739",
     "Watchlist|https://www.investing.com/news/stock-market-news/us-judge-closes-40-million-fund-from-musk-tesla-sec-settlement-5105740",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-cxmt-stock-climbing-today-93CH-5105741"
+    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-cxmt-stock-climbing-today-93CH-5105741",
+    "SG Banks|/companies-markets/energy-commodities/gold-rises-us-dollar-rally-pauses",
+    "Watchlist|/companies-markets/energy-commodities/gold-rises-us-dollar-rally-pauses"
   ],
   "topic_error": "",
   "last_digest": "2026-12-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798520387.700629,
+  "last_check": 1798521314.9784591,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-28"
