@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|35588686-ee4e-3a85-b02c-22ab7e52bc76",
-    "AI|8a9bce37-7dac-3517-952a-44bc4eb43706",
-    "AI|2054faf6-d7e6-329c-bf00-3930d8457d88",
-    "Watchlist|8a9bce37-7dac-3517-952a-44bc4eb43706",
-    "Watchlist|2054faf6-d7e6-329c-bf00-3930d8457d88",
-    "SG Banks|/companies-markets/energy-commodities/oil-edges-lower-trump-eisenkot-meet-ship-attacks-focus",
-    "SG Banks|/companies-markets/energy-commodities/gold-extends-loss-rally-crude-oil-revives-inflation-risks",
-    "Watchlist|/companies-markets/energy-commodities/oil-edges-lower-trump-eisenkot-meet-ship-attacks-focus",
-    "Watchlist|/companies-markets/energy-commodities/gold-extends-loss-rally-crude-oil-revives-inflation-risks",
     "AI|ac3bc5e6-1446-3833-bc95-3064e9e8ddba",
     "AI|d0478061-9d15-32af-9d9b-ece52235639d",
     "Watchlist|ffa74781-7c50-3642-8d74-e463928c4804",
@@ -5000,7 +4991,16 @@
     "Watchlist|https://www.investing.com/news/commodities-news/euronext-wheat-rises-as-euro-hits-21month-low-vs-dollar-93CH-5106395",
     "Watchlist|https://www.investing.com/news/stock-market-news/micron-arm-among-market-cap-stock-movers-on-tuesday-93CH-5106398",
     "SG Banks|/companies-markets/banking-finance/maybank-singapore-hit-cyberattack-unauthorised-fund-transfers-total-s227000",
-    "Watchlist|/companies-markets/banking-finance/maybank-singapore-hit-cyberattack-unauthorised-fund-transfers-total-s227000"
+    "Watchlist|/companies-markets/banking-finance/maybank-singapore-hit-cyberattack-unauthorised-fund-transfers-total-s227000",
+    "AI|b2aaf042-c6f1-3253-bc5b-7f9c656aa816",
+    "Watchlist|b2aaf042-c6f1-3253-bc5b-7f9c656aa816",
+    "AI|968ce73d-42aa-3396-88c5-98cbff6540cf",
+    "AI|96ecafc8-683a-37ec-869d-6cbe9142a7ed",
+    "Crypto|f632a8f3-0767-377c-948c-f46ade0c9032",
+    "Watchlist|96ecafc8-683a-37ec-869d-6cbe9142a7ed",
+    "Iran|https://www.iranintl.com/en/202612291644",
+    "AI|d6dac9f1-d4ca-3c6f-9164-571178f14c85",
+    "Watchlist|d6dac9f1-d4ca-3c6f-9164-571178f14c85"
   ],
   "topic_error": "",
   "last_digest": "2026-12-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798571847.0093973,
+  "last_check": 1798572757.9257457,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-29"
