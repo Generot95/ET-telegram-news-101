@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/commodities-news/us-energy-department-proposes-rule-to-restrict-foreign-equipment-on-power-grid-5103082",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/dell-generac-among-market-cap-stock-movers-on-thursday-93CH-5104023",
-    "Cybersecurity|https://www.investing.com/news/company-news/gold-strike-resources-closes-15m-private-placement-93CH-5104024",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/kpmg-global-bosses-approve-bailout-of-australian-business-ft-reports-5104025",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/factboxmajor-chipgear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china-5104026",
-    "Cybersecurity|https://www.investing.com/news/commodities-news/us-energy-department-proposes-rule-to-restrict-foreign-equipment-on-power-grid-5103082",
-    "SG Banks|https://www.investing.com/news/stock-market-news/dell-generac-among-market-cap-stock-movers-on-thursday-93CH-5104023",
     "SG Banks|https://www.investing.com/news/company-news/gold-strike-resources-closes-15m-private-placement-93CH-5104024",
     "SG Banks|https://www.investing.com/news/stock-market-news/kpmg-global-bosses-approve-bailout-of-australian-business-ft-reports-5104025",
     "SG Banks|https://www.investing.com/news/stock-market-news/factboxmajor-chipgear-makers-facing-revenue-risks-from-tighter-us-curbs-on-china-5104026",
@@ -5000,7 +4993,14 @@
     "AI|df5e3e70-37c3-35d7-974e-a1ce142ac418",
     "SG Banks|/singapore/singapore-pools-becomes-latest-victim-data-breach-almost-500000-customers-data-compromised",
     "Watchlist|df5e3e70-37c3-35d7-974e-a1ce142ac418",
-    "Watchlist|/singapore/singapore-pools-becomes-latest-victim-data-breach-almost-500000-customers-data-compromised"
+    "Watchlist|/singapore/singapore-pools-becomes-latest-victim-data-breach-almost-500000-customers-data-compromised",
+    "AI|3b614c9f-f572-3ad2-b086-10da31236b0d",
+    "Watchlist|3b614c9f-f572-3ad2-b086-10da31236b0d",
+    "Watchlist|8b9b85f5-ea1f-336a-8905-8ddbdb9cfd74",
+    "AI|93a9a08a-0d4a-360d-b5ba-b38f0d306018",
+    "Watchlist|d47a2b79-97d3-40d5-af05-e3a8e5484c39",
+    "SG Banks|https://www.straitstimes.com/business/companies-markets/seatrium-secures-3b-contract-for-mexicos-amigo-lng-project",
+    "War|e942e93d-0e9d-3477-8fd5-310edd593aa0"
   ],
   "topic_error": "",
   "last_digest": "2026-12-29",
@@ -5091,8 +5091,8 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798541396.6923966,
+  "last_check": 1798542313.4274337,
   "last_board": "2026-10-27",
   "commands_version": 9,
-  "last_report": "2026-12-28"
+  "last_report": "2026-12-29"
 }
