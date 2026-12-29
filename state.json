@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|614bae14-c84c-3a04-a8d2-d5b521fa809d",
-    "AI|5f24bc82-5d63-3a88-9b91-2e72e5d5e952",
-    "Crypto|a01ea873-ca77-4dda-b4fe-a7a9373beddc",
     "Watchlist|5f24bc82-5d63-3a88-9b91-2e72e5d5e952",
     "AI|ad27b532-fac4-3f40-9e6e-05d19876558d",
     "Watchlist|ad27b532-fac4-3f40-9e6e-05d19876558d",
@@ -5000,7 +4997,10 @@
     "Watchlist|https://www.investing.com/news/analyst-ratings/solaredge-stock-price-target-cut-to-20-by-hsbc-on-tariff-and-supply-chain-risks-93CH-5105779",
     "Watchlist|https://www.investing.com/news/economy-news/raul-castro-tells-family-to-kill-him-rather-than-be-captured-by-us--report-5105781",
     "Watchlist|https://www.investing.com/news/economy-news/finland-to-buy-antidrone-radar-system-for-80-million-5105786",
-    "War|d0d578d1-4c49-308b-bac8-b29dc41b7e78"
+    "War|d0d578d1-4c49-308b-bac8-b29dc41b7e78",
+    "SG Banks|https://www.channelnewsasia.com/business/oil-prices-rise-hormuz-tanker-attacks-revive-supply-concerns-6740511",
+    "AI|9a4ff704-0dc3-3f0e-b20b-b39dcf15de31",
+    "Crypto|15d836ee-4356-3806-bfcc-af802e24ff41"
   ],
   "topic_error": "",
   "last_digest": "2026-12-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798529409.159482,
+  "last_check": 1798530354.5905943,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-28"
