@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|90f13b02-40f1-3a54-95e0-85ac50c53117",
-    "AI|c10897cb-5ee3-340c-8d1e-18d378475487",
-    "Watchlist|c10897cb-5ee3-340c-8d1e-18d378475487",
     "AI|https://www.investing.com/news/company-news/copa-holdings-sa-stock-hits-52week-high-at-1610-usd-93CH-5103906",
     "AI|https://www.investing.com/news/company-news/five-below-stock-hits-52week-low-at-17301-93CH-5103907",
     "AI|https://www.investing.com/news/stock-market-news/why-is-sandisk-stock-rallying-today-93CH-5103909",
@@ -5000,7 +4997,10 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/prodex-ceo-richard-van-kirk-sells-117-million-in-company-stock-93CH-5105638",
     "Watchlist|https://www.investing.com/news/insider-trading-news/miami-international-executive-sells-247m-in-company-stock-93CH-5105639",
     "SG Banks|/companies-markets/capital-markets-currencies/european-shares-extend-winning-streak-four-sessions-autos-offset-tech-drag",
-    "Watchlist|/companies-markets/capital-markets-currencies/european-shares-extend-winning-streak-four-sessions-autos-offset-tech-drag"
+    "Watchlist|/companies-markets/capital-markets-currencies/european-shares-extend-winning-streak-four-sessions-autos-offset-tech-drag",
+    "War|8c210e25-092c-3526-a734-0385fe9040f6",
+    "AI|23cf9c71-b9d7-3e57-b872-8ca1e6bebf26",
+    "Watchlist|23cf9c71-b9d7-3e57-b872-8ca1e6bebf26"
   ],
   "topic_error": "",
   "last_digest": "2026-12-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798506568.74143,
+  "last_check": 1798507505.4255047,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-28"
