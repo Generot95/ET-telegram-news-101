@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|8b358c3b-f145-3562-b20f-b54781bd4058",
-    "Watchlist|9dc71098-22cd-3d98-8483-fd8cd00fb8b8",
-    "Watchlist|ce9988f2-a03d-39fc-b972-650ece9e1ea7",
-    "Watchlist|b1a62c74-1452-337d-872e-b52a56b890a2",
-    "Watchlist|98bb7764-f88e-3f65-8b10-e4c804a01f09",
-    "Watchlist|91b024b6-9386-3c0b-9885-df5620955e5e",
-    "AI|https://www.investing.com/news/company-news/adt-stock-hits-52week-high-at-1000-93CH-5103986",
-    "AI|https://www.investing.com/news/company-news/thermo-fisher-scientific-stock-hits-alltime-high-at-72758-usd-93CH-5103987",
-    "AI|https://www.investing.com/news/company-news/unitedhealthcare-and-jefferson-health-reach-new-network-agreement-93CH-5103989",
-    "AI|https://www.investing.com/news/stock-market-news/orange-morrison-sign-final-agreements-for-french-data-center-joint-venture-5103990",
-    "AI|https://www.investing.com/news/stock-market-news/ford-reverses-recall-guidance-warns-exhaust-leaks-pose-risk-while-driving-report-5103991",
     "AI|https://www.investing.com/news/press-releases/oa-assets-a-personal-approach-to-building-and-preserving-longterm-wealth-5103994",
     "Cybersecurity|https://www.investing.com/news/company-news/adt-stock-hits-52week-high-at-1000-93CH-5103986",
     "Cybersecurity|https://www.investing.com/news/company-news/thermo-fisher-scientific-stock-hits-alltime-high-at-72758-usd-93CH-5103987",
@@ -5000,7 +4989,18 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-getech-stock-surging-today-93CH-5105798",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-acg-metals-stock-rallying-today-93CH-5105799",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-jubilee-metals-stock-climbing-today-93CH-5105800",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-cadeler-stock-rallying-today-93CH-5105801"
+    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-cadeler-stock-rallying-today-93CH-5105801",
+    "AI|768d7af1-50bb-34d1-89c1-c51276463797",
+    "Crypto|https://www.investing.com/news/cryptocurrency-news/bitcoin-rallies-above-49000-as-anthropic-research-eases-quantum-fears-5101715",
+    "SG Banks|/companies-markets/energy-commodities/gold-holds-three-day-drop-higher-oil-fans-inflation-risks",
+    "SG Banks|/companies-markets/koh-brothers-eco-engineering-unit-settles-construction-dispute-s11-7-million-payout",
+    "Watchlist|768d7af1-50bb-34d1-89c1-c51276463797",
+    "Watchlist|/companies-markets/energy-commodities/gold-holds-three-day-drop-higher-oil-fans-inflation-risks",
+    "Watchlist|/companies-markets/koh-brothers-eco-engineering-unit-settles-construction-dispute-s11-7-million-payout",
+    "SG Banks|/opinion-features/three-hour-wait-maybank-raises-uncomfortable-questions-about-singapores-banking-fortress",
+    "Watchlist|/opinion-features/three-hour-wait-maybank-raises-uncomfortable-questions-about-singapores-banking-fortress",
+    "War|41ad713a-5ea3-3182-af84-a1b0354419c9",
+    "SG Banks|https://www.straitstimes.com/business/st-headstart-decoding-stock-market-jargon"
   ],
   "topic_error": "",
   "last_digest": "2026-12-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798534049.6412935,
+  "last_check": 1798534948.7741423,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-28"
