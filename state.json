@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/ai-rivals-tap-frontier-model-forum-for-incidentreporting-framework--report-5103893",
-    "Watchlist|03e769d3-3c9e-3e38-b8c1-1fdecaa4f0ca",
-    "Crypto|ea7c26d3-ed7f-3f0e-bcdd-f2d68a6b8c81",
-    "Watchlist|c6a8e045-bd8e-3b08-91c5-f8881f8b9f49",
-    "Watchlist|87bc04a9-e25b-4c3a-ad32-af7487427972",
     "Watchlist|1d75ee06-1734-32d7-94e4-af2d6814e356",
     "AI|5ddc0b47-e628-3643-a6bf-f04495548821",
     "Cybersecurity|5ddc0b47-e628-3643-a6bf-f04495548821",
@@ -5000,7 +4995,12 @@
     "SG Banks|/companies-markets/asian-stocks-set-advance-cuba-concerns-fade",
     "Watchlist|079396d3-a25d-3e10-9478-7127cba5dc59",
     "Watchlist|/companies-markets/asian-stocks-set-advance-cuba-concerns-fade",
-    "War|b1d1d903-657b-40e3-8af6-219dc3ab4e89"
+    "War|b1d1d903-657b-40e3-8af6-219dc3ab4e89",
+    "SG Banks|https://www.channelnewsasia.com/business/uk-watchdog-tells-consumers-not-share-bank-details-ai-agents-6740431",
+    "SG Banks|/companies-markets/stocks-watch-stoneweg-europe-stapled-trust-samudera-shipping-line",
+    "Watchlist|/companies-markets/stocks-watch-stoneweg-europe-stapled-trust-samudera-shipping-line",
+    "AI|20ad3196-6c11-3c04-870c-a6e50f423223",
+    "Watchlist|20ad3196-6c11-3c04-870c-a6e50f423223"
   ],
   "topic_error": "",
   "last_digest": "2026-12-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798502897.5796022,
+  "last_check": 1798503805.2838776,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-28"
