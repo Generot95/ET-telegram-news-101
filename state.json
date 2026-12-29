@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/canadian-aerospace-valuations-earnings-and-peer-multiples-compared-93CH-5104005",
-    "Cybersecurity|https://www.investing.com/news/press-releases/alfieholdingslimited-launches-alfie-secure-intelligence-a-new-aipowered-financial-data-security-and-verification-system-5104006",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/weekly-earnings-review-dec-2024-results-and-what-they-signaled-93CH-5104007",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/midcap-defense-stocks-valuations-and-outlook-for-2027-93CH-5104009",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/trump-signs-memo-seeking-ways-to-prevent-offshoring-of-whitecollar-jobs-5104011",
-    "Cybersecurity|WP-MKTW-0005399587",
-    "SG Banks|https://www.investing.com/news/company-news/centerspace-merger-with-irt-set-for-jan-4-dividend-declared-93CH-5104001",
     "SG Banks|https://www.investing.com/news/stock-market-news/coinbase-circle-and-block-compared-amid-crypto-equity-rebound-93CH-5104002",
     "SG Banks|https://www.investing.com/news/stock-market-news/toyota-vs-hyundai-valuation-verdict-for-global-auto-stocks-93CH-5104003",
     "SG Banks|https://www.investing.com/news/stock-market-news/canadian-aerospace-valuations-earnings-and-peer-multiples-compared-93CH-5104005",
@@ -5000,7 +4993,14 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/us-expands-tesla-door-handle-probe-to-37-million-vehicles-5105818",
     "War|WP-MKTW-0005399587",
     "AI|WP-MKTW-0005399587",
-    "Crypto|1ac55a87-8b61-3289-911a-43f423f6fb5a"
+    "Crypto|1ac55a87-8b61-3289-911a-43f423f6fb5a",
+    "Watchlist|0861d5e9-7ba6-3720-a391-9ea1a43a5176",
+    "SG Banks|https://www.channelnewsasia.com/business/dollar-pauses-after-rally-investors-take-cuba-strike-in-stride-6740486",
+    "AI|5c8348ce-0b02-3ed7-ac8d-e88fa5077347",
+    "Watchlist|5c8348ce-0b02-3ed7-ac8d-e88fa5077347",
+    "War|WP-MKTW-0005399834",
+    "AI|WP-MKTW-0005399834",
+    "Cybersecurity|WP-MKTW-0005399834"
   ],
   "topic_error": "",
   "last_digest": "2026-12-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798537742.1985598,
+  "last_check": 1798538655.1509695,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-28"
