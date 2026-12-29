@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/economy-news/analysisus-stock-bull-market-under-pressure-as-2027-kicks-off-5104311",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/universal-technical-institute-stock-price-target-raised-to-31-by-texas-capital-securities-93CH-5104312",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/erste-group-upgrades-broadcom-stock-rating-to-buy-on-ai-growth-93CH-5104313",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/ebay-stock-rating-downgraded-by-erste-group-on-restructuring-and-gamestop-risks-93CH-5104316",
-    "SG Banks|https://www.investing.com/news/economy-news/russia-accuses-us-of-breaking-international-law-with-cuba-strike-93CH-5104317",
-    "SG Banks|https://www.investing.com/news/stock-market-news/south-korea-mounts-allout-efforts-to-fix-errors-in-homegrown-ai-service-5104319",
     "SG Banks|https://www.investing.com/news/economy-news/us-equity-funds-record-their-largest-weekly-inflow-in-five-weeks-5104320",
     "SG Banks|https://www.investing.com/news/press-releases/cubo-markets-announces-fsc-investment-dealer-licence-in-mauritius-5104321",
     "SG Banks|https://www.investing.com/news/commodities-news/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-5104322",
@@ -5000,7 +4994,13 @@
     "Watchlist|https://www.investing.com/news/sec-filings/aviat-networks-amends-credit-agreement-reduces-revolving-commitments-to-70-million-93CH-5106895",
     "Watchlist|https://www.investing.com/news/company-news/plato-gold-closes-c645000-flowthrough-private-placement-93CH-5106896",
     "Watchlist|https://www.investing.com/news/stock-market-news/bomb-threat-prompts-evacuation-of-frontier-airlines-plane-at-new-york-airport-5106812",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/zscaler-cfo-kevin-rubin-sells-152211-in-company-stock-93CH-5106909"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/zscaler-cfo-kevin-rubin-sells-152211-in-company-stock-93CH-5106909",
+    "Watchlist|f9da0753-4655-39e6-b489-ad4498087e8d",
+    "AI|a711452b-3746-3540-915d-8a586df3cefd",
+    "Watchlist|a711452b-3746-3540-915d-8a586df3cefd",
+    "War|31494772-329e-37b4-aff5-9d6a523d8129",
+    "Cybersecurity|f447e4b0-9d4b-4c8c-8870-cacba104a71d",
+    "War|ff314143-180f-31fa-b82f-f766dd1c17e5"
   ],
   "topic_error": "",
   "last_digest": "2026-12-29",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798587527.3510978,
+  "last_check": 1798588440.7077608,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-29"
