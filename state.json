@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|WP-MKTW-0005399968",
-    "Cybersecurity|WP-MKTW-0005399968",
-    "War|1e3bbe95-c155-35c4-8573-04ce99e1bdfd",
-    "Crypto|fa9721d5-47a3-3fd2-b203-cfa3b2bcea17",
-    "AI|dd6700c2-ca89-3af9-a3ba-315126dda48e",
-    "AI|81805d26-4087-3986-b237-a25095c36452",
-    "AI|aa3b8981-0fd3-381a-bba7-36af95bf1d24",
-    "Watchlist|aa3b8981-0fd3-381a-bba7-36af95bf1d24",
-    "Watchlist|81805d26-4087-3986-b237-a25095c36452",
     "AI|4901b6c1-737b-3c6f-a2ed-cffb517ad0c3",
     "AI|https://www.investing.com/news/sec-filings/sidus-space-increases-ceo-compensation-and-updates-board-pay-structure-93CH-5104477",
     "AI|https://www.investing.com/news/company-news/4-robotics-stocks-turning-automation-into-real-revenue-kscp-sym-serv-tsla-5104481",
@@ -5000,7 +4991,16 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/expensify-director-jason-mills-sells-11766-in-company-stock-93CH-5107051",
     "Watchlist|https://www.investing.com/news/insider-trading-news/expensify-director-daniel-vidal-sells-11101-in-common-stock-93CH-5107050",
     "Watchlist|https://www.investing.com/news/insider-trading-news/expensify-ceo-sells-4105-in-shares-to-cover-taxes-93CH-5107053",
-    "Iran|https://www.iranintl.com/en/202612284498"
+    "Iran|https://www.iranintl.com/en/202612284498",
+    "SG Banks|https://www.channelnewsasia.com/business/oracle-borrowing-up-16-billion-buy-openais-jalapeno-chips-information-reports-6742331",
+    "AI|https://www.investing.com/news/stock-market-news/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-the-information-reports-5107061",
+    "AI|https://www.investing.com/news/stock-market-news/oracle-seeks-to-borrow-up-to-16-bln-to-buy-openais-chips--the-information-5107068",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-the-information-reports-5107061",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/oracle-seeks-to-borrow-up-to-16-bln-to-buy-openais-chips--the-information-5107068",
+    "SG Banks|https://www.investing.com/news/stock-market-news/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-the-information-reports-5107061",
+    "SG Banks|https://www.investing.com/news/stock-market-news/oracle-seeks-to-borrow-up-to-16-bln-to-buy-openais-chips--the-information-5107068",
+    "Watchlist|https://www.investing.com/news/stock-market-news/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-the-information-reports-5107061",
+    "Watchlist|https://www.investing.com/news/stock-market-news/oracle-seeks-to-borrow-up-to-16-bln-to-buy-openais-chips--the-information-5107068"
   ],
   "topic_error": "",
   "last_digest": "2026-12-30",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798599524.6823108,
+  "last_check": 1798600435.4650142,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-29"
