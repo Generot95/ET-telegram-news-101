@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/anglo-american-to-keep-chile-copper-mine-shut-until-govt-approves-fixes-5104408",
-    "SG Banks|https://www.investing.com/news/stock-market-news/visa-mastercard-report-strongest-us-holiday-retail-sales-since-2022-93CH-5104409",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/hc-wainwright-reiterates-brainsway-stock-buy-on-fda-clearance-93CH-5104413",
-    "SG Banks|https://www.investing.com/news/economy-news/cubas-diazcanel-rejects-us-justification-for-strike-says-military-ready-to-respond-5104414",
-    "SG Banks|https://www.investing.com/news/sec-filings/ff-eai-robotics-ecosystem-shareholders-approve-all-annual-meeting-proposals-93CH-5104415",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-ryanair-adr-stock-tumbling-today-93CH-5104403",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-delta-air-lines-stock-sliding-today-93CH-5104404",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-norwegian-cruise-line-stock-sliding-today-93CH-5104405",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-carnival-stock-sliding-today-93CH-5104406",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-royal-caribbean-stock-sliding-today-93CH-5104407",
@@ -5000,7 +4993,14 @@
     "SG Banks|https://www.investing.com/news/economy-news/trump-signals-progress-in-cuba-talks-says-rubio-presenting-us-terms-5107005",
     "Watchlist|https://www.investing.com/news/economy-news/asia-shares-stumble-dollar-steady-ahead-of-fed-minutes-5107001",
     "Watchlist|https://www.investing.com/news/insider-trading-news/ceribell-director-sells-766750-in-company-stock-93CH-5107004",
-    "Watchlist|https://www.investing.com/news/economy-news/trump-signals-progress-in-cuba-talks-says-rubio-presenting-us-terms-5107005"
+    "Watchlist|https://www.investing.com/news/economy-news/trump-signals-progress-in-cuba-talks-says-rubio-presenting-us-terms-5107005",
+    "AI|https://www.investing.com/news/stock-market-news/hkma-demands-report-from-standard-chartered-after-widespread-outage-5107007",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/hkma-demands-report-from-standard-chartered-after-widespread-outage-5107007",
+    "SG Banks|https://www.investing.com/news/stock-market-news/hkma-demands-report-from-standard-chartered-after-widespread-outage-5107007",
+    "Watchlist|https://www.investing.com/news/stock-market-news/hkma-demands-report-from-standard-chartered-after-widespread-outage-5107007",
+    "Iran|https://www.iranintl.com/en/202612309680",
+    "SG Banks|https://www.channelnewsasia.com/business/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-6742266",
+    "SG Banks|https://www.straitstimes.com/business/5-3-million-cyberthreats-targeting-singapores-financial-sector-blocked-in-30-days-fortinet"
   ],
   "topic_error": "",
   "last_digest": "2026-12-30",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798595821.700916,
+  "last_check": 1798596731.634558,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-29"
