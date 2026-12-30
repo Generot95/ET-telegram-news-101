@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/lufthansa-suspends-havana-overflights-after-us-strikes-cuba-93CH-5104339",
-    "AI|https://www.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335",
-    "AI|https://www.investing.com/news/investment-ideas/investingpros-overvalued-call-on-aurora-innovation-preceded-43-drop-93CH-5104342",
-    "AI|https://www.investing.com/news/economy-news/five-things-to-watch-in-markets-in-the-week-ahead-5104329",
-    "AI|https://www.investing.com/news/company-news/marti-hits-rider-and-driver-targets-sets-new-march-2027-goals-93CH-5104343",
-    "AI|https://www.investing.com/news/company-news/ecarx-receives-nasdaq-minimum-bid-price-deficiency-notice-93CH-5104344",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-usa-rare-earth-stock-surging-today-93CH-5104336",
-    "Cybersecurity|https://www.investing.com/news/economic-indicators/indias-november-industrial-output-growth-slows-to-28-yy-5104338",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/lufthansa-suspends-havana-overflights-after-us-strikes-cuba-93CH-5104339",
-    "Cybersecurity|https://www.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335",
     "Cybersecurity|https://www.investing.com/news/investment-ideas/investingpros-overvalued-call-on-aurora-innovation-preceded-43-drop-93CH-5104342",
     "Cybersecurity|https://www.investing.com/news/economy-news/five-things-to-watch-in-markets-in-the-week-ahead-5104329",
     "Cybersecurity|https://www.investing.com/news/company-news/marti-hits-rider-and-driver-targets-sets-new-march-2027-goals-93CH-5104343",
@@ -5000,7 +4990,17 @@
     "Watchlist|88eb9945-30d4-34d8-8d16-5e439cae0564",
     "AI|f455eb68-d33d-3b8c-a02d-c3c079d17b97",
     "Cybersecurity|f455eb68-d33d-3b8c-a02d-c3c079d17b97",
-    "Watchlist|f455eb68-d33d-3b8c-a02d-c3c079d17b97"
+    "Watchlist|f455eb68-d33d-3b8c-a02d-c3c079d17b97",
+    "War|eb480c3b-3f2f-3e29-9178-ae5abc0eb762",
+    "AI|https://www.investing.com/news/insider-trading-news/dorman-products-director-steven-l-berman-sells-784989-in-stock-93CH-5106939",
+    "AI|https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/dorman-products-director-steven-l-berman-sells-784989-in-stock-93CH-5106939",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/dorman-products-director-steven-l-berman-sells-784989-in-stock-93CH-5106939",
+    "SG Banks|https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/dorman-products-director-steven-l-berman-sells-784989-in-stock-93CH-5106939",
+    "Watchlist|https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
+    "SG Banks|https://www.channelnewsasia.com/business/goodman-digital-realty-venture-disappointed-nextdc-response-board-asset-proposals-6742186"
   ],
   "topic_error": "",
   "last_digest": "2026-12-30",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798589369.3477147,
+  "last_check": 1798590284.844288,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-29"
