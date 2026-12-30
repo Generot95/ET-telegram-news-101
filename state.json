@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/investment-ideas/investingpro-fair-value-models-spot-64-gain-in-taskus-stock-93CH-5104362",
     "SG Banks|https://www.investing.com/news/sec-filings/graf-global-shareholders-approve-extension-of-business-combination-deadline-93CH-5104364",
     "SG Banks|https://www.investing.com/news/stock-market-news/hedge-funds-cut-us-market-exposure-while-buying-single-stocks-93CH-5104371",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-ericsson-stock-slipping-today-93CH-5104375",
@@ -5000,7 +4999,8 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/expensify-director-daniel-vidal-sells-10259-in-company-stock-93CH-5106971",
     "Watchlist|https://www.investing.com/news/insider-trading-news/expensify-director-sells-15970-in-stock-to-cover-taxes-93CH-5106972",
     "Watchlist|https://www.investing.com/news/insider-trading-news/expensify-ceo-david-barrett-sells-17090-in-common-stock-93CH-5106973",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/expensify-director-jason-fahr-mills-sells-11146-in-stock-93CH-5106974"
+    "Watchlist|https://www.investing.com/news/insider-trading-news/expensify-director-jason-fahr-mills-sells-11146-in-stock-93CH-5106974",
+    "Crypto|https://www.investing.com/news/cryptocurrency-news/bybit-reinforces-support-for-vip-clients-with-extended-tier-protection-5104379"
   ],
   "topic_error": "",
   "last_digest": "2026-12-30",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798592137.6189327,
+  "last_check": 1798593054.402848,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-29"
