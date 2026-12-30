@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/whats-next-for-the-us-economy-goldman-answers-key-questions-for-2027-5104530",
-    "Watchlist|https://www.investing.com/news/sec-filings/heron-therapeutics-asset-sale-to-cormedix-advances-after-hsr-waiting-period-ends-93CH-5104532",
-    "Watchlist|https://www.investing.com/news/stock-market-news/micron-vs-intel-mu-leads-on-earnings-quality-amid-memory-cycle-and-export-risks-93CH-5104533",
-    "Watchlist|https://www.investing.com/news/stock-market-news/reddit-vs-pinterest-balance-sheet-comparison-rddt-leads-on-growth-pins-on-cash-flow-93CH-5104534",
-    "Watchlist|https://www.investing.com/news/stock-market-news/rcl-vs-ccl-debt-risk-valuation-and-earnings-compared-93CH-5104535",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/towerview-buys-5142-in-gyrodyne-stock-93CH-5104546",
     "Watchlist|https://www.investing.com/news/stock-market-news/snap-nearterm-technical-setup-cautiously-bullish-93CH-5104560",
     "AI|499535e4-8277-33af-89fe-f1eaa407d3d2",
     "Watchlist|499535e4-8277-33af-89fe-f1eaa407d3d2",
@@ -5000,7 +4994,13 @@
     "Watchlist|https://www.investing.com/news/economic-indicators/russias-services-sector-contracts-at-fastest-pace-since-september-2025-pmi-shows-5107098",
     "SG Banks|https://www.straitstimes.com/business/will-electricity-bills-keep-rising-in-2027-what-households-and-businesses-can-expect",
     "Watchlist|66671cf8-4b78-3d58-a4c6-c939335c01d9",
-    "Watchlist|5bffae3c-33c5-3175-ad2a-db3b5b3539a6"
+    "Watchlist|5bffae3c-33c5-3175-ad2a-db3b5b3539a6",
+    "AI|66671cf8-4b78-3d58-a4c6-c939335c01d9",
+    "AI|5bffae3c-33c5-3175-ad2a-db3b5b3539a6",
+    "Watchlist|0e536631-bbfb-32b2-be60-09e6fa881935",
+    "AI|95b9f7a3-ce01-3c4c-a0c7-b5a615a5153a",
+    "Watchlist|95b9f7a3-ce01-3c4c-a0c7-b5a615a5153a",
+    "SG Banks|https://www.straitstimes.com/business/japans-nikkei-set-for-more-than-20-annual-gain-as-yen-jgbs-tumble"
   ],
   "topic_error": "",
   "last_digest": "2026-12-30",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798611525.796169,
+  "last_check": 1798612438.2077818,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-29"
