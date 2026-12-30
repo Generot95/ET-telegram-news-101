@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/insider-trading-news/privia-health-ceo-sells-302994-in-company-stock-93CH-5104490",
     "Watchlist|https://www.investing.com/news/stock-market-news/jefferies-says-this-company-will-be-the-backbone-of-the-2027-ai-ecosystem-5104494",
     "Watchlist|https://www.investing.com/news/sec-filings/ironwood-pharmaceuticals-names-edward-h-myles-as-coo-and-cfo-effective-january-1-93CH-5104497",
     "AI|49a2a394-d3f7-39e9-a161-0233d7e8dc78",
@@ -5000,7 +4999,8 @@
     "SG Banks|https://www.straitstimes.com/business/dbs-ocbc-see-surge-in-child-savings-accounts-ahead-of-sg-child-support-package-payouts",
     "AI|3b44040b-8c90-389b-b5ca-aedb38765862",
     "Watchlist|3b44040b-8c90-389b-b5ca-aedb38765862",
-    "Watchlist|0f107ac2-d7eb-30bb-b325-69a7278ddf70"
+    "Watchlist|0f107ac2-d7eb-30bb-b325-69a7278ddf70",
+    "AI|69e42e62-5186-3021-919b-fc71dd197542"
   ],
   "topic_error": "",
   "last_digest": "2026-12-30",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798604125.7051423,
+  "last_check": 1798605035.7403338,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-29"
