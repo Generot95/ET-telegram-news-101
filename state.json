@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/jefferies-says-this-company-will-be-the-backbone-of-the-2027-ai-ecosystem-5104494",
-    "Watchlist|https://www.investing.com/news/sec-filings/ironwood-pharmaceuticals-names-edward-h-myles-as-coo-and-cfo-effective-january-1-93CH-5104497",
-    "AI|49a2a394-d3f7-39e9-a161-0233d7e8dc78",
-    "SG Banks|/companies-markets/banking-finance/us-dollar-strengthens-amid-fragile-sentiment-yen-intervention-watch",
-    "Watchlist|49a2a394-d3f7-39e9-a161-0233d7e8dc78",
-    "Watchlist|/companies-markets/banking-finance/us-dollar-strengthens-amid-fragile-sentiment-yen-intervention-watch",
-    "War|7a264efe-15cb-3245-b075-e1289de8e55c",
-    "Iran|https://www.iranintl.com/en/202612286405",
-    "AI|c6ea35c1-d9bd-320e-ba85-d63770f0c82c",
-    "AI|4012c0cd-0265-3b59-9d84-10e595b3a113",
-    "Watchlist|c6ea35c1-d9bd-320e-ba85-d63770f0c82c",
-    "Watchlist|4012c0cd-0265-3b59-9d84-10e595b3a113",
     "Watchlist|2b1af07b-aa21-3ffb-a3b8-7f4d4ab7e367",
     "AI|https://www.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5104498",
     "AI|https://www.investing.com/news/sec-filings/cid-holdco-files-for-chapter-7-bankruptcy-expects-nasdaq-delisting-93CH-5104499",
@@ -5000,7 +4988,19 @@
     "AI|3b44040b-8c90-389b-b5ca-aedb38765862",
     "Watchlist|3b44040b-8c90-389b-b5ca-aedb38765862",
     "Watchlist|0f107ac2-d7eb-30bb-b325-69a7278ddf70",
-    "AI|69e42e62-5186-3021-919b-fc71dd197542"
+    "AI|69e42e62-5186-3021-919b-fc71dd197542",
+    "AI|https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083",
+    "Cybersecurity|https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083",
+    "SG Banks|https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083",
+    "Watchlist|https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083",
+    "SG Banks|/companies-markets/energy-commodities/gold-hovers-near-more-one-month-low-ahead-fed-minutes",
+    "Watchlist|/companies-markets/energy-commodities/gold-hovers-near-more-one-month-low-ahead-fed-minutes",
+    "AI|a161f4aa-ed08-3c0a-b603-6fda1431f954",
+    "Watchlist|a161f4aa-ed08-3c0a-b603-6fda1431f954",
+    "War|cb16511c-3197-3dd0-845d-8b0574902f69",
+    "Iran|https://www.iranintl.com/en/202612286405",
+    "SG Banks|/companies-markets/seatriums-market-value-soars-s1-billion-early-trade-major-lng-contract-win",
+    "Watchlist|/companies-markets/seatriums-market-value-soars-s1-billion-early-trade-major-lng-contract-win"
   ],
   "topic_error": "",
   "last_digest": "2026-12-30",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798605035.7403338,
+  "last_check": 1798605975.4062614,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-29"
