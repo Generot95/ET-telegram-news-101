@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|c91e424b-4119-356c-bb3f-699f917be347",
-    "AI|174a641b-7e13-39fa-8fa8-75caba0fdbb7",
-    "Watchlist|b4a5ab0b-ddc5-356c-9dc1-09eefd57a221",
-    "Watchlist|c91e424b-4119-356c-bb3f-699f917be347",
-    "Watchlist|174a641b-7e13-39fa-8fa8-75caba0fdbb7",
-    "AI|54354c46-89d6-3854-a426-a9513b407099",
-    "Watchlist|54354c46-89d6-3854-a426-a9513b407099",
-    "War|1b242e33-e62e-3671-8aff-8baa93ead292",
-    "War|658df4d5-e383-36a6-9067-931b5d4153a6",
     "AI|d4412062-12f0-3bad-8953-baf259b150e5",
     "Watchlist|d4412062-12f0-3bad-8953-baf259b150e5",
     "AI|https://www.investing.com/news/insider-trading-news/armour-residential-director-sells-116488-in-stock-93CH-5105576",
@@ -5000,7 +4991,16 @@
     "SG Banks|/companies-markets/stocks-watch-stoneweg-europe-stapled-trust-samudera-shipping-line",
     "Watchlist|/companies-markets/asian-stocks-set-advance-cuba-concerns-fade",
     "Watchlist|/companies-markets/stocks-watch-stoneweg-europe-stapled-trust-samudera-shipping-line",
-    "Watchlist|1d75ee06-1734-32d7-94e4-af2d6814e356"
+    "Watchlist|1d75ee06-1734-32d7-94e4-af2d6814e356",
+    "AI|f6a22903-d767-3e36-87e4-3cfb3e63531e",
+    "Watchlist|f6a22903-d767-3e36-87e4-3cfb3e63531e",
+    "AI|090452b4-c978-45ea-81f1-5a0f56293be3",
+    "AI|ecffaaae-e36f-3afe-8e95-e81366ac41cf",
+    "AI|61101262-30d8-3f01-a127-0867c47c331e",
+    "Crypto|266a8153-628c-3592-8826-7c9496084047",
+    "Watchlist|61101262-30d8-3f01-a127-0867c47c331e",
+    "Cybersecurity|26aad931-2c72-3670-9585-151b5b60bf41",
+    "War|39dc6963-9f80-47b6-9d13-2945b8f16fcc"
   ],
   "topic_error": "",
   "last_digest": "2026-12-30",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798651225.9656694,
+  "last_check": 1798652131.6900995,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-30"
