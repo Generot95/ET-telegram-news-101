@@ -1,91 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/insider-trading-news/hershey-trust-sells-174-million-in-hershey-shares-93CH-5105120",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/guardian-pharmacy-investor-sells-149m-in-class-a-shares-93CH-5105123",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/guardian-pharmacy-director-reports-149m-stock-sale-93CH-5105122",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/major-shareholder-sells-865256-in-compass-minerals-stock-93CH-5105121",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/guardian-pharmacy-director-william-bindley-sells-149m-in-stock-93CH-5105124",
-    "SG Banks|https://www.investing.com/news/sec-filings/block-receives-preliminary-court-approval-for-150-million-derivative-settlement-93CH-5105125",
-    "SG Banks|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-down-186-5105132",
-    "SG Banks|https://www.investing.com/news/sec-filings/bioatla-enters-750000-loan-agreements-with-inversagen-ai-a-related-party-93CH-5105140",
-    "Watchlist|9a2fa408-9764-3b20-ac39-fe3bd4eca26e",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/ametek-chief-commercial-officer-sells-679200-in-stock-93CH-5105118",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/globalfoundries-legal-chief-sells-12679-in-stock-93CH-5105119",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/hershey-trust-sells-174-million-in-hershey-shares-93CH-5105120",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/guardian-pharmacy-investor-sells-149m-in-class-a-shares-93CH-5105123",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/guardian-pharmacy-director-reports-149m-stock-sale-93CH-5105122",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/major-shareholder-sells-865256-in-compass-minerals-stock-93CH-5105121",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/guardian-pharmacy-director-william-bindley-sells-149m-in-stock-93CH-5105124",
-    "Watchlist|https://www.investing.com/news/sec-filings/block-receives-preliminary-court-approval-for-150-million-derivative-settlement-93CH-5105125",
-    "Watchlist|https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-down-186-5105132",
-    "Watchlist|https://www.investing.com/news/sec-filings/bioatla-enters-750000-loan-agreements-with-inversagen-ai-a-related-party-93CH-5105140",
-    "AI|05ed56e6-14d8-4878-a54d-bf35b193c662",
-    "Watchlist|05ed56e6-14d8-4878-a54d-bf35b193c662",
-    "AI|2c2ff37f-ac79-3c42-8154-925b3d676109",
-    "Watchlist|2c2ff37f-ac79-3c42-8154-925b3d676109",
-    "AI|39e9a49c-3fe9-32e2-b408-9ed66b4af973",
-    "War|9844f27c-c560-4d05-acee-2939ac35cb78",
-    "SG Banks|https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-as-cuba-attack-dampens-risk-appetite",
-    "AI|https://www.investing.com/news/insider-trading-news/qnb-corp-president-acquires-17878-in-company-stock-93CH-5105184",
-    "AI|https://www.investing.com/news/insider-trading-news/immunovant-chief-legal-officer-sells-100144-in-common-stock-93CH-5105185",
-    "AI|https://www.investing.com/news/insider-trading-news/immunovant-director-atul-pande-sells-54375-in-stock-93CH-5105186",
-    "AI|https://www.investing.com/news/insider-trading-news/vertiv-holdings-executive-sells-197m-in-stock-under-trading-plan-93CH-5105187",
-    "AI|https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-011-5105189",
-    "AI|https://www.investing.com/news/sec-filings/first-trust-mortgage-income-fund-announces-trustee-retirement-93CH-5105199",
-    "AI|https://www.investing.com/news/sec-filings/stubhub-holdings-announces-change-in-executive-roles-for-nayaab-islam-93CH-5105211",
-    "AI|https://www.investing.com/news/sec-filings/first-trust-intermediate-duration-preferred--income-fund-trustee-to-retire-93CH-5105212",
-    "AI|https://www.investing.com/news/stock-market-news/colombia-stocks-lower-at-close-of-trade-colcap-down-057-5105144",
-    "AI|https://www.investing.com/news/stock-market-news/brazil-stocks-higher-at-close-of-trade-bovespa-up-001-5105159",
-    "AI|https://www.investing.com/news/stock-market-news/mexico-stocks-higher-at-close-of-trade-spbmv-ipc-up-047-5105179",
-    "AI|https://www.investing.com/news/company-news/isg-names-steven-oakland-to-board-replacing-retiring-director-93CH-5105143",
-    "AI|https://www.investing.com/news/company-news/radiopharm-closes-1m-registered-direct-offering-of-adss-93CH-5105157",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/qnb-corp-president-acquires-17878-in-company-stock-93CH-5105184",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/immunovant-chief-legal-officer-sells-100144-in-common-stock-93CH-5105185",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/immunovant-director-atul-pande-sells-54375-in-stock-93CH-5105186",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/vertiv-holdings-executive-sells-197m-in-stock-under-trading-plan-93CH-5105187",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-011-5105189",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/first-trust-mortgage-income-fund-announces-trustee-retirement-93CH-5105199",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/stubhub-holdings-announces-change-in-executive-roles-for-nayaab-islam-93CH-5105211",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/first-trust-intermediate-duration-preferred--income-fund-trustee-to-retire-93CH-5105212",
-    "Cybersecurity|https://www.investing.com/news/company-news/isg-names-steven-oakland-to-board-replacing-retiring-director-93CH-5105143",
-    "Cybersecurity|https://www.investing.com/news/company-news/radiopharm-closes-1m-registered-direct-offering-of-adss-93CH-5105157",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/qnb-corp-president-acquires-17878-in-company-stock-93CH-5105184",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/immunovant-chief-legal-officer-sells-100144-in-common-stock-93CH-5105185",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/immunovant-director-atul-pande-sells-54375-in-stock-93CH-5105186",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/vertiv-holdings-executive-sells-197m-in-stock-under-trading-plan-93CH-5105187",
-    "SG Banks|https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-011-5105189",
-    "SG Banks|https://www.investing.com/news/sec-filings/first-trust-mortgage-income-fund-announces-trustee-retirement-93CH-5105199",
-    "SG Banks|https://www.investing.com/news/sec-filings/stubhub-holdings-announces-change-in-executive-roles-for-nayaab-islam-93CH-5105211",
-    "SG Banks|https://www.investing.com/news/sec-filings/first-trust-intermediate-duration-preferred--income-fund-trustee-to-retire-93CH-5105212",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/qnb-corp-president-acquires-17878-in-company-stock-93CH-5105184",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/immunovant-chief-legal-officer-sells-100144-in-common-stock-93CH-5105185",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/immunovant-director-atul-pande-sells-54375-in-stock-93CH-5105186",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/vertiv-holdings-executive-sells-197m-in-stock-under-trading-plan-93CH-5105187",
-    "Watchlist|https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-011-5105189",
-    "Watchlist|https://www.investing.com/news/sec-filings/first-trust-mortgage-income-fund-announces-trustee-retirement-93CH-5105199",
-    "Watchlist|https://www.investing.com/news/sec-filings/stubhub-holdings-announces-change-in-executive-roles-for-nayaab-islam-93CH-5105211",
-    "Watchlist|https://www.investing.com/news/sec-filings/first-trust-intermediate-duration-preferred--income-fund-trustee-to-retire-93CH-5105212",
-    "Crypto|48633a9e-a9ba-3ea3-95ca-7517444e4618",
-    "War|fe9ab49a-76d1-3d3b-a2a3-9d1e8a2305f9",
-    "AI|b3912c08-8217-36cc-bb33-0ef4003b21c7",
-    "Watchlist|b3912c08-8217-36cc-bb33-0ef4003b21c7",
-    "AI|63d186d3-6326-3b84-9ab5-f49e34533794",
-    "SG Banks|/companies-markets/us-wall-street-ends-lower-cuba-attack-dampens-risk-appetite",
-    "Watchlist|63d186d3-6326-3b84-9ab5-f49e34533794",
-    "Watchlist|/companies-markets/us-wall-street-ends-lower-cuba-attack-dampens-risk-appetite",
-    "SG Banks|https://www.channelnewsasia.com/luxury/people/tai-sun-singapore-snack-brand-family-business-6737446",
-    "AI|4949d8ea-76c6-3d87-a7fe-3476d2c2f334",
-    "AI|ffa549d9-9726-3434-8f9c-1aea15aa7e59",
-    "Watchlist|4949d8ea-76c6-3d87-a7fe-3476d2c2f334",
-    "Watchlist|ffa549d9-9726-3434-8f9c-1aea15aa7e59",
-    "AI|https://www.investing.com/news/sec-filings/cass-information-systems-reports-cybersecurity-incident-affecting-touchpoint-platform-93CH-5105213",
-    "AI|https://www.investing.com/news/insider-trading-news/ooma-ceo-eric-stang-sells-139-million-in-common-stock-93CH-5105235",
-    "AI|https://www.investing.com/news/stock-market-news/block-nears-resolution-of-cash-app-oversight-suit-with-150m-settlement-5105236",
-    "AI|https://www.investing.com/news/insider-trading-news/equinox-partners-buys-5190-in-silvercrest-asset-management-shares-93CH-5105237",
-    "AI|https://www.investing.com/news/sec-filings/cogent-communications-sets-date-for-2027-annual-meeting-and-proposal-deadline-93CH-5105238",
-    "AI|https://www.investing.com/news/sec-filings/blue-owl-technology-finance-increases-credit-facility-to-350-million-93CH-5105243",
-    "AI|https://www.investing.com/news/sec-filings/daedalus-special-acquisition-shareholders-approve-director-slate-and-auditor-at-annual-meeting-93CH-5105244",
     "AI|https://www.investing.com/news/sec-filings/hyperscale-data-stockholders-approve-board-nominees-and-reverse-split-authorization-93CH-5105245",
     "Cybersecurity|https://www.investing.com/news/sec-filings/cass-information-systems-reports-cybersecurity-incident-affecting-touchpoint-platform-93CH-5105213",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/ooma-ceo-eric-stang-sells-139-million-in-common-stock-93CH-5105235",
@@ -5000,78 +4915,163 @@
     "Watchlist|63ae3f35-9afd-3b40-aa1b-04757ff7dc6d",
     "Watchlist|6d1c8927-bd3d-34dc-be11-357e255e564a",
     "AI|63ae3f35-9afd-3b40-aa1b-04757ff7dc6d",
-    "AI|6d1c8927-bd3d-34dc-be11-357e255e564a"
+    "AI|6d1c8927-bd3d-34dc-be11-357e255e564a",
+    "AI|e4368b44-ad40-3147-b657-229cb6190180",
+    "AI|https://www.investing.com/news/stock-market-news/why-is-snowflake-stock-climbing-today-93CH-5107526",
+    "AI|https://www.investing.com/news/economy-news/dollar-gains-before-fed-meeting-minutes-5107528",
+    "AI|https://www.investing.com/news/stock-market-news/snap-jumps-on-deal-to-pay-up-to-500-million-to-resolve-state-teensafety-claims-5107530",
+    "AI|https://www.investing.com/news/stock-market-news/why-is-snap-stock-rallying-today-93CH-5107531",
+    "AI|https://www.investing.com/news/stock-market-news/why-is-palo-alto-networks-stock-surging-today-93CH-5107532",
+    "AI|https://www.investing.com/news/company-news/first-financial-bankshares-stock-hits-52week-low-at-2481-93CH-5107533",
+    "AI|https://www.investing.com/news/stock-market-news/why-is-nrg-energy-stock-climbing-today-93CH-5107534",
+    "AI|https://www.investing.com/news/stock-market-news/why-is-avepoint-stock-surging-to-a-52week-high-today-93CH-5107536",
+    "AI|https://www.investing.com/news/stock-market-news/soros-plans-family-office-oversight-shift-to-philanthropic-network-ft-reports-5107527",
+    "AI|https://www.investing.com/news/economic-indicators/crude-oil-inventories-surge-exceeding-expectations-93CH-5107541",
+    "AI|https://www.investing.com/news/stock-market-news/why-is-abbott-laboratories-stock-rallying-today-93CH-5107522",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-snowflake-stock-climbing-today-93CH-5107526",
+    "Cybersecurity|https://www.investing.com/news/economy-news/dollar-gains-before-fed-meeting-minutes-5107528",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/snap-jumps-on-deal-to-pay-up-to-500-million-to-resolve-state-teensafety-claims-5107530",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-snap-stock-rallying-today-93CH-5107531",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-palo-alto-networks-stock-surging-today-93CH-5107532",
+    "Cybersecurity|https://www.investing.com/news/company-news/first-financial-bankshares-stock-hits-52week-low-at-2481-93CH-5107533",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-nrg-energy-stock-climbing-today-93CH-5107534",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-avepoint-stock-surging-to-a-52week-high-today-93CH-5107536",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/soros-plans-family-office-oversight-shift-to-philanthropic-network-ft-reports-5107527",
+    "Cybersecurity|https://www.investing.com/news/economic-indicators/crude-oil-inventories-surge-exceeding-expectations-93CH-5107541",
+    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-snowflake-stock-climbing-today-93CH-5107526",
+    "SG Banks|https://www.investing.com/news/economy-news/dollar-gains-before-fed-meeting-minutes-5107528",
+    "SG Banks|https://www.investing.com/news/stock-market-news/snap-jumps-on-deal-to-pay-up-to-500-million-to-resolve-state-teensafety-claims-5107530",
+    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-snap-stock-rallying-today-93CH-5107531",
+    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-palo-alto-networks-stock-surging-today-93CH-5107532",
+    "SG Banks|https://www.investing.com/news/company-news/first-financial-bankshares-stock-hits-52week-low-at-2481-93CH-5107533",
+    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-nrg-energy-stock-climbing-today-93CH-5107534",
+    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-avepoint-stock-surging-to-a-52week-high-today-93CH-5107536",
+    "SG Banks|https://www.investing.com/news/stock-market-news/soros-plans-family-office-oversight-shift-to-philanthropic-network-ft-reports-5107527",
+    "SG Banks|https://www.investing.com/news/economic-indicators/crude-oil-inventories-surge-exceeding-expectations-93CH-5107541",
+    "Watchlist|8ab71456-3a4a-3c73-a6e5-c50781d5794b",
+    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-snowflake-stock-climbing-today-93CH-5107526",
+    "Watchlist|https://www.investing.com/news/economy-news/dollar-gains-before-fed-meeting-minutes-5107528",
+    "Watchlist|https://www.investing.com/news/stock-market-news/snap-jumps-on-deal-to-pay-up-to-500-million-to-resolve-state-teensafety-claims-5107530",
+    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-snap-stock-rallying-today-93CH-5107531",
+    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-palo-alto-networks-stock-surging-today-93CH-5107532",
+    "Watchlist|https://www.investing.com/news/company-news/first-financial-bankshares-stock-hits-52week-low-at-2481-93CH-5107533",
+    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-nrg-energy-stock-climbing-today-93CH-5107534",
+    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-avepoint-stock-surging-to-a-52week-high-today-93CH-5107536",
+    "Watchlist|https://www.investing.com/news/stock-market-news/soros-plans-family-office-oversight-shift-to-philanthropic-network-ft-reports-5107527",
+    "Watchlist|https://www.investing.com/news/economic-indicators/crude-oil-inventories-surge-exceeding-expectations-93CH-5107541",
+    "War|WP-MKTW-0005400705",
+    "AI|8ab71456-3a4a-3c73-a6e5-c50781d5794b",
+    "AI|WP-MKTW-0005400705",
+    "Cybersecurity|f73d669d-32e5-3ced-9dee-032c05f5ad97",
+    "Cybersecurity|WP-MKTW-0005400705",
+    "SG Banks|https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-as-cuba-attack-dampens-risk-appetite",
+    "Watchlist|f73d669d-32e5-3ced-9dee-032c05f5ad97",
+    "AI|201f5e48-0536-37ee-aca3-11aa9c3bb7ab",
+    "Watchlist|201f5e48-0536-37ee-aca3-11aa9c3bb7ab",
+    "War|68e64951-d54f-39eb-aa00-31771ed20351",
+    "AI|d47b1c1c-745c-31c7-9c57-e92274b7cddb",
+    "AI|0b0c794d-4d82-3ae3-a79e-b717fa37cda5",
+    "Crypto|6796b085-0e40-3e0e-85ff-1a17ca0273c0",
+    "Cybersecurity|d47b1c1c-745c-31c7-9c57-e92274b7cddb",
+    "Watchlist|68e64951-d54f-39eb-aa00-31771ed20351",
+    "Watchlist|d47b1c1c-745c-31c7-9c57-e92274b7cddb",
+    "AI|7aa84ad7-9150-4404-8b78-893ff1b9daf0",
+    "Crypto|bd94affe-a148-34be-8f91-80613211de1c",
+    "AI|7d00e017-e9de-39a8-9496-499a02be542a",
+    "AI|5b3f32fc-6406-3999-9157-4a006daec092",
+    "Cybersecurity|c8be7528-1ce4-3b07-ac6a-5fb8bf893022",
+    "Watchlist|87bceb43-81c0-38e2-933b-cc68d9419f99",
+    "Watchlist|7d00e017-e9de-39a8-9496-499a02be542a",
+    "Watchlist|5b3f32fc-6406-3999-9157-4a006daec092",
+    "AI|87bceb43-81c0-38e2-933b-cc68d9419f99",
+    "SG Banks|https://www.channelnewsasia.com/business/meta-drops-appeal-against-eur25-million-fine-italy-election-data-collection-6743136",
+    "SG Banks|https://www.channelnewsasia.com/business/italy-reports-surge-in-cyberattacks-banks-energy-and-it-firms-6743481",
+    "War|009271b0-0459-4c9f-af6a-85bb1f4bcc89",
+    "AI|3d4b76dd-5727-3157-8044-18ca9f97d1ed",
+    "SG Banks|/companies-markets/us-wall-street-ends-lower-cuba-attack-dampens-risk-appetite",
+    "AI|bf72316a-f635-369e-82bd-0927c510950c",
+    "Watchlist|bf72316a-f635-369e-82bd-0927c510950c",
+    "Watchlist|/companies-markets/us-wall-street-ends-lower-cuba-attack-dampens-risk-appetite",
+    "War|f0090639-8597-3ee3-983e-8fa7bfca7af7",
+    "AI|189c0668-81d3-31b6-afc4-61134127ffc9",
+    "AI|35eedc68-4d7b-382f-aadd-8c08e43e12d6",
+    "AI|14fac3c1-0361-3f2a-8536-15b779efd187",
+    "AI|31e4dba4-e1c2-33c3-a448-504c6332eb32",
+    "AI|bf6271b6-042d-3f12-81ef-3f03d630e823",
+    "Watchlist|14fac3c1-0361-3f2a-8536-15b779efd187",
+    "Watchlist|31e4dba4-e1c2-33c3-a448-504c6332eb32",
+    "Watchlist|bf6271b6-042d-3f12-81ef-3f03d630e823"
   ],
   "topic_error": "",
   "last_digest": "2026-12-30",
   "earnings": {
     "AMD": {
       "ts": 1801602000,
-      "fetched": 1798559055.7646642
+      "fetched": 1798645497.853643
     },
     "NVDA": {
       "ts": 1803502800,
-      "fetched": 1798559055.7646642
+      "fetched": 1798645497.853643
     },
     "CRWD": {
       "ts": 1803994200,
-      "fetched": 1798559055.7646642
+      "fetched": 1798645497.853643
     },
     "MSFT": {
       "ts": 1801083600,
-      "fetched": 1798559055.7646642
+      "fetched": 1798645497.853643
     },
     "INTU": {
       "ts": 1803589200,
-      "fetched": 1798559055.7646642
+      "fetched": 1798645497.853643
     },
     "BRK-B": {
       "ts": 1803895200,
-      "fetched": 1798559055.7646642
+      "fetched": 1798645497.853643
     },
     "AMZN": {
       "ts": 1801774800,
-      "fetched": 1798559055.7646642
+      "fetched": 1798645497.853643
     },
     "GOOG": {
       "ts": 1801688400,
-      "fetched": 1798559055.7646642
+      "fetched": 1798645497.853643
     },
     "ZTS": {
       "ts": 1802352600,
-      "fetched": 1798559055.7646642
+      "fetched": 1798645497.853643
     },
     "LIN": {
       "ts": 1801747800,
-      "fetched": 1798559055.7646642
+      "fetched": 1798645497.853643
     },
     "VLO": {
       "ts": 1801143000,
-      "fetched": 1798559055.7646642
+      "fetched": 1798645497.853643
     },
     "D05.SI": {
       "ts": 1802685600,
-      "fetched": 1798559055.7646642
+      "fetched": 1798645497.853643
     },
     "O39.SI": {
       "ts": 1803636000,
-      "fetched": 1798559055.7646642
+      "fetched": 1798645497.853643
     },
     "U11.SI": {
       "ts": 1803463200,
-      "fetched": 1798559055.7646642
+      "fetched": 1798645497.853643
     },
     "A17U.SI": {
       "ts": 1801562400,
-      "fetched": 1798559055.7646642
+      "fetched": 1798645497.853643
     },
     "HMN.SI": {
       "ts": 1801130400,
-      "fetched": 1798559055.7646642
+      "fetched": 1798645497.853643
     },
     "JYEU.SI": {
       "ts": null,
-      "fetched": 1798559055.7646642
+      "fetched": 1798645497.853643
     }
   },
   "earnings_notified": [
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798644744.0155604,
+  "last_check": 1798645677.7393363,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-30"
