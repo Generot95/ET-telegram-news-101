@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|4901b6c1-737b-3c6f-a2ed-cffb517ad0c3",
     "AI|https://www.investing.com/news/sec-filings/sidus-space-increases-ceo-compensation-and-updates-board-pay-structure-93CH-5104477",
     "AI|https://www.investing.com/news/company-news/4-robotics-stocks-turning-automation-into-real-revenue-kscp-sym-serv-tsla-5104481",
     "AI|https://www.investing.com/news/stock-market-news/skies-over-cuba-empty-after-us-strikes-airspace-bans-5104482",
@@ -5000,7 +4999,8 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-the-information-reports-5107061",
     "SG Banks|https://www.investing.com/news/stock-market-news/oracle-seeks-to-borrow-up-to-16-bln-to-buy-openais-chips--the-information-5107068",
     "Watchlist|https://www.investing.com/news/stock-market-news/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-the-information-reports-5107061",
-    "Watchlist|https://www.investing.com/news/stock-market-news/oracle-seeks-to-borrow-up-to-16-bln-to-buy-openais-chips--the-information-5107068"
+    "Watchlist|https://www.investing.com/news/stock-market-news/oracle-seeks-to-borrow-up-to-16-bln-to-buy-openais-chips--the-information-5107068",
+    "SG Banks|https://www.channelnewsasia.com/business/south-korea-blocks-navers-11-billion-takeover-crypto-exchange-operator-6742371"
   ],
   "topic_error": "",
   "last_digest": "2026-12-30",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798600435.4650142,
+  "last_check": 1798601347.7668695,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-29"
