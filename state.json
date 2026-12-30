@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|2f4e7293-01d5-3f71-a66e-a5de849c75cc",
-    "AI|https://www.investing.com/news/stock-market-news/european-shares-climb-as-cuba-does-not-retaliate-to-us-strikes-5105795",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-nordex-stock-climbing-today-93CH-5105796",
-    "AI|https://www.investing.com/news/stock-market-news/italy-fines-cable-makers-218-million-for-pricefixing-cartel-5105797",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-getech-stock-surging-today-93CH-5105798",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-acg-metals-stock-rallying-today-93CH-5105799",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-jubilee-metals-stock-climbing-today-93CH-5105800",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-cadeler-stock-rallying-today-93CH-5105801",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/european-shares-climb-as-cuba-does-not-retaliate-to-us-strikes-5105795",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-nordex-stock-climbing-today-93CH-5105796",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/italy-fines-cable-makers-218-million-for-pricefixing-cartel-5105797",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-getech-stock-surging-today-93CH-5105798",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-acg-metals-stock-rallying-today-93CH-5105799",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-jubilee-metals-stock-climbing-today-93CH-5105800",
@@ -5000,7 +4989,18 @@
     "Watchlist|https://www.investing.com/news/economy-news/fed-minutes-point-to-greater-reliance-on-repo-operations-for-money-market-pressure-5107803",
     "Iran|https://www.iranintl.com/en/202612295268",
     "SG Banks|https://www.channelnewsasia.com/business/domyn-leads-italys-bid-host-eu-ai-gigafactory-6743711",
-    "Watchlist|285fc9de-a775-3cb4-97a5-b6d1c5a6ba0a"
+    "Watchlist|285fc9de-a775-3cb4-97a5-b6d1c5a6ba0a",
+    "War|2fa45373-d5ed-4de2-8fea-5b0d8e863d43",
+    "AI|8344270d-de96-394c-ba43-817e92593e58",
+    "Watchlist|8344270d-de96-394c-ba43-817e92593e58",
+    "AI|3f327ea0-1b5e-3810-bbe4-54849306e9a4",
+    "AI|ab01dcae-a664-330d-bc08-116b65559240",
+    "Watchlist|3f327ea0-1b5e-3810-bbe4-54849306e9a4",
+    "Watchlist|ab01dcae-a664-330d-bc08-116b65559240",
+    "War|472aac68-d439-3f58-a7cd-c236c16e62c1",
+    "AI|3a317af6-575c-3dfb-9973-b895336064d9",
+    "Watchlist|3a317af6-575c-3dfb-9973-b895336064d9",
+    "Watchlist|4bb149ed-0d9a-3c09-8278-b2da48258c83"
   ],
   "topic_error": "",
   "last_digest": "2026-12-30",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798663186.9417398,
+  "last_check": 1798664113.4382071,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-30"
