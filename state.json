@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/company-news/oncolytics-to-do-1for40-reverse-stock-split-on-dec-30-93CH-5104702",
-    "SG Banks|https://www.investing.com/news/stock-market-news/hacks-and-outages-push-investors-to-price-in-companies-tech-dependence-5104704",
     "SG Banks|https://www.investing.com/news/company-news/nfes-flng-1-unit-resumes-operations-after-turbine-fix-93CH-5104709",
     "SG Banks|https://www.investing.com/news/company-news/qtrex-forecasts-17m-revenue-in-2027-up-286-from-2026-93CH-5104710",
     "SG Banks|https://www.investing.com/news/economy-news/investor-risk-aversion-flares-after-us-attacks-on-cuba-5104711",
@@ -5000,7 +4998,9 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/indonesia-stocks-higher-at-close-of-trade-idx-composite-index-up-060-5107153",
     "Watchlist|fda532a4-08ad-3007-89a3-6d5b4be4f272",
     "Watchlist|https://www.investing.com/news/stock-market-news/citi-downgrades-mitsui-chemicals-stock-rating-on-jsr-deal-concerns-93CH-5107152",
-    "Watchlist|https://www.investing.com/news/stock-market-news/indonesia-stocks-higher-at-close-of-trade-idx-composite-index-up-060-5107153"
+    "Watchlist|https://www.investing.com/news/stock-market-news/indonesia-stocks-higher-at-close-of-trade-idx-composite-index-up-060-5107153",
+    "SG Banks|/companies-markets/banking-finance/posb-mark-150th-anniversary-s1-50-grocery-deals-among-s8-million-worth-perks",
+    "Watchlist|/companies-markets/banking-finance/posb-mark-150th-anniversary-s1-50-grocery-deals-among-s8-million-worth-perks"
   ],
   "topic_error": "",
   "last_digest": "2026-12-30",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798623518.8980732,
+  "last_check": 1798624422.242004,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-29"
