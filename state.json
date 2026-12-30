@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/paysafe-risk-chief-richard-swales-sells-47k-in-company-stock-93CH-5105725",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/paysafe-risk-chief-richard-swales-sells-47k-in-company-stock-93CH-5105725",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/paysafe-risk-chief-richard-swales-sells-47k-in-company-stock-93CH-5105725",
-    "AI|4bc461a9-c1ee-3c95-87ec-e98c1f9cb5dd",
-    "Watchlist|4bc461a9-c1ee-3c95-87ec-e98c1f9cb5dd",
-    "SG Banks|/companies-markets/byds-europe-expansion-puts-its-house-ev-playbook-test",
-    "Watchlist|/companies-markets/byds-europe-expansion-puts-its-house-ev-playbook-test",
-    "SG Banks|https://www.channelnewsasia.com/business/hong-kong-home-prices-ease-second-month-in-november-6740671",
-    "SG Banks|https://www.channelnewsasia.com/business/global-banks-cyber-defences-ai-cyberattacks-6739586",
-    "AI|https://www.investing.com/news/stock-market-news/chinese-ai-app-tipsy-doubles-valuation-to-over-1-billion-bloomberg-reports-5105727",
     "AI|https://www.investing.com/news/stock-market-news/asia-stocks-rebound-as-investors-shrug-off-us-strikes-on-cuba-chip-curbs-5105729",
     "AI|https://www.investing.com/news/economy-news/hong-kong-home-prices-ease-for-a-second-month-in-november-5105730",
     "AI|https://www.investing.com/news/stock-market-news/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift-5105728",
@@ -5000,7 +4990,17 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/cybersecurity-etf-alternatives-as-the-sector-trades-at-overbought-levels-93CH-5107699",
     "Watchlist|https://www.investing.com/news/stock-market-news/base-metals-etfs-to-watch-heading-into-2027-93CH-5107702",
     "Watchlist|https://www.investing.com/news/stock-market-news/tyson-foods-vs-sysco-catalyst-comparison-and-valuation-signals-93CH-5107703",
-    "Watchlist|https://www.investing.com/news/stock-market-news/european-medtech-stocks-valuation-map-and-smith--nephew-outlook-93CH-5107704"
+    "Watchlist|https://www.investing.com/news/stock-market-news/european-medtech-stocks-valuation-map-and-smith--nephew-outlook-93CH-5107704",
+    "AI|ff095d8f-c9be-3f78-859d-7c8d11684520",
+    "Crypto|5699c401-a023-3ca4-a684-162a38d084ea",
+    "Watchlist|ff095d8f-c9be-3f78-859d-7c8d11684520",
+    "AI|cd71a325-7582-3301-b1e1-711c937fcc7f",
+    "War|48430859-db1e-3e97-9a88-6e8eb7bc2c3f",
+    "AI|bd5e68ef-1868-374b-bcba-aa1dbe0ba1bc",
+    "Watchlist|bd5e68ef-1868-374b-bcba-aa1dbe0ba1bc",
+    "SG Banks|/companies-markets/byds-europe-expansion-puts-its-house-ev-playbook-test",
+    "Watchlist|/companies-markets/byds-europe-expansion-puts-its-house-ev-playbook-test",
+    "Watchlist|e4801987-5e9d-4f77-8730-c47a6347e3af"
   ],
   "topic_error": "",
   "last_digest": "2026-12-30",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798655815.8075216,
+  "last_check": 1798656743.6393087,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-30"
