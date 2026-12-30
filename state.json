@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|2b1af07b-aa21-3ffb-a3b8-7f4d4ab7e367",
-    "AI|https://www.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5104498",
-    "AI|https://www.investing.com/news/sec-filings/cid-holdco-files-for-chapter-7-bankruptcy-expects-nasdaq-delisting-93CH-5104499",
-    "AI|https://www.investing.com/news/company-news/im-cannabis-unit-signs-loi-for-electronic-fuze-cooperation-in-poland-93CH-5104511",
-    "AI|https://www.investing.com/news/company-news/eagle-nuclear-to-acquire-noble-plains-uranium-in-allshare-deal-93CH-5104512",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5104498",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/cid-holdco-files-for-chapter-7-bankruptcy-expects-nasdaq-delisting-93CH-5104499",
-    "Cybersecurity|https://www.investing.com/news/company-news/im-cannabis-unit-signs-loi-for-electronic-fuze-cooperation-in-poland-93CH-5104511",
-    "Cybersecurity|https://www.investing.com/news/company-news/eagle-nuclear-to-acquire-noble-plains-uranium-in-allshare-deal-93CH-5104512",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/explaineras-ai-raises-cyber-risks-for-financial-firms-what-does-it-mean-for-consumers-5104356",
     "SG Banks|https://www.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5104498",
     "SG Banks|https://www.investing.com/news/sec-filings/cid-holdco-files-for-chapter-7-bankruptcy-expects-nasdaq-delisting-93CH-5104499",
@@ -5000,7 +4991,16 @@
     "War|cb16511c-3197-3dd0-845d-8b0574902f69",
     "Iran|https://www.iranintl.com/en/202612286405",
     "SG Banks|/companies-markets/seatriums-market-value-soars-s1-billion-early-trade-major-lng-contract-win",
-    "Watchlist|/companies-markets/seatriums-market-value-soars-s1-billion-early-trade-major-lng-contract-win"
+    "Watchlist|/companies-markets/seatriums-market-value-soars-s1-billion-early-trade-major-lng-contract-win",
+    "War|660976f9-e4a3-3add-853a-ee93b8884d79",
+    "AI|660976f9-e4a3-3add-853a-ee93b8884d79",
+    "AI|5d608ba4-827d-3ca1-bef4-956ca70306e8",
+    "Watchlist|5d608ba4-827d-3ca1-bef4-956ca70306e8",
+    "Watchlist|660976f9-e4a3-3add-853a-ee93b8884d79",
+    "AI|d0bfba1c-9edd-3c96-a8fb-22c3d5c19917",
+    "SG Banks|/companies-markets/telcos-media-tech/samsung-shares-poised-worst-quarter-26-years-ai-doubts",
+    "Watchlist|d0bfba1c-9edd-3c96-a8fb-22c3d5c19917",
+    "Watchlist|/companies-markets/telcos-media-tech/samsung-shares-poised-worst-quarter-26-years-ai-doubts"
   ],
   "topic_error": "",
   "last_digest": "2026-12-30",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798605975.4062614,
+  "last_check": 1798606912.3516579,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-29"
