@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/snap-nearterm-technical-setup-cautiously-bullish-93CH-5104560",
-    "AI|499535e4-8277-33af-89fe-f1eaa407d3d2",
-    "Watchlist|499535e4-8277-33af-89fe-f1eaa407d3d2",
-    "War|51bfeaf2-1019-3b21-8c8c-f95807067710",
-    "AI|815a7a5d-f725-3465-8a80-d367e58353a9",
-    "AI|2a637c35-ff1b-324d-975b-12886671bf9b",
-    "AI|51bfeaf2-1019-3b21-8c8c-f95807067710",
-    "AI|241860ea-8955-3deb-b38d-37d5b996084b",
-    "Cybersecurity|241860ea-8955-3deb-b38d-37d5b996084b",
-    "Watchlist|2a637c35-ff1b-324d-975b-12886671bf9b",
-    "Watchlist|815a7a5d-f725-3465-8a80-d367e58353a9",
     "Watchlist|51bfeaf2-1019-3b21-8c8c-f95807067710",
     "Watchlist|241860ea-8955-3deb-b38d-37d5b996084b",
     "AI|d4424e73-50e2-3904-983d-8ff9e1c0bede",
@@ -5000,7 +4989,18 @@
     "Watchlist|0e536631-bbfb-32b2-be60-09e6fa881935",
     "AI|95b9f7a3-ce01-3c4c-a0c7-b5a615a5153a",
     "Watchlist|95b9f7a3-ce01-3c4c-a0c7-b5a615a5153a",
-    "SG Banks|https://www.straitstimes.com/business/japans-nikkei-set-for-more-than-20-annual-gain-as-yen-jgbs-tumble"
+    "SG Banks|https://www.straitstimes.com/business/japans-nikkei-set-for-more-than-20-annual-gain-as-yen-jgbs-tumble",
+    "AI|https://www.investing.com/news/economic-indicators/russia-services-pmi-drops-to-476-in-december-on-weak-demand-93CH-5107100",
+    "AI|https://www.investing.com/news/analyst-ratings/jefferies-cuts-stora-enso-stock-price-target-on-sector-challenges-93CH-5107102",
+    "Cybersecurity|https://www.investing.com/news/economic-indicators/russia-services-pmi-drops-to-476-in-december-on-weak-demand-93CH-5107100",
+    "Cybersecurity|https://www.investing.com/news/analyst-ratings/jefferies-cuts-stora-enso-stock-price-target-on-sector-challenges-93CH-5107102",
+    "SG Banks|https://www.investing.com/news/economic-indicators/russia-services-pmi-drops-to-476-in-december-on-weak-demand-93CH-5107100",
+    "SG Banks|https://www.investing.com/news/analyst-ratings/jefferies-cuts-stora-enso-stock-price-target-on-sector-challenges-93CH-5107102",
+    "Watchlist|https://www.investing.com/news/economic-indicators/russia-services-pmi-drops-to-476-in-december-on-weak-demand-93CH-5107100",
+    "Watchlist|https://www.investing.com/news/analyst-ratings/jefferies-cuts-stora-enso-stock-price-target-on-sector-challenges-93CH-5107102",
+    "SG Banks|/singapore/us-strike-cuba-islands-weak-global-links-see-muted-impact-markets",
+    "Watchlist|/singapore/us-strike-cuba-islands-weak-global-links-see-muted-impact-markets",
+    "War|dbb842b8-cef7-3eae-a487-ec29e57fd83b"
   ],
   "topic_error": "",
   "last_digest": "2026-12-30",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798612438.2077818,
+  "last_check": 1798613370.4823432,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-29"
