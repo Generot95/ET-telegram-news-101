@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|4901b6c1-737b-3c6f-a2ed-cffb517ad0c3",
-    "Watchlist|https://www.investing.com/news/sec-filings/sidus-space-increases-ceo-compensation-and-updates-board-pay-structure-93CH-5104477",
-    "Watchlist|https://www.investing.com/news/company-news/4-robotics-stocks-turning-automation-into-real-revenue-kscp-sym-serv-tsla-5104481",
-    "Watchlist|https://www.investing.com/news/stock-market-news/skies-over-cuba-empty-after-us-strikes-airspace-bans-5104482",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/cullinan-therapeutics-ceo-sells-104303-in-company-stock-93CH-5104489",
     "Watchlist|https://www.investing.com/news/insider-trading-news/privia-health-ceo-sells-302994-in-company-stock-93CH-5104490",
     "Watchlist|https://www.investing.com/news/stock-market-news/jefferies-says-this-company-will-be-the-backbone-of-the-2027-ai-ecosystem-5104494",
     "Watchlist|https://www.investing.com/news/sec-filings/ironwood-pharmaceuticals-names-edward-h-myles-as-coo-and-cfo-effective-january-1-93CH-5104497",
@@ -5000,7 +4995,12 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/asia-stocks-mixed-as-ai-concerns-weigh-on-chipmakers-fed-minutes-eyed-5107080",
     "SG Banks|https://www.investing.com/news/stock-market-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator-5107081",
     "Watchlist|https://www.investing.com/news/stock-market-news/asia-stocks-mixed-as-ai-concerns-weigh-on-chipmakers-fed-minutes-eyed-5107080",
-    "Watchlist|https://www.investing.com/news/stock-market-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator-5107081"
+    "Watchlist|https://www.investing.com/news/stock-market-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator-5107081",
+    "SG Banks|https://www.straitstimes.com/business/askst-how-to-prepare-for-your-childs-2000-annual-payouts-from-april-2027",
+    "SG Banks|https://www.straitstimes.com/business/dbs-ocbc-see-surge-in-child-savings-accounts-ahead-of-sg-child-support-package-payouts",
+    "AI|3b44040b-8c90-389b-b5ca-aedb38765862",
+    "Watchlist|3b44040b-8c90-389b-b5ca-aedb38765862",
+    "Watchlist|0f107ac2-d7eb-30bb-b325-69a7278ddf70"
   ],
   "topic_error": "",
   "last_digest": "2026-12-30",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798603190.4735832,
+  "last_check": 1798604125.7051423,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-29"
