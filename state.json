@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/whats-next-for-the-us-economy-goldman-answers-key-questions-for-2027-5104530",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/heron-therapeutics-asset-sale-to-cormedix-advances-after-hsr-waiting-period-ends-93CH-5104532",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/micron-vs-intel-mu-leads-on-earnings-quality-amid-memory-cycle-and-export-risks-93CH-5104533",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/reddit-vs-pinterest-balance-sheet-comparison-rddt-leads-on-growth-pins-on-cash-flow-93CH-5104534",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/rcl-vs-ccl-debt-risk-valuation-and-earnings-compared-93CH-5104535",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/towerview-buys-5142-in-gyrodyne-stock-93CH-5104546",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/snap-nearterm-technical-setup-cautiously-bullish-93CH-5104560",
     "SG Banks|https://www.investing.com/news/sec-filings/iambic-therapeutics-schedules-first-annual-meeting-as-public-company-for-may-2027-93CH-5104528",
     "SG Banks|https://www.investing.com/news/company-news/foresight-frsx-signs-south-korea-deal-worth-up-to-386m-93CH-5104529",
     "SG Banks|https://www.investing.com/news/stock-market-news/whats-next-for-the-us-economy-goldman-answers-key-questions-for-2027-5104530",
@@ -5000,7 +4993,14 @@
     "Watchlist|/companies-markets/banking-finance/us-dollar-strengthens-amid-shaky-sentiment-yen-intervention-watch",
     "Watchlist|/companies-markets/consumer-healthcare/kering-ceo-likens-top-customers-cows-milking-report",
     "AI|42e3188f-9adf-32de-8a32-ab064ebef519",
-    "Watchlist|42e3188f-9adf-32de-8a32-ab064ebef519"
+    "Watchlist|42e3188f-9adf-32de-8a32-ab064ebef519",
+    "AI|0a7639be-f600-3b94-a0f6-96da3210e12b",
+    "Watchlist|0a7639be-f600-3b94-a0f6-96da3210e12b",
+    "AI|f47ce8a3-fbac-31e5-83dc-654030657e1a",
+    "Watchlist|f47ce8a3-fbac-31e5-83dc-654030657e1a",
+    "SG Banks|/companies-markets/banking-finance/south-korea-blocks-navers-takeover-top-crypto-exchange",
+    "Watchlist|/companies-markets/banking-finance/south-korea-blocks-navers-takeover-top-crypto-exchange",
+    "SG Banks|https://www.straitstimes.com/business/south-korea-blocks-navers-us11-billion-takeover-of-crypto-exchange-operator"
   ],
   "topic_error": "",
   "last_digest": "2026-12-30",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798609673.013969,
+  "last_check": 1798610581.4894376,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-29"
