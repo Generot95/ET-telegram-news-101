@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/factboxglobal-finance-industry-grapples-with-surge-in-cyberattacks-5106010",
-    "Cybersecurity|https://www.investing.com/news/company-news/hoth-therapeutics-reports-gdnf-preclinical-data-in-liver-disease-93CH-5106049",
-    "Cybersecurity|https://www.investing.com/news/company-news/petmeds-closes-3075m-saleleaseback-targets-20m-cost-cuts-93CH-5106053",
-    "SG Banks|/singapore/singapore-pools-endowus-among-others-hit-cyberattacks-week",
-    "SG Banks|https://www.investing.com/news/stock-market-news/factboxglobal-finance-industry-grapples-with-surge-in-cyberattacks-5106010",
-    "SG Banks|https://www.investing.com/news/company-news/hoth-therapeutics-reports-gdnf-preclinical-data-in-liver-disease-93CH-5106049",
-    "SG Banks|https://www.investing.com/news/company-news/petmeds-closes-3075m-saleleaseback-targets-20m-cost-cuts-93CH-5106053",
-    "Watchlist|b2bd2457-14e2-33ef-9620-0d572c88ac1c",
-    "Watchlist|/singapore/singapore-pools-endowus-among-others-hit-cyberattacks-week",
-    "Watchlist|https://www.investing.com/news/stock-market-news/factboxglobal-finance-industry-grapples-with-surge-in-cyberattacks-5106010",
     "Watchlist|https://www.investing.com/news/company-news/hoth-therapeutics-reports-gdnf-preclinical-data-in-liver-disease-93CH-5106049",
     "Watchlist|https://www.investing.com/news/company-news/petmeds-closes-3075m-saleleaseback-targets-20m-cost-cuts-93CH-5106053",
     "War|d5639afd-7f11-42b7-8be1-d379ad96c072",
@@ -5000,7 +4990,17 @@
     "SG Banks|https://www.investing.com/news/commodities-news/oil-mixed-as-us-stockpile-surge-offsets-fresh-hormuz-shipping-attacks-5108403",
     "Watchlist|https://www.investing.com/news/commodities-news/trump-vetoes-amendment-to-infrastructure-bill-as-democrats-ready-to-control-congress-5108401",
     "Watchlist|https://www.investing.com/news/commodities-news/oil-mixed-as-us-stockpile-surge-offsets-fresh-hormuz-shipping-attacks-5108403",
-    "SG Banks|https://www.channelnewsasia.com/business/chinese-optical-equipment-maker-laser-x-seeks-307-million-in-shanghai-ipo-6743961"
+    "SG Banks|https://www.channelnewsasia.com/business/chinese-optical-equipment-maker-laser-x-seeks-307-million-in-shanghai-ipo-6743961",
+    "SG Banks|/companies-markets/siic-environments-controlling-shareholder-launches-privatisation-offer-hk2-share",
+    "Watchlist|/companies-markets/siic-environments-controlling-shareholder-launches-privatisation-offer-hk2-share",
+    "Crypto|d190652c-274f-354e-9914-fb546d52879f",
+    "AI|8264f104-3d4f-31bf-9bea-0202d3390261",
+    "AI|9bed433c-c5fe-323e-9d30-6fcccfa9d68a",
+    "AI|7f099224-5d31-3365-9d5f-60f6003744a9",
+    "Cybersecurity|625e5e50-51e7-309e-968c-e5342f5efd22",
+    "Cybersecurity|d065025a-92e8-3af4-86df-67965d9a3e20",
+    "Watchlist|9bed433c-c5fe-323e-9d30-6fcccfa9d68a",
+    "Watchlist|7f099224-5d31-3365-9d5f-60f6003744a9"
   ],
   "topic_error": "",
   "last_digest": "2026-12-31",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798679826.3361619,
+  "last_check": 1798680730.9713004,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-30"
