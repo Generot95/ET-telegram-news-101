@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/google-says-attacker-stole-code-of-two-gemini-ai-models-in-testing-environment-breach-5106129",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-micron-technology-stock-sliding-today-93CH-5106200",
-    "Watchlist|https://www.investing.com/news/stock-market-news/turkey-stocks-higher-at-close-of-trade-bist-100-up-392-5106201",
-    "Watchlist|https://www.investing.com/news/stock-market-news/sitime-vector-acquisition-among-market-cap-stock-movers-on-tuesday-93CH-5106206",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-xerox-stock-sliding-today-93CH-5106208",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-universal-technical-institute-stock-rallying-today-93CH-5106210",
-    "Iran|https://www.iranintl.com/en/202612265338",
-    "Watchlist|ac3c5db6-7a55-3f97-8525-7243043d4228",
-    "War|b25b2ca4-a7f9-338e-842c-e1c4a9b78e0b",
     "AI|2889b8eb-1f4c-35e9-aa85-8a04825d5a1b",
     "SG Banks|/companies-markets/banking-finance/bank-japan-calls-safeguards-against-digital-money-ai-risks",
     "SG Banks|/international/global/japan-hong-kong-banks-set-improve-2027-while-australia-deteriorates-fitch",
@@ -5000,7 +4991,16 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-teck-resources-class-b-stock-surging-today-93CH-5108534",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-southern-copper-stock-surging-today-93CH-5108535",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-freeportmcmoran-stock-surging-today-93CH-5108536",
-    "Watchlist|https://www.investing.com/news/stock-market-news/turkey-says-us-must-lift-sanctions-restrictions-after-removal-of-s400-systems-5108538"
+    "Watchlist|https://www.investing.com/news/stock-market-news/turkey-says-us-must-lift-sanctions-restrictions-after-removal-of-s400-systems-5108538",
+    "AI|fdb6f261-191b-3fc4-9c7c-a9cbb4c78822",
+    "AI|87b3d8fd-e186-3ecd-8143-fb086ae7fda1",
+    "Watchlist|fdb6f261-191b-3fc4-9c7c-a9cbb4c78822",
+    "Watchlist|87b3d8fd-e186-3ecd-8143-fb086ae7fda1",
+    "AI|d3eb4332-c5f7-3745-8a81-744d7b28c089",
+    "Watchlist|d3eb4332-c5f7-3745-8a81-744d7b28c089",
+    "War|1e9fd77d-b989-46db-a716-46287e336438",
+    "Iran|https://www.iranintl.com/en/202612265338",
+    "Crypto|b9f25dc4-b08d-3d58-bb75-1425b0c6ddae"
   ],
   "topic_error": "",
   "last_digest": "2026-12-31",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798709421.3563185,
+  "last_check": 1798710331.5431383,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-30"
