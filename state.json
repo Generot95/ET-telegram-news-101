@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/economic-indicators/chinas-factory-sector-expected-to-extend-declines-in-december-reuters-poll-5107085",
-    "Watchlist|https://www.investing.com/news/commodities-news/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery-5107086",
-    "Watchlist|https://www.investing.com/news/stock-market-news/s-korea-blocks-navers-11-bln-takeover-of-top-crypto-exchange-operator-5107087",
-    "AI|fcb683d1-3821-3122-bcaf-88f742ae69a2",
-    "Watchlist|eb5afb9b-ecc8-3325-9ec8-6ee3889a804e",
-    "AI|eb5afb9b-ecc8-3325-9ec8-6ee3889a804e",
     "War|b6105dd7-d669-3bbb-b871-4a09180a6cf7",
     "Crypto|dffdd8bb-066d-35c3-a97b-f2b09940690b",
     "AI|https://www.investing.com/news/stock-market-news/indias-vedanta-group-targets-50-billion-revenue-20-billion-profit-over-next-two-years-5107088",
@@ -5000,7 +4994,13 @@
     "Watchlist|/companies-markets/transport-logistics/faa-eases-cuba-airspace-restrictions-us-airlines-after-military-strikes",
     "AI|07f039ac-d13f-3536-9234-0af9a8e47c73",
     "Watchlist|0cec807e-8d59-39cf-bb84-1b76f9cc6827",
-    "Watchlist|07f039ac-d13f-3536-9234-0af9a8e47c73"
+    "Watchlist|07f039ac-d13f-3536-9234-0af9a8e47c73",
+    "War|8132de29-a3f0-3c43-beb8-dc664daa76bb",
+    "War|eb9f4cae-b7d7-401d-8d2f-5fa7bf6fbfca",
+    "AI|eb9f4cae-b7d7-401d-8d2f-5fa7bf6fbfca",
+    "Watchlist|eb9f4cae-b7d7-401d-8d2f-5fa7bf6fbfca",
+    "Crypto|81d7d921-e862-30e7-a799-75f6237e2709",
+    "War|8cfa566b-a287-4c90-b9b4-0d886f69323a"
   ],
   "topic_error": "",
   "last_digest": "2026-12-31",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798745401.5612543,
+  "last_check": 1798746315.603242,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-31"
