@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.channelnewsasia.com/business/india-not-ready-regulate-cryptocurrencies-lawmakers-panel-says-6741646",
-    "SG Banks|https://www.investing.com/news/company-news/netskope-stock-hits-alltime-high-of-4078-usd-93CH-5106133",
-    "SG Banks|https://www.investing.com/news/sec-filings/alphabet-reports-cyber-intrusion-affecting-gemini-ai-model-code-93CH-5106135",
-    "SG Banks|https://www.investing.com/news/company-news/arista-networks-stock-hits-alltime-high-at-23642-usd-93CH-5106136",
-    "SG Banks|https://www.investing.com/news/company-news/tenable-stock-hits-52week-high-at-5881-usd-93CH-5106137",
-    "SG Banks|https://www.investing.com/news/company-news/radware-stock-hits-alltime-high-at-4985-usd-93CH-5106138",
-    "SG Banks|https://www.investing.com/news/company-news/cloudflare-stock-hits-alltime-high-at-40086-usd-93CH-5106139",
-    "SG Banks|https://www.investing.com/news/stock-market-news/wall-st-opens-lower-as-ai-trade-worries-rising-yields-hurt-risk-appetite-5106142",
-    "SG Banks|https://www.investing.com/news/company-news/olb-group-unit-to-fund-80-mw-power-study-at-tennessee-site-93CH-5106143",
-    "SG Banks|https://www.investing.com/news/sec-filings/aim-immunotech-exchanges-16-million-note-for-series-c-preferred-stock-93CH-5106144",
     "Watchlist|https://www.investing.com/news/company-news/netskope-stock-hits-alltime-high-of-4078-usd-93CH-5106133",
     "Watchlist|https://www.investing.com/news/sec-filings/alphabet-reports-cyber-intrusion-affecting-gemini-ai-model-code-93CH-5106135",
     "Watchlist|https://www.investing.com/news/company-news/arista-networks-stock-hits-alltime-high-at-23642-usd-93CH-5106136",
@@ -5000,7 +4990,17 @@
     "AI|WP-MKTW-0005400966",
     "Cybersecurity|WP-MKTW-0005400966",
     "SG Banks|/international/global/trump-signs-legislation-ban-chinese-cars-through-least-2042",
-    "Watchlist|/international/global/trump-signs-legislation-ban-chinese-cars-through-least-2042"
+    "Watchlist|/international/global/trump-signs-legislation-ban-chinese-cars-through-least-2042",
+    "SG Banks|https://www.channelnewsasia.com/world/trump-signs-legislation-ban-chinese-cars-least-2042-6744106",
+    "SG Banks|/companies-markets/banking-finance/federal-reserves-december-meeting-minutes-show-strong-lean-more-rate-hikes-heightened-inflation",
+    "Watchlist|/companies-markets/banking-finance/federal-reserves-december-meeting-minutes-show-strong-lean-more-rate-hikes-heightened-inflation",
+    "AI|https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458",
+    "Cybersecurity|https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458",
+    "SG Banks|https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458",
+    "Watchlist|https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458",
+    "Crypto|1a8e29ad-d677-3781-80e2-43931254e5e8",
+    "Watchlist|1a8e29ad-d677-3781-80e2-43931254e5e8",
+    "AI|1a8e29ad-d677-3781-80e2-43931254e5e8"
   ],
   "topic_error": "",
   "last_digest": "2026-12-31",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798693662.6143653,
+  "last_check": 1798694599.3534698,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-30"
