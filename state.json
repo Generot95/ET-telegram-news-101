@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|0bc84a22-450c-36ef-8054-54afc349986c",
-    "AI|71d4c8b9-9afa-3bdc-b7c2-f993d66385ba",
-    "Watchlist|6c404bf1-7fbb-38f7-9de7-98ffcd05f647",
-    "Watchlist|0bc84a22-450c-36ef-8054-54afc349986c",
-    "Watchlist|71d4c8b9-9afa-3bdc-b7c2-f993d66385ba",
-    "Watchlist|4b889776-e6fd-3e35-8f08-cc9a9a55d851",
     "AI|2348836a-1e67-3718-9851-b70d99e43457",
     "Crypto|18b66653-f657-42e1-93ce-92050e7217c7",
     "Watchlist|2348836a-1e67-3718-9851-b70d99e43457",
@@ -5000,7 +4994,13 @@
     "AI|https://www.investing.com/news/stock-market-news/chinese-copper-stocks-surge-as-us-tariff-decision-lifts-metal-prices-5108460",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/chinese-copper-stocks-surge-as-us-tariff-decision-lifts-metal-prices-5108460",
     "SG Banks|https://www.investing.com/news/stock-market-news/chinese-copper-stocks-surge-as-us-tariff-decision-lifts-metal-prices-5108460",
-    "Watchlist|https://www.investing.com/news/stock-market-news/chinese-copper-stocks-surge-as-us-tariff-decision-lifts-metal-prices-5108460"
+    "Watchlist|https://www.investing.com/news/stock-market-news/chinese-copper-stocks-surge-as-us-tariff-decision-lifts-metal-prices-5108460",
+    "SG Banks|/companies-markets/singapore-shares-drop-new-year-break-sti-down-0-2",
+    "Watchlist|/companies-markets/singapore-shares-drop-new-year-break-sti-down-0-2",
+    "AI|https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-060-5108463",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-060-5108463",
+    "SG Banks|https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-060-5108463",
+    "Watchlist|https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-060-5108463"
   ],
   "topic_error": "",
   "last_digest": "2026-12-31",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798696444.1807187,
+  "last_check": 1798697375.9182632,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-30"
