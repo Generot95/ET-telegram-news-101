@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/insider-trading-news/expensify-director-sells-15970-in-stock-to-cover-taxes-93CH-5106972",
-    "AI|https://www.investing.com/news/insider-trading-news/expensify-ceo-david-barrett-sells-17090-in-common-stock-93CH-5106973",
-    "AI|https://www.investing.com/news/insider-trading-news/expensify-director-jason-fahr-mills-sells-11146-in-stock-93CH-5106974",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/expensify-cfo-sells-8028-in-common-stock-93CH-5106970",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/expensify-director-daniel-vidal-sells-10259-in-company-stock-93CH-5106971",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/expensify-director-sells-15970-in-stock-to-cover-taxes-93CH-5106972",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/expensify-ceo-david-barrett-sells-17090-in-common-stock-93CH-5106973",
     "Cybersecurity|https://www.investing.com/news/insider-trading-news/expensify-director-jason-fahr-mills-sells-11146-in-stock-93CH-5106974",
     "SG Banks|https://www.investing.com/news/insider-trading-news/expensify-cfo-sells-8028-in-common-stock-93CH-5106970",
     "SG Banks|https://www.investing.com/news/insider-trading-news/expensify-director-daniel-vidal-sells-10259-in-company-stock-93CH-5106971",
@@ -5000,7 +4993,14 @@
     "Watchlist|https://www.investing.com/news/company-news/hb-fuller-company-stock-hits-52week-low-at-4491-usd-93CH-5108971",
     "SG Banks|/companies-markets/strategic-review-was-name-game-cdl-hongkong-land-whos-ahead",
     "SG Banks|/companies-markets/stocks-watch-seatrium-coliwoo-innotek-fj-benjamin",
-    "Watchlist|/companies-markets/strategic-review-was-name-game-cdl-hongkong-land-whos-ahead"
+    "Watchlist|/companies-markets/strategic-review-was-name-game-cdl-hongkong-land-whos-ahead",
+    "War|b349de31-c41c-3143-808c-9021d47e1e1b",
+    "Watchlist|/companies-markets/stocks-watch-seatrium-coliwoo-innotek-fj-benjamin",
+    "Crypto|c18bb17b-3ea3-35fc-a835-6fed07f83696",
+    "AI|7e7c1628-c74f-33a8-9636-9a11eaecb052",
+    "Watchlist|7e7c1628-c74f-33a8-9636-9a11eaecb052",
+    "War|6988baaf-4359-4303-9ee9-b568c9dfde69",
+    "SG Banks|https://www.channelnewsasia.com/business/india-delays-upi-market-share-cap-easing-path-phonepe-google-pay-6745141"
   ],
   "topic_error": "",
   "last_digest": "2026-12-31",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798738047.6833513,
+  "last_check": 1798738961.4757583,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-31"
