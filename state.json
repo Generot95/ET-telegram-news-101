@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-british-american-tobacco-adr-stock-slipping-today-93CH-5106158",
-    "SG Banks|https://www.investing.com/news/company-news/trading-edges-launches-stock-research-platform-combining-daily-signals-with-historical-backtests-5106159",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-usa-rare-earth-stock-surging-today-93CH-5106160",
-    "SG Banks|https://www.investing.com/news/stock-market-news/google-discloses-cyberattack-targeting-gemini-model-testing-environment-5106161",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-iren-stock-rallying-today-93CH-5106162",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-rocket-lab-stock-rallying-today-93CH-5106169",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-moderna-stock-rallying-today-93CH-5106174",
     "SG Banks|https://www.investing.com/news/analyst-ratings/optex-systems-stock-price-target-cut-to-11-from-1590-by-freedom-broker-93CH-5106176",
@@ -5000,7 +4995,12 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/cancellation-threat-hangs-over-offshore-wind-schemes-in-europe--report-5108471",
     "Watchlist|https://www.investing.com/news/cryptocurrency-news/bitcoin-tops-51000-as-quantumsecurity-compromise-fuels-yearend-rally-5108469",
     "Watchlist|https://www.investing.com/news/stock-market-news/cancellation-threat-hangs-over-offshore-wind-schemes-in-europe--report-5108471",
-    "Crypto|33f4a23a-1f07-3182-8ed9-4491b768b59a"
+    "Crypto|33f4a23a-1f07-3182-8ed9-4491b768b59a",
+    "AI|https://www.investing.com/news/analyst-ratings/iochpemaxion-stock-rated-overweight-by-jpmorgan-after-india-acquisition-93CH-5108474",
+    "Cybersecurity|https://www.investing.com/news/analyst-ratings/iochpemaxion-stock-rated-overweight-by-jpmorgan-after-india-acquisition-93CH-5108474",
+    "SG Banks|https://www.investing.com/news/analyst-ratings/iochpemaxion-stock-rated-overweight-by-jpmorgan-after-india-acquisition-93CH-5108474",
+    "Watchlist|https://www.investing.com/news/analyst-ratings/iochpemaxion-stock-rated-overweight-by-jpmorgan-after-india-acquisition-93CH-5108474",
+    "SG Banks|https://www.channelnewsasia.com/world/alexandr-wang-controversial-meta-ai-chief-6744286"
   ],
   "topic_error": "",
   "last_digest": "2026-12-31",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798700158.4639091,
+  "last_check": 1798701101.0803993,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-30"
