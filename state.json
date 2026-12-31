@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/company-news/radware-stock-hits-alltime-high-at-4985-usd-93CH-5106138",
-    "Cybersecurity|https://www.investing.com/news/company-news/cloudflare-stock-hits-alltime-high-at-40086-usd-93CH-5106139",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/wall-st-opens-lower-as-ai-trade-worries-rising-yields-hurt-risk-appetite-5106142",
-    "Cybersecurity|https://www.investing.com/news/company-news/olb-group-unit-to-fund-80-mw-power-study-at-tennessee-site-93CH-5106143",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/aim-immunotech-exchanges-16-million-note-for-series-c-preferred-stock-93CH-5106144",
-    "Cybersecurity|https://www.investing.com/news/company-news/bpypp-stock-hits-52week-low-at-133-usd-93CH-5106131",
-    "Cybersecurity|https://www.investing.com/news/company-news/verisign-stock-hits-alltime-high-at-3439-usd-93CH-5106132",
-    "SG Banks|https://www.channelnewsasia.com/business/google-says-attacker-stole-code-two-gemini-ai-models-in-data-breach-6741601",
-    "SG Banks|https://www.channelnewsasia.com/business/auto-parts-maker-marelli-closer-exiting-bankruptcy-us-court-approves-restructuring-6741656",
     "SG Banks|https://www.channelnewsasia.com/business/india-not-ready-regulate-cryptocurrencies-lawmakers-panel-says-6741646",
     "SG Banks|https://www.investing.com/news/company-news/netskope-stock-hits-alltime-high-of-4078-usd-93CH-5106133",
     "SG Banks|https://www.investing.com/news/sec-filings/alphabet-reports-cyber-intrusion-affecting-gemini-ai-model-code-93CH-5106135",
@@ -5000,7 +4991,16 @@
     "SG Banks|https://www.channelnewsasia.com/business/oil-prices-up-nearly-4-following-report-us-weighing-new-iran-strikes-6744011",
     "SG Banks|/companies-markets/energy-commodities/gold-heads-worst-year-2013-rate-hikes-dim-its-shine",
     "SG Banks|https://www.straitstimes.com/business/singapore-stocks-face-choppy-start-to-2027-after-roller-coaster-ride-in-2026",
-    "Watchlist|/companies-markets/energy-commodities/gold-heads-worst-year-2013-rate-hikes-dim-its-shine"
+    "Watchlist|/companies-markets/energy-commodities/gold-heads-worst-year-2013-rate-hikes-dim-its-shine",
+    "SG Banks|https://www.channelnewsasia.com/business/macquaries-korea-fund-commits-599-million-seoul-sports-complex-6744246",
+    "AI|4ed87938-b2e8-3d97-ad5f-8d1d5d43359e",
+    "SG Banks|https://www.straitstimes.com/business/companies-markets/shareholders-gain-more-clout-in-a-year-of-sweeping-changes-to-singapores-stock-market",
+    "Watchlist|4ed87938-b2e8-3d97-ad5f-8d1d5d43359e",
+    "War|WP-MKTW-0005400966",
+    "AI|WP-MKTW-0005400966",
+    "Cybersecurity|WP-MKTW-0005400966",
+    "SG Banks|/international/global/trump-signs-legislation-ban-chinese-cars-through-least-2042",
+    "Watchlist|/international/global/trump-signs-legislation-ban-chinese-cars-through-least-2042"
   ],
   "topic_error": "",
   "last_digest": "2026-12-31",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798692733.3053386,
+  "last_check": 1798693662.6143653,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-30"
