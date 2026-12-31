@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|12b33d10-e9e8-4ee1-9e9e-b8ba9921d058",
-    "Watchlist|7327542c-e857-3e5e-b236-1b72f26f60fd",
-    "Watchlist|cfe26d1d-8218-318f-b024-fde226a745a2",
-    "Watchlist|4557159d-9845-371b-822b-00162a18f682",
-    "Watchlist|f676d756-8a1e-3ce6-8cd7-a0f7c1608989",
-    "Watchlist|147aaad9-460b-3d84-a962-e7e9408ea94e",
-    "Watchlist|ca7225b9-7582-3a4e-ac3c-35335e2e7419",
-    "AI|https://www.investing.com/news/company-news/velo3d-names-shai-shahar-as-cfo-effective-january-2027-93CH-5106090",
-    "AI|https://www.investing.com/news/company-news/t3-defense-unit-partners-with-nex42-to-enter-german-defense-market-93CH-5106093",
-    "AI|https://www.investing.com/news/sec-filings/flex-ltd-subsidiary-axiom-increases-revolving-credit-facility-to-14-billion-93CH-5106096",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-lifezone-metals-stock-surging-today-93CH-5106097",
-    "AI|https://www.investing.com/news/sec-filings/flash-sports--media-holdings-ceo-bradley-nattrass-resigns-cites-compensation-dispute-93CH-5106102",
     "AI|https://www.investing.com/news/sec-filings/ni-holdings-ceo-resigns-joel-s-thomsen-named-interim-chief-executive-93CH-5106107",
     "AI|https://www.investing.com/news/company-news/lion-group-notes-skyfame-gets-listing-extension-to-march-2027-93CH-5106109",
     "AI|https://www.investing.com/news/stock-market-news/rigetti-stock-rises-after-108qubit-quantum-system-installed-in-india-5106116",
@@ -5000,7 +4988,19 @@
     "War|e74b272a-6ffb-391d-885d-dcb57c304454",
     "AI|56b8ff37-e3c1-323e-9ddc-7024f5de3e7d",
     "Watchlist|56b8ff37-e3c1-323e-9ddc-7024f5de3e7d",
-    "Crypto|33dbbd34-3627-391f-a517-63e8e2a05c83"
+    "Crypto|33dbbd34-3627-391f-a517-63e8e2a05c83",
+    "War|74593e9f-9246-3f61-bb05-84eccf4ebf31",
+    "SG Banks|/companies-markets/e-sports-group-drx-eyes-catalist-ipo-its-first-s-korean-firm-seek-direct-singapore-listing",
+    "Watchlist|/companies-markets/e-sports-group-drx-eyes-catalist-ipo-its-first-s-korean-firm-seek-direct-singapore-listing",
+    "AI|https://www.investing.com/news/insider-trading-news/conocophillips-director-sells-32m-in-common-stock-93CH-5108431",
+    "AI|https://www.investing.com/news/insider-trading-news/khosla-ventures-sells-12-million-in-faeth-therapeutics-shares-93CH-5108432",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/conocophillips-director-sells-32m-in-common-stock-93CH-5108431",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/khosla-ventures-sells-12-million-in-faeth-therapeutics-shares-93CH-5108432",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/conocophillips-director-sells-32m-in-common-stock-93CH-5108431",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/khosla-ventures-sells-12-million-in-faeth-therapeutics-shares-93CH-5108432",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/conocophillips-director-sells-32m-in-common-stock-93CH-5108431",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/khosla-ventures-sells-12-million-in-faeth-therapeutics-shares-93CH-5108432",
+    "AI|7dbc120c-3ef5-3e0a-b025-a0e1718bbf99"
   ],
   "topic_error": "",
   "last_digest": "2026-12-31",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798685363.4260204,
+  "last_check": 1798686288.533152,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-30"
