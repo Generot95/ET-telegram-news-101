@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/sec-filings/accelerant-holdings-shareholders-approve-merger-with-cherry-tree-bidco-93CH-5107201",
-    "AI|https://www.investing.com/news/analyst-ratings/coinbase-stock-rating-reiterated-by-william-blair-amid-crypto-winter-93CH-5107206",
-    "AI|https://www.investing.com/news/economy-news/fed-minutes-to-detail-debate-over-inflation-longerterm-economic-changes-5107207",
-    "AI|https://www.investing.com/news/sec-filings/news-corp-confirms-ongoing-1-billion-stock-repurchase-program-93CH-5107210",
-    "AI|https://www.investing.com/news/investment-ideas/how-investingpros-fair-value-spotted-sirius-xms-63-rally-93CH-5107211",
-    "AI|https://www.investing.com/news/economy-news/analysisinvestors-eye-space-as-extension-of-ai-infrastructure-bets-5107202",
-    "AI|https://www.investing.com/news/analyst-ratings/circle-internet-group-stock-rating-reiterated-by-william-blair-amid-crypto-headwinds-93CH-5107213",
     "AI|https://www.investing.com/news/stock-market-news/musks-tesla-set-to-end-delivery-slump-as-europe-gains-offset-china-us-declines-5107188",
     "AI|https://www.investing.com/news/company-news/chipmos-secures-nt24b-syndicated-credit-facility-93CH-5107195",
     "Cybersecurity|https://www.investing.com/news/sec-filings/accelerant-holdings-shareholders-approve-merger-with-cherry-tree-bidco-93CH-5107201",
@@ -5000,7 +4993,14 @@
     "Cybersecurity|aaa95909-cda6-3ec8-839d-3c896e9e2e58",
     "SG Banks|https://www.straitstimes.com/business/companies-markets/new-wee-hur-group-ceo-bets-on-student-housing-and-co-living-beyond-construction-super-cycle",
     "SG Banks|/companies-markets/civil-engineering-company-jin-choon-files-preliminary-prospectus-catalist-ipo",
-    "Watchlist|/companies-markets/civil-engineering-company-jin-choon-files-preliminary-prospectus-catalist-ipo"
+    "Watchlist|/companies-markets/civil-engineering-company-jin-choon-files-preliminary-prospectus-catalist-ipo",
+    "War|3ce8efaf-1ce7-3156-9492-bc08169112af",
+    "AI|3ce8efaf-1ce7-3156-9492-bc08169112af",
+    "Watchlist|3ce8efaf-1ce7-3156-9492-bc08169112af",
+    "War|132140da-9d8c-423e-a572-5af35eef27e1",
+    "AI|411eca03-614c-4bef-b9cd-e17c7e2abac8",
+    "Watchlist|411eca03-614c-4bef-b9cd-e17c7e2abac8",
+    "War|f54b79ae-10e0-3cbe-b624-0d30403f59cf"
   ],
   "topic_error": "",
   "last_digest": "2026-12-31",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798759211.9203,
+  "last_check": 1798760122.6986914,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-31"
