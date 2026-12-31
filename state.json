@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/company-news/netskope-stock-hits-alltime-high-of-4078-usd-93CH-5106133",
-    "Watchlist|https://www.investing.com/news/sec-filings/alphabet-reports-cyber-intrusion-affecting-gemini-ai-model-code-93CH-5106135",
-    "Watchlist|https://www.investing.com/news/company-news/arista-networks-stock-hits-alltime-high-at-23642-usd-93CH-5106136",
-    "Watchlist|https://www.investing.com/news/company-news/tenable-stock-hits-52week-high-at-5881-usd-93CH-5106137",
-    "Watchlist|https://www.investing.com/news/company-news/radware-stock-hits-alltime-high-at-4985-usd-93CH-5106138",
-    "Watchlist|https://www.investing.com/news/company-news/cloudflare-stock-hits-alltime-high-at-40086-usd-93CH-5106139",
-    "Watchlist|https://www.investing.com/news/stock-market-news/wall-st-opens-lower-as-ai-trade-worries-rising-yields-hurt-risk-appetite-5106142",
-    "Watchlist|https://www.investing.com/news/company-news/olb-group-unit-to-fund-80-mw-power-study-at-tennessee-site-93CH-5106143",
-    "Watchlist|https://www.investing.com/news/sec-filings/aim-immunotech-exchanges-16-million-note-for-series-c-preferred-stock-93CH-5106144",
-    "Iran|https://www.iranintl.com/en/202612259333",
-    "AI|df88fd05-291a-3d40-93b3-fcd4446e6f8a",
     "AI|a49c7ada-c1c8-38a0-9de2-95e309504d76",
     "Watchlist|df88fd05-291a-3d40-93b3-fcd4446e6f8a",
     "Watchlist|a49c7ada-c1c8-38a0-9de2-95e309504d76",
@@ -5000,7 +4989,18 @@
     "Watchlist|https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458",
     "Crypto|1a8e29ad-d677-3781-80e2-43931254e5e8",
     "Watchlist|1a8e29ad-d677-3781-80e2-43931254e5e8",
-    "AI|1a8e29ad-d677-3781-80e2-43931254e5e8"
+    "AI|1a8e29ad-d677-3781-80e2-43931254e5e8",
+    "War|45e0ad95-b2d2-3459-a8df-47baace0cd68",
+    "War|c41d85f2-b76f-36ef-a9f5-1ba8b19d606f",
+    "War|c2b86e29-de15-3441-895c-5b39ce1a42db",
+    "AI|6b3a4fae-e887-39e9-af0a-07f037205bbe",
+    "Watchlist|6b3a4fae-e887-39e9-af0a-07f037205bbe",
+    "AI|f3dd67ae-7f84-3a78-82db-d35ded47666b",
+    "AI|a94a5cd5-f157-3161-bdfe-5b130980097b",
+    "Watchlist|f3dd67ae-7f84-3a78-82db-d35ded47666b",
+    "Watchlist|a94a5cd5-f157-3161-bdfe-5b130980097b",
+    "War|d812394e-9289-3495-b5e2-ae2962122e9a",
+    "AI|298b6e6d-c056-3893-80ad-d4e62ab690a4"
   ],
   "topic_error": "",
   "last_digest": "2026-12-31",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798694599.3534698,
+  "last_check": 1798695533.5785153,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-30"
