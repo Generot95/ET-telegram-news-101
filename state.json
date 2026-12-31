@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-xpeng-stock-rallying-today-93CH-5106191",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/xerox-pulls-back-following-140-monthly-jump-tied-to-offline-archiving-trade-5106192",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-infleqtion-stock-climbing-today-93CH-5106193",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/infineon-could-hit-1-billion-euro-quantum-security-goal-a-year-early-analyst-5106197",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-ast-spacemobile-stock-climbing-today-93CH-5106198",
-    "Cybersecurity|https://www.investing.com/news/company-news/juno-industries-qualifies-across-all-streams-of-canadas-defence-drone-initiative-marketplace-5106199",
-    "Cybersecurity|WP-MKTW-0005398864",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-d-wave-quantum-stock-rallying-today-93CH-5106183",
-    "SG Banks|https://www.investing.com/news/company-news/vaxcyte-stock-hits-52week-low-at-4390-93CH-5106184",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-ondas-stock-rallying-today-93CH-5106186",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-firefly-aerospace-stock-climbing-today-93CH-5106188",
-    "SG Banks|https://www.investing.com/news/stock-market-news/auto-parts-maker-marelli-closer-to-exiting-bankruptcy-as-us-court-approves-restructuring-5106190",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-xpeng-stock-rallying-today-93CH-5106191",
     "SG Banks|https://www.investing.com/news/stock-market-news/xerox-pulls-back-following-140-monthly-jump-tied-to-offline-archiving-trade-5106192",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-infleqtion-stock-climbing-today-93CH-5106193",
@@ -5000,7 +4988,19 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/european-stocks-muted-in-yearend-trade-set-for-yearly-gain-5108502",
     "Watchlist|https://www.investing.com/news/stock-market-news/european-shares-ease-on-new-years-eve-cap-12-annual-rally-5108470",
     "Watchlist|https://www.investing.com/news/press-releases/palzea-highlights-key-differences-between-crypto-staking-and-earn-products-in-new-educational-overview-5108504",
-    "SG Banks|https://www.channelnewsasia.com/business/dutch-lender-asn-bank-limits-services-after-cyber-threat-warning-6744531"
+    "SG Banks|https://www.channelnewsasia.com/business/dutch-lender-asn-bank-limits-services-after-cyber-threat-warning-6744531",
+    "SG Banks|https://www.channelnewsasia.com/business/italian-banking-it-provider-cse-suspend-online-services-6744536",
+    "War|c9d5473f-830a-3e76-adf1-c63453919ab1",
+    "AI|5dac78a2-e908-3ac6-870f-4b907457f5aa",
+    "AI|https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-eye-sixth-yearly-gain-as-miners-rally-on-copper-surge-5108505",
+    "AI|https://www.investing.com/news/economy-news/china-passes-financial-sector-law-to-tighten-oversight-protect-investors-5108506",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-eye-sixth-yearly-gain-as-miners-rally-on-copper-surge-5108505",
+    "Cybersecurity|https://www.investing.com/news/economy-news/china-passes-financial-sector-law-to-tighten-oversight-protect-investors-5108506",
+    "SG Banks|https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-eye-sixth-yearly-gain-as-miners-rally-on-copper-surge-5108505",
+    "SG Banks|https://www.investing.com/news/economy-news/china-passes-financial-sector-law-to-tighten-oversight-protect-investors-5108506",
+    "Watchlist|5dac78a2-e908-3ac6-870f-4b907457f5aa",
+    "Watchlist|https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-eye-sixth-yearly-gain-as-miners-rally-on-copper-surge-5108505",
+    "Watchlist|https://www.investing.com/news/economy-news/china-passes-financial-sector-law-to-tighten-oversight-protect-investors-5108506"
   ],
   "topic_error": "",
   "last_digest": "2026-12-31",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798705714.7562058,
+  "last_check": 1798706648.005824,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-30"
