@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/citi-downgrades-mitsui-chemicals-stock-rating-on-jsr-deal-concerns-93CH-5107152",
-    "Watchlist|https://www.investing.com/news/stock-market-news/indonesia-stocks-higher-at-close-of-trade-idx-composite-index-up-060-5107153",
-    "SG Banks|/companies-markets/banking-finance/posb-mark-150th-anniversary-s1-50-grocery-deals-among-s8-million-worth-perks",
-    "Watchlist|/companies-markets/banking-finance/posb-mark-150th-anniversary-s1-50-grocery-deals-among-s8-million-worth-perks",
-    "AI|489c69be-18e1-3b27-ab23-d5e4601c937e",
-    "AI|https://www.investing.com/news/economic-indicators/italy-business-confidence-rises-in-december-consumer-morale-unexpectedly-falls-5107154",
-    "Cybersecurity|https://www.investing.com/news/economic-indicators/italy-business-confidence-rises-in-december-consumer-morale-unexpectedly-falls-5107154",
-    "SG Banks|https://www.investing.com/news/economic-indicators/italy-business-confidence-rises-in-december-consumer-morale-unexpectedly-falls-5107154",
     "Watchlist|489c69be-18e1-3b27-ab23-d5e4601c937e",
     "Watchlist|https://www.investing.com/news/economic-indicators/italy-business-confidence-rises-in-december-consumer-morale-unexpectedly-falls-5107154",
     "SG Banks|/companies-markets/consumer-healthcare/gucci-owners-ceo-calls-top-clients-crazies-leaked-clip",
@@ -5000,7 +4992,15 @@
     "SG Banks|/companies-markets/seatrium-closes-about-10-higher-major-lng-contract-win",
     "SG Banks|https://www.straitstimes.com/business/companies-markets/seatriums-market-value-soars-nearly-500m-on-3b-lng-contract-win",
     "Watchlist|582a98fb-fd6f-324b-b734-2ac7ba375b6a",
-    "Watchlist|/companies-markets/seatrium-closes-about-10-higher-major-lng-contract-win"
+    "Watchlist|/companies-markets/seatrium-closes-about-10-higher-major-lng-contract-win",
+    "War|fe037b3f-ab89-3cc5-8536-4386c7aa0860",
+    "War|2b4f0cb4-f4b9-38b3-b29b-90ca3da3bd34",
+    "War|32cf51ec-c301-349e-a8a1-7e5df9996d8d",
+    "Crypto|32cf51ec-c301-349e-a8a1-7e5df9996d8d",
+    "SG Banks|/companies-markets/banking-finance/posb-mark-150th-anniversary-s1-50-grocery-deals-among-s8-million-worth-perks",
+    "Watchlist|/companies-markets/banking-finance/posb-mark-150th-anniversary-s1-50-grocery-deals-among-s8-million-worth-perks",
+    "Crypto|f200ed71-469b-3719-8f59-b10f3b01338e",
+    "SG Banks|https://www.channelnewsasia.com/business/cybersecurity-firm-datadog-says-partner-network-issue-resolved-after-leaked-employee-credentials-6745171"
   ],
   "topic_error": "",
   "last_digest": "2026-12-31",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798755535.744153,
+  "last_check": 1798756449.6969004,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-31"
