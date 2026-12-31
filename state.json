@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/company-news/pardee-resources-settles-utility-easement-disputes-for-16m-93CH-5106177",
-    "Watchlist|https://www.investing.com/news/company-news/evolus-wins-fda-approval-for-evolvsse-sculpt-cheek-filler-93CH-5106178",
     "Iran|https://www.iranintl.com/en/202612252987",
     "Iran|https://www.iranintl.com/en/202612266018",
     "SG Banks|ce8b5c57-06af-3705-9c61-09d11c14e6c3",
@@ -5000,7 +4998,9 @@
     "War|0d44a9a2-4645-3a70-b355-ab98b7274240",
     "Crypto|cec367fb-f6e4-30de-b686-8e5d6287b3f0",
     "SG Banks|/newsletters/asean-business/asian-financial-firms-sacrifice-speed-efficiency-cyber-threats-mount",
-    "Watchlist|/newsletters/asean-business/asian-financial-firms-sacrifice-speed-efficiency-cyber-threats-mount"
+    "Watchlist|/newsletters/asean-business/asian-financial-firms-sacrifice-speed-efficiency-cyber-threats-mount",
+    "Crypto|5989d860-dac5-3ee3-8b87-8c3580c900f0",
+    "SG Banks|https://www.channelnewsasia.com/business/oil-prices-up-over-4-after-report-us-weighing-new-iran-strikes-6744011"
   ],
   "topic_error": "",
   "last_digest": "2026-12-31",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798702943.2495441,
+  "last_check": 1798703859.5938127,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-30"
