@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|f68167a6-a84e-3e8c-94ab-7943298743aa",
-    "Watchlist|fd3adc65-0825-39e9-bff7-638b92c46a60",
     "Watchlist|4f55596b-5a67-3f6f-98ba-857e6dc58ddf",
     "Watchlist|/companies-markets/seatrium-supplier-bloomfoss-eyes-catalist-listing",
     "SG Banks|/singapore/coes-big-cars-plunge-30-s90001-premiums-smaller-cars-fall-11-s115001",
@@ -5000,7 +4998,9 @@
     "Watchlist|https://www.investing.com/news/insider-trading-news/apple-general-counsel-sells-853715-in-company-stock-93CH-5108363",
     "Watchlist|https://www.investing.com/news/sec-filings/sanmina-chief-accounting-officer-to-resign-cfo-named-interim-replacement-93CH-5108365",
     "SG Banks|/companies-markets/endowus-hit-data-breach-wave-cyberattacks",
-    "Watchlist|/companies-markets/endowus-hit-data-breach-wave-cyberattacks"
+    "Watchlist|/companies-markets/endowus-hit-data-breach-wave-cyberattacks",
+    "AI|e9a8efb9-9afe-3f0f-b5fe-643e84bfb8df",
+    "Watchlist|e9a8efb9-9afe-3f0f-b5fe-643e84bfb8df"
   ],
   "topic_error": "",
   "last_digest": "2026-12-31",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798675201.5072234,
+  "last_check": 1798676125.3701243,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-30"
