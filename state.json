@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|a49c7ada-c1c8-38a0-9de2-95e309504d76",
-    "Watchlist|df88fd05-291a-3d40-93b3-fcd4446e6f8a",
-    "Watchlist|a49c7ada-c1c8-38a0-9de2-95e309504d76",
-    "AI|ae116f9f-b6e1-4a51-8bd1-8c8f0c2f4c60",
-    "Crypto|ae116f9f-b6e1-4a51-8bd1-8c8f0c2f4c60",
-    "Watchlist|ae116f9f-b6e1-4a51-8bd1-8c8f0c2f4c60",
-    "War|d6312a40-d89d-342f-a770-3ffa64c84510",
-    "Iran|https://www.iranintl.com/en/202612262809",
-    "SG Banks|/companies-markets/honda-replaces-ceo-following-us2-6-billion-loss-electric-cars",
-    "Watchlist|/companies-markets/honda-replaces-ceo-following-us2-6-billion-loss-electric-cars",
-    "AI|6c404bf1-7fbb-38f7-9de7-98ffcd05f647",
     "AI|0bc84a22-450c-36ef-8054-54afc349986c",
     "AI|71d4c8b9-9afa-3bdc-b7c2-f993d66385ba",
     "Watchlist|6c404bf1-7fbb-38f7-9de7-98ffcd05f647",
@@ -5000,7 +4989,18 @@
     "Watchlist|f3dd67ae-7f84-3a78-82db-d35ded47666b",
     "Watchlist|a94a5cd5-f157-3161-bdfe-5b130980097b",
     "War|d812394e-9289-3495-b5e2-ae2962122e9a",
-    "AI|298b6e6d-c056-3893-80ad-d4e62ab690a4"
+    "AI|298b6e6d-c056-3893-80ad-d4e62ab690a4",
+    "SG Banks|/companies-markets/uob-kay-hian-redesignates-managing-director-wee-ee-chao-ceo",
+    "Watchlist|/companies-markets/uob-kay-hian-redesignates-managing-director-wee-ee-chao-ceo",
+    "AI|76a48f8d-2829-3d37-bb39-65999656988f",
+    "Crypto|76a48f8d-2829-3d37-bb39-65999656988f",
+    "Watchlist|76a48f8d-2829-3d37-bb39-65999656988f",
+    "SG Banks|/singapore/maybank-reimburses-customers-whose-funds-were-transferred-without-authorisation-cyberattack",
+    "Watchlist|/singapore/maybank-reimburses-customers-whose-funds-were-transferred-without-authorisation-cyberattack",
+    "AI|https://www.investing.com/news/stock-market-news/chinese-copper-stocks-surge-as-us-tariff-decision-lifts-metal-prices-5108460",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/chinese-copper-stocks-surge-as-us-tariff-decision-lifts-metal-prices-5108460",
+    "SG Banks|https://www.investing.com/news/stock-market-news/chinese-copper-stocks-surge-as-us-tariff-decision-lifts-metal-prices-5108460",
+    "Watchlist|https://www.investing.com/news/stock-market-news/chinese-copper-stocks-surge-as-us-tariff-decision-lifts-metal-prices-5108460"
   ],
   "topic_error": "",
   "last_digest": "2026-12-31",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798695533.5785153,
+  "last_check": 1798696444.1807187,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-30"
