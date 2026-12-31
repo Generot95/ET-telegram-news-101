@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-xpeng-stock-rallying-today-93CH-5106191",
-    "SG Banks|https://www.investing.com/news/stock-market-news/xerox-pulls-back-following-140-monthly-jump-tied-to-offline-archiving-trade-5106192",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-infleqtion-stock-climbing-today-93CH-5106193",
     "SG Banks|https://www.investing.com/news/stock-market-news/infineon-could-hit-1-billion-euro-quantum-security-goal-a-year-early-analyst-5106197",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-ast-spacemobile-stock-climbing-today-93CH-5106198",
     "Watchlist|8f5575e6-d1fe-422f-b7d7-3c93c7d7eb09",
@@ -5000,7 +4997,10 @@
     "SG Banks|https://www.investing.com/news/economy-news/china-passes-financial-sector-law-to-tighten-oversight-protect-investors-5108506",
     "Watchlist|5dac78a2-e908-3ac6-870f-4b907457f5aa",
     "Watchlist|https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-eye-sixth-yearly-gain-as-miners-rally-on-copper-surge-5108505",
-    "Watchlist|https://www.investing.com/news/economy-news/china-passes-financial-sector-law-to-tighten-oversight-protect-investors-5108506"
+    "Watchlist|https://www.investing.com/news/economy-news/china-passes-financial-sector-law-to-tighten-oversight-protect-investors-5108506",
+    "SG Banks|https://www.channelnewsasia.com/business/italys-brunello-cucinelli-receives-payment-demand-after-cyberattack-6744556",
+    "SG Banks|/companies-markets/beng-kuang-names-leonard-chia-new-director-co-founder-chua-meng-hua-retires",
+    "Watchlist|/companies-markets/beng-kuang-names-leonard-chia-new-director-co-founder-chua-meng-hua-retires"
   ],
   "topic_error": "",
   "last_digest": "2026-12-31",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798706648.005824,
+  "last_check": 1798707551.4901302,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-30"
