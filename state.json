@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Iran|https://www.iranintl.com/en/202612252987",
-    "Iran|https://www.iranintl.com/en/202612266018",
-    "SG Banks|ce8b5c57-06af-3705-9c61-09d11c14e6c3",
-    "SG Banks|/companies-markets/capital-markets-currencies/wall-street-opens-lower-ai-trade-worries-rising-yields-hurt-risk-appetite",
-    "Watchlist|/companies-markets/capital-markets-currencies/wall-street-opens-lower-ai-trade-worries-rising-yields-hurt-risk-appetite",
-    "Crypto|775476e3-38d0-302f-a5e6-c57ece00803f",
-    "Crypto|cb18deb6-1b75-3493-ad64-3fed1b0a2c4b",
-    "Iran|https://www.iranintl.com/en/202612263736",
-    "AI|8f5575e6-d1fe-422f-b7d7-3c93c7d7eb09",
-    "AI|8d05ae72-8e3d-39ee-ba55-e55017224f8d",
-    "War|1b23dfbf-afef-3b12-99a4-6d768bfab8a3",
     "War|WP-MKTW-0005398864",
     "AI|a20e4861-4812-35e3-83ba-57caebae1d00",
     "AI|3f30a06d-01ee-3494-a0b9-75a2e4e70c9c",
@@ -5000,7 +4989,18 @@
     "SG Banks|/newsletters/asean-business/asian-financial-firms-sacrifice-speed-efficiency-cyber-threats-mount",
     "Watchlist|/newsletters/asean-business/asian-financial-firms-sacrifice-speed-efficiency-cyber-threats-mount",
     "Crypto|5989d860-dac5-3ee3-8b87-8c3580c900f0",
-    "SG Banks|https://www.channelnewsasia.com/business/oil-prices-up-over-4-after-report-us-weighing-new-iran-strikes-6744011"
+    "SG Banks|https://www.channelnewsasia.com/business/oil-prices-up-over-4-after-report-us-weighing-new-iran-strikes-6744011",
+    "AI|80e39833-331e-342a-b1b9-588171e7200c",
+    "Watchlist|80e39833-331e-342a-b1b9-588171e7200c",
+    "AI|https://www.investing.com/news/stock-market-news/saudi-aramco-cuts-january-propane-butane-prices-after-five-months-of-increases-5108500",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/saudi-aramco-cuts-january-propane-butane-prices-after-five-months-of-increases-5108500",
+    "SG Banks|https://www.investing.com/news/stock-market-news/saudi-aramco-cuts-january-propane-butane-prices-after-five-months-of-increases-5108500",
+    "Watchlist|https://www.investing.com/news/stock-market-news/saudi-aramco-cuts-january-propane-butane-prices-after-five-months-of-increases-5108500",
+    "SG Banks|ce8b5c57-06af-3705-9c61-09d11c14e6c3",
+    "SG Banks|/companies-markets/capital-markets-currencies/wall-street-opens-lower-ai-trade-worries-rising-yields-hurt-risk-appetite",
+    "Watchlist|/companies-markets/capital-markets-currencies/wall-street-opens-lower-ai-trade-worries-rising-yields-hurt-risk-appetite",
+    "Iran|https://www.iranintl.com/en/202612314484",
+    "Cybersecurity|533db92b-3442-3931-8daf-5ca006b38a32"
   ],
   "topic_error": "",
   "last_digest": "2026-12-31",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798703859.5938127,
+  "last_check": 1798704785.6729712,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-30"
