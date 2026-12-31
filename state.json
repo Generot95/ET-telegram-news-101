@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Iran|https://www.iranintl.com/en/202612294243",
-    "AI|398b9f6a-3d5c-38c2-aa91-08ad162ea2b3",
-    "AI|6821d25d-4f33-3994-8426-871c59dd59fd",
-    "SG Banks|https://www.channelnewsasia.com/business/google-says-hacker-stole-code-two-gemini-ai-models-in-data-breach-6741601",
-    "SG Banks|https://www.channelnewsasia.com/business/us-house-panel-sets-february-hearing-leading-ai-executives-6741771",
-    "Watchlist|6821d25d-4f33-3994-8426-871c59dd59fd",
-    "AI|ce2ccffe-e3d6-3ce6-a990-ee531d6b2a91",
-    "AI|d8b3c685-f403-39ad-9aad-bb5f6b12546d",
-    "Watchlist|d8b3c685-f403-39ad-9aad-bb5f6b12546d",
-    "Watchlist|ce2ccffe-e3d6-3ce6-a990-ee531d6b2a91",
-    "AI|https://www.investing.com/news/company-news/onfolio-raises-555k-in-first-close-of-convertible-note-93CH-5106246",
     "AI|https://www.investing.com/news/stock-market-news/insider-buy-lifts-mimedx-stock-3-a-day-after-closing-sanara-acquisition-5106248",
     "AI|https://www.investing.com/news/stock-market-news/why-is-mimedx-stock-gaining-today-93CH-5106249",
     "AI|https://www.investing.com/news/stock-market-news/why-is-rigetti-computing-stock-rallying-today-93CH-5106251",
@@ -5000,7 +4989,18 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/bmw-toyota-and-mercedesbenz-set-to-recall-over-900000-vehicles-in-china-over-safety-risks-5108587",
     "Watchlist|https://www.investing.com/news/analyst-ratings/baird-reiterates-bright-minds-biosciences-stock-outperform-on-trial-progress-93CH-5108588",
     "Watchlist|https://www.investing.com/news/analyst-ratings/fb-financial-stock-price-target-cut-to-58-by-raymond-james-on-credit-loss-93CH-5108589",
-    "Iran|https://www.iranintl.com/en/202612266000"
+    "Iran|https://www.iranintl.com/en/202612266000",
+    "Cybersecurity|715271f9-73d5-3582-b138-5e2413342b48",
+    "Iran|https://www.iranintl.com/en/202612294243",
+    "Iran|https://www.iranintl.com/en/202612317483",
+    "Crypto|6060bd7d-ad37-3e86-9e65-fff1473ee7ce",
+    "War|7113118d-bd4b-3546-8198-72f139d5a219",
+    "SG Banks|https://www.channelnewsasia.com/business/oil-prices-up-6-after-report-us-weighing-new-iran-strikes-6744011",
+    "AI|10a526c7-9d75-44e8-8f82-5f2817b84733",
+    "Watchlist|10a526c7-9d75-44e8-8f82-5f2817b84733",
+    "Watchlist|df927de1-ab21-4383-9738-2f5a99c3d048",
+    "AI|ded4d8a9-13c3-407d-b742-fbd46f819ae6",
+    "Watchlist|ded4d8a9-13c3-407d-b742-fbd46f819ae6"
   ],
   "topic_error": "",
   "last_digest": "2026-12-31",
@@ -5091,8 +5091,8 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798714040.5893939,
+  "last_check": 1798714971.0170953,
   "last_board": "2026-10-27",
   "commands_version": 9,
-  "last_report": "2026-12-30"
+  "last_report": "2026-12-31"
 }
