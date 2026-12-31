@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/sec-filings/axiom-solutions-international-increases-credit-facility-to-14-billion-93CH-5106088",
-    "AI|691b2875-9f50-3154-8c85-08e326e89569",
-    "AI|3232e91e-8999-3366-a94b-96ac9ef36a7f",
-    "SG Banks|efc49ad0-c831-3e20-afa4-6fd592ae9a0f",
-    "Watchlist|691b2875-9f50-3154-8c85-08e326e89569",
-    "AI|a352dd3e-d038-318d-9a79-d84cf84e9eb0",
     "Watchlist|9432163a-b607-35aa-9faf-e84a0d809493",
     "Watchlist|a352dd3e-d038-318d-9a79-d84cf84e9eb0",
     "AI|9432163a-b607-35aa-9faf-e84a0d809493",
@@ -5000,7 +4994,13 @@
     "Watchlist|https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
     "War|WP-MKTW-0005400355",
     "AI|WP-MKTW-0005400355",
-    "Cybersecurity|WP-MKTW-0005400355"
+    "Cybersecurity|WP-MKTW-0005400355",
+    "War|37885219-a0d2-33c7-9c69-a14e1224c3e7",
+    "AI|6d0d90b7-928f-3876-aa0b-98e5c07f4128",
+    "Cybersecurity|6d0d90b7-928f-3876-aa0b-98e5c07f4128",
+    "Watchlist|6d0d90b7-928f-3876-aa0b-98e5c07f4128",
+    "SG Banks|efc49ad0-c831-3e20-afa4-6fd592ae9a0f",
+    "SG Banks|https://www.channelnewsasia.com/world/australia-woolworths-losses-sales-cyberattacks-millions-6743896"
   ],
   "topic_error": "",
   "last_digest": "2026-12-31",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798683509.099782,
+  "last_check": 1798684428.592936,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-30"
