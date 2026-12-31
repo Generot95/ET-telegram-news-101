@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/company-news/hoth-therapeutics-reports-gdnf-preclinical-data-in-liver-disease-93CH-5106049",
-    "Watchlist|https://www.investing.com/news/company-news/petmeds-closes-3075m-saleleaseback-targets-20m-cost-cuts-93CH-5106053",
-    "War|d5639afd-7f11-42b7-8be1-d379ad96c072",
-    "Crypto|2cc9f0e0-f838-3bc6-8d02-18ff71348eea",
-    "War|3e0f2062-ab60-36e9-a6ff-d481905c8d8f",
-    "AI|8bb81516-2a0c-4200-9340-ee4187cde60b",
-    "AI|ce8a34ed-da91-364d-9109-9fea12874651",
-    "Crypto|c81cbc05-c27f-34c7-b2ed-c4b53a7dd405",
-    "Watchlist|f90715ca-3566-37e2-93ed-52627d8825d6",
-    "Watchlist|8bb81516-2a0c-4200-9340-ee4187cde60b",
     "Watchlist|ce8a34ed-da91-364d-9109-9fea12874651",
     "War|fa571376-a9c5-3844-a850-f521239aa41f",
     "AI|f90715ca-3566-37e2-93ed-52627d8825d6",
@@ -5000,7 +4990,17 @@
     "Cybersecurity|625e5e50-51e7-309e-968c-e5342f5efd22",
     "Cybersecurity|d065025a-92e8-3af4-86df-67965d9a3e20",
     "Watchlist|9bed433c-c5fe-323e-9d30-6fcccfa9d68a",
-    "Watchlist|7f099224-5d31-3365-9d5f-60f6003744a9"
+    "Watchlist|7f099224-5d31-3365-9d5f-60f6003744a9",
+    "AI|73c6cdf7-222b-30cc-a5e1-95908197c470",
+    "AI|7fb78eed-5196-3705-a782-a8e2bb0daef6",
+    "Watchlist|73c6cdf7-222b-30cc-a5e1-95908197c470",
+    "AI|https://www.investing.com/news/insider-trading-news/freenome-ceo-aaron-elliott-sells-137k-in-company-stock-93CH-5108405",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/freenome-ceo-aaron-elliott-sells-137k-in-company-stock-93CH-5108405",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/freenome-ceo-aaron-elliott-sells-137k-in-company-stock-93CH-5108405",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/freenome-ceo-aaron-elliott-sells-137k-in-company-stock-93CH-5108405",
+    "AI|eba85a11-05fc-341a-9d50-282d8884ba87",
+    "Watchlist|eba85a11-05fc-341a-9d50-282d8884ba87",
+    "War|16776f15-a3a4-3a22-9e33-19ae38613951"
   ],
   "topic_error": "",
   "last_digest": "2026-12-31",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798680730.9713004,
+  "last_check": 1798681677.896349,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-30"
