@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-lifezone-metals-stock-surging-today-93CH-5106097",
-    "SG Banks|https://www.investing.com/news/sec-filings/flash-sports--media-holdings-ceo-bradley-nattrass-resigns-cites-compensation-dispute-93CH-5106102",
-    "SG Banks|https://www.investing.com/news/sec-filings/ni-holdings-ceo-resigns-joel-s-thomsen-named-interim-chief-executive-93CH-5106107",
-    "SG Banks|https://www.investing.com/news/company-news/lion-group-notes-skyfame-gets-listing-extension-to-march-2027-93CH-5106109",
-    "SG Banks|https://www.investing.com/news/stock-market-news/rigetti-stock-rises-after-108qubit-quantum-system-installed-in-india-5106116",
-    "Watchlist|https://www.investing.com/news/company-news/velo3d-names-shai-shahar-as-cfo-effective-january-2027-93CH-5106090",
-    "Watchlist|https://www.investing.com/news/company-news/t3-defense-unit-partners-with-nex42-to-enter-german-defense-market-93CH-5106093",
-    "Watchlist|https://www.investing.com/news/sec-filings/flex-ltd-subsidiary-axiom-increases-revolving-credit-facility-to-14-billion-93CH-5106096",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-lifezone-metals-stock-surging-today-93CH-5106097",
-    "Watchlist|https://www.investing.com/news/sec-filings/flash-sports--media-holdings-ceo-bradley-nattrass-resigns-cites-compensation-dispute-93CH-5106102",
     "Watchlist|https://www.investing.com/news/sec-filings/ni-holdings-ceo-resigns-joel-s-thomsen-named-interim-chief-executive-93CH-5106107",
     "Watchlist|https://www.investing.com/news/company-news/lion-group-notes-skyfame-gets-listing-extension-to-march-2027-93CH-5106109",
     "Watchlist|https://www.investing.com/news/stock-market-news/rigetti-stock-rises-after-108qubit-quantum-system-installed-in-india-5106116",
@@ -5000,7 +4990,17 @@
     "AI|db270d58-b384-3623-b1f1-d8c0dfba7dce",
     "Crypto|24d845f3-9431-3788-a528-0c998ac5861f",
     "Watchlist|bc7c7f19-d738-3227-95c5-31c76802584c",
-    "Watchlist|db270d58-b384-3623-b1f1-d8c0dfba7dce"
+    "Watchlist|db270d58-b384-3623-b1f1-d8c0dfba7dce",
+    "AI|https://www.investing.com/news/economy-news/stocks-dip-dollar-stands-tall-as-ai-worries-loom-over-2027-5108446",
+    "AI|https://www.investing.com/news/economy-news/china-extends-tariff-suspensions-on-canadian-farm-seafood-goods-through-2028-5108448",
+    "Cybersecurity|https://www.investing.com/news/economy-news/stocks-dip-dollar-stands-tall-as-ai-worries-loom-over-2027-5108446",
+    "Cybersecurity|https://www.investing.com/news/economy-news/china-extends-tariff-suspensions-on-canadian-farm-seafood-goods-through-2028-5108448",
+    "SG Banks|https://www.investing.com/news/economy-news/stocks-dip-dollar-stands-tall-as-ai-worries-loom-over-2027-5108446",
+    "SG Banks|https://www.investing.com/news/economy-news/china-extends-tariff-suspensions-on-canadian-farm-seafood-goods-through-2028-5108448",
+    "Watchlist|https://www.investing.com/news/economy-news/stocks-dip-dollar-stands-tall-as-ai-worries-loom-over-2027-5108446",
+    "Watchlist|https://www.investing.com/news/economy-news/china-extends-tariff-suspensions-on-canadian-farm-seafood-goods-through-2028-5108448",
+    "SG Banks|/international/global/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show",
+    "Watchlist|/international/global/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show"
   ],
   "topic_error": "",
   "last_digest": "2026-12-31",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798688129.906989,
+  "last_check": 1798689053.9546752,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-30"
