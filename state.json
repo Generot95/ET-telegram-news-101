@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|03911951-5b05-3b54-bd89-807eb54648ea",
-    "War|495591f8-9565-3ed2-b9a9-4dfa99435d29",
-    "Watchlist|4fa35c44-5eab-37bc-89d8-26ff8d6ccbc8",
-    "Watchlist|8c552813-2404-4903-a73d-970fa2d809fb",
-    "AI|8c552813-2404-4903-a73d-970fa2d809fb",
-    "Watchlist|b7828896-e140-3f4d-b9eb-865614e10372",
-    "AI|b7828896-e140-3f4d-b9eb-865614e10372",
-    "Watchlist|ec6499a0-6d65-4040-a0ad-2ea098429ad8",
-    "AI|ec6499a0-6d65-4040-a0ad-2ea098429ad8",
-    "Crypto|f2493633-ad70-3f03-93e2-9e0752ef9220",
-    "Watchlist|b096798a-1920-3d07-b48a-936926faded9",
     "AI|d1115314-e3ac-39e8-9472-0b835502b275",
     "AI|5e5cb39d-1878-3b5b-bc9f-9a5799b57600",
     "AI|b096798a-1920-3d07-b48a-936926faded9",
@@ -5000,7 +4989,18 @@
     "Watchlist|99550981-4ad9-35ad-a4a4-05169ae0b3a6",
     "Watchlist|dc01d057-79d5-3014-b46f-18cc4fac78fb",
     "Watchlist|5980b00d-3870-3451-a742-4079478e4119",
-    "SG Banks|9d08abf7-c7dd-3235-a5a5-92e9729eadcc"
+    "SG Banks|9d08abf7-c7dd-3235-a5a5-92e9729eadcc",
+    "AI|e9db0ecf-4f62-3ba6-be25-5ed14fb4f7ac",
+    "Watchlist|e9db0ecf-4f62-3ba6-be25-5ed14fb4f7ac",
+    "War|WP-MKTW-0005398272",
+    "AI|WP-MKTW-0005398272",
+    "Cybersecurity|WP-MKTW-0005398272",
+    "War|WP-MKTW-0005397612",
+    "AI|WP-MKTW-0005397612",
+    "Cybersecurity|WP-MKTW-0005397612",
+    "Crypto|80fe1a5b-8556-32db-907d-d5a7b938609e",
+    "AI|59d564ed-cd26-3b7d-970f-e7ea152cbdd4",
+    "Watchlist|59d564ed-cd26-3b7d-970f-e7ea152cbdd4"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798819004.1391943,
+  "last_check": 1798819913.5433326,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
