@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/sun-communities-director-gary-shiffman-sells-637755-in-stock-93CH-5107480",
-    "Cybersecurity|https://www.investing.com/news/economic-indicators/chicago-pmi-falls-short-of-expectations-indicating-slower-growth-93CH-5107483",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/tscan-therapeutics-stock-price-target-raised-to-5-from-1-by-wedbush-after-reverse-split-93CH-5107484",
-    "Cybersecurity|https://www.investing.com/news/company-news/mercury-general-corp-stock-hits-52week-low-at-7204-usd-93CH-5107488",
     "Cybersecurity|https://www.investing.com/news/company-news/motorola-stock-hits-alltime-high-reaching-57472-usd-93CH-5107457",
     "Cybersecurity|https://www.investing.com/news/company-news/fortinet-stock-hits-alltime-high-of-21275-usd-93CH-5107460",
     "Cybersecurity|https://www.investing.com/news/company-news/grab-stock-hits-52week-low-at-264-usd-93CH-5107462",
@@ -5000,7 +4996,11 @@
     "AI|aef0d6fa-9138-3fe8-b6ed-6ed186ed9d5d",
     "Watchlist|aef0d6fa-9138-3fe8-b6ed-6ed186ed9d5d",
     "AI|23a23b4c-11da-3b27-86f8-2e7846be06d5",
-    "Watchlist|23a23b4c-11da-3b27-86f8-2e7846be06d5"
+    "Watchlist|23a23b4c-11da-3b27-86f8-2e7846be06d5",
+    "AI|5ba5e698-90ec-380b-bc9a-dff3a98d2b83",
+    "AI|4087e163-0ac9-3e55-bc11-431ebe993882",
+    "SG Banks|https://www.channelnewsasia.com/business/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-6746061",
+    "Watchlist|4087e163-0ac9-3e55-bc11-431ebe993882"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798828218.1149209,
+  "last_check": 1798829139.1438348,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
