@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|/companies-markets/telcos-media-tech/sk-hynix-says-it-will-invest-us10-billion-ai-semiconductors",
-    "War|7eab6739-e0e6-3845-9b74-075a54ab381c",
-    "AI|7eab6739-e0e6-3845-9b74-075a54ab381c",
-    "Watchlist|7eab6739-e0e6-3845-9b74-075a54ab381c",
-    "AI|a2032bca-908c-33fc-b3f9-276377e448d5",
-    "AI|b8511b9a-40ee-3a87-a184-3ceb27750c23",
-    "Watchlist|b8511b9a-40ee-3a87-a184-3ceb27750c23",
-    "Watchlist|a2032bca-908c-33fc-b3f9-276377e448d5",
-    "AI|27747e9b-9b61-3e08-bec1-630e50fef1dd",
-    "Crypto|27747e9b-9b61-3e08-bec1-630e50fef1dd",
-    "SG Banks|/companies-markets/banking-finance/bank-japans-ueda-highlights-ai-key-factor-affecting-rate-hike-schedule",
     "Watchlist|27747e9b-9b61-3e08-bec1-630e50fef1dd",
     "Watchlist|/companies-markets/singapore-charge-megaspeed-criminal-proceeds-offences-dec-28",
     "Watchlist|/companies-markets/banking-finance/bank-japans-ueda-highlights-ai-key-factor-affecting-rate-hike-schedule",
@@ -5000,7 +4989,18 @@
     "AI|e13ace09-a4ae-3406-9701-8aaaeb7cae75",
     "AI|860b01e0-46cb-3147-9efe-e99d15d0f5b2",
     "Watchlist|e13ace09-a4ae-3406-9701-8aaaeb7cae75",
-    "Watchlist|860b01e0-46cb-3147-9efe-e99d15d0f5b2"
+    "Watchlist|860b01e0-46cb-3147-9efe-e99d15d0f5b2",
+    "AI|97c56d3e-de46-3ae8-9ca0-846655bc3410",
+    "Watchlist|97c56d3e-de46-3ae8-9ca0-846655bc3410",
+    "AI|ca36b5bc-08ba-311f-9a9a-9a6ebe0b8267",
+    "Watchlist|ca36b5bc-08ba-311f-9a9a-9a6ebe0b8267",
+    "AI|a3247c46-c550-3152-839e-81cca064c1d2",
+    "AI|79a98f20-6392-4254-aa77-aabda5f113fd",
+    "AI|b40bca36-db76-3958-b2ac-6a032c7f2edc",
+    "Watchlist|d9886407-895e-3714-aa48-debf88984ead",
+    "Watchlist|b40bca36-db76-3958-b2ac-6a032c7f2edc",
+    "Watchlist|79a98f20-6392-4254-aa77-aabda5f113fd",
+    "Watchlist|7b0e32a0-0a41-304e-9434-416e7047f87c"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798807988.5938673,
+  "last_check": 1798808908.5614386,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
