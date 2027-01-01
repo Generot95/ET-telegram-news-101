@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/company-news/quantum-x-labs-tests-encryption-tech-on-rigetti-108qubit-processor-93CH-5107305",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-zscaler-stock-climbing-today-93CH-5107306",
-    "AI|https://www.investing.com/news/stock-market-news/canada-futures-flat-ahead-of-fed-minutes-tests-tsxs-12-annual-rally-5107307",
-    "AI|https://www.investing.com/news/stock-market-news/cybersecurity-stocks-2027-upside-potential-biggest-names-compared-93CH-5107270",
-    "AI|https://www.investing.com/news/stock-market-news/sharon-ai-stock-soars-on-fresh-funding-920-million-compute-deal-5107287",
     "Cybersecurity|245bcb83-78f9-32ba-9bf8-f6b34ced94dd",
     "Cybersecurity|https://www.investing.com/news/sec-filings/newton-golf-company-shareholders-elect-directors-and-approve-auditor-at-annual-meeting-93CH-5107293",
     "Cybersecurity|https://www.investing.com/news/company-news/nesr-acquires-majority-stake-in-salttech-desalination-firm-93CH-5107294",
@@ -5000,7 +4995,12 @@
     "War|3e69217b-c24e-3cf4-ae97-0af81b4a98e4",
     "War|bb06dbaf-c0e0-3cd6-871b-b62f4c7f962f",
     "AI|876c4151-3be4-3704-9d27-407ce3dabb25",
-    "Watchlist|876c4151-3be4-3704-9d27-407ce3dabb25"
+    "Watchlist|876c4151-3be4-3704-9d27-407ce3dabb25",
+    "SG Banks|/companies-markets/china-vows-countermeasures-over-us-law-banning-chinese-cars",
+    "Watchlist|/companies-markets/china-vows-countermeasures-over-us-law-banning-chinese-cars",
+    "AI|4f21fe61-3ded-35ba-8cc6-e5e2ac1ed1a8",
+    "Crypto|7a85c2de-ad83-31ff-90f1-b6ee783f71fe",
+    "Watchlist|4f21fe61-3ded-35ba-8cc6-e5e2ac1ed1a8"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798783131.1570756,
+  "last_check": 1798784057.001868,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-31"
