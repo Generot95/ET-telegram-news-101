@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.straitstimes.com/business/no-secrets-to-winning-singapore-casino-dealers-tackle-misconceptions-about-their-job",
-    "SG Banks|https://www.straitstimes.com/business/supplementary-retirement-scheme-savings-sitting-idle-put-them-to-work-in-singapore-listed-etfs",
-    "Watchlist|574b5ac7-074e-3663-9d28-e88c6790779f",
-    "Watchlist|b58b1a27-276e-3914-a3d4-699a1fc3059a",
-    "Iran|https://www.iranintl.com/en/202612302572",
-    "Watchlist|114e09b9-ad1c-3643-95f4-0543a66c1e54",
-    "SG Banks|/companies-markets/capital-markets-currencies/sp-500-nasdaq-open-higher-ai-stocks-recover-fed-minutes",
-    "Watchlist|/companies-markets/capital-markets-currencies/sp-500-nasdaq-open-higher-ai-stocks-recover-fed-minutes",
-    "AI|03ccc69b-5a7d-3f6b-9825-ed147f4a82ef",
-    "Watchlist|03ccc69b-5a7d-3f6b-9825-ed147f4a82ef",
     "Watchlist|71289e5d-1d5c-3903-9105-d0970bedf982",
     "AI|75d9a272-09ae-450d-a9d2-4b07d3eabd75",
     "Crypto|bebe2497-25a2-358c-95de-0d981e5d1a5c",
@@ -5000,7 +4990,17 @@
     "AI|e12aa4b2-8270-33b7-a373-7f2a16820275",
     "Watchlist|e12aa4b2-8270-33b7-a373-7f2a16820275",
     "AI|e5fafd29-03ec-395d-913c-81094f9e8a82",
-    "Watchlist|e5fafd29-03ec-395d-913c-81094f9e8a82"
+    "Watchlist|e5fafd29-03ec-395d-913c-81094f9e8a82",
+    "Watchlist|cd96a521-8afc-3dcf-a318-a5c703af2841",
+    "Crypto|c2cf3fca-e4e7-3d69-8fc9-854c712602a9",
+    "SG Banks|/companies-markets/singapore-doubles-down-deep-tech-funding-surges-research-commercialisation-gains-traction",
+    "Watchlist|/companies-markets/singapore-doubles-down-deep-tech-funding-surges-research-commercialisation-gains-traction",
+    "Watchlist|574b5ac7-074e-3663-9d28-e88c6790779f",
+    "Iran|https://www.iranintl.com/en/202612302572",
+    "AI|8609b640-871a-3510-8f50-7f2c0d2148c5",
+    "Watchlist|8609b640-871a-3510-8f50-7f2c0d2148c5",
+    "SG Banks|/companies-markets/capital-markets-currencies/sp-500-nasdaq-open-higher-ai-stocks-recover-fed-minutes",
+    "Watchlist|/companies-markets/capital-markets-currencies/sp-500-nasdaq-open-higher-ai-stocks-recover-fed-minutes"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798843845.2966797,
+  "last_check": 1798844768.033848,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
