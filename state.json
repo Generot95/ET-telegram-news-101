@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-030-5107517",
     "AI|https://www.investing.com/news/analyst-ratings/evercore-isi-keeps-fermi-stock-rating-11-target-on-texas-deal-93CH-5107518",
     "AI|https://www.investing.com/news/stock-market-news/why-is-cloudflare-stock-surging-today-93CH-5107520",
     "AI|https://www.investing.com/news/press-releases/pharos-launches-postquantum-devnet-spanning-transactions-consensus-and-networking-5107521",
@@ -5000,7 +4999,8 @@
     "SG Banks|68937ba2-ad02-3caf-8a2a-e01bb86220a9",
     "Crypto|f1462b54-7d28-30ff-bc8a-fa15a9095ad0",
     "SG Banks|https://www.straitstimes.com/business/invest/start-the-new-year-by-planning-to-have-enough-money-for-retirement",
-    "Watchlist|442e6592-846f-38a2-93a6-8f0050431f1b"
+    "Watchlist|442e6592-846f-38a2-93a6-8f0050431f1b",
+    "AI|a67a146f-4664-3306-a515-1ffd3690de74"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798837413.1454947,
+  "last_check": 1798838336.2188437,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
