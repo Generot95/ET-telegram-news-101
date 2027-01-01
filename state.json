@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|https://www.investing.com/news/world-news/trump-says-he-speaks-to-putin-about-prisoner-swap-as-russia-pounds-ukraine-5107438",
     "Watchlist|63ae3f35-9afd-3b40-aa1b-04757ff7dc6d",
     "Watchlist|6d1c8927-bd3d-34dc-be11-357e255e564a",
     "AI|63ae3f35-9afd-3b40-aa1b-04757ff7dc6d",
@@ -5000,7 +4999,8 @@
     "AI|81af80e0-0173-3ce8-bbc9-c678272413a0",
     "Watchlist|81af80e0-0173-3ce8-bbc9-c678272413a0",
     "AI|5b854a5a-1582-3754-9e60-05ba9aa4781d",
-    "Watchlist|5b854a5a-1582-3754-9e60-05ba9aa4781d"
+    "Watchlist|5b854a5a-1582-3754-9e60-05ba9aa4781d",
+    "War|5bfd979d-c39e-4b59-8a01-c8c8a355202d"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798846637.327659,
+  "last_check": 1798847544.1747565,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
