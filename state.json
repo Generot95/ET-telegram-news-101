@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Iran|https://www.iranintl.com/en/202612284379",
-    "AI|ed286b64-4ef3-3449-98a1-6728658bc547",
-    "SG Banks|/companies-markets/singapore-shares-fall-sti-down-0-6-uncertainty-follows-us-strike-cuba",
-    "Watchlist|ed286b64-4ef3-3449-98a1-6728658bc547",
-    "Watchlist|/companies-markets/singapore-shares-fall-sti-down-0-6-uncertainty-follows-us-strike-cuba",
-    "AI|a88be6af-a1d6-4fb1-95ed-1057b452f30f",
-    "Watchlist|a88be6af-a1d6-4fb1-95ed-1057b452f30f",
-    "War|d070dbed-8687-30eb-bbbc-7995279ec831",
-    "Watchlist|ed9f42d2-f280-3d15-94a5-79b751785392",
-    "AI|ed9f42d2-f280-3d15-94a5-79b751785392",
-    "AI|3a34d705-417b-397e-8512-a3b9bc279818",
-    "Cybersecurity|3a34d705-417b-397e-8512-a3b9bc279818",
     "Watchlist|95bbb8db-24c2-39ca-8f21-bfd412cae51d",
     "Watchlist|3a34d705-417b-397e-8512-a3b9bc279818",
     "Watchlist|55fd86ed-f624-36bd-8744-7d45b48b68c3",
@@ -5000,7 +4988,19 @@
     "Watchlist|61100700-862b-360b-a964-f5c9f21f2352",
     "SG Banks|/companies-markets/how-one-trader-tried-ride-out-nvidia-storm",
     "Watchlist|/companies-markets/how-one-trader-tried-ride-out-nvidia-storm",
-    "Iran|https://www.iranintl.com/en/202701012703"
+    "Iran|https://www.iranintl.com/en/202701012703",
+    "AI|https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
+    "Crypto|https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
+    "Cybersecurity|https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
+    "SG Banks|https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
+    "Watchlist|https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
+    "Iran|https://www.iranintl.com/en/202612284379",
+    "SG Banks|/companies-markets/singapore-shares-fall-sti-down-0-6-uncertainty-follows-us-strike-cuba",
+    "Watchlist|/companies-markets/singapore-shares-fall-sti-down-0-6-uncertainty-follows-us-strike-cuba",
+    "SG Banks|/companies-markets/hackers-copy-personal-data-system-credentials-toku-cyberbreach",
+    "Watchlist|/companies-markets/hackers-copy-personal-data-system-credentials-toku-cyberbreach",
+    "AI|d357d4ca-2c43-3616-8d94-7eaa19178d75",
+    "Watchlist|d357d4ca-2c43-3616-8d94-7eaa19178d75"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798793299.6560805,
+  "last_check": 1798794196.975799,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-31"
