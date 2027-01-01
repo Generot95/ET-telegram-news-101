@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|WP-MKTW-0005400691",
-    "Crypto|e1715588-14fa-31c1-8c6c-9b9a168ffa91",
-    "Cybersecurity|WP-MKTW-0005397431",
-    "Cybersecurity|WP-MKTW-0005400691",
-    "Watchlist|e1715588-14fa-31c1-8c6c-9b9a168ffa91",
     "AI|1246cca9-f707-3b4c-8638-50ad2e738ba7",
     "SG Banks|/companies-markets/uae-exits-trump-linked-crypto-stake-ahead-democrat-takeover",
     "AI|3d8f0d8f-2367-3360-a1e2-7716a7a3f2a1",
@@ -5000,7 +4995,12 @@
     "Watchlist|/companies-markets/pick-network-hit-cyberbreach",
     "AI|2a3ef44a-7f8d-3e19-878f-cbbbbabdb675",
     "SG Banks|WP-MKTW-0003509284",
-    "Watchlist|2a3ef44a-7f8d-3e19-878f-cbbbbabdb675"
+    "Watchlist|2a3ef44a-7f8d-3e19-878f-cbbbbabdb675",
+    "AI|71d52080-b111-3251-88d4-279c438cc593",
+    "SG Banks|/companies-markets/external-vendor-income-insurance-msig-singapore-hit-cyberbreach",
+    "Watchlist|/companies-markets/external-vendor-income-insurance-msig-singapore-hit-cyberbreach",
+    "Watchlist|71d52080-b111-3251-88d4-279c438cc593",
+    "Watchlist|02e43979-99aa-3ca6-81a0-ad7f164b0661"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798762874.8823597,
+  "last_check": 1798763800.5115495,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-31"
