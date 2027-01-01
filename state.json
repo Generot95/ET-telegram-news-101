@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|3d8f0d8f-2367-3360-a1e2-7716a7a3f2a1",
-    "Cybersecurity|abc85df7-787e-37d9-8309-5aaa039102db",
-    "Cybersecurity|5397e993-e718-307f-856e-806c0bd7041f",
-    "Watchlist|24c181f5-f85b-31b9-ba38-8e677c468d43",
-    "Watchlist|950171c2-f2cd-3adc-a46a-decb7d80b7b8",
-    "Watchlist|3d8f0d8f-2367-3360-a1e2-7716a7a3f2a1",
-    "Watchlist|98556637-9159-3bd4-8dba-0d1d66eaf441",
-    "AI|4128899c-4cd7-3321-a663-3489fdccadc0",
-    "Iran|https://www.iranintl.com/en/202612300646",
-    "Iran|https://www.iranintl.com/en/202612309543",
-    "AI|f767d5de-11e4-33d2-a2cc-78ed41abe1b0",
     "AI|59224789-4239-3d64-a9fb-5c83a3bd066a",
     "SG Banks|/companies-markets/telcos-media-tech/sk-hynix-plans-spend-us7-billion-asml-chipmaking-gear",
     "Watchlist|/companies-markets/telcos-media-tech/sk-hynix-plans-spend-us7-billion-asml-chipmaking-gear",
@@ -5000,7 +4989,18 @@
     "Watchlist|e14d66cb-cc7b-35e0-93b7-28f99bd1bbd3",
     "Watchlist|/companies-markets/us-stocks-stumble-end-2026-down-fourth-straight-day",
     "AI|e14d66cb-cc7b-35e0-93b7-28f99bd1bbd3",
-    "Watchlist|b22a172e-85c0-3f95-bcf9-fcb7c7e332d6"
+    "Watchlist|b22a172e-85c0-3f95-bcf9-fcb7c7e332d6",
+    "AI|https://www.investing.com/news/insider-trading-news/nirmal-bastola-buys-20000-in-srx-global-stock-93CH-5109590",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/nirmal-bastola-buys-20000-in-srx-global-stock-93CH-5109590",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/nirmal-bastola-buys-20000-in-srx-global-stock-93CH-5109590",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/nirmal-bastola-buys-20000-in-srx-global-stock-93CH-5109590",
+    "War|0f732509-409e-3a0c-9d62-97f5c9c390dc",
+    "AI|42e16097-bad5-387c-8fd9-294c79796c71",
+    "SG Banks|/companies-markets/europe-shares-end-2026-fourth-straight-annual-gain",
+    "Watchlist|42e16097-bad5-387c-8fd9-294c79796c71",
+    "Watchlist|/companies-markets/europe-shares-end-2026-fourth-straight-annual-gain",
+    "Iran|https://www.iranintl.com/en/202612300646",
+    "Iran|https://www.iranintl.com/en/202612309543"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798764730.0865276,
+  "last_check": 1798765655.637999,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-31"
