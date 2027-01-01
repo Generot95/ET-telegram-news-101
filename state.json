@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|d1115314-e3ac-39e8-9472-0b835502b275",
-    "AI|5e5cb39d-1878-3b5b-bc9f-9a5799b57600",
-    "AI|b096798a-1920-3d07-b48a-936926faded9",
-    "Cybersecurity|8b4723b6-2bfd-3aab-b67a-a10c20049fb7",
-    "Watchlist|d1115314-e3ac-39e8-9472-0b835502b275",
-    "Watchlist|5e5cb39d-1878-3b5b-bc9f-9a5799b57600",
-    "Watchlist|8b4723b6-2bfd-3aab-b67a-a10c20049fb7",
-    "AI|6f819e08-cac7-3aa9-846d-d640b1fe279c",
-    "AI|ecbd4a4f-9875-3f75-8ef4-f875434f2453",
     "Watchlist|6f819e08-cac7-3aa9-846d-d640b1fe279c",
     "Watchlist|ecbd4a4f-9875-3f75-8ef4-f875434f2453",
     "Cybersecurity|f5116fbd-e8f7-33ef-8cdd-9dffbd2f9abc",
@@ -5000,7 +4991,16 @@
     "Cybersecurity|WP-MKTW-0005397612",
     "Crypto|80fe1a5b-8556-32db-907d-d5a7b938609e",
     "AI|59d564ed-cd26-3b7d-970f-e7ea152cbdd4",
-    "Watchlist|59d564ed-cd26-3b7d-970f-e7ea152cbdd4"
+    "Watchlist|59d564ed-cd26-3b7d-970f-e7ea152cbdd4",
+    "War|d4470775-68ba-32de-a768-7998f638c336",
+    "AI|ac31f3c0-cb35-3d67-9134-b7eb24336a7a",
+    "AI|f8c3c5b7-0657-38c1-ab39-5de65384f14b",
+    "Watchlist|ac31f3c0-cb35-3d67-9134-b7eb24336a7a",
+    "Watchlist|f8c3c5b7-0657-38c1-ab39-5de65384f14b",
+    "AI|https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-009-5109703",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-009-5109703",
+    "SG Banks|https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-009-5109703",
+    "Watchlist|https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-009-5109703"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798819913.5433326,
+  "last_check": 1798820823.2281864,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
