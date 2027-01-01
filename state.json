@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/evercore-isi-keeps-fermi-stock-rating-11-target-on-texas-deal-93CH-5107518",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-cloudflare-stock-surging-today-93CH-5107520",
-    "Cybersecurity|https://www.investing.com/news/press-releases/pharos-launches-postquantum-devnet-spanning-transactions-consensus-and-networking-5107521",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/explainerwhat-we-know-about-the-hack-that-hit-googles-ai-models-5107504",
-    "Cybersecurity|https://www.investing.com/news/company-news/bank-first-corp-stock-hits-52week-low-at-11521-usd-93CH-5107491",
     "Cybersecurity|https://www.investing.com/news/company-news/piper-sandler-stock-hits-52week-low-at-535-usd-93CH-5107493",
     "Cybersecurity|https://www.investing.com/news/company-news/cabot-stock-hits-52week-low-at-6165-usd-93CH-5107507",
     "Cybersecurity|https://www.investing.com/news/company-news/nuran-wireless-launches-share-buyback-of-up-to-5-of-shares-93CH-5107512",
@@ -5000,7 +4995,12 @@
     "War|4c294646-92cb-3ef9-878f-ca73971b497e",
     "AI|0f9ea1ba-aaa6-375c-939d-c8f58baddc79",
     "Crypto|f96a8aa9-849d-3954-99f6-0bed82a518a0",
-    "Crypto|c90e247a-5268-309e-9cb1-f7f0184c442e"
+    "Crypto|c90e247a-5268-309e-9cb1-f7f0184c442e",
+    "Iran|https://www.iranintl.com/en/202701018553",
+    "AI|aac39cc7-b882-3cd4-aa8d-bbd4e40b6343",
+    "AI|5e0b7fe8-51a3-3283-98ad-1d2ccff99e70",
+    "Watchlist|aac39cc7-b882-3cd4-aa8d-bbd4e40b6343",
+    "Watchlist|5e0b7fe8-51a3-3283-98ad-1d2ccff99e70"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798839231.0089552,
+  "last_check": 1798840155.2876534,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
