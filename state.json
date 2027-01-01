@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/company-news/motorola-stock-hits-alltime-high-reaching-57472-usd-93CH-5107457",
-    "Cybersecurity|https://www.investing.com/news/company-news/fortinet-stock-hits-alltime-high-of-21275-usd-93CH-5107460",
-    "Cybersecurity|https://www.investing.com/news/company-news/grab-stock-hits-52week-low-at-264-usd-93CH-5107462",
     "Cybersecurity|https://www.investing.com/news/company-news/pathward-financial-stock-hits-52week-low-at-6303-usd-93CH-5107461",
     "Cybersecurity|https://www.investing.com/news/company-news/bath--body-works-stock-hits-52week-low-at-1334-usd-93CH-5107463",
     "Cybersecurity|https://www.investing.com/news/company-news/qualys-stock-hits-alltime-high-at-25611-usd-93CH-5107464",
@@ -5000,7 +4997,10 @@
     "AI|5ba5e698-90ec-380b-bc9a-dff3a98d2b83",
     "AI|4087e163-0ac9-3e55-bc11-431ebe993882",
     "SG Banks|https://www.channelnewsasia.com/business/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-6746061",
-    "Watchlist|4087e163-0ac9-3e55-bc11-431ebe993882"
+    "Watchlist|4087e163-0ac9-3e55-bc11-431ebe993882",
+    "Crypto|952ae0d0-8a1c-32fe-a2e8-a22ef2e77911",
+    "AI|6b0b33c6-e437-38bc-b3da-f163315b213f",
+    "Watchlist|6b0b33c6-e437-38bc-b3da-f163315b213f"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798829139.1438348,
+  "last_check": 1798830101.1042216,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
