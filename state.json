@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/company-news/trnr-acquires-stepr-in-64m-deal-targets-50m-revenue-in-2027-93CH-5107359",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/td-cowen-raises-everest-group-stock-price-target-to-425-on-higher-eps-estimates-93CH-5107361",
-    "SG Banks|https://www.investing.com/news/company-news/anakai-ai-presents-ai-platform-for-affiliate-program-management-at-affiliate-world-asia-2026-5107365",
-    "SG Banks|https://www.investing.com/news/company-news/yiren-digital-q3-2026-slides-loss-widens-as-credit-exit-accelerates-93CH-5107375",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/transmedics-stock-rating-held-at-stifel-amid-competitive-liver-kidney-pressures-93CH-5107376",
-    "SG Banks|https://www.investing.com/news/company-news/datameds-ai-to-acquire-todos-medical-assets-for-43m-93CH-5107380",
-    "SG Banks|https://www.investing.com/news/sec-filings/fda-extends-review-period-for-cogent-biosciences-drug-application-to-march-2027-93CH-5107388",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/jazz-pharmaceuticals-stock-price-target-raised-to-300-by-stifel-on-growth-outlook-93CH-5107389",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/stifel-lowers-altimmune-stock-price-target-to-17-from-20-on-trial-timeline-93CH-5107390",
-    "SG Banks|https://www.investing.com/news/stock-market-news/palo-alto-networks-gets-a-rare-downgrade-amid-increasingly-demanding-valuation-5107391",
     "Watchlist|https://www.investing.com/news/analyst-ratings/td-cowen-raises-everest-group-stock-price-target-to-425-on-higher-eps-estimates-93CH-5107361",
     "Watchlist|https://www.investing.com/news/company-news/anakai-ai-presents-ai-platform-for-affiliate-program-management-at-affiliate-world-asia-2026-5107365",
     "Watchlist|https://www.investing.com/news/company-news/yiren-digital-q3-2026-slides-loss-widens-as-credit-exit-accelerates-93CH-5107375",
@@ -5000,7 +4990,17 @@
     "Watchlist|89e7c062-a0fd-3469-81a4-d20a2b056168",
     "Watchlist|9b3f74f3-42da-3770-acae-8122f40c4fca",
     "AI|f59c527f-5628-396a-8685-3a29dcf359a0",
-    "Watchlist|f59c527f-5628-396a-8685-3a29dcf359a0"
+    "Watchlist|f59c527f-5628-396a-8685-3a29dcf359a0",
+    "AI|fa946639-74cd-3706-b7fa-db646495ea97",
+    "Watchlist|fa946639-74cd-3706-b7fa-db646495ea97",
+    "War|2867e9ea-9743-36c5-8e1a-ce429b41840a",
+    "AI|44433a5c-dbe7-3761-a2f7-355d9986ddc0",
+    "Cybersecurity|44433a5c-dbe7-3761-a2f7-355d9986ddc0",
+    "Watchlist|44433a5c-dbe7-3761-a2f7-355d9986ddc0",
+    "AI|https://www.investing.com/news/analyst-ratings/stifel-reiterates-buy-on-glaukos-stock-after-epioxa-physician-panel-93CH-5109682",
+    "Cybersecurity|https://www.investing.com/news/analyst-ratings/stifel-reiterates-buy-on-glaukos-stock-after-epioxa-physician-panel-93CH-5109682",
+    "SG Banks|https://www.investing.com/news/analyst-ratings/stifel-reiterates-buy-on-glaukos-stock-after-epioxa-physician-panel-93CH-5109682",
+    "Watchlist|https://www.investing.com/news/analyst-ratings/stifel-reiterates-buy-on-glaukos-stock-after-epioxa-physician-panel-93CH-5109682"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798810729.2466207,
+  "last_check": 1798811646.6930425,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
