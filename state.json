@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|/companies-markets/banking-finance/china-banks-tighten-payment-controls-after-ai-powered-cyberattacks",
-    "Watchlist|1d967bd9-3c4d-3d8c-8bd0-2716c93a9d5f",
-    "Watchlist|6c6cffd2-db7d-333b-9c14-a60edd45cec2",
-    "AI|11fd18c4-c809-3df2-adbc-c4c2c330fe78",
-    "Watchlist|11fd18c4-c809-3df2-adbc-c4c2c330fe78",
-    "AI|f6cbc2c2-7eed-331e-b5f1-4045c58ec89b",
-    "AI|e0be68e6-a99e-33e5-836d-c6400eb36864",
-    "Watchlist|f6cbc2c2-7eed-331e-b5f1-4045c58ec89b",
-    "SG Banks|WP-MKTW-0003805099",
-    "SG Banks|WP-MKTW-0003805097",
-    "AI|a0726050-279a-4b65-87b6-8615cadfd050",
     "Cybersecurity|a0726050-279a-4b65-87b6-8615cadfd050",
     "SG Banks|WP-MKTW-0003853114",
     "SG Banks|WP-MKTW-0003853112",
@@ -5000,7 +4989,18 @@
     "Watchlist|b6c36b20-8392-34e0-8507-8981cc764eba",
     "SG Banks|/companies-markets/sovereign-funds-cut-us-investments-asia-and-ai-attract-more-capital",
     "Watchlist|/companies-markets/sovereign-funds-cut-us-investments-asia-and-ai-attract-more-capital",
-    "SG Banks|/companies-markets/banking-finance/china-banks-tighten-payment-controls-after-ai-powered-cyberattacks"
+    "SG Banks|/companies-markets/banking-finance/china-banks-tighten-payment-controls-after-ai-powered-cyberattacks",
+    "War|7ccf80ce-f4b1-35d0-8da3-5032fc0d208c",
+    "Crypto|02928c83-0c31-397f-ab29-48595c41213c",
+    "Crypto|8ee81f1b-b09e-3c45-85f1-fd7b6a0cc92f",
+    "Watchlist|00ba9ed6-9543-344b-adf2-33b25e6bb6e4",
+    "Watchlist|/companies-markets/banking-finance/china-banks-tighten-payment-controls-after-ai-powered-cyberattacks",
+    "AI|https://www.investing.com/news/stock-market-news/china-court-declares-evergrandes-main-property-unit-bankrupt-5109618",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/china-court-declares-evergrandes-main-property-unit-bankrupt-5109618",
+    "SG Banks|https://www.investing.com/news/stock-market-news/china-court-declares-evergrandes-main-property-unit-bankrupt-5109618",
+    "Watchlist|https://www.investing.com/news/stock-market-news/china-court-declares-evergrandes-main-property-unit-bankrupt-5109618",
+    "SG Banks|WP-MKTW-0003805099",
+    "SG Banks|WP-MKTW-0003805097"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798770270.1103427,
+  "last_check": 1798771167.2340941,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-31"
