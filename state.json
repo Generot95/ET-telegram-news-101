@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|b78894b6-7e4a-3a94-8501-4130d55cd019",
-    "War|cd47080b-1ca5-3088-92a9-ce666561aedc",
-    "AI|cd47080b-1ca5-3088-92a9-ce666561aedc",
-    "AI|https://www.investing.com/news/sec-filings/newton-golf-company-shareholders-elect-directors-and-approve-auditor-at-annual-meeting-93CH-5107293",
-    "AI|https://www.investing.com/news/company-news/nesr-acquires-majority-stake-in-salttech-desalination-firm-93CH-5107294",
-    "AI|https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-018-5107295",
-    "AI|https://www.investing.com/news/economy-news/markets-in-2026-bombs-bonds-and-bots-5107292",
     "AI|https://www.investing.com/news/stock-market-news/oracle-vs-microsoft-comparing-ai-valuations-and-investment-cases-93CH-5107298",
     "AI|https://www.investing.com/news/stock-market-news/why-is-okta-stock-surging-today-93CH-5107304",
     "AI|https://www.investing.com/news/company-news/quantum-x-labs-tests-encryption-tech-on-rigetti-108qubit-processor-93CH-5107305",
@@ -5000,7 +4993,14 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/nio-says-dec-ev-deliveries-fall-26-93CH-5109637",
     "Watchlist|https://www.investing.com/news/stock-market-news/xpeng-says-dec-deliveries-jump-61-93CH-5109635",
     "Watchlist|https://www.investing.com/news/stock-market-news/li-auto-december-deliveries-fall-6-93CH-5109636",
-    "Watchlist|https://www.investing.com/news/stock-market-news/nio-says-dec-ev-deliveries-fall-26-93CH-5109637"
+    "Watchlist|https://www.investing.com/news/stock-market-news/nio-says-dec-ev-deliveries-fall-26-93CH-5109637",
+    "AI|https://www.investing.com/news/stock-market-news/china-vows-countermeasures-over-us-law-banning-chinese-cars-5109638",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/china-vows-countermeasures-over-us-law-banning-chinese-cars-5109638",
+    "SG Banks|https://www.investing.com/news/stock-market-news/china-vows-countermeasures-over-us-law-banning-chinese-cars-5109638",
+    "Watchlist|https://www.investing.com/news/stock-market-news/china-vows-countermeasures-over-us-law-banning-chinese-cars-5109638",
+    "Crypto|3ee8e380-5efd-37f2-839d-2fa54d17d177",
+    "War|3e69217b-c24e-3cf4-ae97-0af81b4a98e4",
+    "War|bb06dbaf-c0e0-3cd6-871b-b62f4c7f962f"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798780393.510158,
+  "last_check": 1798781293.2679183,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-31"
