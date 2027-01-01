@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/insider-trading-news/sun-communities-director-gary-shiffman-sells-637755-in-stock-93CH-5107480",
-    "Watchlist|https://www.investing.com/news/economic-indicators/chicago-pmi-falls-short-of-expectations-indicating-slower-growth-93CH-5107483",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/tscan-therapeutics-stock-price-target-raised-to-5-from-1-by-wedbush-after-reverse-split-93CH-5107484",
-    "Watchlist|https://www.investing.com/news/company-news/mercury-general-corp-stock-hits-52week-low-at-7204-usd-93CH-5107488",
-    "Iran|https://www.iranintl.com/en/202612281850",
-    "AI|a3773676-d3b2-3c75-b886-591df191c198",
-    "AI|d9dc5468-860c-3c08-9e55-a8bf3d5b7ee9",
     "Watchlist|d9dc5468-860c-3c08-9e55-a8bf3d5b7ee9",
     "Watchlist|a3773676-d3b2-3c75-b886-591df191c198",
     "Watchlist|5f7f836b-ca4e-3fe4-8290-227e4daf52ab",
@@ -5000,7 +4993,14 @@
     "Cybersecurity|c74db910-3b01-3e82-9743-8b30043ec768",
     "AI|c9610477-77c8-3dde-99b3-d885a5800571",
     "Watchlist|c9610477-77c8-3dde-99b3-d885a5800571",
-    "Crypto|11681135-854f-3275-8e47-376f457df00f"
+    "Crypto|11681135-854f-3275-8e47-376f457df00f",
+    "AI|a0e7673d-cccb-35b4-96bf-b5afc15f47f0",
+    "Watchlist|a0e7673d-cccb-35b4-96bf-b5afc15f47f0",
+    "AI|https://www.investing.com/news/analyst-ratings/goldman-sachs-names-its-top-copper-stock-after-us-announces-15-tariff-5109715",
+    "Cybersecurity|https://www.investing.com/news/analyst-ratings/goldman-sachs-names-its-top-copper-stock-after-us-announces-15-tariff-5109715",
+    "SG Banks|https://www.investing.com/news/analyst-ratings/goldman-sachs-names-its-top-copper-stock-after-us-announces-15-tariff-5109715",
+    "Watchlist|https://www.investing.com/news/analyst-ratings/goldman-sachs-names-its-top-copper-stock-after-us-announces-15-tariff-5109715",
+    "Iran|https://www.iranintl.com/en/202612281850"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798831910.8252826,
+  "last_check": 1798832829.7259357,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
