@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/us-defense-stocks-slip-premarket-as-trump-notes-extremely-good-cuba-talks-5107316",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/freedom-broker-initiates-shoulder-innovations-stock-with-buy-rating-93CH-5107317",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/freedom-broker-initiates-treace-medical-stock-with-hold-5-target-93CH-5107318",
-    "SG Banks|https://www.investing.com/news/company-news/riot-platforms-extends-573m-facility-maturity-to-february-2027-93CH-5107324",
     "SG Banks|https://www.investing.com/news/company-news/magnera-adds-new-director-amid-engine-capital-cooperation-deal-93CH-5107325",
     "SG Banks|https://www.investing.com/news/company-news/aomc-raises-220m-completes-merger-and-expands-cook-islands-assets-93CH-5107326",
     "SG Banks|https://www.investing.com/news/company-news/aemetis-opens-rng-fueling-station-at-keyes-california-facility-93CH-5107327",
@@ -5000,7 +4996,11 @@
     "Watchlist|https://www.investing.com/news/world-news/pope-warns-against-worship-of-power-in-new-year-homily-5109670",
     "Watchlist|https://www.investing.com/news/world-news/britain-becomes-first-in-europe-to-enforce-generational-tobacco-sales-ban-5109671",
     "Crypto|https://www.investing.com/news/cryptocurrency-news/changenow-reports-2026-milestones-over-2000-new-partners-and-an-expanded-business-platform-5107331",
-    "War|62c1487f-1dda-3205-a212-9bc0a074d333"
+    "War|62c1487f-1dda-3205-a212-9bc0a074d333",
+    "AI|fb6bf85b-b0b1-33f3-92ea-bc52d785f64c",
+    "Watchlist|fb6bf85b-b0b1-33f3-92ea-bc52d785f64c",
+    "Cybersecurity|1564c2c6-21e0-32e1-91b8-a6371a2a9f6c",
+    "Watchlist|1564c2c6-21e0-32e1-91b8-a6371a2a9f6c"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798798796.1294718,
+  "last_check": 1798799703.8807192,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-31"
