@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/company-news/okta-stock-hits-52week-high-at-24854-usd-93CH-5107454",
-    "AI|https://www.investing.com/news/company-news/terreno-buys-alexandria-virginia-industrial-property-for-66m-93CH-5107441",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/banks-tighten-cyber-defences-amid-wave-of-yearend-attacks-5107437",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/pharma-sector-to-expand-ai-use-in-clinical-trials-despite-modest-gains-globaldata-5107444",
     "Cybersecurity|https://www.investing.com/news/company-news/avepoint-inc-stock-hits-52week-high-at-2008-usd-93CH-5107448",
     "Cybersecurity|https://www.investing.com/news/company-news/oncolytics-biotech-inc-stock-hits-52week-high-at-736-usd-93CH-5107449",
@@ -5000,7 +4997,10 @@
     "SG Banks|https://www.investing.com/news/stock-market-news/moderna-easily-the-best-sp-500-stock-performer-of-2026-fair-isaac-tops-losers-5109706",
     "SG Banks|https://www.investing.com/news/stock-market-news/byd-ends-2026-as-brazils-fourthlargest-automaker-nearly-doubling-market-share-5109707",
     "Watchlist|https://www.investing.com/news/stock-market-news/moderna-easily-the-best-sp-500-stock-performer-of-2026-fair-isaac-tops-losers-5109706",
-    "Watchlist|https://www.investing.com/news/stock-market-news/byd-ends-2026-as-brazils-fourthlargest-automaker-nearly-doubling-market-share-5109707"
+    "Watchlist|https://www.investing.com/news/stock-market-news/byd-ends-2026-as-brazils-fourthlargest-automaker-nearly-doubling-market-share-5109707",
+    "AI|ed920bd1-a96a-34ed-a68f-83cd56277375",
+    "Watchlist|ed920bd1-a96a-34ed-a68f-83cd56277375",
+    "Crypto|126f934e-1073-3af3-9d16-7c66bc2acf72"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798822684.6806784,
+  "last_check": 1798823574.779372,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
