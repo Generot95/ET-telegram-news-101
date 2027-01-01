@@ -1,22 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/nrg-energy-shares-rise-on-12-gw-texas-gas-plant-deal-for-ai-hyperscaler-5107428",
-    "SG Banks|https://www.investing.com/news/sec-filings/clearone-extends-merger-deadline-with-cortigent-and-vivani-medical-by-30-days-93CH-5107429",
-    "SG Banks|https://www.investing.com/news/analyst-ratings/keybanc-flags-court-ruling-as-negative-for-coinbase-stock-neutral-for-robinhood-93CH-5107430",
-    "Watchlist|https://www.investing.com/news/company-news/solgel-technologies-renames-to-solgel-therapeutics-on-nasdaq-93CH-5107412",
-    "Watchlist|https://www.investing.com/news/company-news/china-sxt-pharmaceuticals-announces-1for4-share-consolidation-93CH-5107413",
-    "Watchlist|https://www.investing.com/news/stock-market-news/rafael-holdings-stock-drops-32-on-12m-rights-offering-plan-5107414",
-    "Watchlist|https://www.investing.com/news/stock-market-news/permian-basin-royalty-trust-stock-rises-on-250m-buyback-plan-5107416",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/castle-biosciences-stock-rating-reiterated-by-rothmkm-on-cms-pricing-clarity-93CH-5107417",
-    "Watchlist|https://www.investing.com/news/stock-market-news/snapchat-parent-settles-with-states-over-claims-of-harm-to-teen-mental-health-5107427",
-    "Watchlist|https://www.investing.com/news/stock-market-news/nrg-energy-shares-rise-on-12-gw-texas-gas-plant-deal-for-ai-hyperscaler-5107428",
-    "Watchlist|https://www.investing.com/news/sec-filings/clearone-extends-merger-deadline-with-cortigent-and-vivani-medical-by-30-days-93CH-5107429",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/keybanc-flags-court-ruling-as-negative-for-coinbase-stock-neutral-for-robinhood-93CH-5107430",
-    "AI|508d8031-f3c3-3a27-bf5b-9ffe652b710a",
-    "AI|7d86336b-ecc7-3f2b-a22a-6f0f80c1730b",
-    "SG Banks|9d08abf7-c7dd-3235-a5a5-92e9729eadcc",
-    "Watchlist|508d8031-f3c3-3a27-bf5b-9ffe652b710a",
     "Watchlist|03911951-5b05-3b54-bd89-807eb54648ea",
     "War|495591f8-9565-3ed2-b9a9-4dfa99435d29",
     "Watchlist|4fa35c44-5eab-37bc-89d8-26ff8d6ccbc8",
@@ -5000,78 +4984,94 @@
     "Cybersecurity|WP-MKTW-0005399979",
     "Watchlist|890528db-ed9d-381f-982c-36356e000a70",
     "Watchlist|c7cb72ff-e175-386e-9b28-70f1473d7583",
-    "Watchlist|770b2196-9212-3b9c-9c74-9755550aa857"
+    "Watchlist|770b2196-9212-3b9c-9c74-9755550aa857",
+    "AI|73f2ffa3-e2d6-36a3-9d63-74c96a2475d2",
+    "Crypto|1a454548-9b76-305f-9f34-f0bd1dc46a65",
+    "Watchlist|73f2ffa3-e2d6-36a3-9d63-74c96a2475d2",
+    "AI|d72588ee-8149-3726-bbf3-6ea79ca66496",
+    "Watchlist|d72588ee-8149-3726-bbf3-6ea79ca66496",
+    "Watchlist|dd4e09a3-1938-389a-a3a5-ec6dbde047b2",
+    "AI|dd4e09a3-1938-389a-a3a5-ec6dbde047b2",
+    "AI|5980b00d-3870-3451-a742-4079478e4119",
+    "AI|f10f6f63-e3ea-3d0f-90b7-b5ef4e7bbd26",
+    "AI|99550981-4ad9-35ad-a4a4-05169ae0b3a6",
+    "AI|dc01d057-79d5-3014-b46f-18cc4fac78fb",
+    "Watchlist|f10f6f63-e3ea-3d0f-90b7-b5ef4e7bbd26",
+    "Watchlist|99550981-4ad9-35ad-a4a4-05169ae0b3a6",
+    "Watchlist|dc01d057-79d5-3014-b46f-18cc4fac78fb",
+    "Watchlist|5980b00d-3870-3451-a742-4079478e4119",
+    "SG Banks|9d08abf7-c7dd-3235-a5a5-92e9729eadcc"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
   "earnings": {
     "AMD": {
       "ts": 1801602000,
-      "fetched": 1798731941.0069249
+      "fetched": 1798818391.5155609
     },
     "NVDA": {
       "ts": 1803502800,
-      "fetched": 1798731941.0069249
+      "fetched": 1798818391.5155609
     },
     "CRWD": {
       "ts": 1803994200,
-      "fetched": 1798731941.0069249
+      "fetched": 1798818391.5155609
     },
     "MSFT": {
       "ts": 1801083600,
-      "fetched": 1798731941.0069249
+      "fetched": 1798818391.5155609
     },
     "INTU": {
       "ts": 1803589200,
-      "fetched": 1798731941.0069249
+      "fetched": 1798818391.5155609
     },
     "BRK-B": {
       "ts": 1803895200,
-      "fetched": 1798731941.0069249
+      "fetched": 1798818391.5155609
     },
     "AMZN": {
       "ts": 1801774800,
-      "fetched": 1798731941.0069249
+      "fetched": 1798818391.5155609
     },
     "GOOG": {
       "ts": 1801688400,
-      "fetched": 1798731941.0069249
+      "fetched": 1798818391.5155609
     },
     "ZTS": {
       "ts": 1802352600,
-      "fetched": 1798731941.0069249
+      "fetched": 1798818391.5155609
     },
     "LIN": {
       "ts": 1801747800,
-      "fetched": 1798731941.0069249
+      "fetched": 1798818391.5155609
     },
     "VLO": {
       "ts": 1801143000,
-      "fetched": 1798731941.0069249
+      "fetched": 1798818391.5155609
     },
     "D05.SI": {
       "ts": 1802685600,
-      "fetched": 1798731941.0069249
+      "fetched": 1798818391.5155609
     },
     "O39.SI": {
       "ts": 1803636000,
-      "fetched": 1798731941.0069249
+      "fetched": 1798818391.5155609
     },
     "U11.SI": {
       "ts": 1803463200,
-      "fetched": 1798731941.0069249
+      "fetched": 1798818391.5155609
     },
     "A17U.SI": {
       "ts": 1801562400,
-      "fetched": 1798731941.0069249
+      "fetched": 1798818391.5155609
     },
     "HMN.SI": {
       "ts": 1801130400,
-      "fetched": 1798731941.0069249
+      "fetched": 1798818391.5155609
     },
     "JYEU.SI": {
       "ts": null,
-      "fetched": 1798731941.0069249
+      "fetched": 1798818391.5155609
     }
   },
   "earnings_notified": [
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798818085.6904147,
+  "last_check": 1798819004.1391943,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
