@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|https://www.investing.com/news/world-news/lindsay-clancy-returns-to-court-as-prosecutors-seek-to-bar-livestreaming-march-retrial-5107203",
-    "War|https://www.investing.com/news/world-news/exclusivetrump-was-briefed-on-israeli-intelligence-asserting-a-cuba-drone-threatsources-say-5106634",
-    "War|https://www.investing.com/news/world-news/factboxwhos-who-among-cubas-most-powerful-figures-5106984",
-    "War|https://www.investing.com/news/world-news/un-experts-condemn-us-military-strikes-on-cuba-5107256",
-    "War|https://www.investing.com/news/world-news/israel-to-advance-settlement-expansion-plans-in-the-occupied-west-bank-5107291",
-    "War|https://www.investing.com/news/world-news/pope-leo-calls-for-sincere-and-constructive-uscuba-talks-after-airstrikes-5107182",
-    "War|https://www.investing.com/news/world-news/trump-vows-free-cuba-as-he-defends-attack-at-summit-of-latin-american-allies-5107097",
     "War|https://www.investing.com/news/world-news/soccersantos-goalkeeper-diogenes-found-dead-after-speedboat-accident-5107315",
     "War|https://www.investing.com/news/world-news/russian-air-attack-strikes-buildings-in-kyiv-mayor-says-5106894",
     "War|https://www.investing.com/news/world-news/rightwing-violence-after-netanyahubacked-rallies-echoes-dark-israel-episodes-5107341",
@@ -5000,7 +4993,14 @@
     "Watchlist|/companies-markets/banking-finance/singapore-banks-may-lower-transaction-limits-will-compensate-cyberattack-linked-losses-abs",
     "Crypto|e97c21f5-8b1d-3a70-b5de-83c38c2a9c70",
     "AI|97da7541-95bb-3118-8cf3-a0780566938e",
-    "Watchlist|97da7541-95bb-3118-8cf3-a0780566938e"
+    "Watchlist|97da7541-95bb-3118-8cf3-a0780566938e",
+    "Watchlist|f03c2704-08ee-355b-b3f5-96c97a5ad827",
+    "Watchlist|bcbfef75-3e09-366f-822b-413271a96cfa",
+    "Crypto|dcd35997-58db-33e7-8160-7c4535ae43ef",
+    "AI|https://www.investing.com/news/stock-market-news/thursday-insider-buys-and-sells-energy-biotech-and-more-93CH-5109683",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/thursday-insider-buys-and-sells-energy-biotech-and-more-93CH-5109683",
+    "SG Banks|https://www.investing.com/news/stock-market-news/thursday-insider-buys-and-sells-energy-biotech-and-more-93CH-5109683",
+    "Watchlist|https://www.investing.com/news/stock-market-news/thursday-insider-buys-and-sells-energy-biotech-and-more-93CH-5109683"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798812574.234302,
+  "last_check": 1798813483.3411534,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
