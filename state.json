@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/us-defense-stocks-slip-premarket-as-trump-notes-extremely-good-cuba-talks-5107316",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/freedom-broker-initiates-shoulder-innovations-stock-with-buy-rating-93CH-5107317",
-    "Watchlist|https://www.investing.com/news/analyst-ratings/freedom-broker-initiates-treace-medical-stock-with-hold-5-target-93CH-5107318",
-    "Watchlist|https://www.investing.com/news/company-news/riot-platforms-extends-573m-facility-maturity-to-february-2027-93CH-5107324",
     "Watchlist|https://www.investing.com/news/company-news/magnera-adds-new-director-amid-engine-capital-cooperation-deal-93CH-5107325",
     "Watchlist|https://www.investing.com/news/company-news/aomc-raises-220m-completes-merger-and-expands-cook-islands-assets-93CH-5107326",
     "Watchlist|https://www.investing.com/news/company-news/aemetis-opens-rng-fueling-station-at-keyes-california-facility-93CH-5107327",
@@ -5000,7 +4996,11 @@
     "Iran|https://www.iranintl.com/en/202701018922",
     "Watchlist|e66d27b0-af68-374b-a99d-3a812d4dc87e",
     "Watchlist|7c0294ef-932c-3592-85dd-0bc49540ac3c",
-    "Watchlist|abc52be2-6ed0-30d3-9fe5-aac1c6424fb1"
+    "Watchlist|abc52be2-6ed0-30d3-9fe5-aac1c6424fb1",
+    "AI|e66d27b0-af68-374b-a99d-3a812d4dc87e",
+    "AI|abc52be2-6ed0-30d3-9fe5-aac1c6424fb1",
+    "AI|7c0294ef-932c-3592-85dd-0bc49540ac3c",
+    "Watchlist|f7664cd2-9f37-3cdd-aca0-8a2a3138ea8e"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,8 +5091,8 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798800643.5207248,
+  "last_check": 1798801574.7048774,
   "last_board": "2026-10-27",
   "commands_version": 9,
-  "last_report": "2026-12-31"
+  "last_report": "2027-01-01"
 }
