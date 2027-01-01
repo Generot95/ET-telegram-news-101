@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|245bcb83-78f9-32ba-9bf8-f6b34ced94dd",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/newton-golf-company-shareholders-elect-directors-and-approve-auditor-at-annual-meeting-93CH-5107293",
-    "Cybersecurity|https://www.investing.com/news/company-news/nesr-acquires-majority-stake-in-salttech-desalination-firm-93CH-5107294",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-018-5107295",
-    "Cybersecurity|https://www.investing.com/news/economy-news/markets-in-2026-bombs-bonds-and-bots-5107292",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/oracle-vs-microsoft-comparing-ai-valuations-and-investment-cases-93CH-5107298",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-okta-stock-surging-today-93CH-5107304",
     "Cybersecurity|https://www.investing.com/news/company-news/quantum-x-labs-tests-encryption-tech-on-rigetti-108qubit-processor-93CH-5107305",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-zscaler-stock-climbing-today-93CH-5107306",
@@ -5000,7 +4994,13 @@
     "Watchlist|/companies-markets/china-vows-countermeasures-over-us-law-banning-chinese-cars",
     "AI|4f21fe61-3ded-35ba-8cc6-e5e2ac1ed1a8",
     "Crypto|7a85c2de-ad83-31ff-90f1-b6ee783f71fe",
-    "Watchlist|4f21fe61-3ded-35ba-8cc6-e5e2ac1ed1a8"
+    "Watchlist|4f21fe61-3ded-35ba-8cc6-e5e2ac1ed1a8",
+    "AI|b8c31cce-6e8e-3b50-9c9d-cff30ac381ed",
+    "Watchlist|b8c31cce-6e8e-3b50-9c9d-cff30ac381ed",
+    "SG Banks|/international/global/china-vows-countermeasures-over-us-law-banning-chinese-cars",
+    "Watchlist|/international/global/china-vows-countermeasures-over-us-law-banning-chinese-cars",
+    "SG Banks|/companies-markets/totalenergies-invest-another-us166-million-jv-indias-adani-green",
+    "Watchlist|/companies-markets/totalenergies-invest-another-us166-million-jv-indias-adani-green"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798784985.712738,
+  "last_check": 1798785899.7178526,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-31"
