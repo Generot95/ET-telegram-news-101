@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/company-news/piper-sandler-stock-hits-52week-low-at-535-usd-93CH-5107493",
-    "Cybersecurity|https://www.investing.com/news/company-news/cabot-stock-hits-52week-low-at-6165-usd-93CH-5107507",
     "Cybersecurity|https://www.investing.com/news/company-news/nuran-wireless-launches-share-buyback-of-up-to-5-of-shares-93CH-5107512",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-sentinelone-stock-surging-today-93CH-5107514",
     "SG Banks|https://www.investing.com/news/stock-market-news/swiss-bank-julius-baer-settles-madofflinked-legal-dispute-5107497",
@@ -5000,7 +4998,9 @@
     "AI|aac39cc7-b882-3cd4-aa8d-bbd4e40b6343",
     "AI|5e0b7fe8-51a3-3283-98ad-1d2ccff99e70",
     "Watchlist|aac39cc7-b882-3cd4-aa8d-bbd4e40b6343",
-    "Watchlist|5e0b7fe8-51a3-3283-98ad-1d2ccff99e70"
+    "Watchlist|5e0b7fe8-51a3-3283-98ad-1d2ccff99e70",
+    "Crypto|6301108a-ae62-3e3d-bff6-f830820e68c2",
+    "Iran|https://www.iranintl.com/en/202701013113"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798840155.2876534,
+  "last_check": 1798841086.974641,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
