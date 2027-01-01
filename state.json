@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|WP-MKTW-0004179843",
-    "Watchlist|WP-MKTW-0004255367",
-    "AI|3be5bbe8-e826-3510-8514-2dd61256139e",
-    "War|3717a7e1-5c82-3f65-b0f8-fb7374ca1b73",
-    "AI|6525dc60-99b5-3fb6-86d2-a9a217610130",
-    "Watchlist|5425513b-6829-31c8-9e05-f4919925f5ef",
-    "Watchlist|6525dc60-99b5-3fb6-86d2-a9a217610130",
-    "Watchlist|3be5bbe8-e826-3510-8514-2dd61256139e",
-    "War|6c75c15f-6dcc-34ee-b5f6-fb088e095189",
-    "Crypto|482a3a27-333e-316a-b3d8-5840b1dab888",
-    "AI|b71fad9a-118f-3bbf-a2dd-6965f5f6e93a",
     "Watchlist|b71fad9a-118f-3bbf-a2dd-6965f5f6e93a",
     "AI|542e5087-2578-36c4-b741-25da2ae2a8ee",
     "Watchlist|542e5087-2578-36c4-b741-25da2ae2a8ee",
@@ -5000,7 +4989,18 @@
     "Watchlist|e1b0a531-3d83-38c6-b693-bccd2ee5f97d",
     "Watchlist|WP-MKTW-0003805097",
     "Watchlist|WP-MKTW-0003853114",
-    "Watchlist|WP-MKTW-0003853112"
+    "Watchlist|WP-MKTW-0003853112",
+    "AI|b53afee6-0bf6-404e-adc1-8ca87ce56539",
+    "Watchlist|b53afee6-0bf6-404e-adc1-8ca87ce56539",
+    "Watchlist|WP-MKTW-0004179843",
+    "Watchlist|WP-MKTW-0004255367",
+    "AI|https://www.investing.com/news/economy-news/binance-wallet-suspends-crypto-relay-services-after-security-incident-5109676",
+    "Cybersecurity|https://www.investing.com/news/economy-news/binance-wallet-suspends-crypto-relay-services-after-security-incident-5109676",
+    "SG Banks|https://www.investing.com/news/economy-news/binance-wallet-suspends-crypto-relay-services-after-security-incident-5109676",
+    "Watchlist|https://www.investing.com/news/economy-news/binance-wallet-suspends-crypto-relay-services-after-security-incident-5109676",
+    "AI|c64a9847-e6ea-3279-9c7a-64b4a09a472b",
+    "Watchlist|c64a9847-e6ea-3279-9c7a-64b4a09a472b",
+    "Crypto|c53fe6f6-14d0-371b-a19a-6d75eb1e5ea2"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798805226.1197555,
+  "last_check": 1798806151.8266933,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
