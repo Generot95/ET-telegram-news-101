@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|2d1a31ed-bac7-3448-b242-6c6f0bc3560b",
-    "AI|b6f6de2e-082a-3674-8c84-c8c93ad332a6",
-    "Cybersecurity|b6f6de2e-082a-3674-8c84-c8c93ad332a6",
-    "Watchlist|b6f6de2e-082a-3674-8c84-c8c93ad332a6",
     "Watchlist|2d1a31ed-bac7-3448-b242-6c6f0bc3560b",
     "War|19d44819-2739-3987-aa2c-a3a0a5d2b986",
     "AI|d72e4153-486d-309d-a471-b11850614b40",
@@ -5000,7 +4996,11 @@
     "SG Banks|https://www.investing.com/news/world-news/at-least-29-members-of-colombia-armed-group-killed-in-bombing-president-says-5109716",
     "Watchlist|https://www.investing.com/news/politics-news/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-5109713",
     "Watchlist|https://www.investing.com/news/world-news/prolonged-winter-storm-drenches-california-on-new-years-day-5109677",
-    "Watchlist|https://www.investing.com/news/world-news/at-least-29-members-of-colombia-armed-group-killed-in-bombing-president-says-5109716"
+    "Watchlist|https://www.investing.com/news/world-news/at-least-29-members-of-colombia-armed-group-killed-in-bombing-president-says-5109716",
+    "Cybersecurity|3d412ba7-1981-3317-9695-ccb10997edf1",
+    "AI|fa0c404c-807e-3654-a6d9-273f8bd40b97",
+    "Watchlist|54303dad-57cf-3bb4-92cb-16aa40c5ae11",
+    "Crypto|3080f0f3-05a2-30a1-8d14-37df14a9bfb8"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798834664.97259,
+  "last_check": 1798835583.0711856,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
