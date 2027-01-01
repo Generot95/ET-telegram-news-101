@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/cybersecurity-stocks-rise-premarket-as-aidriven-attacks-escalate-5107244",
-    "Watchlist|https://www.investing.com/news/stock-market-news/morgan-stanley-top-pick-calls-back-resilient-earnings-and-warn-on-china-weakness-5107245",
-    "Watchlist|https://www.investing.com/news/stock-market-news/jpmorgan-shakes-up-emea-mining-ratings-with-top-picks-for-2027-5107257",
-    "Watchlist|https://www.investing.com/news/sec-filings/jasper-therapeutics-shareholders-approve-conversion-proposals-and-board-appointment-93CH-5107261",
-    "Crypto|05a587d5-357b-314a-bd88-d2dae048de87",
     "AI|39c7c028-6e4f-3017-b105-1dfe26c89dd6",
     "AI|a6d57894-b1b4-3cd1-b3bc-67d48125cfca",
     "AI|b69d2880-a7ec-34e9-9733-a92756aa5495",
@@ -5000,7 +4995,12 @@
     "SG Banks|https://www.investing.com/news/insider-trading-news/glenbrook-capital-buys-41454-in-senestech-stock-93CH-5109605",
     "SG Banks|https://www.investing.com/news/company-news/cathie-woods-ark-sells-amazon-stock-buys-bullish-and-coinbase-93CH-5109606",
     "Watchlist|https://www.investing.com/news/insider-trading-news/glenbrook-capital-buys-41454-in-senestech-stock-93CH-5109605",
-    "Watchlist|https://www.investing.com/news/company-news/cathie-woods-ark-sells-amazon-stock-buys-bullish-and-coinbase-93CH-5109606"
+    "Watchlist|https://www.investing.com/news/company-news/cathie-woods-ark-sells-amazon-stock-buys-bullish-and-coinbase-93CH-5109606",
+    "War|d33be53b-84d1-3345-ad65-9b0289f8cb4c",
+    "AI|d33be53b-84d1-3345-ad65-9b0289f8cb4c",
+    "Watchlist|d33be53b-84d1-3345-ad65-9b0289f8cb4c",
+    "Crypto|af3df258-ca84-3727-bb6d-79e1a806aa24",
+    "SG Banks|https://www.straitstimes.com/business/sovereign-funds-cut-us-investments-as-asia-and-ai-attract-more-capital"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798767491.683875,
+  "last_check": 1798768404.526974,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-31"
