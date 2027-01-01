@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "War|https://www.investing.com/news/commodities-news/european-gas-edges-lower-near-4month-lows-yet-caps-best-year-since-2021-5107274",
-    "AI|https://www.investing.com/news/insider-trading-news/permafix-director-kerry-duggan-sells-87857-in-stock-93CH-5107264",
-    "AI|https://www.investing.com/news/stock-market-news/4-cybersecurity-stocks-to-buy-in-the-sectors-new-golden-age-5107268",
-    "AI|https://www.investing.com/news/stock-market-news/premarket-movers-cybersecurity-stocks-jump-northrop-grumman-roper-slide-5107269",
-    "AI|https://www.investing.com/news/commodities-news/european-gas-edges-lower-near-4month-lows-yet-caps-best-year-since-2021-5107274",
-    "Crypto|d0d29cbf-ceb8-3d7b-9888-8876e44a70f8",
-    "Cybersecurity|https://www.investing.com/news/insider-trading-news/permafix-director-kerry-duggan-sells-87857-in-stock-93CH-5107264",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/4-cybersecurity-stocks-to-buy-in-the-sectors-new-golden-age-5107268",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/premarket-movers-cybersecurity-stocks-jump-northrop-grumman-roper-slide-5107269",
     "Cybersecurity|https://www.investing.com/news/commodities-news/european-gas-edges-lower-near-4month-lows-yet-caps-best-year-since-2021-5107274",
@@ -5000,7 +4993,14 @@
     "SG Banks|WP-MKTW-0004255367",
     "Watchlist|dc1df1d5-2434-3874-af07-825dc5292fbb",
     "SG Banks|https://www.straitstimes.com/business/m1-starhub-merger-a-good-trade-for-keppel-non-cash-loss-does-not-suggest-weaker-returns-ceo",
-    "War|4679a6b0-dac5-3809-ba94-58ce5a3b11dd"
+    "War|4679a6b0-dac5-3809-ba94-58ce5a3b11dd",
+    "Crypto|3ffef828-9d71-3527-82b1-e94522db8819",
+    "AI|https://www.investing.com/news/insider-trading-news/sailpoint-director-james-hagan-sells-378450-in-common-stock-93CH-5109628",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/sailpoint-director-james-hagan-sells-378450-in-common-stock-93CH-5109628",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/sailpoint-director-james-hagan-sells-378450-in-common-stock-93CH-5109628",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/sailpoint-director-james-hagan-sells-378450-in-common-stock-93CH-5109628",
+    "SG Banks|https://www.channelnewsasia.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-6745566",
+    "Watchlist|ac871779-cfc0-35a6-bcfe-2d0041f720fb"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798773032.2195163,
+  "last_check": 1798773966.6126852,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-31"
