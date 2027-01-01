@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|71289e5d-1d5c-3903-9105-d0970bedf982",
     "AI|75d9a272-09ae-450d-a9d2-4b07d3eabd75",
     "Crypto|bebe2497-25a2-358c-95de-0d981e5d1a5c",
     "SG Banks|https://www.channelnewsasia.com/business/dollar-gains-fed-meeting-minutes-6743421",
@@ -5000,7 +4999,8 @@
     "AI|8609b640-871a-3510-8f50-7f2c0d2148c5",
     "Watchlist|8609b640-871a-3510-8f50-7f2c0d2148c5",
     "SG Banks|/companies-markets/capital-markets-currencies/sp-500-nasdaq-open-higher-ai-stocks-recover-fed-minutes",
-    "Watchlist|/companies-markets/capital-markets-currencies/sp-500-nasdaq-open-higher-ai-stocks-recover-fed-minutes"
+    "Watchlist|/companies-markets/capital-markets-currencies/sp-500-nasdaq-open-higher-ai-stocks-recover-fed-minutes",
+    "Crypto|6c8b3f80-2db7-36fc-8302-d2ea4614cd03"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798844768.033848,
+  "last_check": 1798845686.799722,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
