@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/company-news/quantum-x-labs-tests-encryption-tech-on-rigetti-108qubit-processor-93CH-5107305",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-zscaler-stock-climbing-today-93CH-5107306",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/canada-futures-flat-ahead-of-fed-minutes-tests-tsxs-12-annual-rally-5107307",
     "SG Banks|https://www.investing.com/news/sec-filings/newton-golf-company-shareholders-elect-directors-and-approve-auditor-at-annual-meeting-93CH-5107293",
@@ -5000,7 +4999,8 @@
     "Watchlist|/international/global/china-vows-countermeasures-over-us-law-banning-chinese-cars",
     "SG Banks|/companies-markets/totalenergies-invest-another-us166-million-jv-indias-adani-green",
     "Watchlist|/companies-markets/totalenergies-invest-another-us166-million-jv-indias-adani-green",
-    "Watchlist|3b92aba4-5d69-3688-b76c-9be4691f39e0"
+    "Watchlist|3b92aba4-5d69-3688-b76c-9be4691f39e0",
+    "SG Banks|https://www.straitstimes.com/business/cdl-launches-luxury-apartments-in-shanghais-xintiandi-at-average-4076-psf"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798787745.236856,
+  "last_check": 1798788684.1956177,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-31"
