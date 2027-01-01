@@ -1,16 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/nrg-energy-shares-rise-on-12-gw-texas-gas-plant-deal-for-ai-hyperscaler-5107428",
-    "AI|https://www.investing.com/news/sec-filings/clearone-extends-merger-deadline-with-cortigent-and-vivani-medical-by-30-days-93CH-5107429",
-    "AI|https://www.investing.com/news/analyst-ratings/keybanc-flags-court-ruling-as-negative-for-coinbase-stock-neutral-for-robinhood-93CH-5107430",
-    "AI|https://www.investing.com/news/stock-market-news/tuesday-insider-moves-top-buys-and-sells-in-us-stocks-93CH-5107407",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-sk-hynix-stock-climbing-today-93CH-5107408",
-    "Cybersecurity|https://www.investing.com/news/company-news/solgel-technologies-renames-to-solgel-therapeutics-on-nasdaq-93CH-5107412",
-    "Cybersecurity|https://www.investing.com/news/company-news/china-sxt-pharmaceuticals-announces-1for4-share-consolidation-93CH-5107413",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/rafael-holdings-stock-drops-32-on-12m-rights-offering-plan-5107414",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/permian-basin-royalty-trust-stock-rises-on-250m-buyback-plan-5107416",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/castle-biosciences-stock-rating-reiterated-by-rothmkm-on-cms-pricing-clarity-93CH-5107417",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/snapchat-parent-settles-with-states-over-claims-of-harm-to-teen-mental-health-5107427",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/nrg-energy-shares-rise-on-12-gw-texas-gas-plant-deal-for-ai-hyperscaler-5107428",
     "Cybersecurity|https://www.investing.com/news/sec-filings/clearone-extends-merger-deadline-with-cortigent-and-vivani-medical-by-30-days-93CH-5107429",
@@ -5000,7 +4990,17 @@
     "SG Banks|https://www.channelnewsasia.com/business/italian-utility-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack-6745936",
     "Iran|https://www.iranintl.com/en/202701017142",
     "Cybersecurity|d93cb3fe-3dce-368e-95be-f69ff7d32d37",
-    "Watchlist|d93cb3fe-3dce-368e-95be-f69ff7d32d37"
+    "Watchlist|d93cb3fe-3dce-368e-95be-f69ff7d32d37",
+    "AI|5469f528-3f1a-383a-96fd-1a374a9bceaa",
+    "Watchlist|5469f528-3f1a-383a-96fd-1a374a9bceaa",
+    "AI|https://www.investing.com/news/company-news/nvidia-sale-by-cleo-fields-tops-reported-stock-transactions-93CH-5109701",
+    "Cybersecurity|https://www.investing.com/news/company-news/nvidia-sale-by-cleo-fields-tops-reported-stock-transactions-93CH-5109701",
+    "SG Banks|https://www.investing.com/news/company-news/nvidia-sale-by-cleo-fields-tops-reported-stock-transactions-93CH-5109701",
+    "Watchlist|https://www.investing.com/news/company-news/nvidia-sale-by-cleo-fields-tops-reported-stock-transactions-93CH-5109701",
+    "War|fa8d58a5-20ce-392d-97fd-a658f388b65e",
+    "Crypto|d2c9e44a-566e-3407-a541-532c2c0cef1c",
+    "Watchlist|afd13762-96b5-3ef9-8f24-5378c39a50ec",
+    "AI|afd13762-96b5-3ef9-8f24-5378c39a50ec"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798816246.6657157,
+  "last_check": 1798817183.5356183,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
