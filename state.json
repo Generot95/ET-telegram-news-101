@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/canada-futures-flat-ahead-of-fed-minutes-tests-tsxs-12-annual-rally-5107307",
-    "SG Banks|https://www.investing.com/news/sec-filings/newton-golf-company-shareholders-elect-directors-and-approve-auditor-at-annual-meeting-93CH-5107293",
-    "SG Banks|https://www.investing.com/news/company-news/nesr-acquires-majority-stake-in-salttech-desalination-firm-93CH-5107294",
     "SG Banks|https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-018-5107295",
     "SG Banks|https://www.investing.com/news/economy-news/markets-in-2026-bombs-bonds-and-bots-5107292",
     "SG Banks|https://www.investing.com/news/stock-market-news/oracle-vs-microsoft-comparing-ai-valuations-and-investment-cases-93CH-5107298",
@@ -5000,7 +4997,10 @@
     "Watchlist|/companies-markets/totalenergies-invest-another-us166-million-jv-indias-adani-green",
     "Watchlist|3b92aba4-5d69-3688-b76c-9be4691f39e0",
     "SG Banks|https://www.straitstimes.com/business/cdl-launches-luxury-apartments-in-shanghais-xintiandi-at-average-4076-psf",
-    "War|f675dbd0-15d2-38c2-acb1-33564723106a"
+    "War|f675dbd0-15d2-38c2-acb1-33564723106a",
+    "AI|a55bac91-fdd4-36f7-a311-d81baf0db722",
+    "Crypto|a55bac91-fdd4-36f7-a311-d81baf0db722",
+    "Watchlist|a55bac91-fdd4-36f7-a311-d81baf0db722"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798789579.3991027,
+  "last_check": 1798790493.577381,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-31"
