@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/premarket-movers-cybersecurity-stocks-jump-northrop-grumman-roper-slide-5107269",
-    "Watchlist|https://www.investing.com/news/commodities-news/european-gas-edges-lower-near-4month-lows-yet-caps-best-year-since-2021-5107274",
-    "Crypto|57b81352-29cd-39e5-97ac-bcd28bee9d72",
-    "AI|1aa1cb4e-ce59-3cb7-9f29-8b130339e4bc",
-    "Watchlist|1aa1cb4e-ce59-3cb7-9f29-8b130339e4bc",
-    "AI|586bca96-40c9-3054-81e5-14aefc7e7f68",
-    "SG Banks|/companies-markets/battered-bitcoin-braces-us9-billion-christmas-options-expiry",
-    "SG Banks|https://www.channelnewsasia.com/business/japans-smbc-set-invest-up-57-billion-in-indias-yes-bank-in-record-cross-border-deal-6742986",
     "Watchlist|586bca96-40c9-3054-81e5-14aefc7e7f68",
     "War|9f402e0c-150f-3997-bb83-5c567ddb2d55",
     "AI|25551e92-d62a-34dc-a2e4-cb1ca009c9be",
@@ -5000,7 +4992,15 @@
     "War|718477ad-cbe8-35a0-9f2a-b3102d572e2e",
     "Watchlist|e90a383e-ef87-3a62-8739-b288bcbb4807",
     "AI|e90a383e-ef87-3a62-8739-b288bcbb4807",
-    "Iran|https://www.iranintl.com/en/202701014883"
+    "Iran|https://www.iranintl.com/en/202701014883",
+    "Crypto|72d79850-476e-3c33-8b49-8ac5acb402fd",
+    "War|https://www.investing.com/news/world-news/trump-says-administration-is-working-to-get-americans-out-of-cuba-nbc-news-reports-5109019",
+    "War|https://www.investing.com/news/world-news/zelenskiy-tells-ukrainians-to-take-pride-in-wartime-accomplishments-5109444",
+    "War|https://www.investing.com/news/world-news/trump-signs-order-to-end-money-transfers-to-somalia-from-us-white-house-says-5108428",
+    "War|https://www.investing.com/news/world-news/trump-urges-use-of-cold-warera-law-to-probe-those-accused-of-ties-to-cuban-government-5109404",
+    "War|https://www.investing.com/news/world-news/taiwan-president-says-taiwan-is-taiwan-china-is-china-after-trump-remark-5109614",
+    "SG Banks|/companies-markets/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents",
+    "Watchlist|/companies-markets/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798775787.137817,
+  "last_check": 1798776701.462502,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-31"
