@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|510bcb4e-d99b-33a6-8e47-5116e465e3b0",
-    "SG Banks|68937ba2-ad02-3caf-8a2a-e01bb86220a9",
-    "Watchlist|d72e4153-486d-309d-a471-b11850614b40",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-sentinelone-stock-surging-today-93CH-5107514",
-    "AI|https://www.investing.com/news/stock-market-news/swiss-bank-julius-baer-settles-madofflinked-legal-dispute-5107497",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-akamai-technologies-stock-rallying-today-93CH-5107515",
     "AI|https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-030-5107517",
     "AI|https://www.investing.com/news/analyst-ratings/evercore-isi-keeps-fermi-stock-rating-11-target-on-texas-deal-93CH-5107518",
     "AI|https://www.investing.com/news/stock-market-news/why-is-cloudflare-stock-surging-today-93CH-5107520",
@@ -5000,7 +4994,13 @@
     "Crypto|eda71c39-e6e1-3219-b3d8-b4d57feda323",
     "Iran|https://www.iranintl.com/en/202701011985",
     "AI|7b57144b-950b-3ad9-af99-574158fae266",
-    "Watchlist|7b57144b-950b-3ad9-af99-574158fae266"
+    "Watchlist|7b57144b-950b-3ad9-af99-574158fae266",
+    "War|b0649d37-95d1-30a8-a779-4f82f6644de9",
+    "SG Banks|510bcb4e-d99b-33a6-8e47-5116e465e3b0",
+    "SG Banks|68937ba2-ad02-3caf-8a2a-e01bb86220a9",
+    "Crypto|f1462b54-7d28-30ff-bc8a-fa15a9095ad0",
+    "SG Banks|https://www.straitstimes.com/business/invest/start-the-new-year-by-planning-to-have-enough-money-for-retirement",
+    "Watchlist|442e6592-846f-38a2-93a6-8f0050431f1b"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798836492.5259411,
+  "last_check": 1798837413.1454947,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
