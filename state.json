@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|d9dc5468-860c-3c08-9e55-a8bf3d5b7ee9",
-    "Watchlist|a3773676-d3b2-3c75-b886-591df191c198",
-    "Watchlist|5f7f836b-ca4e-3fe4-8290-227e4daf52ab",
-    "SG Banks|https://www.channelnewsasia.com/business/explainer-what-we-know-about-hack-hit-googles-ai-models-6743401",
-    "SG Banks|/companies-markets/mas-fines-cimb-cgsi-raffles-family-office-regulatory-breaches-penalties-total-s5-5-million",
-    "Watchlist|/companies-markets/mas-fines-cimb-cgsi-raffles-family-office-regulatory-breaches-penalties-total-s5-5-million",
     "War|49c07d7c-b709-39ac-9101-b6f1775dbaef",
     "War|6c1e2302-f881-3ca5-b08a-e40bb01e30c8",
     "AI|187ebb75-0aef-4c7f-a3a6-829e16b772cc",
@@ -5000,7 +4994,13 @@
     "Cybersecurity|https://www.investing.com/news/analyst-ratings/goldman-sachs-names-its-top-copper-stock-after-us-announces-15-tariff-5109715",
     "SG Banks|https://www.investing.com/news/analyst-ratings/goldman-sachs-names-its-top-copper-stock-after-us-announces-15-tariff-5109715",
     "Watchlist|https://www.investing.com/news/analyst-ratings/goldman-sachs-names-its-top-copper-stock-after-us-announces-15-tariff-5109715",
-    "Iran|https://www.iranintl.com/en/202612281850"
+    "Iran|https://www.iranintl.com/en/202612281850",
+    "AI|69169607-3dbe-31f1-a1dd-1841b45e8b3d",
+    "Watchlist|69169607-3dbe-31f1-a1dd-1841b45e8b3d",
+    "AI|81e07fbd-81a2-341e-b28e-018f222b428c",
+    "Crypto|81e07fbd-81a2-341e-b28e-018f222b428c",
+    "Watchlist|81e07fbd-81a2-341e-b28e-018f222b428c",
+    "SG Banks|/companies-markets/mas-fines-cimb-cgsi-raffles-family-office-regulatory-breaches-penalties-total-s5-5-million"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798832829.7259357,
+  "last_check": 1798833739.1773276,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
