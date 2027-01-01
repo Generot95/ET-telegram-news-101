@@ -1,15 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|569eed8e-16dc-493b-9f98-99eb410f8789",
-    "AI|https://www.investing.com/news/stock-market-news/banks-tighten-cyber-defences-amid-wave-of-yearend-attacks-5107437",
-    "AI|https://www.investing.com/news/stock-market-news/pharma-sector-to-expand-ai-use-in-clinical-trials-despite-modest-gains-globaldata-5107444",
-    "AI|https://www.investing.com/news/company-news/avepoint-inc-stock-hits-52week-high-at-2008-usd-93CH-5107448",
-    "AI|https://www.investing.com/news/company-news/oncolytics-biotech-inc-stock-hits-52week-high-at-736-usd-93CH-5107449",
-    "AI|https://www.investing.com/news/company-news/blackberry-stock-hits-52week-high-at-137-usd-93CH-5107450",
-    "AI|https://www.investing.com/news/company-news/riskified-stock-hits-52week-high-at-1121-usd-93CH-5107451",
-    "AI|https://www.investing.com/news/company-news/sailpoint-stock-hits-alltime-high-at-2895-usd-93CH-5107452",
-    "AI|https://www.investing.com/news/company-news/supernus-stock-hits-alltime-high-at-3423-usd-93CH-5107453",
     "AI|https://www.investing.com/news/company-news/okta-stock-hits-52week-high-at-24854-usd-93CH-5107454",
     "AI|https://www.investing.com/news/company-news/terreno-buys-alexandria-virginia-industrial-property-for-66m-93CH-5107441",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/banks-tighten-cyber-defences-amid-wave-of-yearend-attacks-5107437",
@@ -5000,7 +4991,16 @@
     "Watchlist|5dee2cdd-6e23-38e9-bf80-845ea56d0853",
     "AI|f8d8f6bb-811d-38e8-8ddb-16c2215237eb",
     "Cybersecurity|b3648f27-12bd-3b59-9f1b-72a5e66a0c9e",
-    "Watchlist|f8d8f6bb-811d-38e8-8ddb-16c2215237eb"
+    "Watchlist|f8d8f6bb-811d-38e8-8ddb-16c2215237eb",
+    "SG Banks|https://www.channelnewsasia.com/business/byd-ends-2026-brazils-fourth-largest-automaker-nearly-doubling-market-share-6746021",
+    "AI|https://www.investing.com/news/stock-market-news/moderna-easily-the-best-sp-500-stock-performer-of-2026-fair-isaac-tops-losers-5109706",
+    "AI|https://www.investing.com/news/stock-market-news/byd-ends-2026-as-brazils-fourthlargest-automaker-nearly-doubling-market-share-5109707",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/moderna-easily-the-best-sp-500-stock-performer-of-2026-fair-isaac-tops-losers-5109706",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/byd-ends-2026-as-brazils-fourthlargest-automaker-nearly-doubling-market-share-5109707",
+    "SG Banks|https://www.investing.com/news/stock-market-news/moderna-easily-the-best-sp-500-stock-performer-of-2026-fair-isaac-tops-losers-5109706",
+    "SG Banks|https://www.investing.com/news/stock-market-news/byd-ends-2026-as-brazils-fourthlargest-automaker-nearly-doubling-market-share-5109707",
+    "Watchlist|https://www.investing.com/news/stock-market-news/moderna-easily-the-best-sp-500-stock-performer-of-2026-fair-isaac-tops-losers-5109706",
+    "Watchlist|https://www.investing.com/news/stock-market-news/byd-ends-2026-as-brazils-fourthlargest-automaker-nearly-doubling-market-share-5109707"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798821756.374796,
+  "last_check": 1798822684.6806784,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
