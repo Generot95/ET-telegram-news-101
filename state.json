@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|9c4625ed-6ec3-3789-809f-81cb33db0365",
-    "Watchlist|9c4625ed-6ec3-3789-809f-81cb33db0365",
     "Watchlist|b060ec85-f626-3fca-98af-874249e0df3c",
     "Watchlist|6d2097fe-21e8-378c-b0ac-31cfaa5e7df7",
     "AI|dfa5e0b9-9637-394d-82f2-87a7cd961388",
@@ -5000,7 +4998,9 @@
     "Cybersecurity|https://www.investing.com/news/stock-market-news/totalenergies-to-invest-166-mln-more-in-adani-green-jv-93CH-5109644",
     "SG Banks|https://www.investing.com/news/stock-market-news/totalenergies-to-invest-166-mln-more-in-adani-green-jv-93CH-5109644",
     "Watchlist|https://www.investing.com/news/stock-market-news/totalenergies-to-invest-166-mln-more-in-adani-green-jv-93CH-5109644",
-    "Crypto|9ce31475-22b8-3441-80c0-f4a931b57480"
+    "Crypto|9ce31475-22b8-3441-80c0-f4a931b57480",
+    "SG Banks|/companies-markets/retail-investors-pour-s7-7-billion-singapore-stocks-2026",
+    "Watchlist|/companies-markets/retail-investors-pour-s7-7-billion-singapore-stocks-2026"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798796054.611872,
+  "last_check": 1798796960.7820363,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-31"
