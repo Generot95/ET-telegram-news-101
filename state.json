@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|39c7c028-6e4f-3017-b105-1dfe26c89dd6",
-    "AI|a6d57894-b1b4-3cd1-b3bc-67d48125cfca",
-    "AI|b69d2880-a7ec-34e9-9733-a92756aa5495",
-    "Watchlist|12c30ebe-cdbf-332c-91bd-202f4ec62585",
-    "Watchlist|39c7c028-6e4f-3017-b105-1dfe26c89dd6",
     "Watchlist|a6d57894-b1b4-3cd1-b3bc-67d48125cfca",
     "Watchlist|b69d2880-a7ec-34e9-9733-a92756aa5495",
     "SG Banks|/companies-markets/banking-finance/china-banks-tighten-payment-controls-after-ai-powered-cyberattacks",
@@ -5000,7 +4995,12 @@
     "AI|d33be53b-84d1-3345-ad65-9b0289f8cb4c",
     "Watchlist|d33be53b-84d1-3345-ad65-9b0289f8cb4c",
     "Crypto|af3df258-ca84-3727-bb6d-79e1a806aa24",
-    "SG Banks|https://www.straitstimes.com/business/sovereign-funds-cut-us-investments-as-asia-and-ai-attract-more-capital"
+    "SG Banks|https://www.straitstimes.com/business/sovereign-funds-cut-us-investments-as-asia-and-ai-attract-more-capital",
+    "Iran|https://www.iranintl.com/en/202612316824",
+    "AI|e1074ba3-096e-39d0-afac-08e9ab3ee5fd",
+    "AI|b32964a9-a4f0-30f2-81d0-0f06b4b6b1da",
+    "Watchlist|e1074ba3-096e-39d0-afac-08e9ab3ee5fd",
+    "Watchlist|b32964a9-a4f0-30f2-81d0-0f06b4b6b1da"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798768404.526974,
+  "last_check": 1798769331.3474486,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-31"
