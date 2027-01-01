@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/cybersecurity-stocks-rise-premarket-as-aidriven-attacks-escalate-5107244",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/morgan-stanley-top-pick-calls-back-resilient-earnings-and-warn-on-china-weakness-5107245",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/jpmorgan-shakes-up-emea-mining-ratings-with-top-picks-for-2027-5107257",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/jasper-therapeutics-shareholders-approve-conversion-proposals-and-board-appointment-93CH-5107261",
-    "SG Banks|https://www.investing.com/news/stock-market-news/cybersecurity-stocks-rise-premarket-as-aidriven-attacks-escalate-5107244",
-    "SG Banks|https://www.investing.com/news/stock-market-news/morgan-stanley-top-pick-calls-back-resilient-earnings-and-warn-on-china-weakness-5107245",
-    "SG Banks|https://www.investing.com/news/stock-market-news/jpmorgan-shakes-up-emea-mining-ratings-with-top-picks-for-2027-5107257",
-    "SG Banks|https://www.investing.com/news/sec-filings/jasper-therapeutics-shareholders-approve-conversion-proposals-and-board-appointment-93CH-5107261",
     "Watchlist|https://www.investing.com/news/stock-market-news/cybersecurity-stocks-rise-premarket-as-aidriven-attacks-escalate-5107244",
     "Watchlist|https://www.investing.com/news/stock-market-news/morgan-stanley-top-pick-calls-back-resilient-earnings-and-warn-on-china-weakness-5107245",
     "Watchlist|https://www.investing.com/news/stock-market-news/jpmorgan-shakes-up-emea-mining-ratings-with-top-picks-for-2027-5107257",
@@ -5000,7 +4992,15 @@
     "SG Banks|/companies-markets/oil-surges-7-trump-weighs-resuming-iran-strikes",
     "Watchlist|/companies-markets/oil-surges-7-trump-weighs-resuming-iran-strikes",
     "Cybersecurity|34671c91-2ad2-36fe-94ff-f15e95579856",
-    "Watchlist|34671c91-2ad2-36fe-94ff-f15e95579856"
+    "Watchlist|34671c91-2ad2-36fe-94ff-f15e95579856",
+    "AI|https://www.investing.com/news/insider-trading-news/glenbrook-capital-buys-41454-in-senestech-stock-93CH-5109605",
+    "AI|https://www.investing.com/news/company-news/cathie-woods-ark-sells-amazon-stock-buys-bullish-and-coinbase-93CH-5109606",
+    "Cybersecurity|https://www.investing.com/news/insider-trading-news/glenbrook-capital-buys-41454-in-senestech-stock-93CH-5109605",
+    "Cybersecurity|https://www.investing.com/news/company-news/cathie-woods-ark-sells-amazon-stock-buys-bullish-and-coinbase-93CH-5109606",
+    "SG Banks|https://www.investing.com/news/insider-trading-news/glenbrook-capital-buys-41454-in-senestech-stock-93CH-5109605",
+    "SG Banks|https://www.investing.com/news/company-news/cathie-woods-ark-sells-amazon-stock-buys-bullish-and-coinbase-93CH-5109606",
+    "Watchlist|https://www.investing.com/news/insider-trading-news/glenbrook-capital-buys-41454-in-senestech-stock-93CH-5109605",
+    "Watchlist|https://www.investing.com/news/company-news/cathie-woods-ark-sells-amazon-stock-buys-bullish-and-coinbase-93CH-5109606"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798766577.7586863,
+  "last_check": 1798767491.683875,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-31"
