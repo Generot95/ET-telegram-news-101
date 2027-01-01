@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/4-cybersecurity-stocks-to-buy-in-the-sectors-new-golden-age-5107268",
     "Watchlist|https://www.investing.com/news/stock-market-news/premarket-movers-cybersecurity-stocks-jump-northrop-grumman-roper-slide-5107269",
     "Watchlist|https://www.investing.com/news/commodities-news/european-gas-edges-lower-near-4month-lows-yet-caps-best-year-since-2021-5107274",
     "Crypto|57b81352-29cd-39e5-97ac-bcd28bee9d72",
@@ -5000,7 +4999,8 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633",
     "War|718477ad-cbe8-35a0-9f2a-b3102d572e2e",
     "Watchlist|e90a383e-ef87-3a62-8739-b288bcbb4807",
-    "AI|e90a383e-ef87-3a62-8739-b288bcbb4807"
+    "AI|e90a383e-ef87-3a62-8739-b288bcbb4807",
+    "Iran|https://www.iranintl.com/en/202701014883"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798774870.956783,
+  "last_check": 1798775787.137817,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-31"
