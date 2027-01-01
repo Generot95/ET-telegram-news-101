@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/explainerwhat-we-know-about-the-hack-that-hit-googles-ai-models-5107504",
-    "AI|b58b1a27-276e-3914-a3d4-699a1fc3059a",
     "SG Banks|https://www.straitstimes.com/business/no-secrets-to-winning-singapore-casino-dealers-tackle-misconceptions-about-their-job",
     "SG Banks|https://www.straitstimes.com/business/supplementary-retirement-scheme-savings-sitting-idle-put-them-to-work-in-singapore-listed-etfs",
     "Watchlist|574b5ac7-074e-3663-9d28-e88c6790779f",
@@ -5000,7 +4998,9 @@
     "SG Banks|https://www.investing.com/news/analyst-ratings/citis-top-us-multiindustry-and-engineering-and-construction-stock-picks-5109719",
     "Watchlist|https://www.investing.com/news/analyst-ratings/citis-top-us-multiindustry-and-engineering-and-construction-stock-picks-5109719",
     "AI|e12aa4b2-8270-33b7-a373-7f2a16820275",
-    "Watchlist|e12aa4b2-8270-33b7-a373-7f2a16820275"
+    "Watchlist|e12aa4b2-8270-33b7-a373-7f2a16820275",
+    "AI|e5fafd29-03ec-395d-913c-81094f9e8a82",
+    "Watchlist|e5fafd29-03ec-395d-913c-81094f9e8a82"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798842928.3649182,
+  "last_check": 1798843845.2966797,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
