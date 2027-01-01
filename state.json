@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|95bbb8db-24c2-39ca-8f21-bfd412cae51d",
-    "Watchlist|3a34d705-417b-397e-8512-a3b9bc279818",
-    "Watchlist|55fd86ed-f624-36bd-8744-7d45b48b68c3",
-    "War|2c49e562-e166-3530-9d4d-017740452ffe",
-    "AI|95bbb8db-24c2-39ca-8f21-bfd412cae51d",
     "AI|b060ec85-f626-3fca-98af-874249e0df3c",
     "Cybersecurity|9c4625ed-6ec3-3789-809f-81cb33db0365",
     "Watchlist|9c4625ed-6ec3-3789-809f-81cb33db0365",
@@ -5000,7 +4995,12 @@
     "SG Banks|/companies-markets/hackers-copy-personal-data-system-credentials-toku-cyberbreach",
     "Watchlist|/companies-markets/hackers-copy-personal-data-system-credentials-toku-cyberbreach",
     "AI|d357d4ca-2c43-3616-8d94-7eaa19178d75",
-    "Watchlist|d357d4ca-2c43-3616-8d94-7eaa19178d75"
+    "Watchlist|d357d4ca-2c43-3616-8d94-7eaa19178d75",
+    "War|44bacca6-7e2a-35a3-832f-64d6ee83c79b",
+    "AI|https://www.investing.com/news/stock-market-news/totalenergies-to-invest-166-mln-more-in-adani-green-jv-93CH-5109644",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/totalenergies-to-invest-166-mln-more-in-adani-green-jv-93CH-5109644",
+    "SG Banks|https://www.investing.com/news/stock-market-news/totalenergies-to-invest-166-mln-more-in-adani-green-jv-93CH-5109644",
+    "Watchlist|https://www.investing.com/news/stock-market-news/totalenergies-to-invest-166-mln-more-in-adani-green-jv-93CH-5109644"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798794196.975799,
+  "last_check": 1798795126.1246176,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-31"
