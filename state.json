@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/pharma-sector-to-expand-ai-use-in-clinical-trials-despite-modest-gains-globaldata-5107444",
-    "Watchlist|https://www.investing.com/news/company-news/avepoint-inc-stock-hits-52week-high-at-2008-usd-93CH-5107448",
-    "Watchlist|https://www.investing.com/news/company-news/oncolytics-biotech-inc-stock-hits-52week-high-at-736-usd-93CH-5107449",
     "Watchlist|https://www.investing.com/news/company-news/blackberry-stock-hits-52week-high-at-137-usd-93CH-5107450",
     "Watchlist|https://www.investing.com/news/company-news/riskified-stock-hits-52week-high-at-1121-usd-93CH-5107451",
     "Watchlist|https://www.investing.com/news/company-news/sailpoint-stock-hits-alltime-high-at-2895-usd-93CH-5107452",
@@ -5000,7 +4997,10 @@
     "Watchlist|15b16794-a96b-3d55-ae4c-6d29a6ff1adb",
     "Watchlist|e0623844-1f2c-3981-86ae-6b69d9c5d2cc",
     "Watchlist|d926ae8c-cf62-3146-b6f0-0a827c7e235f",
-    "Watchlist|d5629871-5b61-3b29-84ad-742bbf09f75e"
+    "Watchlist|d5629871-5b61-3b29-84ad-742bbf09f75e",
+    "AI|f5ce4b27-62ce-3533-81f0-fc9e19f3af5e",
+    "Watchlist|f5ce4b27-62ce-3533-81f0-fc9e19f3af5e",
+    "Crypto|6ba3af51-d86a-3fef-b9af-ff2e1aa2ce01"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798824495.719991,
+  "last_check": 1798825449.4732873,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
