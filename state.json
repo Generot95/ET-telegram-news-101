@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|/companies-markets/singapore-shares-extend-gains-christmas-break-sti-0-4",
-    "Watchlist|/companies-markets/singapore-shares-extend-gains-christmas-break-sti-0-4",
-    "AI|4f3961ca-ac35-342d-a5bc-3018d5913a5b",
-    "Watchlist|WP-MKTW-0003041256",
-    "AI|a65e6bb0-0f65-3161-bd33-8e8a49c29b88",
-    "Watchlist|4f3961ca-ac35-342d-a5bc-3018d5913a5b",
     "Watchlist|a65e6bb0-0f65-3161-bd33-8e8a49c29b88",
     "Watchlist|WP-MKTW-0003055784",
     "Watchlist|WP-MKTW-0003509216",
@@ -5000,7 +4994,13 @@
     "Watchlist|fea2aa56-0438-3900-bbe9-6515a8e17aa6",
     "Watchlist|95832576-7a2e-351b-a9ef-534a8c6e1660",
     "Watchlist|9f99e7eb-e47a-389a-8c86-14a3b99cb3c2",
-    "Watchlist|/companies-markets/banking-finance/stronger-dollar-hovers-near-22-month-high-ahead-fed-minutes-while-yen-firms"
+    "Watchlist|/companies-markets/banking-finance/stronger-dollar-hovers-near-22-month-high-ahead-fed-minutes-while-yen-firms",
+    "AI|2c961a0a-3c8d-361f-a61b-caa3d7ec72aa",
+    "AI|a0c38e06-74e9-3565-a8dd-5056b18a692a",
+    "Watchlist|2c961a0a-3c8d-361f-a61b-caa3d7ec72aa",
+    "Watchlist|a0c38e06-74e9-3565-a8dd-5056b18a692a",
+    "Watchlist|36796d6c-2448-3570-a7a3-fe9d3beb948e",
+    "Watchlist|WP-MKTW-0003041256"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798803388.8597045,
+  "last_check": 1798804303.1059058,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
