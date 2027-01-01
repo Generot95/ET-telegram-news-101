@@ -1,14 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/4-cybersecurity-stocks-to-buy-in-the-sectors-new-golden-age-5107268",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/premarket-movers-cybersecurity-stocks-jump-northrop-grumman-roper-slide-5107269",
-    "Cybersecurity|https://www.investing.com/news/commodities-news/european-gas-edges-lower-near-4month-lows-yet-caps-best-year-since-2021-5107274",
-    "SG Banks|https://www.investing.com/news/insider-trading-news/permafix-director-kerry-duggan-sells-87857-in-stock-93CH-5107264",
-    "SG Banks|https://www.investing.com/news/stock-market-news/4-cybersecurity-stocks-to-buy-in-the-sectors-new-golden-age-5107268",
-    "SG Banks|https://www.investing.com/news/stock-market-news/premarket-movers-cybersecurity-stocks-jump-northrop-grumman-roper-slide-5107269",
-    "SG Banks|https://www.investing.com/news/commodities-news/european-gas-edges-lower-near-4month-lows-yet-caps-best-year-since-2021-5107274",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/permafix-director-kerry-duggan-sells-87857-in-stock-93CH-5107264",
     "Watchlist|https://www.investing.com/news/stock-market-news/4-cybersecurity-stocks-to-buy-in-the-sectors-new-golden-age-5107268",
     "Watchlist|https://www.investing.com/news/stock-market-news/premarket-movers-cybersecurity-stocks-jump-northrop-grumman-roper-slide-5107269",
     "Watchlist|https://www.investing.com/news/commodities-news/european-gas-edges-lower-near-4month-lows-yet-caps-best-year-since-2021-5107274",
@@ -5000,7 +4992,15 @@
     "SG Banks|https://www.investing.com/news/insider-trading-news/sailpoint-director-james-hagan-sells-378450-in-common-stock-93CH-5109628",
     "Watchlist|https://www.investing.com/news/insider-trading-news/sailpoint-director-james-hagan-sells-378450-in-common-stock-93CH-5109628",
     "SG Banks|https://www.channelnewsasia.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-6745566",
-    "Watchlist|ac871779-cfc0-35a6-bcfe-2d0041f720fb"
+    "Watchlist|ac871779-cfc0-35a6-bcfe-2d0041f720fb",
+    "SG Banks|https://www.straitstimes.com/business/china-court-declares-evergrandes-main-property-unit-bankrupt",
+    "AI|https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633",
+    "SG Banks|https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633",
+    "Watchlist|https://www.investing.com/news/stock-market-news/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-5109633",
+    "War|718477ad-cbe8-35a0-9f2a-b3102d572e2e",
+    "Watchlist|e90a383e-ef87-3a62-8739-b288bcbb4807",
+    "AI|e90a383e-ef87-3a62-8739-b288bcbb4807"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798773966.6126852,
+  "last_check": 1798774870.956783,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-31"
