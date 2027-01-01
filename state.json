@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-018-5107295",
-    "SG Banks|https://www.investing.com/news/economy-news/markets-in-2026-bombs-bonds-and-bots-5107292",
-    "SG Banks|https://www.investing.com/news/stock-market-news/oracle-vs-microsoft-comparing-ai-valuations-and-investment-cases-93CH-5107298",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-okta-stock-surging-today-93CH-5107304",
     "SG Banks|https://www.investing.com/news/company-news/quantum-x-labs-tests-encryption-tech-on-rigetti-108qubit-processor-93CH-5107305",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-zscaler-stock-climbing-today-93CH-5107306",
@@ -5000,7 +4997,10 @@
     "War|f675dbd0-15d2-38c2-acb1-33564723106a",
     "AI|a55bac91-fdd4-36f7-a311-d81baf0db722",
     "Crypto|a55bac91-fdd4-36f7-a311-d81baf0db722",
-    "Watchlist|a55bac91-fdd4-36f7-a311-d81baf0db722"
+    "Watchlist|a55bac91-fdd4-36f7-a311-d81baf0db722",
+    "Crypto|291d1d5b-ebad-31d0-adc9-c60143417a2e",
+    "AI|8881ac68-2855-3614-83f4-4d4c0bebedf7",
+    "Watchlist|8881ac68-2855-3614-83f4-4d4c0bebedf7"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798791425.317662,
+  "last_check": 1798792367.3628182,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-31"
