@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|7ca5ae6d-4b8f-3a7e-b2c9-cd9d10528801",
-    "Iran|https://www.iranintl.com/en/202612300501",
-    "AI|032aaaeb-0e25-3696-b774-a5a9f97c0af7",
-    "Cybersecurity|032aaaeb-0e25-3696-b774-a5a9f97c0af7",
-    "Watchlist|006f8c84-0eac-3f87-97e7-54f19f8b7ff5",
-    "Watchlist|bae9c43a-e655-3a21-a4d4-34a0a808d1d6",
-    "War|f8ab5ef2-f379-34de-966a-d6007ba4b3b3",
-    "War|4e1e738b-479a-3bcd-8e1c-6645550542b3",
-    "SG Banks|https://www.channelnewsasia.com/business/snapchat-parent-settles-states-over-claims-harm-teen-mental-health-6743306",
-    "Watchlist|883b9d4b-ef65-322d-a44c-def809c4f482",
-    "AI|https://www.investing.com/news/company-news/solgel-technologies-renames-to-solgel-therapeutics-on-nasdaq-93CH-5107412",
     "AI|https://www.investing.com/news/company-news/china-sxt-pharmaceuticals-announces-1for4-share-consolidation-93CH-5107413",
     "AI|https://www.investing.com/news/stock-market-news/rafael-holdings-stock-drops-32-on-12m-rights-offering-plan-5107414",
     "AI|https://www.investing.com/news/stock-market-news/permian-basin-royalty-trust-stock-rises-on-250m-buyback-plan-5107416",
@@ -5000,7 +4989,18 @@
     "War|8493a277-9d28-3091-8ed9-ce7b06a30976",
     "AI|47c5e768-e18f-3760-89db-c1677e92279a",
     "SG Banks|https://www.straitstimes.com/business/companies-markets/retail-investors-pour-7-7b-into-singapore-stocks-in-2026",
-    "AI|cd0c2b6a-8aff-3ed3-a5af-cc1d5c6b0c8e"
+    "AI|cd0c2b6a-8aff-3ed3-a5af-cc1d5c6b0c8e",
+    "AI|254e06ec-8a59-3d4e-a536-e0f2a7646cb0",
+    "Watchlist|cd0c2b6a-8aff-3ed3-a5af-cc1d5c6b0c8e",
+    "Watchlist|254e06ec-8a59-3d4e-a536-e0f2a7646cb0",
+    "Iran|https://www.iranintl.com/en/202612300501",
+    "AI|20b25e0d-ed0e-33b0-86cf-2bdd06ea1d22",
+    "Watchlist|20b25e0d-ed0e-33b0-86cf-2bdd06ea1d22",
+    "War|https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
+    "AI|https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
+    "Cybersecurity|https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
+    "SG Banks|https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685",
+    "Watchlist|https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798814410.8535666,
+  "last_check": 1798815325.31618,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
