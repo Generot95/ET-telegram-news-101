@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/company-news/check-point-software-stock-hits-52week-high-at-19565-usd-93CH-5107471",
-    "Watchlist|https://www.investing.com/news/sec-filings/our-bond-announces-275-million-private-offering-of-series-i-preferred-stock-93CH-5107472",
-    "Watchlist|https://www.investing.com/news/company-news/nvr-stock-hits-52week-low-at-473127-usd-93CH-5107473",
-    "Watchlist|https://www.investing.com/news/insider-trading-news/ellington-financial-ceo-laurence-penn-buys-116k-in-stock-93CH-5107481",
     "Watchlist|https://www.investing.com/news/insider-trading-news/sun-communities-director-gary-shiffman-sells-637755-in-stock-93CH-5107480",
     "Watchlist|https://www.investing.com/news/economic-indicators/chicago-pmi-falls-short-of-expectations-indicating-slower-growth-93CH-5107483",
     "Watchlist|https://www.investing.com/news/analyst-ratings/tscan-therapeutics-stock-price-target-raised-to-5-from-1-by-wedbush-after-reverse-split-93CH-5107484",
@@ -5000,7 +4996,11 @@
     "Watchlist|f759cf04-82ad-3e1b-81a1-c07b19f8f543",
     "AI|d2953b77-bba4-35e0-87b8-3dc7fe2aa6bb",
     "Watchlist|d2953b77-bba4-35e0-87b8-3dc7fe2aa6bb",
-    "Watchlist|80727cb7-fac4-371b-bb61-95d6c7ed0dc4"
+    "Watchlist|80727cb7-fac4-371b-bb61-95d6c7ed0dc4",
+    "Cybersecurity|c74db910-3b01-3e82-9743-8b30043ec768",
+    "AI|c9610477-77c8-3dde-99b3-d885a5800571",
+    "Watchlist|c9610477-77c8-3dde-99b3-d885a5800571",
+    "Crypto|11681135-854f-3275-8e47-376f457df00f"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798830993.419611,
+  "last_check": 1798831910.8252826,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
