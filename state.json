@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|757699f8-82e8-374d-9fd0-f723c65ba3ee",
-    "AI|8dd0f6c7-5fa1-3aa7-a579-b7c32b192f6c",
-    "Cybersecurity|757699f8-82e8-374d-9fd0-f723c65ba3ee",
-    "Watchlist|8dd0f6c7-5fa1-3aa7-a579-b7c32b192f6c",
-    "Watchlist|757699f8-82e8-374d-9fd0-f723c65ba3ee",
-    "Watchlist|/companies-markets/banking-finance/stronger-dollar-hovers-near-22-month-high-ahead-fed-minutes-while-yen-firms",
-    "War|a10ab947-0000-3796-9caf-2fe76559c251",
-    "AI|004f33d4-81e9-30ee-9ae8-726191c4fbca",
-    "SG Banks|/international/asean/thai-rice-farmers-face-planting-cuts-despite-surging-prices",
-    "Watchlist|004f33d4-81e9-30ee-9ae8-726191c4fbca",
-    "Watchlist|/international/asean/thai-rice-farmers-face-planting-cuts-despite-surging-prices",
     "SG Banks|/companies-markets/singapore-shares-extend-gains-christmas-break-sti-0-4",
     "Watchlist|/companies-markets/singapore-shares-extend-gains-christmas-break-sti-0-4",
     "AI|4f3961ca-ac35-342d-a5bc-3018d5913a5b",
@@ -5000,7 +4989,18 @@
     "Watchlist|https://www.investing.com/news/investment-ideas/tecnoglass-soared-62-after-investingpros-fair-value-signal-93CH-5109674",
     "Watchlist|https://www.investing.com/news/stock-market-news/new-yorks-ai-safety-law-takes-effect-requiring-developers-to-report-critical-incidents-within-72-hours-5109675",
     "SG Banks|https://www.channelnewsasia.com/business/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-incidents-within-72-hours-6745791",
-    "SG Banks|/companies-markets/banking-finance/stronger-dollar-hovers-near-22-month-high-ahead-fed-minutes-while-yen-firms"
+    "SG Banks|/companies-markets/banking-finance/stronger-dollar-hovers-near-22-month-high-ahead-fed-minutes-while-yen-firms",
+    "AI|4d69fe44-b32b-3a7b-800e-818ec79df576",
+    "War|45bb8da3-f82b-3244-a8b9-d75d9d10402a",
+    "War|95832576-7a2e-351b-a9ef-534a8c6e1660",
+    "AI|06eaf7a8-79a5-3f6f-b601-7b4b040b04d7",
+    "AI|fea2aa56-0438-3900-bbe9-6515a8e17aa6",
+    "AI|95832576-7a2e-351b-a9ef-534a8c6e1660",
+    "Watchlist|06eaf7a8-79a5-3f6f-b601-7b4b040b04d7",
+    "Watchlist|fea2aa56-0438-3900-bbe9-6515a8e17aa6",
+    "Watchlist|95832576-7a2e-351b-a9ef-534a8c6e1660",
+    "Watchlist|9f99e7eb-e47a-389a-8c86-14a3b99cb3c2",
+    "Watchlist|/companies-markets/banking-finance/stronger-dollar-hovers-near-22-month-high-ahead-fed-minutes-while-yen-firms"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798802473.3154488,
+  "last_check": 1798803388.8597045,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
