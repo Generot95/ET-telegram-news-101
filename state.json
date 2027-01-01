@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|b060ec85-f626-3fca-98af-874249e0df3c",
-    "Watchlist|6d2097fe-21e8-378c-b0ac-31cfaa5e7df7",
-    "AI|dfa5e0b9-9637-394d-82f2-87a7cd961388",
-    "SG Banks|/companies-markets/banking-finance/japan-moving-new-phase-digital-finance-boj-executive-says",
-    "Watchlist|dfa5e0b9-9637-394d-82f2-87a7cd961388",
-    "AI|6900c860-4b97-3147-984b-b455dda688f4",
     "Watchlist|6900c860-4b97-3147-984b-b455dda688f4",
     "AI|570b2a61-8eb1-3c40-ab0c-d9e1728037bf",
     "AI|https://www.investing.com/news/stock-market-news/us-defense-stocks-slip-premarket-as-trump-notes-extremely-good-cuba-talks-5107316",
@@ -5000,7 +4994,13 @@
     "Watchlist|https://www.investing.com/news/stock-market-news/totalenergies-to-invest-166-mln-more-in-adani-green-jv-93CH-5109644",
     "Crypto|9ce31475-22b8-3441-80c0-f4a931b57480",
     "SG Banks|/companies-markets/retail-investors-pour-s7-7-billion-singapore-stocks-2026",
-    "Watchlist|/companies-markets/retail-investors-pour-s7-7-billion-singapore-stocks-2026"
+    "Watchlist|/companies-markets/retail-investors-pour-s7-7-billion-singapore-stocks-2026",
+    "Crypto|4908d0cf-206c-3162-8aa5-142fe1d4df1a",
+    "AI|https://www.investing.com/news/stock-market-news/byd-sells-46-million-vehicles-in-2026-as-growth-stays-flat-5109669",
+    "Cybersecurity|https://www.investing.com/news/stock-market-news/byd-sells-46-million-vehicles-in-2026-as-growth-stays-flat-5109669",
+    "SG Banks|https://www.channelnewsasia.com/business/byd-sells-46-million-vehicles-in-2026-growth-stays-flat-6745746",
+    "SG Banks|https://www.investing.com/news/stock-market-news/byd-sells-46-million-vehicles-in-2026-as-growth-stays-flat-5109669",
+    "Watchlist|https://www.investing.com/news/stock-market-news/byd-sells-46-million-vehicles-in-2026-as-growth-stays-flat-5109669"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798796960.7820363,
+  "last_check": 1798797866.1896858,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-31"
