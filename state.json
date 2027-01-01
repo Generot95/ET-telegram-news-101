@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|1246cca9-f707-3b4c-8638-50ad2e738ba7",
-    "SG Banks|/companies-markets/uae-exits-trump-linked-crypto-stake-ahead-democrat-takeover",
-    "AI|3d8f0d8f-2367-3360-a1e2-7716a7a3f2a1",
-    "AI|24c181f5-f85b-31b9-ba38-8e677c468d43",
-    "SG Banks|https://www.straitstimes.com/business/us-goods-trade-deficit-hits-a-record-on-ai-led-imports-surge",
     "Cybersecurity|3d8f0d8f-2367-3360-a1e2-7716a7a3f2a1",
     "Cybersecurity|abc85df7-787e-37d9-8309-5aaa039102db",
     "Cybersecurity|5397e993-e718-307f-856e-806c0bd7041f",
@@ -5000,7 +4995,12 @@
     "SG Banks|/companies-markets/external-vendor-income-insurance-msig-singapore-hit-cyberbreach",
     "Watchlist|/companies-markets/external-vendor-income-insurance-msig-singapore-hit-cyberbreach",
     "Watchlist|71d52080-b111-3251-88d4-279c438cc593",
-    "Watchlist|02e43979-99aa-3ca6-81a0-ad7f164b0661"
+    "Watchlist|02e43979-99aa-3ca6-81a0-ad7f164b0661",
+    "SG Banks|/companies-markets/us-stocks-stumble-end-2026-down-fourth-straight-day",
+    "Watchlist|e14d66cb-cc7b-35e0-93b7-28f99bd1bbd3",
+    "Watchlist|/companies-markets/us-stocks-stumble-end-2026-down-fourth-straight-day",
+    "AI|e14d66cb-cc7b-35e0-93b7-28f99bd1bbd3",
+    "Watchlist|b22a172e-85c0-3f95-bcf9-fcb7c7e332d6"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798763800.5115495,
+  "last_check": 1798764730.0865276,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2026-12-31"
