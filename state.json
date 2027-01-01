@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/company-news/trnr-acquires-stepr-in-64m-deal-targets-50m-revenue-in-2027-93CH-5107359",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/td-cowen-raises-everest-group-stock-price-target-to-425-on-higher-eps-estimates-93CH-5107361",
-    "Cybersecurity|https://www.investing.com/news/company-news/anakai-ai-presents-ai-platform-for-affiliate-program-management-at-affiliate-world-asia-2026-5107365",
-    "Cybersecurity|https://www.investing.com/news/company-news/yiren-digital-q3-2026-slides-loss-widens-as-credit-exit-accelerates-93CH-5107375",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/transmedics-stock-rating-held-at-stifel-amid-competitive-liver-kidney-pressures-93CH-5107376",
-    "Cybersecurity|https://www.investing.com/news/company-news/datameds-ai-to-acquire-todos-medical-assets-for-43m-93CH-5107380",
-    "Cybersecurity|https://www.investing.com/news/sec-filings/fda-extends-review-period-for-cogent-biosciences-drug-application-to-march-2027-93CH-5107388",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/jazz-pharmaceuticals-stock-price-target-raised-to-300-by-stifel-on-growth-outlook-93CH-5107389",
-    "Cybersecurity|https://www.investing.com/news/analyst-ratings/stifel-lowers-altimmune-stock-price-target-to-17-from-20-on-trial-timeline-93CH-5107390",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/palo-alto-networks-gets-a-rare-downgrade-amid-increasingly-demanding-valuation-5107391",
-    "Cybersecurity|https://www.investing.com/news/company-news/sol-strategies-makes-early-final-payment-on-houdini-acquisition-93CH-5107358",
     "Cybersecurity|https://www.investing.com/news/company-news/trnr-acquires-stepr-in-64m-deal-targets-50m-revenue-in-2027-93CH-5107359",
     "SG Banks|https://www.investing.com/news/analyst-ratings/td-cowen-raises-everest-group-stock-price-target-to-425-on-higher-eps-estimates-93CH-5107361",
     "SG Banks|https://www.investing.com/news/company-news/anakai-ai-presents-ai-platform-for-affiliate-program-management-at-affiliate-world-asia-2026-5107365",
@@ -5000,7 +4989,18 @@
     "Watchlist|388890a0-8482-325d-a26b-57f6ef061ce9",
     "AI|1bf916dd-13df-3ce9-8e0f-59916bbc378e",
     "Watchlist|1bf916dd-13df-3ce9-8e0f-59916bbc378e",
-    "Watchlist|39726394-b627-35ff-ba6f-7bab7d9fa0c8"
+    "Watchlist|39726394-b627-35ff-ba6f-7bab7d9fa0c8",
+    "War|612cbd5a-8933-3fd1-95ad-4db870810850",
+    "AI|045ccd3c-a7d7-3bd2-b1d8-221b1b7f44e0",
+    "War|27209cc0-484a-368e-90d1-56910200e04d",
+    "AI|505b03af-df7e-3ab7-bbd1-bb6158ee2a65",
+    "AI|89e7c062-a0fd-3469-81a4-d20a2b056168",
+    "AI|9b3f74f3-42da-3770-acae-8122f40c4fca",
+    "Watchlist|505b03af-df7e-3ab7-bbd1-bb6158ee2a65",
+    "Watchlist|89e7c062-a0fd-3469-81a4-d20a2b056168",
+    "Watchlist|9b3f74f3-42da-3770-acae-8122f40c4fca",
+    "AI|f59c527f-5628-396a-8685-3a29dcf359a0",
+    "Watchlist|f59c527f-5628-396a-8685-3a29dcf359a0"
   ],
   "topic_error": "",
   "last_digest": "2027-01-01",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798809813.7080731,
+  "last_check": 1798810729.2466207,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
