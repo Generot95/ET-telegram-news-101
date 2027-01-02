@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/economic-indicators/crude-oil-inventories-surge-exceeding-expectations-93CH-5107541",
-    "War|WP-MKTW-0005400705",
-    "AI|8ab71456-3a4a-3c73-a6e5-c50781d5794b",
-    "AI|WP-MKTW-0005400705",
-    "Cybersecurity|f73d669d-32e5-3ced-9dee-032c05f5ad97",
-    "Cybersecurity|WP-MKTW-0005400705",
-    "SG Banks|https://www.straitstimes.com/business/companies-markets/us-stocks-close-lower-as-cuba-attack-dampens-risk-appetite",
     "Watchlist|f73d669d-32e5-3ced-9dee-032c05f5ad97",
     "AI|201f5e48-0536-37ee-aca3-11aa9c3bb7ab",
     "Watchlist|201f5e48-0536-37ee-aca3-11aa9c3bb7ab",
@@ -5000,7 +4993,14 @@
     "AI|c93b47ec-293c-3d28-bdbf-22044c18d5aa",
     "Watchlist|c93b47ec-293c-3d28-bdbf-22044c18d5aa",
     "Iran|https://www.iranintl.com/en/202701029854",
-    "Iran|https://www.iranintl.com/en/202701029819"
+    "Iran|https://www.iranintl.com/en/202701029819",
+    "War|https://www.investing.com/news/commodities-news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices-5109730",
+    "AI|https://www.investing.com/news/commodities-news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices-5109730",
+    "Cybersecurity|https://www.investing.com/news/commodities-news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices-5109730",
+    "SG Banks|https://www.investing.com/news/commodities-news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices-5109730",
+    "Watchlist|https://www.investing.com/news/commodities-news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices-5109730",
+    "AI|b09bb24a-cfcf-314f-b0f8-428146691a98",
+    "Watchlist|b09bb24a-cfcf-314f-b0f8-428146691a98"
   ],
   "topic_error": "",
   "last_digest": "2027-01-02",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798864045.7677274,
+  "last_check": 1798864953.643089,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
