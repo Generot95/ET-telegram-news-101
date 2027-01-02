@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-snap-stock-rallying-today-93CH-5107531",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-palo-alto-networks-stock-surging-today-93CH-5107532",
-    "Watchlist|https://www.investing.com/news/company-news/first-financial-bankshares-stock-hits-52week-low-at-2481-93CH-5107533",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-nrg-energy-stock-climbing-today-93CH-5107534",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-avepoint-stock-surging-to-a-52week-high-today-93CH-5107536",
     "Watchlist|https://www.investing.com/news/stock-market-news/soros-plans-family-office-oversight-shift-to-philanthropic-network-ft-reports-5107527",
     "Watchlist|https://www.investing.com/news/economic-indicators/crude-oil-inventories-surge-exceeding-expectations-93CH-5107541",
@@ -5000,7 +4996,11 @@
     "AI|c0f89c1e-25fd-39f2-9576-88cab3dd106a",
     "Watchlist|c0f89c1e-25fd-39f2-9576-88cab3dd106a",
     "Crypto|812f781c-85a3-37c9-bb23-a25d1440b472",
-    "Watchlist|2d449250-f9ad-36da-9929-452f77199b48"
+    "Watchlist|2d449250-f9ad-36da-9929-452f77199b48",
+    "War|e5beb283-097f-31fc-9156-0938e150850b",
+    "Crypto|064cf402-572c-32d2-9ce6-bd534e65490f",
+    "AI|c93b47ec-293c-3d28-bdbf-22044c18d5aa",
+    "Watchlist|c93b47ec-293c-3d28-bdbf-22044c18d5aa"
   ],
   "topic_error": "",
   "last_digest": "2027-01-02",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798860382.9627562,
+  "last_check": 1798861282.5111175,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
