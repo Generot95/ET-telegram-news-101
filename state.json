@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|3d4b76dd-5727-3157-8044-18ca9f97d1ed",
-    "SG Banks|/companies-markets/us-wall-street-ends-lower-cuba-attack-dampens-risk-appetite",
-    "AI|bf72316a-f635-369e-82bd-0927c510950c",
-    "Watchlist|bf72316a-f635-369e-82bd-0927c510950c",
-    "Watchlist|/companies-markets/us-wall-street-ends-lower-cuba-attack-dampens-risk-appetite",
-    "War|f0090639-8597-3ee3-983e-8fa7bfca7af7",
     "AI|189c0668-81d3-31b6-afc4-61134127ffc9",
     "AI|35eedc68-4d7b-382f-aadd-8c08e43e12d6",
     "AI|14fac3c1-0361-3f2a-8536-15b779efd187",
@@ -5000,7 +4994,13 @@
     "War|af629ce7-a52a-34de-8ec5-650315e860a6",
     "Iran|https://www.iranintl.com/en/202701026769",
     "AI|8c790f1d-891f-35c4-aab9-c32e2f345e93",
-    "Watchlist|8c790f1d-891f-35c4-aab9-c32e2f345e93"
+    "Watchlist|8c790f1d-891f-35c4-aab9-c32e2f345e93",
+    "AI|d373a0da-8806-3ad3-89b9-ec4b5c02f4c2",
+    "Watchlist|d373a0da-8806-3ad3-89b9-ec4b5c02f4c2",
+    "SG Banks|/companies-markets/us-wall-street-ends-lower-cuba-attack-dampens-risk-appetite",
+    "Iran|https://www.iranintl.com/en/202701025928",
+    "SG Banks|/international/global/us-restricts-chinas-access-ai-chips-following-nvidia-scandal",
+    "Watchlist|/international/global/us-restricts-chinas-access-ai-chips-following-nvidia-scandal"
   ],
   "topic_error": "",
   "last_digest": "2027-01-02",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798872318.329963,
+  "last_check": 1798873227.376767,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
