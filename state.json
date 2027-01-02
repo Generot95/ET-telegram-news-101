@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/company-news/appian-stock-reaches-52week-high-at-5888-usd-93CH-5107563",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/nomuras-ashley-set-to-join-marex-in-laser-digital-deal--bloomberg-93CH-5107564",
-    "Cybersecurity|https://www.investing.com/news/company-news/ameris-bancorp-stock-hits-52week-low-at-6808-93CH-5107565",
     "Cybersecurity|https://www.investing.com/news/economy-news/emerging-market-investor-mood-at-2year-low-as-fed-ai-fears-mount-hsbc-survey-shows-5107566",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-007-5107567",
     "Cybersecurity|https://www.investing.com/news/company-news/core--main-stock-hits-52week-low-at-3698-usd-93CH-5107568",
@@ -5000,7 +4997,10 @@
     "AI|76fe6b30-c57d-3d79-9eff-4fab043a3c77",
     "Watchlist|76fe6b30-c57d-3d79-9eff-4fab043a3c77",
     "AI|3ee6c27b-85b9-3fc3-9d05-f7cf43228a93",
-    "Watchlist|3ee6c27b-85b9-3fc3-9d05-f7cf43228a93"
+    "Watchlist|3ee6c27b-85b9-3fc3-9d05-f7cf43228a93",
+    "Crypto|2e19cab8-6751-3fcc-a3c8-db7b66b05643",
+    "AI|4a7695d6-35d2-35d8-b8c8-131f0236706b",
+    "Watchlist|4a7695d6-35d2-35d8-b8c8-131f0236706b"
   ],
   "topic_error": "",
   "last_digest": "2027-01-02",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798884283.178183,
+  "last_check": 1798885187.6244538,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
