@@ -1,18 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|https://www.investing.com/news/company-news/appian-stock-reaches-52week-high-at-5888-usd-93CH-5107563",
-    "Watchlist|https://www.investing.com/news/stock-market-news/nomuras-ashley-set-to-join-marex-in-laser-digital-deal--bloomberg-93CH-5107564",
-    "Watchlist|https://www.investing.com/news/company-news/ameris-bancorp-stock-hits-52week-low-at-6808-93CH-5107565",
-    "Watchlist|https://www.investing.com/news/economy-news/emerging-market-investor-mood-at-2year-low-as-fed-ai-fears-mount-hsbc-survey-shows-5107566",
-    "Watchlist|https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-007-5107567",
-    "Watchlist|https://www.investing.com/news/company-news/core--main-stock-hits-52week-low-at-3698-usd-93CH-5107568",
-    "Watchlist|https://www.investing.com/news/stock-market-news/aptera-motors-stock-falls-after-10m-share-offering-at-discount-5107569",
-    "Watchlist|https://www.investing.com/news/stock-market-news/ehang-stock-rises-after-receiving-first-evtol-operator-cert-abroad-5107570",
-    "Watchlist|https://www.investing.com/news/stock-market-news/spacex-shares-fall-after-report-it-used-anthropics-ai-to-train-grok-5107571",
-    "SG Banks|/companies-markets/europe-stocks-start-final-week-year-higher-energy-defensives-gain",
-    "SG Banks|/companies-markets/oil-prices-settle-lower-shaking-us-strike-cuba",
-    "SG Banks|https://www.straitstimes.com/business/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies",
     "Watchlist|/companies-markets/europe-stocks-start-final-week-year-higher-energy-defensives-gain",
     "Watchlist|/companies-markets/oil-prices-settle-lower-shaking-us-strike-cuba",
     "War|WP-MKTW-0005398018",
@@ -5000,7 +4988,19 @@
     "AI|4cb586fd-30c5-31a0-9873-7cfc10de10bf",
     "Watchlist|4cb586fd-30c5-31a0-9873-7cfc10de10bf",
     "War|aa7bb622-ac2f-3749-8d8a-3a6e51e8b14d",
-    "Crypto|aa7bb622-ac2f-3749-8d8a-3a6e51e8b14d"
+    "Crypto|aa7bb622-ac2f-3749-8d8a-3a6e51e8b14d",
+    "AI|5a9ce25b-4356-36c2-9e53-5936afc25893",
+    "Watchlist|5a9ce25b-4356-36c2-9e53-5936afc25893",
+    "AI|https://www.investing.com/news/investment-ideas/investingpros-fair-value-flagged-intel-as-overvalued-in-may-2026-93CH-5109742",
+    "AI|https://www.investing.com/news/investment-ideas/epam-systems-surged-61-after-investingpro-fair-value-signal-93CH-5109746",
+    "Cybersecurity|https://www.investing.com/news/investment-ideas/investingpros-fair-value-flagged-intel-as-overvalued-in-may-2026-93CH-5109742",
+    "Cybersecurity|https://www.investing.com/news/investment-ideas/epam-systems-surged-61-after-investingpro-fair-value-signal-93CH-5109746",
+    "SG Banks|https://www.investing.com/news/investment-ideas/investingpros-fair-value-flagged-intel-as-overvalued-in-may-2026-93CH-5109742",
+    "SG Banks|https://www.investing.com/news/investment-ideas/epam-systems-surged-61-after-investingpro-fair-value-signal-93CH-5109746",
+    "Watchlist|https://www.investing.com/news/investment-ideas/investingpros-fair-value-flagged-intel-as-overvalued-in-may-2026-93CH-5109742",
+    "Watchlist|https://www.investing.com/news/investment-ideas/epam-systems-surged-61-after-investingpro-fair-value-signal-93CH-5109746",
+    "SG Banks|/companies-markets/europe-stocks-start-final-week-year-higher-energy-defensives-gain",
+    "SG Banks|/companies-markets/oil-prices-settle-lower-shaking-us-strike-cuba"
   ],
   "topic_error": "",
   "last_digest": "2027-01-02",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798887921.6891108,
+  "last_check": 1798888859.5688398,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-02"
