@@ -1,12 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/economic-indicators/crude-oil-inventories-surge-exceeding-expectations-93CH-5107541",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-snowflake-stock-climbing-today-93CH-5107526",
-    "SG Banks|https://www.investing.com/news/economy-news/dollar-gains-before-fed-meeting-minutes-5107528",
-    "SG Banks|https://www.investing.com/news/stock-market-news/snap-jumps-on-deal-to-pay-up-to-500-million-to-resolve-state-teensafety-claims-5107530",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-snap-stock-rallying-today-93CH-5107531",
-    "SG Banks|https://www.investing.com/news/stock-market-news/why-is-palo-alto-networks-stock-surging-today-93CH-5107532",
     "SG Banks|https://www.investing.com/news/company-news/first-financial-bankshares-stock-hits-52week-low-at-2481-93CH-5107533",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-nrg-energy-stock-climbing-today-93CH-5107534",
     "SG Banks|https://www.investing.com/news/stock-market-news/why-is-avepoint-stock-surging-to-a-52week-high-today-93CH-5107536",
@@ -5000,7 +4994,13 @@
     "Cybersecurity|WP-MKTW-0005401999",
     "Crypto|b79f04c1-0f03-3deb-9d60-cb7ff2b0725d",
     "SG Banks|/companies-markets/banking-finance/binance-wallet-suspends-crypto-relay-services-after-security-incident",
-    "Watchlist|/companies-markets/banking-finance/binance-wallet-suspends-crypto-relay-services-after-security-incident"
+    "Watchlist|/companies-markets/banking-finance/binance-wallet-suspends-crypto-relay-services-after-security-incident",
+    "AI|76325202-d12d-30e4-8a42-d6888b8fa5f4",
+    "Watchlist|76325202-d12d-30e4-8a42-d6888b8fa5f4",
+    "AI|https://www.investing.com/news/economy-news/north-korean-economy-supported-by-russia-and-china-ties-but-gains-are-uneven-5109729",
+    "Cybersecurity|https://www.investing.com/news/economy-news/north-korean-economy-supported-by-russia-and-china-ties-but-gains-are-uneven-5109729",
+    "SG Banks|https://www.investing.com/news/economy-news/north-korean-economy-supported-by-russia-and-china-ties-but-gains-are-uneven-5109729",
+    "Watchlist|https://www.investing.com/news/economy-news/north-korean-economy-supported-by-russia-and-china-ties-but-gains-are-uneven-5109729"
   ],
   "topic_error": "",
   "last_digest": "2027-01-02",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798853066.4966316,
+  "last_check": 1798853968.748465,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
