@@ -1,7 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-007-5107567",
     "AI|https://www.investing.com/news/company-news/core--main-stock-hits-52week-low-at-3698-usd-93CH-5107568",
     "AI|https://www.investing.com/news/stock-market-news/aptera-motors-stock-falls-after-10m-share-offering-at-discount-5107569",
     "AI|https://www.investing.com/news/stock-market-news/ehang-stock-rises-after-receiving-first-evtol-operator-cert-abroad-5107570",
@@ -5000,7 +4999,8 @@
     "Watchlist|4993f033-1c46-3fb7-b366-b36160d9b84f",
     "Iran|https://www.iranintl.com/en/202701026091",
     "AI|cf18e153-661c-3ebc-bd3e-16602286435a",
-    "Watchlist|cf18e153-661c-3ebc-bd3e-16602286435a"
+    "Watchlist|cf18e153-661c-3ebc-bd3e-16602286435a",
+    "Crypto|fc3ed710-c731-3832-babd-1a059ed31d91"
   ],
   "topic_error": "",
   "last_digest": "2027-01-02",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798876002.0304887,
+  "last_check": 1798876924.2833223,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
