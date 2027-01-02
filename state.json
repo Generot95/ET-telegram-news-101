@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|cc717ee9-43e0-3fe6-a7c7-d6a7a9c433c7",
-    "AI|db89e62a-1973-3340-9fa6-f97d8116f305",
     "War|89ff35cf-47c1-3853-b40b-825e10e32e4f",
     "Crypto|89ff35cf-47c1-3853-b40b-825e10e32e4f",
     "Watchlist|cc717ee9-43e0-3fe6-a7c7-d6a7a9c433c7",
@@ -5000,7 +4998,9 @@
     "SG Banks|https://www.investing.com/news/economy-news/hormuz-shipping-risks-mount-as-us-suspends-vessel-security-support-5109748",
     "Watchlist|https://www.investing.com/news/economy-news/hormuz-shipping-risks-mount-as-us-suspends-vessel-security-support-5109748",
     "AI|2acd3604-d5e4-311b-97f5-05435babb815",
-    "Watchlist|2acd3604-d5e4-311b-97f5-05435babb815"
+    "Watchlist|2acd3604-d5e4-311b-97f5-05435babb815",
+    "War|492df7ad-fac9-3c00-a00d-c8f798a0ac5b",
+    "Iran|https://www.iranintl.com/en/202701020730"
   ],
   "topic_error": "",
   "last_digest": "2027-01-02",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798892579.9165466,
+  "last_check": 1798893481.6903918,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-02"
