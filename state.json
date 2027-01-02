@@ -1,10 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/why-is-avepoint-stock-surging-to-a-52week-high-today-93CH-5107536",
-    "AI|https://www.investing.com/news/stock-market-news/soros-plans-family-office-oversight-shift-to-philanthropic-network-ft-reports-5107527",
-    "AI|https://www.investing.com/news/economic-indicators/crude-oil-inventories-surge-exceeding-expectations-93CH-5107541",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-abbott-laboratories-stock-rallying-today-93CH-5107522",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-snowflake-stock-climbing-today-93CH-5107526",
     "Cybersecurity|https://www.investing.com/news/economy-news/dollar-gains-before-fed-meeting-minutes-5107528",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/snap-jumps-on-deal-to-pay-up-to-500-million-to-resolve-state-teensafety-claims-5107530",
@@ -5000,7 +4996,11 @@
     "Cybersecurity|https://www.investing.com/news/stock-market-news/jetblue-flight-lands-in-florida-with-nose-gear-up-5109725",
     "SG Banks|https://www.investing.com/news/stock-market-news/jetblue-flight-lands-in-florida-with-nose-gear-up-5109725",
     "Watchlist|https://www.investing.com/news/stock-market-news/jetblue-flight-lands-in-florida-with-nose-gear-up-5109725",
-    "Crypto|d686c5b7-f896-38b4-9b32-0193229e2273"
+    "Crypto|d686c5b7-f896-38b4-9b32-0193229e2273",
+    "Crypto|3af13bad-8b5d-314e-b177-441f631490f3",
+    "War|5516df21-e69d-3104-9e34-b2395e75943b",
+    "AI|aba5c0e3-fcbf-35cc-bcea-9c92380fb0ce",
+    "Watchlist|aba5c0e3-fcbf-35cc-bcea-9c92380fb0ce"
   ],
   "topic_error": "",
   "last_digest": "2027-01-02",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798849366.0148017,
+  "last_check": 1798850294.4669793,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
