@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-snowflake-stock-climbing-today-93CH-5107526",
-    "Cybersecurity|https://www.investing.com/news/economy-news/dollar-gains-before-fed-meeting-minutes-5107528",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/snap-jumps-on-deal-to-pay-up-to-500-million-to-resolve-state-teensafety-claims-5107530",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-snap-stock-rallying-today-93CH-5107531",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-palo-alto-networks-stock-surging-today-93CH-5107532",
@@ -5000,7 +4998,9 @@
     "Crypto|3af13bad-8b5d-314e-b177-441f631490f3",
     "War|5516df21-e69d-3104-9e34-b2395e75943b",
     "AI|aba5c0e3-fcbf-35cc-bcea-9c92380fb0ce",
-    "Watchlist|aba5c0e3-fcbf-35cc-bcea-9c92380fb0ce"
+    "Watchlist|aba5c0e3-fcbf-35cc-bcea-9c92380fb0ce",
+    "AI|fd0dace4-74f6-3d0e-86a2-c2254630b69e",
+    "Watchlist|fd0dace4-74f6-3d0e-86a2-c2254630b69e"
   ],
   "topic_error": "",
   "last_digest": "2027-01-02",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798850294.4669793,
+  "last_check": 1798851209.5961545,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
