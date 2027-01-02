@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/aptera-motors-stock-falls-after-10m-share-offering-at-discount-5107569",
-    "AI|https://www.investing.com/news/stock-market-news/ehang-stock-rises-after-receiving-first-evtol-operator-cert-abroad-5107570",
     "AI|https://www.investing.com/news/stock-market-news/spacex-shares-fall-after-report-it-used-anthropics-ai-to-train-grok-5107571",
     "AI|https://www.investing.com/news/stock-market-news/why-is-iren-stock-sliding-today-93CH-5107555",
     "AI|https://www.investing.com/news/stock-market-news/why-is-datadog-stock-surging-today-93CH-5107556",
@@ -5000,7 +4998,9 @@
     "AI|cf18e153-661c-3ebc-bd3e-16602286435a",
     "Watchlist|cf18e153-661c-3ebc-bd3e-16602286435a",
     "Crypto|fc3ed710-c731-3832-babd-1a059ed31d91",
-    "Iran|https://www.iranintl.com/en/202701026539"
+    "Iran|https://www.iranintl.com/en/202701026539",
+    "AI|f5456950-a7ae-32bb-850c-2b45b741c595",
+    "Watchlist|f5456950-a7ae-32bb-850c-2b45b741c595"
   ],
   "topic_error": "",
   "last_digest": "2027-01-02",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798879682.5584912,
+  "last_check": 1798880606.4155693,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
