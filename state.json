@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|31e4dba4-e1c2-33c3-a448-504c6332eb32",
-    "Watchlist|bf6271b6-042d-3f12-81ef-3f03d630e823",
-    "War|465eff03-3783-3058-98e2-5412c45b6a01",
     "Crypto|6369009a-5e91-3f33-adea-5d4bc773f530",
     "AI|https://www.investing.com/news/company-news/appian-stock-reaches-52week-high-at-5888-usd-93CH-5107563",
     "AI|https://www.investing.com/news/stock-market-news/nomuras-ashley-set-to-join-marex-in-laser-digital-deal--bloomberg-93CH-5107564",
@@ -5000,7 +4997,10 @@
     "Watchlist|2b2aa4d5-e85c-3ef7-8d7e-c609aab490b1",
     "AI|2b2aa4d5-e85c-3ef7-8d7e-c609aab490b1",
     "SG Banks|/companies-markets/energy-commodities/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices",
-    "Watchlist|/companies-markets/energy-commodities/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices"
+    "Watchlist|/companies-markets/energy-commodities/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices",
+    "AI|bb35aef2-91f6-3972-b7f3-92be2eb73a3a",
+    "Watchlist|bb35aef2-91f6-3972-b7f3-92be2eb73a3a",
+    "SG Banks|https://www.channelnewsasia.com/business/south-korea-expects-limited-immediate-energy-supply-impact-iran-war-6746611"
   ],
   "topic_error": "",
   "last_digest": "2027-01-02",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798874149.1976657,
+  "last_check": 1798875076.217832,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
