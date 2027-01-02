@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|87bceb43-81c0-38e2-933b-cc68d9419f99",
-    "SG Banks|https://www.channelnewsasia.com/business/meta-drops-appeal-against-eur25-million-fine-italy-election-data-collection-6743136",
     "SG Banks|https://www.channelnewsasia.com/business/italy-reports-surge-in-cyberattacks-banks-energy-and-it-firms-6743481",
     "War|009271b0-0459-4c9f-af6a-85bb1f4bcc89",
     "AI|3d4b76dd-5727-3157-8044-18ca9f97d1ed",
@@ -5000,7 +4998,9 @@
     "Watchlist|https://www.investing.com/news/world-news/usisrael-attacks-raise-question-over-fate-of-irans-new-supreme-leader-5109728",
     "Watchlist|https://www.investing.com/news/world-news/irans-effort-to-weaponize-fentanylstarted-after-february-usisraeli-attacks-sources-say-5109731",
     "Watchlist|https://www.investing.com/news/general-news/us-and-israel-said-to-launch-iran-strikes-as-major-combat-operations-resume-5109722",
-    "Watchlist|https://www.investing.com/news/world-news/iran-renews-threats-to-hit-global-economy-if-us-strikes-again-5109720"
+    "Watchlist|https://www.investing.com/news/world-news/iran-renews-threats-to-hit-global-economy-if-us-strikes-again-5109720",
+    "War|af629ce7-a52a-34de-8ec5-650315e860a6",
+    "Iran|https://www.iranintl.com/en/202701026769"
   ],
   "topic_error": "",
   "last_digest": "2027-01-02",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798870478.5023031,
+  "last_check": 1798871398.5715778,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
