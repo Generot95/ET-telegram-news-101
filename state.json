@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/company-news/green-brick-partners-stock-hits-52week-low-at-4710-93CH-5107560",
-    "AI|https://www.investing.com/news/company-news/sgi-stock-hits-52week-low-at-570-usd-93CH-5107561",
     "Cybersecurity|https://www.investing.com/news/company-news/appian-stock-reaches-52week-high-at-5888-usd-93CH-5107563",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/nomuras-ashley-set-to-join-marex-in-laser-digital-deal--bloomberg-93CH-5107564",
     "Cybersecurity|https://www.investing.com/news/company-news/ameris-bancorp-stock-hits-52week-low-at-6808-93CH-5107565",
@@ -5000,7 +4998,9 @@
     "AI|8c490e09-0568-30cc-817c-0745eb78b862",
     "Watchlist|8c490e09-0568-30cc-817c-0745eb78b862",
     "AI|76fe6b30-c57d-3d79-9eff-4fab043a3c77",
-    "Watchlist|76fe6b30-c57d-3d79-9eff-4fab043a3c77"
+    "Watchlist|76fe6b30-c57d-3d79-9eff-4fab043a3c77",
+    "AI|3ee6c27b-85b9-3fc3-9d05-f7cf43228a93",
+    "Watchlist|3ee6c27b-85b9-3fc3-9d05-f7cf43228a93"
   ],
   "topic_error": "",
   "last_digest": "2027-01-02",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798883343.8868506,
+  "last_check": 1798884283.178183,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
