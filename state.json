@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Crypto|6369009a-5e91-3f33-adea-5d4bc773f530",
-    "AI|https://www.investing.com/news/company-news/appian-stock-reaches-52week-high-at-5888-usd-93CH-5107563",
-    "AI|https://www.investing.com/news/stock-market-news/nomuras-ashley-set-to-join-marex-in-laser-digital-deal--bloomberg-93CH-5107564",
-    "AI|https://www.investing.com/news/company-news/ameris-bancorp-stock-hits-52week-low-at-6808-93CH-5107565",
-    "AI|https://www.investing.com/news/economy-news/emerging-market-investor-mood-at-2year-low-as-fed-ai-fears-mount-hsbc-survey-shows-5107566",
     "AI|https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-007-5107567",
     "AI|https://www.investing.com/news/company-news/core--main-stock-hits-52week-low-at-3698-usd-93CH-5107568",
     "AI|https://www.investing.com/news/stock-market-news/aptera-motors-stock-falls-after-10m-share-offering-at-discount-5107569",
@@ -5000,7 +4995,12 @@
     "Watchlist|/companies-markets/energy-commodities/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices",
     "AI|bb35aef2-91f6-3972-b7f3-92be2eb73a3a",
     "Watchlist|bb35aef2-91f6-3972-b7f3-92be2eb73a3a",
-    "SG Banks|https://www.channelnewsasia.com/business/south-korea-expects-limited-immediate-energy-supply-impact-iran-war-6746611"
+    "SG Banks|https://www.channelnewsasia.com/business/south-korea-expects-limited-immediate-energy-supply-impact-iran-war-6746611",
+    "AI|4993f033-1c46-3fb7-b366-b36160d9b84f",
+    "Watchlist|4993f033-1c46-3fb7-b366-b36160d9b84f",
+    "Iran|https://www.iranintl.com/en/202701026091",
+    "AI|cf18e153-661c-3ebc-bd3e-16602286435a",
+    "Watchlist|cf18e153-661c-3ebc-bd3e-16602286435a"
   ],
   "topic_error": "",
   "last_digest": "2027-01-02",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798875076.217832,
+  "last_check": 1798876002.0304887,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
