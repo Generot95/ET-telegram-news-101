@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|f73d669d-32e5-3ced-9dee-032c05f5ad97",
-    "AI|201f5e48-0536-37ee-aca3-11aa9c3bb7ab",
     "Watchlist|201f5e48-0536-37ee-aca3-11aa9c3bb7ab",
     "War|68e64951-d54f-39eb-aa00-31771ed20351",
     "AI|d47b1c1c-745c-31c7-9c57-e92274b7cddb",
@@ -5000,7 +4998,9 @@
     "SG Banks|https://www.investing.com/news/commodities-news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices-5109730",
     "Watchlist|https://www.investing.com/news/commodities-news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices-5109730",
     "AI|b09bb24a-cfcf-314f-b0f8-428146691a98",
-    "Watchlist|b09bb24a-cfcf-314f-b0f8-428146691a98"
+    "Watchlist|b09bb24a-cfcf-314f-b0f8-428146691a98",
+    "AI|f9184877-bd0e-3cb3-bc3a-98947fb1be3d",
+    "Watchlist|f9184877-bd0e-3cb3-bc3a-98947fb1be3d"
   ],
   "topic_error": "",
   "last_digest": "2027-01-02",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798867708.6991682,
+  "last_check": 1798868640.4593306,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
