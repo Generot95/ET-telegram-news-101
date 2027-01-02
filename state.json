@@ -1,9 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|8ab71456-3a4a-3c73-a6e5-c50781d5794b",
-    "Watchlist|https://www.investing.com/news/stock-market-news/why-is-snowflake-stock-climbing-today-93CH-5107526",
-    "Watchlist|https://www.investing.com/news/economy-news/dollar-gains-before-fed-meeting-minutes-5107528",
     "Watchlist|https://www.investing.com/news/stock-market-news/snap-jumps-on-deal-to-pay-up-to-500-million-to-resolve-state-teensafety-claims-5107530",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-snap-stock-rallying-today-93CH-5107531",
     "Watchlist|https://www.investing.com/news/stock-market-news/why-is-palo-alto-networks-stock-surging-today-93CH-5107532",
@@ -5000,7 +4997,10 @@
     "Watchlist|/companies-markets/banking-finance/asian-financial-firms-sacrifice-speed-efficiency-cyber-threats-mount",
     "AI|ad047d39-031a-38ad-9544-b8b28ba3d947",
     "Watchlist|ad047d39-031a-38ad-9544-b8b28ba3d947",
-    "Crypto|4e6471ea-ad88-3670-9def-bab75e49d79a"
+    "Crypto|4e6471ea-ad88-3670-9def-bab75e49d79a",
+    "AI|c0f89c1e-25fd-39f2-9576-88cab3dd106a",
+    "Watchlist|c0f89c1e-25fd-39f2-9576-88cab3dd106a",
+    "Crypto|812f781c-85a3-37c9-bb23-a25d1440b472"
   ],
   "topic_error": "",
   "last_digest": "2027-01-02",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798856724.0215623,
+  "last_check": 1798857618.794592,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
