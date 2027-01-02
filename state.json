@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "SG Banks|https://www.investing.com/news/stock-market-news/ehang-stock-rises-after-receiving-first-evtol-operator-cert-abroad-5107570",
-    "SG Banks|https://www.investing.com/news/stock-market-news/spacex-shares-fall-after-report-it-used-anthropics-ai-to-train-grok-5107571",
     "Watchlist|https://www.investing.com/news/company-news/appian-stock-reaches-52week-high-at-5888-usd-93CH-5107563",
     "Watchlist|https://www.investing.com/news/stock-market-news/nomuras-ashley-set-to-join-marex-in-laser-digital-deal--bloomberg-93CH-5107564",
     "Watchlist|https://www.investing.com/news/company-news/ameris-bancorp-stock-hits-52week-low-at-6808-93CH-5107565",
@@ -5000,7 +4998,9 @@
     "Watchlist|https://www.investing.com/news/commodities-news/oillinked-crypto-futures-surge-on-hyperliquid-after-usisrael-strikes-on-iran-5109740",
     "War|391ff517-0e69-3c08-9005-0846a2bcec19",
     "AI|4cb586fd-30c5-31a0-9873-7cfc10de10bf",
-    "Watchlist|4cb586fd-30c5-31a0-9873-7cfc10de10bf"
+    "Watchlist|4cb586fd-30c5-31a0-9873-7cfc10de10bf",
+    "War|aa7bb622-ac2f-3749-8d8a-3a6e51e8b14d",
+    "Crypto|aa7bb622-ac2f-3749-8d8a-3a6e51e8b14d"
   ],
   "topic_error": "",
   "last_digest": "2027-01-02",
@@ -5091,8 +5091,8 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798887005.5511339,
+  "last_check": 1798887921.6891108,
   "last_board": "2026-10-27",
   "commands_version": 9,
-  "last_report": "2027-01-01"
+  "last_report": "2027-01-02"
 }
