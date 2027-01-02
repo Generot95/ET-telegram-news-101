@@ -1,17 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/economy-news/emerging-market-investor-mood-at-2year-low-as-fed-ai-fears-mount-hsbc-survey-shows-5107566",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-007-5107567",
-    "Cybersecurity|https://www.investing.com/news/company-news/core--main-stock-hits-52week-low-at-3698-usd-93CH-5107568",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/aptera-motors-stock-falls-after-10m-share-offering-at-discount-5107569",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/ehang-stock-rises-after-receiving-first-evtol-operator-cert-abroad-5107570",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/spacex-shares-fall-after-report-it-used-anthropics-ai-to-train-grok-5107571",
-    "Cybersecurity|https://www.investing.com/news/company-news/moelis--co-stock-hits-52week-low-at-4384-usd-93CH-5107543",
-    "Cybersecurity|https://www.investing.com/news/company-news/eastern-bankshares-stock-hits-52week-low-at-1813-usd-93CH-5107544",
-    "Cybersecurity|https://www.investing.com/news/company-news/applied-optoelectronics-stock-hits-52week-low-at-3005-93CH-5107552",
-    "Cybersecurity|https://www.investing.com/news/company-news/quantumscape-stock-hits-52week-low-at-250-93CH-5107553",
-    "Cybersecurity|https://www.investing.com/news/company-news/bancfirst-corporation-stock-hits-52week-low-at-9717-usd-93CH-5107554",
     "Cybersecurity|https://www.investing.com/news/company-news/green-brick-partners-stock-hits-52week-low-at-4710-93CH-5107560",
     "Cybersecurity|https://www.investing.com/news/company-news/sgi-stock-hits-52week-low-at-570-usd-93CH-5107561",
     "SG Banks|https://www.investing.com/news/company-news/appian-stock-reaches-52week-high-at-5888-usd-93CH-5107563",
@@ -5000,7 +4989,18 @@
     "Watchlist|3ee6c27b-85b9-3fc3-9d05-f7cf43228a93",
     "Crypto|2e19cab8-6751-3fcc-a3c8-db7b66b05643",
     "AI|4a7695d6-35d2-35d8-b8c8-131f0236706b",
-    "Watchlist|4a7695d6-35d2-35d8-b8c8-131f0236706b"
+    "Watchlist|4a7695d6-35d2-35d8-b8c8-131f0236706b",
+    "War|https://www.investing.com/news/world-news/us-israel-launch-fresh-strikes-on-iran-axios-reporter-says-5109721",
+    "War|https://www.investing.com/news/world-news/trump-says-us-struck-iran-in-missile-aerial-and-drone-attack-5109724",
+    "War|https://www.investing.com/news/world-news/exwilmerhale-lawyer-denies-spying-for-china-5109727",
+    "War|https://www.investing.com/news/world-news/irans-effort-to-weaponize-fentanylstarted-after-february-usisraeli-attacks-sources-say-5109731",
+    "War|https://www.investing.com/news/world-news/us-intelligence-chiefs-say-iran-accelerating-chemicalweapons-development-5109736",
+    "War|https://www.investing.com/news/world-news/usisrael-attacks-raise-question-over-fate-of-irans-new-supreme-leader-5109728",
+    "War|https://www.investing.com/news/world-news/us-military-suspends-hormuz-transit-support-for-shipping-companies-bloomberg-news-reports-5109738",
+    "War|https://www.investing.com/news/world-news/iran-renews-threats-to-hit-global-economy-if-us-strikes-again-5109720",
+    "War|4638fb5b-c1a9-3731-9dd6-334c3794caa9",
+    "AI|4bc07026-e13f-3747-b097-d38f519898b9",
+    "Watchlist|4bc07026-e13f-3747-b097-d38f519898b9"
   ],
   "topic_error": "",
   "last_digest": "2027-01-02",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798885187.6244538,
+  "last_check": 1798886103.7967048,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
