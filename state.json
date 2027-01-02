@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "AI|https://www.investing.com/news/stock-market-news/why-is-coreweave-stock-sliding-today-93CH-5107562",
-    "AI|https://www.investing.com/news/company-news/moelis--co-stock-hits-52week-low-at-4384-usd-93CH-5107543",
     "AI|https://www.investing.com/news/company-news/eastern-bankshares-stock-hits-52week-low-at-1813-usd-93CH-5107544",
     "AI|https://www.investing.com/news/company-news/applied-optoelectronics-stock-hits-52week-low-at-3005-93CH-5107552",
     "AI|https://www.investing.com/news/company-news/quantumscape-stock-hits-52week-low-at-250-93CH-5107553",
@@ -5000,7 +4998,9 @@
     "Crypto|c8488b10-23cc-3daa-bac1-6cea16eedda6",
     "Watchlist|d4f858c4-adc1-301e-a07f-92511da8ce07",
     "AI|d4f858c4-adc1-301e-a07f-92511da8ce07",
-    "Iran|https://www.iranintl.com/en/202701025167"
+    "Iran|https://www.iranintl.com/en/202701025167",
+    "AI|03e4944b-c5d1-3acb-bad8-43a182769936",
+    "Watchlist|03e4944b-c5d1-3acb-bad8-43a182769936"
   ],
   "topic_error": "",
   "last_digest": "2027-01-02",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798881507.7089398,
+  "last_check": 1798882439.6565547,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
