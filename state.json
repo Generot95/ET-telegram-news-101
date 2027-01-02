@@ -1,13 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Watchlist|63ae3f35-9afd-3b40-aa1b-04757ff7dc6d",
-    "Watchlist|6d1c8927-bd3d-34dc-be11-357e255e564a",
-    "AI|63ae3f35-9afd-3b40-aa1b-04757ff7dc6d",
-    "AI|6d1c8927-bd3d-34dc-be11-357e255e564a",
-    "AI|e4368b44-ad40-3147-b657-229cb6190180",
-    "AI|https://www.investing.com/news/stock-market-news/why-is-snowflake-stock-climbing-today-93CH-5107526",
-    "AI|https://www.investing.com/news/economy-news/dollar-gains-before-fed-meeting-minutes-5107528",
     "AI|https://www.investing.com/news/stock-market-news/snap-jumps-on-deal-to-pay-up-to-500-million-to-resolve-state-teensafety-claims-5107530",
     "AI|https://www.investing.com/news/stock-market-news/why-is-snap-stock-rallying-today-93CH-5107531",
     "AI|https://www.investing.com/news/stock-market-news/why-is-palo-alto-networks-stock-surging-today-93CH-5107532",
@@ -5000,10 +4993,17 @@
     "Watchlist|81af80e0-0173-3ce8-bbc9-c678272413a0",
     "AI|5b854a5a-1582-3754-9e60-05ba9aa4781d",
     "Watchlist|5b854a5a-1582-3754-9e60-05ba9aa4781d",
-    "War|5bfd979d-c39e-4b59-8a01-c8c8a355202d"
+    "War|5bfd979d-c39e-4b59-8a01-c8c8a355202d",
+    "SG Banks|f39db7c3-370f-3e9e-b364-e33631593dd0",
+    "SG Banks|4ee2455e-d90f-3c03-8608-099533d282b4",
+    "Watchlist|44f2c04b-127a-33f5-a1c7-34ca24531855",
+    "Watchlist|35193f5c-1f7c-3b89-8cc1-4cfab26f0d9b",
+    "Watchlist|c53e29c2-58a4-36d3-bba0-a225e662c5ad",
+    "Watchlist|a7a0882f-ef95-39a2-967e-3d614d224c35",
+    "Watchlist|c0cacb59-18b1-36da-b988-6da45748a4a4"
   ],
   "topic_error": "",
-  "last_digest": "2027-01-01",
+  "last_digest": "2027-01-02",
   "earnings": {
     "AMD": {
       "ts": 1801602000,
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798847544.1747565,
+  "last_check": 1798848468.9988008,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
