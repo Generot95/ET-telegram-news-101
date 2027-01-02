@@ -1,11 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/snap-jumps-on-deal-to-pay-up-to-500-million-to-resolve-state-teensafety-claims-5107530",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-snap-stock-rallying-today-93CH-5107531",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-palo-alto-networks-stock-surging-today-93CH-5107532",
-    "Cybersecurity|https://www.investing.com/news/company-news/first-financial-bankshares-stock-hits-52week-low-at-2481-93CH-5107533",
-    "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-nrg-energy-stock-climbing-today-93CH-5107534",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/why-is-avepoint-stock-surging-to-a-52week-high-today-93CH-5107536",
     "Cybersecurity|https://www.investing.com/news/stock-market-news/soros-plans-family-office-oversight-shift-to-philanthropic-network-ft-reports-5107527",
     "Cybersecurity|https://www.investing.com/news/economic-indicators/crude-oil-inventories-surge-exceeding-expectations-93CH-5107541",
@@ -5000,7 +4995,12 @@
     "AI|aba5c0e3-fcbf-35cc-bcea-9c92380fb0ce",
     "Watchlist|aba5c0e3-fcbf-35cc-bcea-9c92380fb0ce",
     "AI|fd0dace4-74f6-3d0e-86a2-c2254630b69e",
-    "Watchlist|fd0dace4-74f6-3d0e-86a2-c2254630b69e"
+    "Watchlist|fd0dace4-74f6-3d0e-86a2-c2254630b69e",
+    "Crypto|f0e5c136-d176-3f93-8d75-f80e6f7d32e8",
+    "War|WP-MKTW-0005401999",
+    "AI|WP-MKTW-0005401999",
+    "Cybersecurity|WP-MKTW-0005401999",
+    "Crypto|b79f04c1-0f03-3deb-9d60-cb7ff2b0725d"
   ],
   "topic_error": "",
   "last_digest": "2027-01-02",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798851209.5961545,
+  "last_check": 1798852127.245357,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-01"
