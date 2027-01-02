@@ -1,8 +1,6 @@
 {
   "offset": 424373871,
   "seen": [
-    "Cybersecurity|WP-MKTW-0005400952",
-    "AI|741c92cb-5dda-38d6-b0c6-42c1f2306a9f",
     "AI|f9594bbb-0f07-398b-9875-685d8a830a2b",
     "AI|cc64cfb0-79b6-3c0b-84c5-debfdbc2948e",
     "AI|cb7474bd-caca-3039-bb83-82970cc4cb62",
@@ -5000,7 +4998,9 @@
     "Watchlist|1ab787b2-91b0-3e3e-bea6-85ec26034ef3",
     "Watchlist|56555bc3-19b2-3bcb-8ab4-d2d47f6a9e7b",
     "Watchlist|550f2245-acba-30ee-8204-bc919a5f2136",
-    "War|0ec41161-b9b9-4d37-bb8e-a3e8874f6d51"
+    "War|0ec41161-b9b9-4d37-bb8e-a3e8874f6d51",
+    "Iran|https://www.iranintl.com/en/202701021584",
+    "AI|05b50ace-63d5-3769-85cf-473d5def1fce"
   ],
   "topic_error": "",
   "last_digest": "2027-01-02",
@@ -5091,7 +5091,7 @@
     "INTU|2026-11-20",
     "CRWD|2026-11-23"
   ],
-  "last_check": 1798890754.5161192,
+  "last_check": 1798891661.5661185,
   "last_board": "2026-10-27",
   "commands_version": 9,
   "last_report": "2027-01-02"
